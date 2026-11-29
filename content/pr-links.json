@@ -42,7 +42,11 @@
         "/guide/lawyer-vs-shiho-vs-gyosei/",
         "/guide/lawyer-vs-prosecutor-vs-judge/",
         "/guide/real-estate-agent-vs-appraiser/",
-        "/guide/sharoushi-vs-gyoseishoshi/"
+        "/guide/sharoushi-vs-gyoseishoshi/",
+        "/guide/shiho-shoshi-vs-land-surveyor/",
+        "/guide/land-surveyor-vs-surveyor/",
+        "/guide/police-officer-vs-self-defense-force/",
+        "/guide/firefighter-vs-police-officer/"
       ]
     },
     {
@@ -58,7 +62,8 @@
       "placements": [
         "/guide/software-engineer-first-small-app/",
         "/guide/first-portfolio-without-private-data/",
-        "/guide/se-vs-programmer/"
+        "/guide/se-vs-programmer/",
+        "/guide/data-engineer-vs-data-analyst/"
       ]
     },
     {
@@ -103,7 +108,9 @@
         "/guide/qualification-required-or-optional/",
         "/guide/compare-training-total-cost/",
         "/guide/hoikushi-vs-yochien-kyoin/",
-        "/guide/childcare-worker-vs-babysitter/"
+        "/guide/childcare-worker-vs-babysitter/",
+        "/guide/certified-care-worker-vs-childcare-worker/",
+        "/guide/real-estate-agent-vs-appraiser/"
       ]
     },
     {
@@ -151,7 +158,8 @@
       "placements": [
         "/guide/learning-stop-rules/",
         "/guide/qualification-study-before-application/",
-        "/guide/build-a-learning-route-from-tasks/"
+        "/guide/build-a-learning-route-from-tasks/",
+        "/news/care-worker-exam-39/"
       ]
     }
   ]
