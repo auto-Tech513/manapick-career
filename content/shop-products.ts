@@ -1,6 +1,6 @@
 import settings from "./affiliate-settings.json";
 export const careerShopPolicy = {
-  checkedAt: "2026-10-30",
+  checkedAt: "2026-11-29",
   associateTag: settings.amazonTag,
   disclosure: "PR：Amazonのアソシエイトとして、manapickは適格販売により収入を得ています。",
   independence: "報酬額、承認状況、EPC、在庫、レビュー数を掲載順に使いません。価格・在庫・配送・仕様は購入前に販売ページとメーカー公式ページで確認してください。",
@@ -15,7 +15,14 @@ export const careerShopPolicy = {
  *  amazon.com listing of the same ASIN B0DK59YKRS; Liberty 5 and SanDisk IDs are from
  *  Amazon listings of the same model). Anker PowerConf S500 was removed on 2026-10-30:
  *  Anker Japan's official page states a product recall for units sold 2022-12-29 to
- *  2025-10-21 and its official store lists it sold out. */
+ *  2025-10-21 and its official store lists it sold out.
+ *  Four Impress exam books were added on 2026-11-29: each ASIN's title was matched
+ *  and its main-image ID read on the live Amazon.co.jp product page in a real
+ *  browser that day (ITパスポート 81CysmGxVQL, 基本情報技術者 科目B 81s4EqpkdbL,
+ *  宅建士 51tjy4peTcL, FP3級 91bJncAnFCL). For the ITパスポート book the Amazon
+ *  display title carries a bonus (特典) suffix; the listing name uses the plain
+ *  book title as printed by the publisher, matching the plain-name style of the
+ *  other entries. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -170,5 +177,77 @@ export const careerShopProducts = [
     sourceId: "elgato-stream-deck-neo-official",
     officialUrl: "https://www.elgato.com/jp/ja/p/stream-deck-neo",
     amazonUrl: "https://www.amazon.co.jp/dp/B0CWL3V6R8",
+  },
+  {
+    id: "impress-it-passport-past-questions",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81CysmGxVQL"),
+    imageAlt: "かんたん合格ITパスポート過去問題集 令和8年度秋期 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "インプレス",
+    name: "かんたん合格ITパスポート過去問題集 令和8年度秋期",
+    hook: "解いて、解説で深める。過去問中心で仕上げる一冊。",
+    points: ["最新の過去問7回分に模擬問題3回分を収録", "誤答の選択肢まで解説し、難しい問題は動画解説付き", "シラバスVer.6.5に対応した予想問題と要点整理"],
+    fit: "ITパスポートの受験時期が決まり、教科書の学習から過去問中心の仕上げに移りたい人",
+    reason: "「かんたん合格」シリーズの令和8年度秋期版（間久保恭子 著）です。過去問7回分に加えて模擬問題3回分と分野別のよく出る問題があり、正答だけでなく誤答の選択肢についても解説が載っています。購入者特典として単語帳＆過去問アプリと全文電子版（PDF）が使えます。基礎のインプットが一通り進み、問題演習の量で仕上げたい段階の人向けに整理しました。",
+    checks: ["受験する年度・期と版の対応", "シラバスのバージョン", "特典アプリ・電子版の利用条件"],
+    sourceId: "impress-it-passport-past-questions-official",
+    officialUrl: "https://book.impress.co.jp/books/1125101177",
+    amazonUrl: "https://www.amazon.co.jp/dp/4295024503",
+  },
+  {
+    id: "impress-fe-subject-b-practice",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81s4EqpkdbL"),
+    imageAlt: "徹底攻略 基本情報技術者 科目Bの実践対策 第2版 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "インプレス",
+    name: "徹底攻略 基本情報技術者 科目Bの実践対策 第2版",
+    hook: "科目Bは読み解く力の勝負。擬似言語の実践に絞る。",
+    points: ["プログラミングの基本からプログラムの解読・変更まで段階構成", "データ構造とアルゴリズム、情報セキュリティも章立てで収録", "仕上げに予想問題2回分"],
+    fit: "基本情報技術者の科目Aの学習が進み、科目Bの擬似言語問題に集中して取り組みたい人",
+    reason: "基本情報技術者試験の科目Bに対策を絞った実践書の第2版です。プログラミングの基本とプログラム構造、変数の役割の見抜き方やプログラムの解読・変更、データ構造とアルゴリズム、情報セキュリティまでを、章ごとの問題演習とともに学びます。最後に予想問題2回分で仕上げる構成で、科目Bだけが伸び悩んでいる人の弱点補強に向きます。",
+    checks: ["受験年度と試験制度（科目A・科目B）の対応", "科目Aの学習の進み具合", "擬似言語の記述形式に慣れているか"],
+    sourceId: "impress-fe-subject-b-practice-official",
+    officialUrl: "https://book.impress.co.jp/books/1125101176",
+    amazonUrl: "https://www.amazon.co.jp/dp/4295024481",
+  },
+  {
+    id: "impress-takken-basic-text-2027",
+    scene: "desk" as ShopScene,
+    image: amazonImage("51tjy4peTcL"),
+    imageAlt: "2027年版 合格しようぜ！宅建士 基本テキスト 動画&音声講義付き の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "インプレス",
+    name: "2027年版 合格しようぜ！宅建士 基本テキスト 動画&音声講義付き",
+    hook: "読むだけじゃ続かない。動画と音声で学びきる基本書。",
+    points: ["宅建業法から権利関係まで全出題分野を1冊に収録", "動画講義と音声講義の読者特典付き", "全文電子版（PDF）とWeb単語帳も特典で提供"],
+    fit: "2027年の宅建士試験に向けて、テキスト学習とスキマ時間の音声学習を組み合わせたい人",
+    reason: "宅建ダイナマイト合格スクールの2027年版基本テキストです。宅建業法、法令上の制限、権利関係、地価公示・不動産鑑定評価・税、免除項目と、全出題分野を1冊で学べます。読者特典として動画講義・音声講義、全文電子版（PDF）、Web単語帳があり、机での学習と移動中の聞き流しを同じ教材でそろえられます。特典の提供予定期間は発売から1年間と案内されているため、受験する年の版を選んでください。",
+    checks: ["受験する年（2027年版が対象年か）", "特典の提供期間と会員登録の要否", "問題演習用の問題集を別に用意するか"],
+    sourceId: "impress-takken-basic-text-official",
+    officialUrl: "https://book.impress.co.jp/books/1126101061",
+    amazonUrl: "https://www.amazon.co.jp/dp/4295025887",
+  },
+  {
+    id: "impress-fp3-one-week",
+    scene: "desk" as ShopScene,
+    image: amazonImage("91bJncAnFCL"),
+    imageAlt: "1週間でFP3級に合格できるテキスト＆問題集 2026-2027年版 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "インプレス",
+    name: "1週間でFP3級に合格できるテキスト＆問題集 2026-2027年版",
+    hook: "対話形式で読み進める、短期集中のFP3級対策。",
+    points: ["Day 1〜7で6分野を学び、最終日にワークアウト問題", "先生と生徒の対話形式で、数学の基礎から解説", "単語帳／問題集Webアプリと予想問題PDFの特典付き"],
+    fit: "FP3級の受験を決め、短期間で全体像をつかんで問題演習まで進めたい人",
+    reason: "とりい書房 FP研究会による、テキストと問題集が1冊になったFP3級対策書です。ライフプランニング、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野をDay 1〜6で学び、Day 7のワークアウト問題で確認する構成で、解説は先生と生徒の対話形式です。計算の基礎は算数レベルから説明され、CBT方式の試験に関するコラムもあります。特典として単語帳／問題集Webアプリ、全文電子版、予想問題PDFが用意されています（提供予定期間は発売から1年間）。",
+    checks: ["受検方式（CBT／ペーパー）と試験日程", "特典の提供期間と会員登録の要否", "苦手分野を補う追加教材が要るか"],
+    sourceId: "impress-fp3-one-week-official",
+    officialUrl: "https://book.impress.co.jp/books/1125101164",
+    amazonUrl: "https://www.amazon.co.jp/dp/429502435X",
   },
 ] as const;
