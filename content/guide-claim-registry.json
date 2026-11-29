@@ -119,7 +119,7 @@
     "sourceIds": [
      "mhlw-job-openings-2026-05"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 31,
     "critical": true
    }
@@ -329,7 +329,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 30,
     "critical": false
    }
@@ -371,7 +371,7 @@
     "sourceIds": [
      "mhlw-job-openings-2026-05"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 31,
     "critical": true
    },
@@ -416,7 +416,7 @@
     "sourceIds": [
      "mhlw-monthly-labor-2026-05"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 31,
     "critical": true
    },
@@ -513,7 +513,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 30,
     "critical": false
    }
@@ -544,7 +544,7 @@
      "mhlw-job-openings-2026-05",
      "stat-labor-force-2026-05"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-11-30",
     "freshnessDays": 31,
     "critical": true
    }
