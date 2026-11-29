@@ -5294,6 +5294,166 @@
   "url": "https://hatarakikatakaikaku.mhlw.go.jp/wp-content/uploads/2025/12/45403ceba1586861dfca504586ea3d6f.pdf"
  },
  {
+  "sourceId": "mhlw-working-conditions-survey-2025-release",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/index.html",
+  "isPrimary": true,
+  "claims": [
+   "令和7年就労条件総合調査の結果の概況。年間休日総数は1企業平均112.4日・労働者1人平均116.6日でいずれも昭和60年以降最も多く、年次有給休暇の取得率は66.9％で昭和59年以降最も高い。",
+   "「完全週休2日制」を採用している企業割合は65.5％（令和6年調査56.7％）。調査は常用労働者30人以上の民営企業6,448社を抽出し、有効回答3,820社（59.2％）。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「令和7(2025)年就労条件総合調査 結果の概況」と概況PDFを2026年11月29日に確認。概況PDF冒頭の日付は令和7年12月19日。定年制・勤務延長・再雇用の章は本年の概況には無い。"
+ },
+ {
+  "sourceId": "mhlw-working-conditions-survey-2025-press",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/25/index.html",
+  "isPrimary": true,
+  "claims": [
+   "報道発表用資料「調査結果のポイント」：1企業平均年間休日総数112.4日・労働者1人平均116.6日はいずれも昭和60年以降過去最多。対象は常用労働者30人以上の民営企業で、6,448社を抽出して令和7年1月1日現在の状況等について調査し、3,820社から有効回答を得た。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「令和7年就労条件総合調査」報道発表用資料PDFを2026年11月29日に確認。概況ページからたどれる同一公表の資料。"
+ },
+ {
+  "sourceId": "mhlw-safety-health-survey-2025-press",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/list/dl/r07-46-50_houdou.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和7年労働安全衛生調査（実態調査）の結果公表（令和8年8月7日）。メンタルヘルス対策に取り組んでいる事業所の割合は63.0％（令和6年調査63.2％）。有効回答は8,054事業所及び8,393人。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省 Press Release PDF（r07-46-50_houdou）を2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-safety-health-survey-2025-summary",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/list/dl/r07-46-50_gaikyo.pdf",
+  "isPrimary": true,
+  "claims": [
+   "強い不安・悩み・ストレスがある労働者は67.5％。内容は仕事の量39.5％、仕事の失敗・責任39.5％、対人関係（セクハラ・パワハラを含む）32.9％（前年26.1％）。相談できる人がいる労働者は94.8％、実際に相談した労働者は71.2％。",
+   "メンタルヘルス不調により連続1か月以上休業した労働者又は退職した労働者がいた事業所は13.5％。ストレスチェックの実施は64.0％（メンタルヘルス対策に取り組む事業所が分母）。調査対象は常用労働者10人以上の民営事業所約14,000事業所と労働者約18,000人、原則令和7年10月31日現在。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「令和7年労働安全衛生調査（実態調査）の概況」PDFを2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-chemical-month-2027",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_77457.html",
+  "isPrimary": true,
+  "claims": [
+   "第3回「化学物質管理強調月間」を2月に実施（令和8年11月24日公表）。スローガン金賞は応募692作品から選ばれた「小さな容器に大きなリスク ラベルとSDSでしっかり見える化」。都道府県労働局・労働基準監督署による説明会等を実施する。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「第3回『化学物質管理強調月間』を2月に実施します」（令和8年11月24日）を2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-chemical-month-2027-guideline",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/11300000/annex1_03kagakubusshitsu_kyoucyougekkan_jisshiyoukou.pdf",
+  "isPrimary": true,
+  "claims": [
+   "実施要綱：期間は令和9年2月1日から2月28日まで。主唱者は厚生労働省・中央労働災害防止協会、協力連携者は経済産業省・環境省、実施者は各事業者。リスクアセスメント対象物は令和8年4月から約2,900物質が規制対象となり、化学物質の性状に起因する労働災害は令和7年で約600件。最重点事項は化学物質管理者による管理の徹底等の管理体制の構築。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "annual",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「（別添1）第3回化学物質管理強調月間実施要綱」PDFを2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-high-medical-expense",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/juuyou/kougakuiryou/index.html",
+  "isPrimary": true,
+  "claims": [
+   "高額療養費制度は、医療機関や薬局の窓口で支払う医療費が上限額を超えた場合、その超えた額を支給する制度で、上限額は年齢や所得に応じて定められている。令和8年8月からは70歳以上の一般区分に年間上限が設けられた。",
+   "直近12か月の間に高額療養費に該当した月が3か月以上ある場合は、4か月目以降は自己負担限度額が更に軽減される「多数回該当」の仕組みがある。限度額適用認定証の提示やマイナ保険証の利用で、窓口の支払いを限度額までにとどめられる。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「高額療養費制度を利用される皆さまへ」（2026年7月31日更新版）を2026年11月29日に確認。限度額は診療月で異なるため、記事では対象期間を明示した。"
+ },
+ {
+  "sourceId": "mhlw-high-medical-expense-overview",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/001729632.pdf",
+  "isPrimary": true,
+  "claims": [
+   "高額療養費制度の概要資料。令和8年8月〜令和9年7月の70歳未満の限度額は、年収約370万〜約770万円の区分で85,800円＋（医療費−286,000円）×1％など5区分。70歳以上の一般区分は外来22,000円・世帯61,500円（年間上限216,000円）。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「高額療養費制度に関する参考資料［高額療養費制度の概要］」PDFを2026年11月29日に確認。見直し前（令和8年7月診療分まで）の金額も同資料に併記されている。"
+ },
+ {
+  "sourceId": "ideco-official-guide",
+  "provider": "国民年金基金連合会",
+  "url": "https://www.ideco-koushiki.jp/guide/",
+  "isPrimary": true,
+  "claims": [
+   "iDeCoは基本的に20歳以上65歳未満の公的年金の被保険者が加入でき、掛金は65歳になるまで拠出可能。原則として60歳になるまで資産を引き出すことはできない。掛金は全額所得控除（小規模企業共済等掛金控除）、運用益は非課税、受給時は一時金なら退職所得控除・年金なら公的年金等控除の対象。",
+   "掛金は月々5,000円から始められ、1,000円単位で設定できる。手数料がかかる（金融機関によって異なる）。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "国民年金基金連合会 iDeCo公式サイト「iDeCoの特徴」「加入資格・掛金・受取方法等」を2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-ideco-overview",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/nenkin/kyoshutsu/ideco.html",
+  "isPrimary": true,
+  "claims": [
+   "iDeCoの概要。拠出限度額は第1号被保険者 月68,000円（国民年金基金の掛金・付加保険料と合計）、企業年金のない第2号被保険者と第3号被保険者は月23,000円、企業年金のある第2号被保険者（公務員を含む）は月20,000円。老齢給付金は原則60歳から受給でき、通算加入者等期間が10年未満の場合は支給開始年齢が段階的に引き延ばされる。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「iDeCoの概要」を2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-rousai-kyugyo-hosho",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/bunya/roudoukijun/rousaihoken/index.html",
+  "isPrimary": true,
+  "claims": [
+   "労災保険の休業（補償）等給付は、業務上（通勤）の負傷・疾病の療養のため労働できず賃金を受けない日について、休業4日目から給付基礎日額の60％が支給され、休業特別支給金20％と合わせて80％相当になる。労災保険は全ての労働者が対象で、保険料は全額事業主負担。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省の労災保険の案内ページ群と休業（補償）等給付の案内を2026年11月29日に確認。"
+ },
+ {
+  "sourceId": "mhlw-rousai-kyugyo-leaflet",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/new-info/kobetu/roudou/gyousei/rousai/dl/040324-1.pdf",
+  "isPrimary": true,
+  "claims": [
+   "リーフレット「休業（補償）等給付の請求手続」：休業4日目から給付基礎日額の60％（保険給付）と20％（特別支給金）が支給される。待期3日間は事業主が労働基準法第76条により平均賃金の60％以上の休業補償を行う。請求は様式第8号（業務災害）・様式第16号の6（通勤災害）を所轄労働基準監督署へ提出し、時効は休業した日の翌日から2年。"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省リーフレット「休業（補償）等給付の請求手続」（040324-1）を2026年11月29日に確認。"
+ },
+ {
   "sourceId": "isa-ssw-acceptance-residents-2026-08",
   "provider": "出入国在留管理庁",
   "url": "https://www.moj.go.jp/isa/content/001472175.pdf",
