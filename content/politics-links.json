@@ -1,7 +1,7 @@
 {
   "source": "manapick politics 公開ページ（2026-11-16 に全件 HTTP 200 を実測）への文脈リンク。リンク先は content/network-map.json の itemId で参照し、QA台帳（docs/qa-network.json）で生存確認済みのものだけを登録する",
-  "note": "職業ページ専用。対応づけは各職業の定義上の役割に基づく。根拠の弱い職業（学習塾教師・土地家屋調査士など）は登録しない。保険営業のクーリング・オフは保険業法の制度であり、特定商取引法を扱うリンク先との法域のずれがあるため当初は登録しなかったが、politics に保険業法のページができたため 2026-11-26 に登録した",
-  "generatedAt": "2026-11-16",
+  "note": "職業ページ専用。対応づけは各職業の定義上の役割に基づく。根拠の弱い職業（学習塾教師・土地家屋調査士など）は登録しない。保険営業のクーリング・オフは保険業法の制度であり、特定商取引法を扱うリンク先との法域のずれがあるため当初は登録しなかったが、politics に保険業法のページができたため 2026-11-26 に登録した。2026-11-29 に税理士法・公認会計士法・弁護士法（非弁）・社会保険労務士法の4件を追加した。リンク先はいずれも politics 本番のサイトマップに収載され、直接アクセスで HTTP 200 を実測した",
+  "generatedAt": "2026-11-29",
   "occupations": {
     "21": [
       {
@@ -43,6 +43,12 @@
         "label": "雇用保険法のキホンを manapick politics で読む",
         "lead": "公共職業安定所への雇用保険の手続も代行します。雇用保険法の仕組みは姉妹サイトで整理しています",
         "section": "work"
+      },
+      {
+        "itemId": "politics:sharoushi-act",
+        "label": "社会保険労務士法を manapick politics で読む",
+        "lead": "社会保険労務士の独占業務や登録のルールは社会保険労務士法が定めています。姉妹サイトで整理しています",
+        "section": "work"
       }
     ],
     "83": [
@@ -82,6 +88,12 @@
         "itemId": "politics:civil-code-overview",
         "label": "民法の全体像を manapick politics で読む",
         "lead": "金銭の貸し借り・売買・相続など民事事件の多くは民法が土台です。民法の全体像は姉妹サイトで整理しています",
+        "section": "work"
+      },
+      {
+        "itemId": "politics:bengoshi-act-hiben",
+        "label": "弁護士法と非弁行為を manapick politics で読む",
+        "lead": "弁護士の資格や、弁護士でない者が法律事務を扱う「非弁行為」の禁止は弁護士法が定めています。姉妹サイトで整理しています",
         "section": "work"
       }
     ],
@@ -149,6 +161,12 @@
         "label": "消費税法を manapick politics で読む",
         "lead": "消費税の申告も代理します。税率と納税義務の仕組みは姉妹サイトで整理しています",
         "section": "work"
+      },
+      {
+        "itemId": "politics:zeirishi-act",
+        "label": "税理士法を manapick politics で読む",
+        "lead": "税理士の独占業務や登録のルールは税理士法が定めています。姉妹サイトで整理しています",
+        "section": "work"
       }
     ],
     "89": [
@@ -156,6 +174,12 @@
         "itemId": "politics:companies-act-overview",
         "label": "会社法の全体像を manapick politics で読む",
         "lead": "監査する計算書類は会社法に基づいて作られます。会社法の全体像は姉妹サイトで整理しています",
+        "section": "work"
+      },
+      {
+        "itemId": "politics:konin-kaikeishi-act",
+        "label": "公認会計士法を manapick politics で読む",
+        "lead": "公認会計士の独占業務や登録のルールは公認会計士法が定めています。姉妹サイトで整理しています",
         "section": "work"
       }
     ],
