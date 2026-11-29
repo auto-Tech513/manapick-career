@@ -5518,5 +5518,57 @@
   "updateFrequency": "30d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "入管庁「特定技能1号（外食業分野）の在留諸申請の審査状況」（2026年10月19日掲載）ページを2026年11月29日に開いて確認。交付対象の受付日は掲載の更新で進む。"
+ },
+ {
+  "sourceId": "impress-it-passport-past-questions-official",
+  "provider": "インプレス",
+  "url": "https://book.impress.co.jp/books/1125101177",
+  "isPrimary": true,
+  "claims": [
+   "かんたん合格ITパスポート過去問題集 令和8年度秋期の書誌情報（間久保恭子 著、2026年6月25日発売）と、過去問7回分・模擬問題3回分・動画解説・シラバスVer.6.5対策の収録内容"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4295024503）のタイトルと画像ID 81CysmGxVQL は2026年11月29日に実ブラウザで照合。"
+ },
+ {
+  "sourceId": "impress-fe-subject-b-practice-official",
+  "provider": "インプレス",
+  "url": "https://book.impress.co.jp/books/1125101176",
+  "isPrimary": true,
+  "claims": [
+   "徹底攻略 基本情報技術者 科目Bの実践対策 第2版の書誌情報（わくわくスタディワールド 瀬戸美月・齋藤健一 著、2026年6月23日発売）と、プログラミング・アルゴリズム・情報セキュリティの章立てと予想問題2回分の収録内容"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4295024481）のタイトルと画像ID 81s4EqpkdbL は2026年11月29日に実ブラウザで照合。"
+ },
+ {
+  "sourceId": "impress-takken-basic-text-official",
+  "provider": "インプレス",
+  "url": "https://book.impress.co.jp/books/1126101061",
+  "isPrimary": true,
+  "claims": [
+   "2027年版 合格しようぜ！宅建士 基本テキスト 動画&音声講義付きの書誌情報（宅建ダイナマイト合格スクール 著、2026年10月16日発売）と、全出題分野の収録範囲と動画・音声講義、全文電子版、Web単語帳の読者特典"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4295025887）のタイトルと画像ID 51tjy4peTcL は2026年11月29日に実ブラウザで照合。読者特典の提供予定期間は発売から1年間（出版社ページの記載）。"
+ },
+ {
+  "sourceId": "impress-fp3-one-week-official",
+  "provider": "インプレス",
+  "url": "https://book.impress.co.jp/books/1125101164",
+  "isPrimary": true,
+  "claims": [
+   "1週間でFP3級に合格できるテキスト＆問題集 2026-2027年版の書誌情報（とりい書房 FP研究会 編、2026年5月21日発売）と、対話形式の解説、Day 1〜7の6分野＋ワークアウト問題の構成、単語帳／問題集Webアプリ等の読者特典"
+  ],
+  "checkedAt": "2026-11-29",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 429502435X）のタイトルと画像ID 91bJncAnFCL は2026年11月29日に実ブラウザで照合。読者特典の提供予定期間は発売から1年間（出版社ページの記載）。"
  }
 ]
