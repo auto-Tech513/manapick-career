@@ -6083,5 +6083,164 @@
    }
   ],
   "guideSlug": "labor-conditions-notice-guide"
+ },
+ {
+  "guideSlug": "high-medical-expense-benefit-guide",
+  "claims": [
+   {
+    "claimId": "kougaku-definition",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-high-medical-expense"
+    ],
+    "text": "高額療養費制度は、医療機関や薬局の窓口で支払う医療費が上限額を超えた場合、その超えた額を支給する制度で、上限額は年齢や所得に応じて定められている。"
+   },
+   {
+    "claimId": "kougaku-under70-2026",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-high-medical-expense-overview"
+    ],
+    "text": "令和8年8月から令和9年7月までの診療分で、70歳未満の限度額は年収約370万〜約770万円の区分で85,800円＋（医療費−286,000円）×1％、年収約770万〜約1,160万円の区分で179,100円＋（医療費−597,000円）×1％である。"
+   },
+   {
+    "claimId": "kougaku-over70-annual-cap",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-high-medical-expense-overview"
+    ],
+    "text": "70歳以上の一般区分（課税所得145万円未満）の限度額は、令和8年8月から外来22,000円・世帯61,500円で、年間上限216,000円が設けられた。"
+   },
+   {
+    "claimId": "kougaku-tasuu",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-high-medical-expense"
+    ],
+    "text": "直近12か月の間に高額療養費に該当した月が3か月以上ある場合は、4か月目以降は自己負担限度額が更に軽減される多数回該当の仕組みがある。"
+   },
+   {
+    "claimId": "kougaku-window-cap",
+    "critical": false,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-high-medical-expense"
+    ],
+    "text": "限度額適用認定証を医療機関等の窓口で提示した場合、またはマイナ保険証で受診した場合は、自己負担限度額を超える支払いが免除され、窓口の支払いを限度額までにとどめられる。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "ideco-guide",
+  "claims": [
+   {
+    "claimId": "ideco-eligibility",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "ideco-official-guide",
+     "mhlw-ideco-overview"
+    ],
+    "text": "iDeCoは基本的に20歳以上65歳未満の公的年金の被保険者が加入でき、第1号被保険者では農業者年金の被保険者と国民年金保険料の免除者は加入できない（障害基礎年金受給者等を除く）。"
+   },
+   {
+    "claimId": "ideco-limits",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-ideco-overview"
+    ],
+    "text": "拠出限度額は月額で、第1号被保険者68,000円（国民年金基金の掛金・付加保険料と合計）、企業年金のない第2号被保険者と第3号被保険者は23,000円、企業年金のある第2号被保険者（公務員を含む）は20,000円である。"
+   },
+   {
+    "claimId": "ideco-minimum",
+    "critical": false,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "ideco-official-guide"
+    ],
+    "text": "iDeCoの掛金は月々5,000円から始められ、掛金額を1,000円単位で自由に設定できる。"
+   },
+   {
+    "claimId": "ideco-tax",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "ideco-official-guide",
+     "mhlw-ideco-overview"
+    ],
+    "text": "掛金は全額が小規模企業共済等掛金控除の対象となり、運用益は非課税で再投資され、受給時は一時金なら退職所得控除、年金なら公的年金等控除の対象となる。"
+   },
+   {
+    "claimId": "ideco-lockin",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "ideco-official-guide",
+     "mhlw-ideco-overview"
+    ],
+    "text": "iDeCoの資産は原則として60歳になるまで引き出すことはできず、老齢給付金は60歳から75歳になるまでの間で受給開始を選べる。60歳で受け取るには通算加入者等期間が10年以上必要である。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "workers-compensation-leave-benefit-guide",
+  "claims": [
+   {
+    "claimId": "rousai-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-rousai-kyugyo-hosho",
+     "mhlw-rousai-kyugyo-leaflet"
+    ],
+    "text": "休業補償給付は休業1日につき給付基礎日額の60％で、休業特別支給金20％と合わせて給付基礎日額の80％相当が支給される。給付基礎日額は直前3か月間の賃金総額を暦日数で割って計算する。"
+   },
+   {
+    "claimId": "rousai-waiting",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-rousai-kyugyo-leaflet"
+    ],
+    "text": "労災保険の支給は休業4日目からで、待期の3日間は業務災害の場合に事業主が労働基準法第76条により平均賃金の60％以上の休業補償を行う。通勤災害には事業主補償の規定はない。"
+   },
+   {
+    "claimId": "rousai-coverage",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-rousai-kyugyo-hosho"
+    ],
+    "text": "労災保険はパートやアルバイト、臨時雇いを含めた全ての労働者が対象で、保険料は全額事業主が負担する。"
+   },
+   {
+    "claimId": "rousai-claim",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-29",
+    "sourceIds": [
+     "mhlw-rousai-kyugyo-leaflet"
+    ],
+    "text": "請求は休業補償給付支給請求書（業務災害は様式第8号、通勤災害は様式第16号の6）を所轄の労働基準監督署長へ提出し、時効は休業した日の翌日から2年である。"
+   }
+  ]
  }
 ]

@@ -1476,6 +1476,45 @@
       "reviewedByHumanAt": "2026-11-28",
       "reviewEvidence": "git:0d5c9b3da6288af065e619df30d9f1ca863ae66f",
       "contentSha256": "fd4185ffd251cbcdee253423a839d1f8a792385548427f18048b9d04776178b4"
+    },
+    {
+      "slug": "working-conditions-survey-2025",
+      "createdAt": "2026-11-29",
+      "status": "published",
+      "primarySourceId": "mhlw-working-conditions-survey-2025-release",
+      "sourcePublishedAt": "2025-12-19",
+      "publishedAt": "2026-11-29",
+      "reviewedAt": "2026-11-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "bc3dd50a7b6d35739242917467a6f37f3703e4beb287e6ce7900e6da68f10d26"
+    },
+    {
+      "slug": "labor-safety-health-survey-2025",
+      "createdAt": "2026-11-29",
+      "status": "published",
+      "primarySourceId": "mhlw-safety-health-survey-2025-press",
+      "sourcePublishedAt": "2026-08-07",
+      "publishedAt": "2026-11-29",
+      "reviewedAt": "2026-11-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "d4e721b21db1ce68acb8c5937002dd6ee4df9477feeeeedb4146b09eeb530376"
+    },
+    {
+      "slug": "chemical-management-month-2027",
+      "createdAt": "2026-11-29",
+      "status": "published",
+      "primarySourceId": "mhlw-chemical-month-2027",
+      "sourcePublishedAt": "2026-11-24",
+      "publishedAt": "2026-11-29",
+      "reviewedAt": "2026-11-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "3952aaad0342e41a8c37bed681d92c204128995cbbbae990bf0574da8e381216"
     }
   ]
 }
