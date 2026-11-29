@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/chemical-management-month-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>『小さな容器に大きなリスク』——第3回化学物質管理強調月間は2027年2月、規制対象は約2,900物質へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/labor-safety-health-survey-2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>強いストレスがある労働者は67.5％、増えたのは『対人関係』32.9％。メンタルヘルス対策は規模で39ポイントの差</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/working-conditions-survey-2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-11-29</news:publication_date>
+      <news:title>年間休日は過去最多、有休取得率は66.9％で最高記録。それでも『自分の会社』と比べるときに外せない3つの注意点</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/harassment-prevention-month-2026/</loc>
     <news:news>
       <news:publication>
