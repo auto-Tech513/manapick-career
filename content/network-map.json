@@ -56,6 +56,10 @@
     "politics:pension-basics":{"siteId":"politics","path":"/law/pension-basics/"},
     "politics:shareholders-meeting":{"siteId":"politics","path":"/law/shareholders-meeting/"},
     "politics:withholding-tax":{"siteId":"politics","path":"/law/withholding-tax/"},
-    "politics:year-end-adjustment":{"siteId":"politics","path":"/law/year-end-adjustment/"}
+    "politics:year-end-adjustment":{"siteId":"politics","path":"/law/year-end-adjustment/"},
+    "politics:zeirishi-act":{"siteId":"politics","path":"/law/zeirishi-act/"},
+    "politics:konin-kaikeishi-act":{"siteId":"politics","path":"/law/konin-kaikeishi-act/"},
+    "politics:bengoshi-act-hiben":{"siteId":"politics","path":"/law/bengoshi-act-hiben/"},
+    "politics:sharoushi-act":{"siteId":"politics","path":"/law/sharoushi-act/"}
   }
 }
