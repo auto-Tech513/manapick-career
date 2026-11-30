@@ -1515,6 +1515,45 @@
       "reviewedByHumanAt": "2026-11-29",
       "reviewEvidence": "git:a64096157f933354cbef5d31a5842bf21d0395a0",
       "contentSha256": "3952aaad0342e41a8c37bed681d92c204128995cbbbae990bf0574da8e381216"
+    },
+    {
+      "slug": "industrial-production-october-2026-prelim",
+      "createdAt": "2026-11-30",
+      "status": "published",
+      "primarySourceId": "meti-iip-2026-10-prelim",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "reviewedAt": "2026-11-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-30",
+      "reviewEvidence": "git:2082bb7fde5d8059e8bda876cd1d9c2aa56f3c54",
+      "contentSha256": "474c8683c6f217c9df918a9c3c7a4f78e72befbf22d73d49c085704e16159f59"
+    },
+    {
+      "slug": "commerce-sales-october-2026",
+      "createdAt": "2026-11-30",
+      "status": "published",
+      "primarySourceId": "meti-commerce-2026-10-prelim",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "reviewedAt": "2026-11-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-30",
+      "reviewEvidence": "git:2082bb7fde5d8059e8bda876cd1d9c2aa56f3c54",
+      "contentSha256": "b19b36a8117b9eec4e92599ff17ed48b8443bf03844a160ddc9866c64e0229df"
+    },
+    {
+      "slug": "housing-starts-october-2026",
+      "createdAt": "2026-11-30",
+      "status": "published",
+      "primarySourceId": "mlit-housing-starts-2026-10",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-11-30",
+      "reviewedAt": "2026-11-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-11-30",
+      "reviewEvidence": "git:2082bb7fde5d8059e8bda876cd1d9c2aa56f3c54",
+      "contentSha256": "0bcdf9197eadbc8c83364b760a2014bff2d88d9c92215eb61df2d73e80f7ca69"
     }
   ]
 }
