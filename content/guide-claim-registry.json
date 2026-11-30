@@ -6242,5 +6242,143 @@
     "text": "請求は休業補償給付支給請求書（業務災害は様式第8号、通勤災害は様式第16号の6）を所轄の労働基準監督署長へ提出し、時効は休業した日の翌日から2年である。"
    }
   ]
+ },
+ {
+  "guideSlug": "pension-early-claim-guide",
+  "claims": [
+   {
+    "claimId": "kuriage-window",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "nenkin-kuriage-claim"
+    ],
+    "text": "老齢基礎・厚生年金は原則65歳から受け取るが、希望すれば60歳から65歳になるまでの間に繰り上げて受け取ることができ、繰上げの減額率は一生変わらない。"
+   },
+   {
+    "claimId": "kuriage-rate-04",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "nenkin-kuriage-claim"
+    ],
+    "text": "昭和37年4月2日以降生まれの人の繰上げ減額率は1か月あたり0.4％で、60歳請求では最大24.0％、61歳では19.2％、64歳では4.8％の減額となる。"
+   },
+   {
+    "claimId": "kuriage-rate-05",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "nenkin-kuriage-claim"
+    ],
+    "text": "昭和37年4月1日以前生まれの人の繰上げ減額率は1か月あたり0.5％で、60歳請求では最大30.0％の減額となる。"
+   },
+   {
+    "claimId": "kuriage-scope",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "nenkin-kuriage-claim"
+    ],
+    "text": "繰上げの減額は、老齢基礎年金の額（振替加算額を除く）と老齢厚生年金の額（加給年金額を除く）に減額率を乗じて計算し、手続きを行った時点で繰上げ減額率が決まる。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "furusato-nozei-guide",
+  "claims": [
+   {
+    "claimId": "furusato-deduction",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "soumu-furusato-mechanism"
+    ],
+    "text": "ふるさと納税では、寄附額のうち2,000円を超える部分について、所得税と住民税から原則として全額が控除される（一定の上限がある）。"
+   },
+   {
+    "claimId": "furusato-2000",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "soumu-furusato-faq"
+    ],
+    "text": "自己負担となる2,000円は、1回ごとの寄附について必要となるものではなく、1年間（1月～12月）の寄附金総額に対して必要となる金額である。"
+   },
+   {
+    "claimId": "furusato-onestop",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "soumu-furusato-mechanism",
+     "soumu-furusato-faq"
+    ],
+    "text": "ワンストップ特例制度は、確定申告の不要な給与所得者等が、ふるさと納税先の自治体数が5団体以内である場合に、確定申告を行わずに寄附金控除を受けられる仕組みである。"
+   },
+   {
+    "claimId": "furusato-timing",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "soumu-furusato-faq"
+    ],
+    "text": "確定申告を行った場合は寄附した年の所得税からの控除（還付）と翌年度の住民税からの控除が受けられ、ワンストップ特例が適用される場合は控除額の全額が翌年度の住民税の減額として控除される。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "unemployment-benefit-period-extension-guide",
+  "claims": [
+   {
+    "claimId": "encho-period",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "hellowork-benefit-period-extension",
+     "mhlw-unemployment-benefits-outline"
+    ],
+    "text": "基本手当の受給期間は原則として離職の日の翌日から1年間で、妊娠・出産・育児・疾病・負傷等の理由で引き続き30日以上職業に就くことができない場合は、その日数を最大3年間まで受給期間に加えることができる。"
+   },
+   {
+    "claimId": "encho-not-days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "hellowork-benefit-period-extension"
+    ],
+    "text": "受給期間延長は基本手当の所定給付日数を増やす制度ではなく、受給できる権利の有効期間を延ばす制度であり、対象は離職日現在65歳未満の人に限られる。"
+   },
+   {
+    "claimId": "encho-deadline",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "mhlw-unemployment-benefits-outline"
+    ],
+    "text": "受給期間延長の申請は、働くことができない状態が30日を経過した日の翌日以降に行うことが原則で、延長後の受給期間の最後の日まで申請できるが、申請が遅い場合は所定給付日数の全てを受給できない可能性がある。"
+   },
+   {
+    "claimId": "encho-apply",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-11-30",
+    "sourceIds": [
+     "mhlw-unemployment-benefits-outline",
+     "hellowork-benefit-period-extension"
+    ],
+    "text": "受給期間延長の申請は、受給期間延長申請書に離職票－2を添えて住居所を管轄するハローワークに行い、本人が出頭できないときは代理人または郵送でも手続きができる。"
+   }
+  ]
  }
 ]
