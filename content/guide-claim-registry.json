@@ -6380,5 +6380,96 @@
     "text": "受給期間延長の申請は、受給期間延長申請書に離職票－2を添えて住居所を管轄するハローワークに行い、本人が出頭できないときは代理人または郵送でも手続きができる。"
    }
   ]
+ },
+ {
+  "guideSlug": "qualifications-for-working-adults",
+  "claims": [
+   {
+    "claimId": "working-adults-benefit-three-types",
+    "text": "教育訓練給付金には専門実践・特定一般・一般の3区分があり、区分ごとに給付率と上限額が異なる。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "working-adults-professional-rate",
+    "text": "専門実践教育訓練給付金は受講経費の50%（年間上限40万円）が支給され、資格取得と修了後1年以内の雇用で70%（年間上限56万円）、修了後の賃金が受講開始前より5%以上上昇すると80%（年間上限64万円）まで引き上げられる。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "working-adults-general-specified-rate",
+    "text": "一般教育訓練給付金は受講経費の20%（上限10万円）、特定一般教育訓練給付金は40%（上限20万円）で、特定一般は資格取得と修了後1年以内の雇用で追加10%が支給され合計50%（上限25万円）になる。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "working-adults-eligibility",
+    "text": "教育訓練給付金の支給要件期間は原則3年以上で、初めて受給する場合は一般・特定一般で1年以上、専門実践で2年以上に緩和される。特定一般と専門実践は受講開始日の2週間前までに受給資格確認の手続きが必要である。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "working-adults-course-counts",
+    "text": "専門実践教育訓練の指定講座は令和8年10月1日時点で3,485講座（うち業務独占・名称独占資格の養成課程が1,953講座）、特定一般教育訓練の指定講座は同日時点で1,532講座である。",
+    "sourceIds": [
+     "mhlw-professional-training-courses-2026",
+     "mhlw-specified-general-training-courses-2026"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "qualifications-for-career-change",
+  "claims": [
+   {
+    "claimId": "career-change-posting-must-shoko",
+    "text": "ハローワークの求人票では、資格は「必須」（ないと応募できない）と「尚可」（あれば有利だが、なくても応募できる）に分けて示される。",
+    "sourceIds": [
+     "saga-roudoukyoku-job-posting-guide"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "career-change-specified-general",
+    "text": "特定一般教育訓練は速やかな再就職と早期のキャリア形成に資する教育訓練が対象で、給付率は受講経費の40%（上限20万円）、資格取得などをして修了後1年以内に雇用保険の被保険者として雇用されると追加で10%（上限5万円）が支給される。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "career-change-leaving-window",
+    "text": "離職した人が教育訓練給付金の支給対象になるには、原則として離職日の翌日から1年以内に受講を開始し、支給要件期間（原則3年、初めての受給の場合は区分により1年または2年）を満たす必要がある。",
+    "sourceIds": [
+     "hellowork-education-benefit"
+    ],
+    "lastCheckedAt": "2026-12-01",
+    "freshnessDays": 120,
+    "critical": false
+   }
+  ]
  }
 ]
