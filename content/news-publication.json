@@ -1554,6 +1554,45 @@
       "reviewedByHumanAt": "2026-11-30",
       "reviewEvidence": "git:2082bb7fde5d8059e8bda876cd1d9c2aa56f3c54",
       "contentSha256": "0bcdf9197eadbc8c83364b760a2014bff2d88d9c92215eb61df2d73e80f7ca69"
+    },
+    {
+      "slug": "labor-force-october-2026",
+      "createdAt": "2026-12-01",
+      "status": "published",
+      "primarySourceId": "stat-labor-force-2026-10",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-01",
+      "reviewedAt": "2026-12-01",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "467a961491046f037a7fa03cc50d5ce26624dd6d0bf01f3caf9122f19138232e"
+    },
+    {
+      "slug": "job-openings-october-2026",
+      "createdAt": "2026-12-01",
+      "status": "published",
+      "primarySourceId": "mhlw-job-openings-2026-10",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-01",
+      "reviewedAt": "2026-12-01",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "6e7e1679e46e162e2aae5f548cda096eb32cd5d2ca78d7a9f6cb6975040b7151"
+    },
+    {
+      "slug": "discretionary-work-survey-2026-preliminary",
+      "createdAt": "2026-12-01",
+      "status": "published",
+      "primarySourceId": "mhlw-discretionary-work-survey-2026-prelim",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-12-01",
+      "reviewedAt": "2026-12-01",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "b102ab898234bb5db2bdedcdcca92d05278c46438ff5a43de70f9164d8ae3f54"
     }
   ]
 }
