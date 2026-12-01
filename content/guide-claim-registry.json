@@ -6471,5 +6471,160 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "survivors-pension-claim-guide",
+  "claims": [
+   {
+    "claimId": "survivors-basic-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-survivors-basic-pension"
+    ],
+    "text": "遺族基礎年金の令和8年度の年金額は847,300円に子の加算を加えた額で、子の加算は2人目の子が243,800円、3人目以降は1人につき81,300円である。"
+   },
+   {
+    "claimId": "survivors-payment-requirement",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-survivors-basic-pension"
+    ],
+    "text": "遺族基礎年金の受給要件は亡くなった方の区分で異なり、被保険者として亡くなった場合などは死亡日の前日時点で保険料納付済期間（免除期間を含む）が国民年金加入期間の3分の2以上あることが必要で、合算した期間が25年以上ある方が亡くなった場合も対象になる。"
+   },
+   {
+    "claimId": "survivors-child-definition",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-survivors-basic-pension"
+    ],
+    "text": "遺族年金における子とは、18歳になった年度の3月31日までにある子、または20歳未満で障害年金の障害等級1級または2級の状態にある子をいう。"
+   },
+   {
+    "claimId": "survivors-employees-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-survivors-employees-pension"
+    ],
+    "text": "遺族厚生年金の年金額は亡くなった方の老齢厚生年金の報酬比例部分の4分の3の額で、短期要件の場合は被保険者期間が300月未満でも300月とみなして計算する。"
+   },
+   {
+    "claimId": "survivors-priority-widow",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-survivors-employees-pension"
+    ],
+    "text": "遺族厚生年金の受給順位は子のある配偶者、子、子のない配偶者、父母、孫、祖父母の順で、一定の妻には40歳から65歳になるまで中高齢寡婦加算635,500円（年額、令和8年度）が加算される。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "working-old-age-pension-adjustment-guide",
+  "claims": [
+   {
+    "claimId": "zaishoku-threshold",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-working-old-age-pension-reform"
+    ],
+    "text": "在職老齢年金の基準額は令和8年4月から月51万円から65万円に引き上げられ、65万円は令和8年度の基準額で毎年度、賃金の変動に応じて改定される。"
+   },
+   {
+    "claimId": "zaishoku-definitions",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-working-old-age-pension-reform"
+    ],
+    "text": "基本月額は加給年金額を除いた老齢厚生年金（報酬比例部分）の年額を12で割った額で、総報酬月額相当額は標準報酬月額に1年間の標準賞与額を12で割った額を加えた額である。"
+   },
+   {
+    "claimId": "zaishoku-formula",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-working-old-age-pension-reform"
+    ],
+    "text": "合計が基準額を超える場合の支給額は、基本月額－（基本月額＋総報酬月額相当額－65万円）÷2で計算され、老齢基礎年金は調整の対象にならない。"
+   },
+   {
+    "claimId": "zaishoku-example",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "nenkin-working-old-age-pension-reform"
+    ],
+    "text": "基本月額10万円・総報酬月額相当額46万円の公式例では、改正前は支給額が7.5万円だったが、改正後は合計が65万円を超えないため10万円が全額支給される。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "corporate-defined-contribution-pension-guide",
+  "claims": [
+   {
+    "claimId": "dc-definition",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "mhlw-private-pension-overview"
+    ],
+    "text": "確定拠出年金は、拠出された掛金が加入者ごとに明確に区分され、その掛金と自らの運用指図による運用益との合計額をもとに給付額が決定される制度で、中途引出しは原則認められず、60歳以降に老齢給付の受給が可能である。"
+   },
+   {
+    "claimId": "dc-employer-vs-ideco",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "mhlw-private-pension-overview"
+    ],
+    "text": "企業型DCは労使が合意した規約に基づき事業主が実施し掛金は原則として事業主拠出である一方、個人型DC（iDeCo）は個人単位で加入し掛金は原則として加入者拠出である。"
+   },
+   {
+    "claimId": "dc-membership",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "mhlw-private-pension-overview"
+    ],
+    "text": "2024年度末時点の加入者数は、確定給付企業年金（DB）が887万人、企業型DCが862万人、iDeCoが約363万人である。"
+   },
+   {
+    "claimId": "dc-matching-reform",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "mhlw-private-pension-overview"
+    ],
+    "text": "企業型DCのマッチング拠出における、加入者掛金の額が事業主掛金の額を超えることができないとする要件は、令和8年4月1日施行の改正で廃止された。"
+   },
+   {
+    "claimId": "dc-limit-reform",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-01",
+    "sourceIds": [
+     "mhlw-private-pension-overview"
+    ],
+    "text": "国民年金第2号被保険者の企業型DCの拠出限度額は、令和8年12月1日施行の改正で月額5.5万円から月額6.2万円に引き上げられ、DB等の他制度加入者については6.2万円から他制度掛金相当額を控除した額が限度となる。"
+   }
+  ]
  }
 ]
