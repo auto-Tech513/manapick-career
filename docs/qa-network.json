@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-26T01:13:55.796Z",
+  "checkedAt": "2026-12-01T03:55:00.000Z",
   "report": [
     {
       "itemId": "learning:home",
@@ -298,6 +298,24 @@
     {
       "itemId": "politics:year-end-adjustment",
       "url": "https://politics.manapick.app/law/year-end-adjustment/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
+      "itemId": "learning:reskilling",
+      "url": "https://manapick.app/guide/reskilling/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
+      "itemId": "learning:shakaijin-gakushu",
+      "url": "https://manapick.app/learn/shakaijin-gakushu/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
+      "itemId": "learning:benkyo-hajimekata",
+      "url": "https://manapick.app/learn/benkyo-hajimekata/",
       "status": 200,
       "state": "ok"
     }

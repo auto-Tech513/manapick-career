@@ -9981,9 +9981,9 @@
   "networkLinks": [
    {
     "siteId": "learning",
-    "itemId": "learning:prog",
-    "label": "プログラミング学習を動画で体験する",
-    "description": "IT系の訓練コースを検討する前に、動画で学習の進み方を体験し、自分に合う分野かどうかを確かめます。"
+    "itemId": "learning:reskilling",
+    "label": "リスキリングの進め方を確認",
+    "description": "訓練の先にある学び直し全体の進め方を、manapick 本家のガイドで確認します。"
    },
    {
     "siteId": "license",
@@ -10451,9 +10451,9 @@
   "networkLinks": [
    {
     "siteId": "learning",
-    "itemId": "learning:ai",
-    "label": "AI学習の進め方を動画で確認する",
-    "description": "キャリアプランに学びを組み込むとき、動画学習の進め方を確認し、無理のない学習量の目安をつかみます。"
+    "itemId": "learning:shakaijin-gakushu",
+    "label": "社会人の学びの始め方を確認",
+    "description": "働きながら学ぶ社会人の進め方を、manapick 本家の特集で確認します。"
    },
    {
     "siteId": "license",
@@ -10923,9 +10923,9 @@
   "networkLinks": [
    {
     "siteId": "learning",
-    "itemId": "learning:data",
-    "label": "データの扱いを動画学習で学ぶ",
-    "description": "公表資料の表を自分で集計し直す場面に備え、データの読み方と表計算の基礎を動画で学ぶ手順を確認します。"
+    "itemId": "learning:benkyo-hajimekata",
+    "label": "勉強の始め方を確認",
+    "description": "何から学ぶか迷ったときの始め方を、manapick 本家の特集で確認します。"
    },
    {
     "siteId": "license",
