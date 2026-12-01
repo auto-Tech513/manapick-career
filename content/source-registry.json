@@ -5689,5 +5689,44 @@
   "updateFrequency": "365d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "厚生労働省・愛知労働局「失業等給付について」（雇用保険のあらまし資料）PDFで2026年11月30日に確認。受給期間・延長の手続・申請時期の注意が記載されている。"
+ },
+ {
+  "sourceId": "mhlw-professional-training-courses-2026",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_75305.html",
+  "isPrimary": true,
+  "claims": [
+   "専門実践教育訓練の指定講座は令和8年10月1日時点で3,485講座。業務独占・名称独占資格の養成課程が1,953講座で最多"
+  ],
+  "checkedAt": "2026-12-01",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省の報道発表（令和8年8月6日発表、令和8年10月1日付け指定）を実際に開いて講座数を確認した。"
+ },
+ {
+  "sourceId": "mhlw-specified-general-training-courses-2026",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_75309.html",
+  "isPrimary": true,
+  "claims": [
+   "特定一般教育訓練の指定講座は令和8年10月1日時点で1,532講座"
+  ],
+  "checkedAt": "2026-12-01",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省の報道発表（令和8年8月6日発表、令和8年10月1日付け指定）を実際に開いて講座数を確認した。"
+ },
+ {
+  "sourceId": "saga-roudoukyoku-job-posting-guide",
+  "provider": "佐賀労働局（厚生労働省）",
+  "url": "https://jsite.mhlw.go.jp/saga-roudoukyoku/newpage_03309.html",
+  "isPrimary": true,
+  "claims": [
+   "ハローワークの求人票では、資格は「必須」（ないと応募できない）と「尚可」（あれば有利で、なくても応募できる）に分けて示される"
+  ],
+  "checkedAt": "2026-12-01",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "労働局公式の求人票の見方ページを実際に開いて、資格欄の必須・尚可の説明を確認した。"
  }
 ]
