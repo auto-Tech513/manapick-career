@@ -1593,6 +1593,45 @@
       "reviewedByHumanAt": "2026-12-01",
       "reviewEvidence": "git:df73fa5",
       "contentSha256": "b102ab898234bb5db2bdedcdcca92d05278c46438ff5a43de70f9164d8ae3f54"
+    },
+    {
+      "slug": "corporate-stats-q3-2026",
+      "createdAt": "2026-12-02",
+      "status": "published",
+      "primarySourceId": "mof-corporate-stats-2026-q3",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-02",
+      "reviewedAt": "2026-12-02",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-02",
+      "reviewEvidence": "git:3d732ea",
+      "contentSha256": "fc8d68f77d2a730fed405b61f8ba346fae8b07346c3fb61934974023d516af90"
+    },
+    {
+      "slug": "consumer-confidence-november-2026",
+      "createdAt": "2026-12-02",
+      "status": "published",
+      "primarySourceId": "cao-consumer-confidence-2026-11",
+      "sourcePublishedAt": "2026-12-02",
+      "publishedAt": "2026-12-02",
+      "reviewedAt": "2026-12-02",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-02",
+      "reviewEvidence": "git:3d732ea",
+      "contentSha256": "df62a0ae179076710d707a0b0ea64e6ac46cf3c9fbbc646038e1bc98c217d543"
+    },
+    {
+      "slug": "jilpt-work-style-survey-2026",
+      "createdAt": "2026-12-02",
+      "status": "published",
+      "primarySourceId": "jilpt-work-style-survey-272",
+      "sourcePublishedAt": "2026-12-02",
+      "publishedAt": "2026-12-02",
+      "reviewedAt": "2026-12-02",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-02",
+      "reviewEvidence": "git:3d732ea",
+      "contentSha256": "57cb3b9da13a4abaa1417e8cf435b9d1fb584ce290877098239ee1b747af6e80"
     }
   ]
 }

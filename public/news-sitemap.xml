@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/corporate-stats-q3-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>経常利益30.8兆円、前年同期比12.0％増でも非製造業は7.5％減——法人企業統計2026年7～9月期、製造業と非製造業で真っ二つ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/consumer-confidence-november-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>消費者態度指数34.5、3か月連続の低下で基調判断も下方修正——「収入の増え方」39.7が最大の下げ幅、物価は約9割が「上がる」</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/jilpt-work-style-survey-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-02</news:publication_date>
+      <news:title>生成AIを使う職場は46.4％、転職を考える正社員は33.5％——JILPT働き方調査、学び直しの壁は「時間がない」</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/discretionary-work-survey-2026-preliminary/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-01</news:publication_date>
       <news:title>有効求人倍率1.19倍は横ばい、新規求人倍率は2.09倍に低下——情報通信の新規求人は前年比15.5％増</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/industrial-production-october-2026-prelim/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>工場の生産が2か月ぶりに低下、でも出荷はプラス——鉱工業生産2026年10月速報、予測は11月3.9％増・12月1.1％減</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/commerce-sales-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>小売の販売額13.5兆円、前年比3.6％増——商業動態統計2026年10月速報、自動車14.8％増と家電の明暗</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/housing-starts-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-11-30</news:publication_date>
-      <news:title>新設住宅着工が前年比10.0％減の64,695戸——分譲マンション30.6％減、一戸建だけプラスという10月の中身</news:title>
     </news:news>
   </url>
 </urlset>
