@@ -6146,22 +6146,24 @@
     "claimId": "ideco-eligibility",
     "critical": true,
     "freshnessDays": 365,
-    "lastCheckedAt": "2026-11-29",
+    "lastCheckedAt": "2026-12-02",
     "sourceIds": [
      "ideco-official-guide",
-     "mhlw-ideco-overview"
+     "mhlw-ideco-overview",
+     "mhlw-ideco-reform-2026-webmagazine"
     ],
-    "text": "iDeCoは基本的に20歳以上65歳未満の公的年金の被保険者が加入でき、第1号被保険者では農業者年金の被保険者と国民年金保険料の免除者は加入できない（障害基礎年金受給者等を除く）。"
+    "text": "iDeCoは基本的に20歳以上65歳未満の公的年金の被保険者が加入でき、2026年12月の制度改正で一定の要件を満たせば70歳になるまで加入・拠出を続けられる。第1号被保険者では農業者年金の被保険者と国民年金保険料の免除者は加入できない（障害基礎年金受給者等を除く）。"
    },
    {
     "claimId": "ideco-limits",
     "critical": true,
     "freshnessDays": 365,
-    "lastCheckedAt": "2026-11-29",
+    "lastCheckedAt": "2026-12-02",
     "sourceIds": [
-     "mhlw-ideco-overview"
+     "mhlw-ideco-overview",
+     "mhlw-ideco-reform-2026-webmagazine"
     ],
-    "text": "拠出限度額は月額で、第1号被保険者68,000円（国民年金基金の掛金・付加保険料と合計）、企業年金のない第2号被保険者と第3号被保険者は23,000円、企業年金のある第2号被保険者（公務員を含む）は20,000円である。"
+    "text": "拠出限度額は月額で、第1号被保険者と任意加入被保険者は75,000円（国民年金基金の掛金・付加保険料と合計）、第2号被保険者は企業年金の有無を問わず62,000円（企業年金等の掛金相当額を控除した額）、第3号被保険者は23,000円である（2026年12月施行の制度改正後）。"
    },
    {
     "claimId": "ideco-minimum",
