@@ -6626,5 +6626,141 @@
     "text": "国民年金第2号被保険者の企業型DCの拠出限度額は、令和8年12月1日施行の改正で月額5.5万円から月額6.2万円に引き上げられ、DB等の他制度加入者については6.2万円から他制度掛金相当額を控除した額が限度となる。"
    }
   ]
+ },
+ {
+  "guideSlug": "disability-pension-claim-guide",
+  "claims": [
+   {
+    "claimId": "disability-three-requirements",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "nenkin-disability-basic-2026"
+    ],
+    "text": "障害基礎年金の受給には、初診日が国民年金加入期間または20歳前もしくは国内在住の60歳以上65歳未満で年金制度未加入の期間にあること、障害認定日に障害等級表の1級または2級に該当すること、保険料納付済期間と免除期間の合計が被保険者期間の3分の2以上あることの3要件をすべて満たす必要がある。"
+   },
+   {
+    "claimId": "disability-premium-exception",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "nenkin-disability-basic-2026"
+    ],
+    "text": "納付要件の特例として、初診日が令和18年3月末日までのときは、初診日において65歳未満であれば、初診日の属する月の前々月までの直近1年間に保険料の未納がなければよい。また20歳前の年金制度未加入期間に初診日がある場合は納付要件は不要である。"
+   },
+   {
+    "claimId": "disability-amounts-fy2026",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "nenkin-disability-basic-2026"
+    ],
+    "text": "障害基礎年金の年金額は令和8年4月分から、昭和31年4月2日以後生まれの方で1級1,059,125円、2級847,300円であり、子の加算額は2人まで1人につき243,800円、3人目以降は1人につき81,300円である。"
+   },
+   {
+    "claimId": "disability-claim-routes",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "nenkin-disability-basic-2026"
+    ],
+    "text": "障害基礎年金の請求には障害認定日による請求（遡及は時効により5年分が限度）と事後重症による請求があり、事後重症による請求は65歳の誕生日の前々日までに請求書を提出する必要があり、請求日の翌月分から受給できる。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "national-pension-fund-guide",
+  "claims": [
+   {
+    "claimId": "fund-eligibility",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "npfa-fund-system-2026"
+    ],
+    "text": "国民年金基金に加入できるのは、日本国内に居住する20歳以上60歳未満の国民年金第1号被保険者と、60歳以上65歳未満の方や海外居住者で国民年金に任意加入している方であり、国民年金保険料を免除されている方と農業者年金の被保険者は加入できない。"
+   },
+   {
+    "claimId": "fund-units-and-types",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "npfa-fund-system-2026"
+    ],
+    "text": "国民年金基金は口数制で、給付の型は終身年金A型・B型と確定年金I型～V型の7種類があり、1口目は終身年金のA型かB型を選択し、2口目以降は確定年金も組み合わせることができ、年金額は加入時に決まる。"
+   },
+   {
+    "claimId": "fund-no-withdrawal",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "npfa-fund-system-2026"
+    ],
+    "text": "国民年金基金は加入後に途中で任意に脱退できず、加入資格を喪失した場合でも支払った掛金は途中で引き出すことはできないが、将来年金として支給される。また加入した方は国民年金の付加年金の保険料を納付する必要はない。"
+   },
+   {
+    "claimId": "fund-limit-75000",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "mhlw-ideco-reform-2026-webmagazine",
+     "npfa-fund-system-2026"
+    ],
+    "text": "第1号被保険者については、iDeCoと国民年金基金等を合わせた拠出限度額が2026年12月の制度改正で月額68,000円から75,000円に引き上げられた。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "senior-job-seeker-benefit-guide",
+  "claims": [
+   {
+    "claimId": "senior-benefit-requirements",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "mhlw-aichi-senior-jobseeker-benefit"
+    ],
+    "text": "満65歳以上の高年齢被保険者が失業した場合は基本手当に代えて高年齢求職者給付金が一時金として支給され、要件として離職の日以前1年間に被保険者期間が通算して6か月以上あることなどが必要である。"
+   },
+   {
+    "claimId": "senior-benefit-days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "mhlw-aichi-senior-jobseeker-benefit"
+    ],
+    "text": "高年齢求職者給付金の支給額は、被保険者であった期間が1年未満の場合は基本手当に相当する額の30日分、1年以上の場合は50日分である。"
+   },
+   {
+    "claimId": "senior-benefit-deadline",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "mhlw-aichi-senior-jobseeker-benefit"
+    ],
+    "text": "高年齢求職者給付金の受給期限は離職日の翌日から1年であり、受給期限の延長はできないため、求職申込みの手続きが遅れると日数分の支給を受けることができなくなることがある。"
+   },
+   {
+    "claimId": "senior-benefit-waiting",
+    "critical": false,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-02",
+    "sourceIds": [
+     "mhlw-aichi-senior-jobseeker-benefit"
+    ],
+    "text": "高年齢求職者給付金は、求職の申込みを行った日から失業の状態にあった日が7日間経過しなければ支給されず、自己都合退職の場合はその後さらに2か月（一定の場合は3か月）の給付制限があり、指定された失業の認定日に失業の状態にあることの確認を受ける必要がある。"
+   }
+  ]
  }
 ]
