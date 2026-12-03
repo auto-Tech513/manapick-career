@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/medical-base-up-wage-interim-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>医療の賃上げは平均4.11％、でも事務職員と看護補助者は目標に届かず——病院の98.4％が届け出たベア評価料の中間実績</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/vital-statistics-2025-final/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>出生数67万1270人で過去最少、合計特殊出生率は1.14で最低更新——でも婚姻は4066組増え、死亡は5年ぶりに減った2025年確定数</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/protected-persons-september-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-03</news:publication_date>
+      <news:title>生活保護は196万3743人、世帯の55.1％が高齢者世帯——申請も開始も減った9月分、でも障害者・傷病者世帯だけは増えている</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/corporate-stats-q3-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-02</news:publication_date>
       <news:title>生成AIを使う職場は46.4％、転職を考える正社員は33.5％——JILPT働き方調査、学び直しの壁は「時間がない」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/discretionary-work-survey-2026-preliminary/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>実労働9時間8分なのに「みなし」は8時間13分——裁量労働制、36.5％が自分の みなし時間を知らない（制度改正後初の実態調査・速報値）</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/labor-force-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>就業者6,900万人、失業率2.4％は横ばい——でも非正規は41万人増、正規17万人増と増加幅に差が出た10月</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/job-openings-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-01</news:publication_date>
-      <news:title>有効求人倍率1.19倍は横ばい、新規求人倍率は2.09倍に低下——情報通信の新規求人は前年比15.5％増</news:title>
     </news:news>
   </url>
 </urlset>
