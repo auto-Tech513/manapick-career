@@ -5572,6 +5572,32 @@
   "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 429502435X）のタイトルと画像ID 91bJncAnFCL は2026年11月29日に実ブラウザで照合。読者特典の提供予定期間は発売から1年間（出版社ページの記載）。"
  },
  {
+  "sourceId": "tac-sukkiri-boki3-2026-official",
+  "provider": "TAC出版",
+  "url": "https://tacpub.jp/list/detail.php?bc=112061",
+  "isPrimary": true,
+  "claims": [
+   "2026年度版 スッキリわかる 日商簿記3級の書誌情報（滝澤ななみ 著、2026年2月13日発売、ISBN 9784300120613）と、テキスト＋問題集一体型の構成、別冊チェックテスト1回分、仕訳Webアプリ・模擬試験プログラム等の読者特典"
+  ],
+  "checkedAt": "2026-12-03",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4300120617）のタイトルと画像ID 81c4-WogO+L は2026年12月3日に取得した商品ページで照合。TAC出版の公式ページでも書名とISBNを確認。"
+ },
+ {
+  "sourceId": "tac-sukkiri-boki2-shogyo-2026-official",
+  "provider": "TAC出版",
+  "url": "https://tacpub.jp/list/detail.php?bc=112062",
+  "isPrimary": true,
+  "claims": [
+   "2026年度版 スッキリわかる 日商簿記2級 商業簿記の書誌情報（滝澤ななみ 著、2026年2月20日発売、ISBN 9784300120620）と、テキスト＋問題集一体型（基本・応用の段階構成）、別冊チェックテスト1回分、2026年度版での営業外電子記録債権・債務と連結会計の加筆修正"
+  ],
+  "checkedAt": "2026-12-03",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4300120625）のタイトルと画像ID 81-ZL2DgfzL は2026年12月3日に取得した商品ページで照合。TAC出版の公式ページでも書名とISBNを確認。"
+ },
+ {
   "sourceId": "meti-iip-2026-10-prelim",
   "provider": "経済産業省",
   "url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html",

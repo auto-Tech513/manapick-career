@@ -1,6 +1,6 @@
 import settings from "./affiliate-settings.json";
 export const careerShopPolicy = {
-  checkedAt: "2026-11-29",
+  checkedAt: "2026-12-03",
   associateTag: settings.amazonTag,
   disclosure: "PR：Amazonのアソシエイトとして、manapickは適格販売により収入を得ています。",
   independence: "報酬額、承認状況、EPC、在庫、レビュー数を掲載順に使いません。価格・在庫・配送・仕様は購入前に販売ページとメーカー公式ページで確認してください。",
@@ -22,7 +22,16 @@ export const careerShopPolicy = {
  *  宅建士 51tjy4peTcL, FP3級 91bJncAnFCL). For the ITパスポート book the Amazon
  *  display title carries a bonus (特典) suffix; the listing name uses the plain
  *  book title as printed by the publisher, matching the plain-name style of the
- *  other entries. */
+ *  other entries.
+ *  2026-12-03 expansion: the SanDisk entry's amazonUrl was switched from the
+ *  old-model listing (B0C5SC2V95, whose Amazon title itself carries 旧モデル)
+ *  to the current-model listing B08HN37XC1 (SDSSDE61-2T00); its main image is
+ *  the same 61zuR3UMnWL this entry already displayed, re-confirmed on the
+ *  B08HN37XC1 page that day. Two TAC exam books were added the same day: each
+ *  ASIN's title was matched and its main-image ID read on the live Amazon.co.jp
+ *  product page fetched that day (日商簿記3級 81c4-WogO+L, 日商簿記2級
+ *  商業簿記 81-ZL2DgfzL), and each book's official page was confirmed on
+ *  TAC出版 (tacpub.jp) by title and ISBN. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -158,7 +167,7 @@ export const careerShopProducts = [
     checks: ["必要容量（2TBで足りるか）", "PC側のUSB仕様", "別のバックアップ先"],
     sourceId: "sandisk-extreme-official",
     officialUrl: "https://www.sandisk.com/ja-jp/products/ssd/external-ssd/portable-ssd-sandisk-extreme-usb-3-2?sku=61-200-25",
-    amazonUrl: "https://www.amazon.co.jp/dp/B0C5SC2V95",
+    amazonUrl: "https://www.amazon.co.jp/dp/B08HN37XC1",
   },
   {
     id: "elgato-stream-deck-neo",
@@ -249,5 +258,41 @@ export const careerShopProducts = [
     sourceId: "impress-fp3-one-week-official",
     officialUrl: "https://book.impress.co.jp/books/1125101164",
     amazonUrl: "https://www.amazon.co.jp/dp/429502435X",
+  },
+  {
+    id: "tac-sukkiri-boki3-2026",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81c4-WogO+L"),
+    imageAlt: "2026年度版 スッキリわかる 日商簿記3級 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "TAC出版",
+    name: "2026年度版 スッキリわかる 日商簿記3級",
+    hook: "テキストと問題集が1冊に。読んだらすぐ解く、簿記の入口。",
+    points: ["テキストと問題集が一体型で、読んだ直後に問題演習へ進める", "本試験と同形式の模擬試験「チェックテスト」1回分が別冊付き", "仕訳Webアプリと模擬試験プログラム、解き方講義動画の読者特典"],
+    fit: "日商簿記3級の受験を決め、テキストと問題集を別々にそろえず1冊で学び始めたい人",
+    reason: "「スッキリわかる」シリーズの日商簿記3級対策、2026年度版（滝澤ななみ 著、TAC出版）です。全ページフルカラーで、ストーリー仕立ての説明とイラスト・図表で読み進める構成です。テキスト編を読んだらすぐ問題に取り組む一体型で、別冊の「チェックテスト」1回分と解き方の講義動画が付きます。読者特典としてネット試験1回分の模擬試験プログラムと、スマホで仕訳を反復できる仕訳Webアプリ「受かる！仕訳猛特訓」が使えます。簿記は出題区分が年度ごとに見直されるため、受験する年度に対応した版を選ぶ前提で整理しました。",
+    checks: ["受験する年度・期と版の対応（2026年度版）", "受ける方式（ネット試験／統一試験）", "読者特典の利用条件"],
+    sourceId: "tac-sukkiri-boki3-2026-official",
+    officialUrl: "https://tacpub.jp/list/detail.php?bc=112061",
+    amazonUrl: "https://www.amazon.co.jp/dp/4300120617",
+  },
+  {
+    id: "tac-sukkiri-boki2-shogyo-2026",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81-ZL2DgfzL"),
+    imageAlt: "2026年度版 スッキリわかる 日商簿記2級 商業簿記 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "TAC出版",
+    name: "2026年度版 スッキリわかる 日商簿記2級 商業簿記",
+    hook: "3級の次は商業簿記から。基本と応用で段階を踏む。",
+    points: ["テキスト＋問題集一体型で、問題は基本と応用に分かれた段階構成", "本試験と同形式の「チェックテスト」1回分が別冊付き、解き方講義動画も付属", "2026年度版は営業外電子記録債権・債務と連結会計の改定を反映"],
+    fit: "日商簿記3級の学習を終え、2級の商業簿記をテキストと問題集が一体の1冊で進めたい人",
+    reason: "「スッキリわかる」シリーズの日商簿記2級・商業簿記対策、2026年度版（滝澤ななみ 著、TAC出版）です。3級と同じくフルカラーでストーリー仕立ての一体型ですが、2級版は問題が基本と応用に分かれ、段階を踏んで取り組める構成になっています。2025年度版からは営業外電子記録債権・債務と連結会計に加筆修正が入りました。2級は商業簿記と工業簿記の2分野で、本書は商業簿記の1冊です。工業簿記は同シリーズの別冊が必要になる点に注意してください。",
+    checks: ["受験する年度・期と版の対応（2026年度版）", "工業簿記は同シリーズの別冊が要ること", "読者特典（仕訳Webアプリ等）の利用条件"],
+    sourceId: "tac-sukkiri-boki2-shogyo-2026-official",
+    officialUrl: "https://tacpub.jp/list/detail.php?bc=112062",
+    amazonUrl: "https://www.amazon.co.jp/dp/4300120625",
   },
 ] as const;
