@@ -5598,6 +5598,19 @@
   "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4300120625）のタイトルと画像ID 81-ZL2DgfzL は2026年12月3日に取得した商品ページで照合。TAC出版の公式ページでも書名とISBNを確認。"
  },
  {
+  "sourceId": "sanwa-direct-200-stn081-official",
+  "provider": "サンワサプライ",
+  "url": "https://direct.sanwa.co.jp/ItemPage/200-STN081",
+  "isPrimary": true,
+  "claims": [
+   "学習台 200-STN081の仕様（ブックスタンド付き2層タイプ、天板の角度6段階調整、リストレスト付き、折りたたみ収納、天板有効サイズ約W54.8×D34cm、耐荷重5kg、完成品組立済出荷）"
+  ],
+  "checkedAt": "2026-12-03",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B0F17DV48L）のタイトルと画像ID 31cDwxQBZTL は2026年12月3日に取得した商品ページで照合。サンワダイレクト公式ページで型番200-STN081と製品名を確認。"
+ },
+ {
   "sourceId": "meti-iip-2026-10-prelim",
   "provider": "経済産業省",
   "url": "https://www.meti.go.jp/english/statistics/tyo/iip/index.html",

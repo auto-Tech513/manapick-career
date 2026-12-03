@@ -31,7 +31,15 @@ export const careerShopPolicy = {
  *  ASIN's title was matched and its main-image ID read on the live Amazon.co.jp
  *  product page fetched that day (日商簿記3級 81c4-WogO+L, 日商簿記2級
  *  商業簿記 81-ZL2DgfzL), and each book's official page was confirmed on
- *  TAC出版 (tacpub.jp) by title and ISBN. */
+ *  TAC出版 (tacpub.jp) by title and ISBN.
+ *  Also added on 2026-12-03: the Sanwa Direct study slope stand 200-STN081
+ *  (ASIN B0F17DV48L, the 書見台 category's #2 bestseller that day). Its title
+ *  was matched and its main-image ID (31cDwxQBZTL, the gallery's first
+ *  "large") read on the live Amazon.co.jp product page fetched that day, and
+ *  the official product page was confirmed on サンワダイレクト
+ *  (direct.sanwa.co.jp) by model number and product name. It replaces the
+ *  category #1 viozon stand, which was held because no official maker page
+ *  for it could be confirmed. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -294,5 +302,23 @@ export const careerShopProducts = [
     sourceId: "tac-sukkiri-boki2-shogyo-2026-official",
     officialUrl: "https://tacpub.jp/list/detail.php?bc=112062",
     amazonUrl: "https://www.amazon.co.jp/dp/4300120625",
+  },
+  {
+    id: "sanwa-direct-200-stn081",
+    scene: "desk" as ShopScene,
+    image: amazonImage("31cDwxQBZTL"),
+    imageAlt: "サンワダイレクト 学習台 200-STN081（ブックスタンド付き傾斜台）の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "学習環境・姿勢",
+    maker: "サンワサプライ",
+    name: "サンワダイレクト 学習台 200-STN081",
+    hook: "参考書とノートを、同じ視線の高さに。",
+    points: ["ブックスタンド付きの2層タイプで、教科書やタブレットを見ながら手元でノートがとれる", "天板の角度は6段階に調整でき、姿勢に合わせて傾斜を変えられる", "天板下部にリストレスト付き、使わないときは折りたたんで薄く収納できる"],
+    fit: "資格の勉強で、参考書とノートやタブレットを同じ机の上で行き来している人",
+    reason: "傾斜台は学習成果そのものではありません。一方で、タブレットや参考書を平らな机に置くと視線が下がって猫背になりやすいところに、ほどよい傾斜とブックスタンドで資料を目の前に立てられると、姿勢と視線の移動は安定します。本製品はサンワダイレクト（サンワサプライ直販）の学習台で、角度は6段階調整、設置面には滑り止めのシリコーンゴムシート付きです。机に置く面積を取る道具なので、置き場所を確保できる場合の候補として整理しました。",
+    checks: ["机の奥行きと置き場所", "参考書やタブレットの厚さ（スタンド側の対応）", "使わないときの収納場所"],
+    sourceId: "sanwa-direct-200-stn081-official",
+    officialUrl: "https://direct.sanwa.co.jp/ItemPage/200-STN081",
+    amazonUrl: "https://www.amazon.co.jp/dp/B0F17DV48L",
   },
 ] as const;
