@@ -6764,5 +6764,130 @@
     "text": "高年齢求職者給付金は、求職の申込みを行った日から失業の状態にあった日が7日間経過しなければ支給されず、自己都合退職の場合はその後さらに2か月（一定の場合は3か月）の給付制限があり、指定された失業の認定日に失業の状態にあることの確認を受ける必要がある。"
    }
   ]
+ },
+ {
+  "guideSlug": "national-pension-additional-premium-guide",
+  "claims": [
+   {
+    "claimId": "additional-premium-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "nenkin-additional-premium-2026"
+    ],
+    "text": "付加保険料は月額400円で、付加年金額（年額）は200円×付加保険料を納付した月数で計算され、2年以上受け取ると納付した付加保険料以上の年金を受け取ることができる。"
+   },
+   {
+    "claimId": "additional-premium-start",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "nenkin-additional-premium-2026"
+    ],
+    "text": "付加保険料の納付は申出月分から開始となり、申出月より前の月分にさかのぼって納付することはできない。"
+   },
+   {
+    "claimId": "additional-premium-exclusions",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "nenkin-additional-premium-2026"
+    ],
+    "text": "国民年金保険料の免除を受けている方（産前産後免除を除く）と国民年金基金の加入員は、付加保険料を納付することができない。"
+   },
+   {
+    "claimId": "additional-premium-example",
+    "critical": false,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "nenkin-additional-premium-2026"
+    ],
+    "text": "40年間（480月）付加保険料を納付した場合の付加年金額は年額96,000円で、老齢基礎年金847,300円と合わせて943,300円になる。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "unpaid-wages-advance-payment-guide",
+  "claims": [
+   {
+    "claimId": "unpaid-wages-rate-caps",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-gunma-unpaid-wages-advance"
+    ],
+    "text": "未払賃金立替払の額は未払賃金の80％で、退職時の年齢別の立替払上限は45歳以上296万円、30歳以上45歳未満176万円、30歳未満88万円である。"
+   },
+   {
+    "claimId": "unpaid-wages-scope",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-gunma-unpaid-wages-advance"
+    ],
+    "text": "立替払の対象は、退職日の6か月前から立替払請求日の前日までに支払期日が到来した定期賃金と退職手当であり、賞与は対象外で、未払賃金の総額が2万円未満の場合は対象にならない。"
+   },
+   {
+    "claimId": "unpaid-wages-deadlines",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-gunma-unpaid-wages-advance"
+    ],
+    "text": "立替払の請求は破産手続開始決定等の日または事実上の倒産の認定日の翌日から2年以内に行う必要があり、事実上の倒産の認定申請は退職日の翌日から6か月以内に労働基準監督署長へ行う。"
+   },
+   {
+    "claimId": "unpaid-wages-body",
+    "critical": false,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-gunma-unpaid-wages-advance"
+    ],
+    "text": "未払賃金の立替払は、独立行政法人労働者健康安全機構が事業主に代わって行う。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "employment-insurance-relocation-benefit-guide",
+  "claims": [
+   {
+    "claimId": "relocation-three-reasons",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-tottori-relocation-benefit-leaflet"
+    ],
+    "text": "移転費は、通勤の往復時間が4時間以上の場合、始発・終発の便が悪く通勤に著しい障害がある場合、事業主の要求によって移転を余儀なくされた場合のいずれかに該当し、住所または居所を変更するときに支給される。"
+   },
+   {
+    "claimId": "wide-area-200km",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-tottori-relocation-benefit-leaflet"
+    ],
+    "text": "広域求職活動費は、受給手続きを行っているハローワークから訪問先の事業所を管轄するハローワークまでの往復距離が200キロメートル以上ある場合に、交通費や宿泊費の相当額が支給される。"
+   },
+   {
+    "claimId": "relocation-common-conditions",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-03",
+    "sourceIds": [
+     "mhlw-tottori-relocation-benefit-leaflet"
+    ],
+    "text": "移転費と広域求職活動費の対象は雇用保険の受給資格者に限られ、民間事業者の紹介や自分で応募した場合は対象にならず、求人は1年以上の雇用の見込みが必要で、待期または給付制限期間の経過後に就職・活動を開始する必要がある。"
+   }
+  ]
  }
 ]

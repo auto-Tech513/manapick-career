@@ -1632,6 +1632,45 @@
       "reviewedByHumanAt": "2026-12-02",
       "reviewEvidence": "git:3d732ea",
       "contentSha256": "57cb3b9da13a4abaa1417e8cf435b9d1fb584ce290877098239ee1b747af6e80"
+    },
+    {
+      "slug": "medical-base-up-wage-interim-2026",
+      "createdAt": "2026-12-03",
+      "status": "published",
+      "primarySourceId": "mhlw-base-up-evaluation-2026-12",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-03",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-03",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ba6662a53722ac6b227451fdd23d218c0ca13f4127bf26611ef802b79daf0fc2"
+    },
+    {
+      "slug": "vital-statistics-2025-final",
+      "createdAt": "2026-12-03",
+      "status": "published",
+      "primarySourceId": "mhlw-vital-statistics-2025-final",
+      "sourcePublishedAt": "2026-11-27",
+      "publishedAt": "2026-12-03",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-03",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "a56b86ec8ca75fb53192f1659947cc4587ff47eea5852df128f9c3f3f791ab04"
+    },
+    {
+      "slug": "protected-persons-september-2026",
+      "createdAt": "2026-12-03",
+      "status": "published",
+      "primarySourceId": "mhlw-protected-persons-2026-09",
+      "sourcePublishedAt": "2026-12-02",
+      "publishedAt": "2026-12-03",
+      "reviewedAt": "2026-12-03",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-03",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ab80411c7c4d5327d9becc5f4cf6d10063dcf4265253a27a9963ab7f5cf0b2c2"
     }
   ]
 }
