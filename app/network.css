@@ -617,6 +617,9 @@ h1 mark,h1 span{background:none!important;color:var(--ink)!important;text-shadow
 .cm-search-box>svg{width:18px;height:18px;flex:none}
 .cm-search-box input{flex:1;min-width:0;border:0;outline:0;background:transparent;font:inherit;font-size:16px;color:var(--ink)}
 .cm-search-box button{flex:none;height:44px;padding:0 16px;border:2px solid var(--ink);border-radius:11px;background:var(--ca);color:var(--ink);font:inherit;font-size:14px;font-weight:700;cursor:pointer}
+.cm-shop{display:flex;align-items:center;gap:12px;margin:12px 0 4px;padding:12px 14px;border:2px solid var(--ink);border-radius:16px;background:var(--primary);color:var(--ink);text-decoration:none}
+.cm-shop:hover{background:var(--primary-soft)}
+.cm-shop .cm-t small{color:var(--ink)}
 .cm-sec,.cm-net{margin-top:24px}
 .cm-sec h2,.cm-net h2{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-family:var(--mincho);font-weight:700;font-size:18px;line-height:1.4;color:var(--ink)}
 .cm-no{display:inline-grid;place-items:center;min-width:34px;height:26px;padding:0 6px;border-radius:6px;background:var(--ink);color:var(--ca);font-size:16px;font-weight:700;letter-spacing:.06em;line-height:1}

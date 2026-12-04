@@ -58,6 +58,7 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
   }, [open, close]);
 
   const mainNavHrefs = ["/all/", "/employers/", "/compare/", "/guide/", "/research/", "/shop/"];
+  const shopItem = menuSections.flatMap((section) => section.items).find((item) => item.href === "/shop/");
   const navItem = (href: string) => config.nav.find((item) => item.href === href);
   const isCurrent = (href: string) => here?.href === href;
   return <>
@@ -80,6 +81,12 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
         <div className="cm-body">
           <p className="cm-here"><span className="stn" aria-hidden="true">CA</span><span><small>現在地</small><b>{here ? `${here.section.title} ／ ${here.label}` : "manapick career"}</b></span></p>
           <MenuSearch onNavigate={() => close(false)} />
+          {shopItem ? (
+            <Link className="cm-shop" href={shopItem.href} prefetch={false} aria-current={isCurrent(shopItem.href) ? "page" : undefined} onClick={() => close(false)}>
+              <span className="cm-t"><b>{shopItem.label}</b><small className="phrase-breaks"><PhraseText text={shopItem.description} /></small></span>
+              <span className="cm-go" aria-hidden="true"><ArrowRight /></span>
+            </Link>
+          ) : null}
           {menuSections.map((section) => (
             <section key={section.key} className={`cm-sec cm-sec--${section.key}`} aria-labelledby={`cm-sec-${section.key}`}>
               <h2 id={`cm-sec-${section.key}`}><span className="cm-no num">{section.no}</span>{section.title}</h2>
