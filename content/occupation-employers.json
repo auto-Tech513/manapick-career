@@ -1281,16 +1281,6 @@
       "catalogId": "169",
       "employers": [
         {
-          "name": "学校法人東海大学（東海大学医学部付属病院）",
-          "role": "専任医療技術職員（視能訓練士）",
-          "description": "東海大学医学部付属病院または付属八王子病院で、外来・入院患者の眼科検査と視能訓練業務、健診センターにおける眼科検査業務を行う。",
-          "source": {
-            "title": "視能訓練士 募集要項（2027年度採用 東海大学）",
-            "url": "https://www.fuzoku-hosp.tokai.ac.jp/wordpress/wp-content/uploads/2026/08/20260806-6a742ee8a176e.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
           "name": "医療法人 ＭＪＳ おかべ歯科眼科クリニック",
           "role": "視能訓練士",
           "description": "愛知県高浜市の眼科・歯科併設クリニックで、視能訓練士として働く。遠視・近視・乱視などの屈折異常に関する検査、白内障・緑内障などの眼疾患に関する検査、眼鏡やコンタクトレンズの処方に関する検査が仕事で、診療補助や受付・事務などの付随業務も担う。",
@@ -1339,32 +1329,12 @@
             "url": "https://www.ana.co.jp/group/recruit/ana-recruit/interview/talk23.html",
             "checkedAt": "2026-10-29"
           }
-        },
-        {
-          "name": "株式会社JALエンジニアリング",
-          "role": "航空整備士（エアラインエンジニア）",
-          "description": "JALグループの航空機の運航整備、機体点検整備、エンジン整備、装備品整備を担う。",
-          "source": {
-            "title": "航空整備士（エアラインエンジニア）の求人票（2026年4月入社）",
-            "url": "https://www.jalec.co.jp/recruit/pdf/jalec_boshu_2026_03r.pdf",
-            "checkedAt": "2026-11-14"
-          }
         }
       ]
     },
     {
       "catalogId": "218",
       "employers": [
-        {
-          "name": "公益財団法人 横浜市緑の協会",
-          "role": "正規職員（動物）",
-          "description": "よこはま動物園ズーラシア、野毛山動物園、金沢動物園を勤務場所として、動物の飼育・繁殖・展示、調査研究、教育普及、広報、イベント企画・実施など動物園の管理運営業務を担う。",
-          "source": {
-            "title": "正規職員（動物）募集案内（公益財団法人 横浜市緑の協会）",
-            "url": "https://www.hama-midorinokyokai.or.jp/kyokai/author200ce/2024/10/993c5c74357475c5880ee179da6a3a03a398e8b1.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
         {
           "name": "名古屋市（東山動植物園）",
           "role": "飼育員（飼料室）",
