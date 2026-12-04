@@ -6234,5 +6234,18 @@
   "updateFrequency": "365d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "日本年金機構の公式ページ「加給年金額と振替加算」（2026年11月30日更新）。金額は令和8年4月からの表で確認。"
+ },
+ {
+  "sourceId": "mitsubishi-kurutoga-advance-official",
+  "provider": "三菱鉛筆",
+  "url": "https://www.mpuni.co.jp/pressroom/20170301-36769.html",
+  "isPrimary": true,
+  "claims": [
+   "クルトガ アドバンス（品名 M5-559 1P）の製品情報（芯径0.5mm、本体価格550円＋消費税、軸色全6色）と特長（Wスピードエンジン＝20歯ギアで従来の2倍速く芯が回転し、芯の濃さと太さが一定に保てる、芯折れ防止機構、金属製クリップ・ノックカバー）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B06XSBYPT4）のタイトルと画像ID 41Ccw6PVeSL は2026年12月4日にMac経由で取得した商品ページで照合。三菱鉛筆プレスルームの公式発表で品名M5-559・芯径0.5mm・本体価格550円＋消費税・軸色全6色を確認。楽天市場のスクールファッション classroom の M55591P 出品でも同型の通常出品を確認。"
  }
 ]

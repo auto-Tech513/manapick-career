@@ -1,6 +1,6 @@
 import settings from "./affiliate-settings.json";
 export const careerShopPolicy = {
-  checkedAt: "2026-12-03",
+  checkedAt: "2026-12-04",
   associateTag: settings.amazonTag,
   disclosure: "PR：Amazonのアソシエイトとして、manapickは適格販売により収入を得ています。",
   independence: "報酬額、承認状況、EPC、在庫、レビュー数を掲載順に使いません。価格・在庫・配送・仕様は購入前に販売ページとメーカー公式ページで確認してください。",
@@ -39,7 +39,16 @@ export const careerShopPolicy = {
  *  the official product page was confirmed on サンワダイレクト
  *  (direct.sanwa.co.jp) by model number and product name. It replaces the
  *  category #1 viozon stand, which was held because no official maker page
- *  for it could be confirmed. */
+ *  for it could be confirmed.
+ *  Also added on 2026-12-04: the Mitsubishi Pencil Kurutoga Advance 0.5mm
+ *  in blue (ASIN B06XSBYPT4). Its title was matched and its main-image ID
+ *  (41Ccw6PVeSL, the gallery's first "large") read on the live Amazon.co.jp
+ *  product page fetched that day via the Mac route, the model (ADVANCE,
+ *  M5-559, 0.5mm, list price ¥550 plus tax, six barrel colors) and its
+ *  features (W-Speed Engine, lead-break protection, metal clip and knock
+ *  cover) were confirmed on Mitsubishi Pencil's official press room
+ *  release, and a regular Rakuten Ichiba listing of the same model
+ *  (M55591P, school fashion classroom) was confirmed the same day. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -320,5 +329,23 @@ export const careerShopProducts = [
     sourceId: "sanwa-direct-200-stn081-official",
     officialUrl: "https://direct.sanwa.co.jp/ItemPage/200-STN081",
     amazonUrl: "https://www.amazon.co.jp/dp/B0F17DV48L",
+  },
+  {
+    id: "mitsubishi-kurutoga-advance",
+    scene: "desk" as ShopScene,
+    image: amazonImage("41Ccw6PVeSL"),
+    imageAlt: "三菱鉛筆 クルトガ アドバンス 0.5mm（ブルー）の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "入力・資料整理",
+    maker: "三菱鉛筆",
+    name: "三菱鉛筆 クルトガ アドバンス 0.5mm ブルー",
+    hook: "書くたびに芯が回るから、文字の濃さが最後まで均一に。",
+    points: ["Wスピードエンジン（20歯ギア）で従来の2倍速く芯が回転し、濃さと太さが一定に保てる", "芯折れ防止機構を搭載し、書いている途中の芯折れを防ぐ", "クリップとノックカバーは金属製"],
+    fit: "資格の勉強や書類書きでシャープペンを長く使う人、芯折れや文字の濃さのムラが気になる人",
+    reason: "三菱鉛筆のクルトガ アドバンス（品名 M5-559）です。書くたびに芯が少しずつ回転する仕組みを高速化したWスピードエンジンで、芯先が均一に摩耗し、文字の濃さと太さが保たれます。芯折れ防止機構も備えています。メーカー発表の本体価格は550円＋消費税、軸色は全6色で、掲載ページはブルーです。毎日使う1本だからこそ、書き心地の摩擦が小さいものを選ぶ候補として整理しました。",
+    checks: ["芯径0.5mmが手持ちの替芯と合うか", "軸色（全6色。掲載ページはブルー）", "替芯と替え消しゴムの用意"],
+    sourceId: "mitsubishi-kurutoga-advance-official",
+    officialUrl: "https://www.mpuni.co.jp/pressroom/20170301-36769.html",
+    amazonUrl: "https://www.amazon.co.jp/dp/B06XSBYPT4",
   },
 ] as const;
