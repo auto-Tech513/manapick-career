@@ -357,7 +357,7 @@ const baseGuides: Guide[] = [
     author,
     editor,
     claims: claimsForGuide("build-a-learning-route-from-tasks"),
-    sourceIds: ["ipa-dss-v2-press", "ipa-dss-v2-files", "mhlw-human-development-2026"],
+    sourceIds: ["ipa-dss-v2-press", "ipa-dss-v2-files", "mhlw-human-development-2026", "ipa-dss-v2-fulltext"],
     relatedCareerSlugs: ["software-engineer", "web-designer", "data-analyst"],
     keyPoints: ["職業ではなく完了を確認できる作業を選ぶ", "開始前に完成条件と中止条件を決める", "教材の量ではなく自力で説明できる変化を記録する"],
     networkLinks: resolveNetworkLinks([

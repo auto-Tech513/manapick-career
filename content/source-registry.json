@@ -6077,5 +6077,71 @@
   "updateFrequency": "180d",
   "republication": "制度の独自要約と出典リンクのみ",
   "notes": "厚生労働省・都道府県労働局・ハローワークのリーフレット「『移転費』『広域求職活動費』をご活用ください！」（LL281228保01、鳥取労働局掲載）を2026年12月3日に開いて一次照合した。申請期限は給付ごとに定められているため、本文では期限の確認先としてハローワーク窓口を明記した。"
+ },
+ {
+  "sourceId": "mhlw-education-training-benefit",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/kyouiku.html",
+  "isPrimary": true,
+  "claims": [
+   "教育訓練給付金は専門実践・特定一般・一般の3類型があり、類型ごとに対象・支給率・上限が異なること",
+   "対象講座は厚生労働大臣の指定を受けた教育訓練に限られ、指定講座は公表・更新されること"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "人材開発ページの1階層先の制度ページ。類型ごとの受給要件・支給率・上限と、指定講座の確認手段（教育訓練講座検索システム）が明記されている。"
+ },
+ {
+  "sourceId": "mhlw-education-benefit-application",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000160564_00044.html",
+  "isPrimary": true,
+  "claims": [
+   "教育訓練給付金の支給申請手続は専門実践・特定一般・一般で分かれていること"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "支給申請手続の案内ページ。類型ごとにパンフレット・チェックリストが用意されている。"
+ },
+ {
+  "sourceId": "mhlw-monthly-labor-2026-05-overview-pdf",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2605p/dl/pdf2605p.pdf",
+  "isPrimary": true,
+  "claims": [
+   "毎月勤労統計調査2026年5月分結果速報の概況。速報値は確報で改訂される場合がある旨の注記と、名目賃金と実質賃金指数の別立て"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "monthly",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "号別の概況PDFで、URLは対象月ごとに変わる。別の月を参照する場合は、その号のPDFを別エントリで登録する。"
+ },
+ {
+  "sourceId": "soumu-labor-force-survey-plan",
+  "provider": "総務省",
+  "url": "https://www.soumu.go.jp/main_content/000601130.pdf",
+  "isPrimary": true,
+  "claims": [
+   "労働力調査の目的・調査対象・標本抽出方法（層化2段抽出法による世帯標本調査）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "労働力調査の調査計画文書。集計の定義・対象・方法の裏付けに使う。"
+ },
+ {
+  "sourceId": "ipa-dss-v2-fulltext",
+  "provider": "情報処理推進機構（IPA）",
+  "url": "https://www.ipa.go.jp/jinzai/skill-standard/dss/rcu1hd000000j76k-att/dss_ver2.0.pdf",
+  "isPrimary": true,
+  "claims": [
+   "デジタルスキル標準ver.2.0本編。個人の学習や企業の人材確保・育成の指針として、役割・課題・データ・連携を含む構成であること"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "資料ダウンロードページから辿れる本編PDF。引用時は版（ver.2.0）を明記する。"
  }
 ]
