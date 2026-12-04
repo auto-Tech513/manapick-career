@@ -6246,6 +6246,110 @@
   "checkedAt": "2026-12-04",
   "updateFrequency": "90d",
   "republication": "製品情報の独自要約と出典リンクのみ",
-  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B06XSBYPT4）のタイトルと画像ID 41Ccw6PVeSL は2026年12月4日にMac経由で取得した商品ページで照合。三菱鉛筆プレスルームの公式発表で品名M5-559・芯径0.5mm・本体価格550円＋消費税・軸色全6色を確認。楽天市場のスクールファッション classroom の M55591P 出品でも同型の通常出品を確認。"
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページは2026年12月4日にMac経由で取得して照合。当初掲載したブルー（ASIN B06XSBYPT4、画像ID 41Ccw6PVeSL）は同日夜に当該ページ自身の在庫表示で在庫切れ・再入荷予定なしと確認したため、差し替え直前に在庫ありを再確認したネイビー（ASIN B06XTX4STK、画像ID 414kvDavGaL）へ差し替えた。評価・レビュー数は全色共通のプール表示。三菱鉛筆プレスルームの公式発表で品名M5-559・芯径0.5mm・本体価格550円＋消費税・軸色全6色を確認。楽天市場のスクールファッション classroom の M55591P 出品でも同型の通常出品を確認。"
+ },
+ {
+  "sourceId": "pfu-scansnap-ix1300-official",
+  "provider": "PFU",
+  "url": "https://www.pfu.ricoh.com/global/scanners/scansnap/ix1300/",
+  "isPrimary": true,
+  "claims": [
+   "ScanSnap iX1300 の製品情報（Uターンスキャン＝A4判ほどの設置面積で毎分30枚・両面同時読み取り、リターンスキャン＝名刺・レシート・二つ折りA3判対応、カバーを開けると電源オン、Wi-Fi対応でクラウドへ直接保存可）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。公式ページはPFU公式グローバルサイトの製品ページで確認（日本向け個別ページではなくグローバルページを officialUrl とする）。Amazon商品ページ（ASIN B09R7GK5Z9、ホワイト）のタイトル・画像ID 31mAoad25IL・★4.4／249件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。"
+ },
+ {
+  "sourceId": "kokuyo-smart-ring-binder-official",
+  "provider": "コクヨ",
+  "url": "https://www.kokuyo.com/stationery/category/notebook-paper/bindernote/8616/",
+  "isPrimary": true,
+  "claims": [
+   "キャンパス スマートリングバインダーノート（品番ル-SP706BG、B5・26穴、最大60枚収容、ブルーグリーン）の製品情報（表紙が折り返せる薄型リング、ストッパー機能、中紙10枚・扉紙付属）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B07G6XK9HN）のタイトル・画像ID 41ixFCQOn0L・★4.4／1,818件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。コクヨ公式の個別ページで品番ル-SP706BGの掲載を確認。"
+ },
+ {
+  "sourceId": "zebra-mildliner-official",
+  "provider": "ゼブラ",
+  "url": "https://www.zebra.co.jp/pro/mildliner/",
+  "isPrimary": true,
+  "claims": [
+   "マイルドライナーの製品情報（おだやかな色合いで引いた箇所の文字が読み返しやすいラインマーカー、裏移りしにくい水性顔料インク、シリーズ全40色）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。掲載単位は5色セット（WKT7-5C-NTC、ナチュラルマイルド）。Amazon商品ページ（ASIN B09XB6KYVZ）のタイトル・画像ID 51am1yw68bL・★4.6／1,537件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。受賞情報は裏づけが取れていないため記載しない。"
+ },
+ {
+  "sourceId": "platinum-prouse-171-official",
+  "provider": "プラチナ万年筆",
+  "url": "https://www.platinum-pen.co.jp/brands/pro-use/",
+  "isPrimary": true,
+  "claims": [
+   "プロユース171（型番MSDA-2500B、0.5mm、マットブラック）がプラチナ万年筆公式ブランドページの現行ラインナップに掲載されていること"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。公式は個別ページではなくブランドページ（現行ラインナップに MSDA-2500B の掲載を確認）を officialUrl とする。Amazon商品ページ（ASIN B08GWQQ593）のタイトル・画像ID 719F3YnEc8L・★4.3／326件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。受賞情報は裏づけが取れていないため一切記載しない。"
+ },
+ {
+  "sourceId": "dretec-t587-official",
+  "provider": "ドリテック",
+  "url": "https://www.dretec.co.jp/stationary/timer/t-587",
+  "isPrimary": true,
+  "claims": [
+   "ラーニングタイマー T-587 の製品情報（最大セット時間199時間59分59秒、大きなSTART/STOPボタン、アラーム鳴動時間は無音・1秒・15秒から選択可で音とランプで通知、デイカウント機能、キーロック機能、リピート機能、現行色にピンク3＝T-587PK3を含む）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。掲載は現行色ピンク3（T-587PK3）の出品。Amazon商品ページ（ASIN B0DBY8JCQ5）のタイトル・画像ID 61mNuGuPJBL・★4.4／4,577件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。"
+ },
+ {
+  "sourceId": "mitsubishi-uniball-one-official",
+  "provider": "三菱鉛筆",
+  "url": "https://www.mpuni.co.jp/products/ballpoint_pens/uniball_one/",
+  "isPrimary": true,
+  "claims": [
+   "ユニボール ワンが三菱鉛筆公式の商品情報に掲載される現行のゲルインクボールペンであること"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。掲載単位は黒・0.5mm・黒軸の3本セット（単品は色・芯径で出品が細分化されるため）。Amazon商品ページ（ASIN B085DRKP3C）のタイトル・画像ID 51Xf1PBmwQL・★4.4／208件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。"
+ },
+ {
+  "sourceId": "kokuyo-campus-word-cards-official",
+  "provider": "コクヨ",
+  "url": "https://www.kokuyo.com/stationery/category/notebook-paper/vocabulary/9733/",
+  "isPrimary": true,
+  "claims": [
+   "キャンパス バンドでまとまる単語カード 中（品番タン-201B、85枚、30×68mm、ブルー、JAN 4901480372495）の製品情報（シリコンバンドでまとまるためカバンの中で広がらない）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B096D4H9NJ）のタイトル・画像ID 11NOYeWkjsSは2026年12月4日にMac経由で取得した商品ページで照合。★4.1／115件は同日に描画後DOMのレビューリンク表示から取得（目安の下限ちょうどである点に留意）。"
+ },
+ {
+  "sourceId": "sanwa-direct-200-stn077-official",
+  "provider": "サンワダイレクト",
+  "url": "https://direct.sanwa.co.jp/ItemPage/200-STN077",
+  "isPrimary": true,
+  "claims": [
+   "ノートPCスタンド 200-STN077 の製品情報（スチール製、無段階で角度・高さ調整、折りたたみ式で折りたたみ時 約W260×D225×H45mm・約1.2kg、耐荷重3kg、15.6インチまでのノートPC・タブレット対応、マグネット製品の取り付け可）"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B0C9LKWSMT）のタイトル・画像ID 51DGR27D9VL・★4.5／53件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。ASIN自体はサンワダイレクトのプレスリリース（メーカー一次情報）でも確認済み。"
  }
 ]
