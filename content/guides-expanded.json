@@ -482,7 +482,8 @@
   "sourceIds": [
    "mhlw-human-development-2026",
    "ipa-dss-v2-files",
-   "mhlw-jobtag-download-terms"
+   "mhlw-jobtag-download-terms",
+   "mhlw-education-training-benefit"
   ],
   "relatedCareerSlugs": [
    "video-editor",
@@ -1551,7 +1552,9 @@
    "ipa-dss-v2-files",
    "hellowork-education-benefit",
    "hellowork-specific-general-benefit-leaflet",
-   "hellowork-professional-practice-benefit-leaflet"
+   "hellowork-professional-practice-benefit-leaflet",
+   "mhlw-education-training-benefit",
+   "mhlw-education-benefit-application"
   ],
   "relatedCareerSlugs": [
    "software-engineer",
@@ -1754,7 +1757,8 @@
   "checkedAt": "2026-10-29",
   "sourceIds": [
    "mhlw-wage-structure-2025",
-   "mhlw-monthly-labor-2026-05"
+   "mhlw-monthly-labor-2026-05",
+   "mhlw-monthly-labor-2026-05-overview-pdf"
   ],
   "relatedCareerSlugs": [
    "accounting",
@@ -2137,7 +2141,8 @@
   "sourceIds": [
    "mhlw-human-development-2026",
    "jilpt-human-investment-panel-262",
-   "works-jpsed-2026-design"
+   "works-jpsed-2026-design",
+   "mhlw-education-training-benefit"
   ],
   "relatedCareerSlugs": [
    "software-engineer",
@@ -2405,7 +2410,8 @@
   "checkedAt": "2026-10-29",
   "sourceIds": [
    "mhlw-job-openings-2026-05",
-   "stat-labor-force-2026-05"
+   "stat-labor-force-2026-05",
+   "soumu-labor-force-survey-plan"
   ],
   "relatedCareerSlugs": [
    "web-marketer",
