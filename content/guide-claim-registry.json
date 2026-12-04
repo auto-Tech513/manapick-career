@@ -6896,5 +6896,110 @@
     "text": "移転費と広域求職活動費の対象は雇用保険の受給資格者に限られ、民間事業者の紹介や自分で応募した場合は対象にならず、求人は1年以上の雇用の見込みが必要で、待期または給付制限期間の経過後に就職・活動を開始する必要がある。"
    }
   ]
+ },
+ {
+  "guideSlug": "employment-allowance-guide",
+  "claims": [
+   {
+    "claimId": "employment-allowance-30pct",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "hellowork-hokkaido-employment-allowance"
+    ],
+    "text": "就業手当は、就業した各日について基本手当日額の30％に相当する額が支給され、1円未満は切り捨てとなる。"
+   },
+   {
+    "claimId": "employment-allowance-requirements",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "hellowork-hokkaido-employment-allowance"
+    ],
+    "text": "就業手当の支給には6つの要件をすべて満たす必要があり、就業する前日時点で支給残日数が所定給付日数の3分の1以上（所定給付日数が90日・120日の場合は45日以上）あることが含まれる。"
+   },
+   {
+    "claimId": "employment-allowance-deemed",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "hellowork-hokkaido-employment-allowance"
+    ],
+    "text": "就業手当の支給を受けた日については、基本手当の支給を受けたものとみなされ、支給残日数が減少する。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "workers-comp-special-enrollment-guide",
+  "claims": [
+   {
+    "claimId": "special-enrollment-three-types",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "fukuoka-labour-special-enrollment"
+    ],
+    "text": "労災保険の特別加入は、第1種の中小事業主及びその家族従事者、第2種の一人親方及びその家族従事者と特定作業従事者、第3種の海外派遣者の3区分である。"
+   },
+   {
+    "claimId": "special-enrollment-daily-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "fukuoka-labour-special-enrollment"
+    ],
+    "text": "特別加入の給付基礎日額は3,500円から25,000円までの16段階から選択し、年間保険料は給付基礎日額×365日の保険料算定基礎額に保険料率を掛けて計算する。"
+   },
+   {
+    "claimId": "special-enrollment-size",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "ehime-labour-special-enrollment"
+    ],
+    "text": "中小事業主の規模要件は、金融業・保険業・不動産業・小売業で常時50人以下、卸売業・サービス業で100人以下、その他の業種で300人以下であり、加入には労働保険事務組合への事務委託が必要である。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "spouse-pension-supplement-guide",
+  "claims": [
+   {
+    "claimId": "kakyu-requirement",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "nenkin-kakyu-hurikae"
+    ],
+    "text": "加給年金は、厚生年金保険の被保険者期間が20年以上ある方が65歳到達時点で、その方に生計を維持されている配偶者または子がいるときに加算され、加算には届出が必要である。"
+   },
+   {
+    "claimId": "kakyu-amounts-r8",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "nenkin-kakyu-hurikae"
+    ],
+    "text": "令和8年4月からの加給年金額は配偶者243,800円であり、生年月日に応じた特別加算は36,000円から179,900円で、昭和18年4月2日以後生まれの場合の合計は423,700円である。"
+   },
+   {
+    "claimId": "hurikae-transfer",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-04",
+    "sourceIds": [
+     "nenkin-kakyu-hurikae"
+    ],
+    "text": "配偶者が65歳になると加給年金は打ち切られ、配偶者自身の老齢基礎年金に振替加算が加算される。振替加算の対象は大正15年4月2日から昭和41年4月1日までの間に生まれた人で、額は生年月日により年額243,100円から16,335円まで逓減する。"
+   }
+  ]
  }
 ]
