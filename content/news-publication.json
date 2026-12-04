@@ -1671,6 +1671,45 @@
       "reviewedByHumanAt": "2026-12-03",
       "reviewEvidence": "git:f607949",
       "contentSha256": "ab80411c7c4d5327d9becc5f4cf6d10063dcf4265253a27a9963ab7f5cf0b2c2"
+    },
+    {
+      "slug": "corporate-service-prices-october-2026",
+      "createdAt": "2026-12-04",
+      "status": "published",
+      "primarySourceId": "boj-cspi-2026-10",
+      "sourcePublishedAt": "2026-11-25",
+      "publishedAt": "2026-12-04",
+      "reviewedAt": "2026-12-04",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-04",
+      "reviewEvidence": "git:8dd0dc3",
+      "contentSha256": "7a57bdeb6949be46d6a3867242d93ce5f151ce3d443167a935db351ac1a3d827"
+    },
+    {
+      "slug": "vital-statistics-september-2026-preliminary",
+      "createdAt": "2026-12-04",
+      "status": "published",
+      "primarySourceId": "mhlw-vital-statistics-2026-09-prelim",
+      "sourcePublishedAt": "2026-11-24",
+      "publishedAt": "2026-12-04",
+      "reviewedAt": "2026-12-04",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-04",
+      "reviewEvidence": "git:8dd0dc3",
+      "contentSha256": "d4603ed53da4a17e8d6ba1a908148ecccecb218289f5aa03f6fb3c5099d4c400"
+    },
+    {
+      "slug": "employment-insurance-october-2026",
+      "createdAt": "2026-12-04",
+      "status": "published",
+      "primarySourceId": "mhlw-employment-insurance-2026-10",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-04",
+      "reviewedAt": "2026-12-04",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-04",
+      "reviewEvidence": "git:8dd0dc3",
+      "contentSha256": "6ff359b6dbd749568c82a9d4832007f9591c833265a5a0841f81cc9fbe8e58e0"
     }
   ]
 }

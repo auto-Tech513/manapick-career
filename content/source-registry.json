@@ -6143,5 +6143,96 @@
   "updateFrequency": "90d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "資料ダウンロードページから辿れる本編PDF。引用時は版（ver.2.0）を明記する。"
+ },
+ {
+  "sourceId": "boj-cspi-2026-10",
+  "provider": "日本銀行",
+  "url": "https://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf",
+  "isPrimary": true,
+  "claims": [
+   "企業向けサービス価格指数（2026年10月速報）の総平均は116.9で前年比プラス4.2％、除く国際運輸は115.6で前年比プラス3.2％。労働者派遣サービスは前年比プラス3.8％、職業紹介サービスは同プラス4.0％"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "30d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本銀行調査統計局の公表PDF（2026年11月25日公表）。次回公表は12月24日と資料に明記。"
+ },
+ {
+  "sourceId": "mhlw-vital-statistics-2026-09-prelim",
+  "provider": "厚生労働省",
+  "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040527115&fileKind=2",
+  "isPrimary": true,
+  "claims": [
+   "人口動態統計速報（令和8年9月分）の出生数は59,194人で前年同月比マイナス2.2％、死亡数は120,418人、自然増減はマイナス61,224人。婚姻は27,887組でプラス1.4％、離婚は13,695組でマイナス9.8％"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "30d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "e-Statで公開された厚生労働省「人口動態統計速報（令和8年9月分）」第1表（2026年11月24日公表）。速報の数値は調査票の作成枚数で、対象範囲は確定数と異なる。"
+ },
+ {
+  "sourceId": "mhlw-employment-insurance-2026-10",
+  "provider": "厚生労働省",
+  "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00450223&tstat=000001072473&layout=dataset",
+  "isPrimary": true,
+  "claims": [
+   "雇用保険事業月報（令和8年10月分）主要指標（2）［一般］の基本手当受給者実人員は467,837人で前年同月比マイナス7.0％、初回受給者数は99,205人で同マイナス10.0％、受給資格決定件数は116,953件で同マイナス5.3％"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "30d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "e-Statの雇用保険事業統計データセット一覧（2026年12月1日公開・更新）。数値は主要指標（2）［一般］のExcelファイルで確認。"
+ },
+ {
+  "sourceId": "hellowork-hokkaido-employment-allowance",
+  "provider": "厚生労働省・北海道労働局（ハローワーク）",
+  "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/sapporo/kyusyokusya/hokenzyukyu/ippan/1-10.html",
+  "isPrimary": true,
+  "claims": [
+   "就業手当は、安定した職業に該当しない就業をした受給資格者に、就業した各日について基本手当日額の30％に相当する額を支給する制度で、支給には6つの要件をすべて満たす必要がある"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "北海道ハローワークの公式案内ページ「就業手当ての支給は」。ページに掲載された基本手当日額の上限額は平成29年8月1日現在の古い表記のため、ガイドでは金額を固定せず窓口確認とした。"
+ },
+ {
+  "sourceId": "fukuoka-labour-special-enrollment",
+  "provider": "厚生労働省・福岡労働局",
+  "url": "https://jsite.mhlw.go.jp/fukuoka-roudoukyoku/hourei_seido_tetsuzuki/roudou_hoken/tetsuzuki/_85879.html",
+  "isPrimary": true,
+  "claims": [
+   "労災保険の特別加入は第1種（中小事業主等）・第2種（一人親方等）・第3種（海外派遣者）の3区分で、給付基礎日額は3,500円から25,000円までの16段階、年間保険料は給付基礎日額×365日×保険料率で計算する"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "福岡労働局の公式案内「労働保険事務組合制度、労災保険特別加入制度について」。"
+ },
+ {
+  "sourceId": "ehime-labour-special-enrollment",
+  "provider": "厚生労働省・愛媛労働局",
+  "url": "https://jsite.mhlw.go.jp/ehime-roudoukyoku/hourei_seido_tetsuzuki/roudou_hoken/hourei_seido/2030109/203010901.html",
+  "isPrimary": true,
+  "claims": [
+   "中小事業主の規模要件は、金融業・保険業・不動産業・小売業で常時50人以下、卸売業・サービス業で100人以下、その他の業種で300人以下。中小事業主等の加入には労働保険関係の成立と労働保険事務組合への事務委託が必要"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "愛媛労働局の公式案内「特別加入制度」。規模要件の別表と加入手続きの確認に使用。"
+ },
+ {
+  "sourceId": "nenkin-kakyu-hurikae",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/kakyu-hurikae/20150401.html",
+  "isPrimary": true,
+  "claims": [
+   "加給年金額（令和8年4月から）は配偶者243,800円で、生年月日に応じた特別加算（36,000円〜179,900円）と合わせた最大は423,700円。配偶者が65歳になると加給年金は打ち切られ、配偶者の老齢基礎年金に振替加算が加算される"
+  ],
+  "checkedAt": "2026-12-04",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本年金機構の公式ページ「加給年金額と振替加算」（2026年11月30日更新）。金額は令和8年4月からの表で確認。"
  }
 ]
