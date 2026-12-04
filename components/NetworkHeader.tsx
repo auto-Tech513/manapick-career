@@ -57,7 +57,7 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
     return () => { document.removeEventListener("keydown", onKey); html.style.overflow = previous; document.body.classList.remove("cm-lock"); };
   }, [open, close]);
 
-  const mainNavHrefs = ["/all/", "/employers/", "/compare/", "/guide/", "/research/"];
+  const mainNavHrefs = ["/all/", "/employers/", "/compare/", "/guide/", "/research/", "/shop/"];
   const navItem = (href: string) => config.nav.find((item) => item.href === href);
   const isCurrent = (href: string) => here?.href === href;
   return <>
