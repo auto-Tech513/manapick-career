@@ -6351,5 +6351,18 @@
   "updateFrequency": "90d",
   "republication": "製品情報の独自要約と出典リンクのみ",
   "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B0C9LKWSMT）のタイトル・画像ID 51DGR27D9VL・★4.5／53件は2026年12月4日にMac経由で取得した商品ページのレビューブロックで照合。ASIN自体はサンワダイレクトのプレスリリース（メーカー一次情報）でも確認済み。"
+ },
+ {
+  "sourceId": "casio-js-20wkd-official",
+  "provider": "カシオ計算機",
+  "url": "https://www.casio.com/content/dam/casio/local/jp/basic-calculators/catalog/cal-catalog.pdf",
+  "isPrimary": true,
+  "claims": [
+   "本格実務電卓 JS-20WKD-BK-N の製品情報（電卓総合カタログ 2026-08 の本格実務電卓一覧に型番を掲載。検算タイプ・ジャストタイプ、12桁、メモリー2、ツインパワー（CR2025×1）、電池寿命約7年、サイズ177×108×26.1mm、質量200g）"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "90d",
+  "republication": "製品情報の独自要約と出典リンクのみ",
+  "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN B0HCTNSZ71）のタイトル・画像ID 61wBsfWLjlL・★4.6／529件は2026年12月5日にMac経由で取得した商品ページのレビューブロックで照合し、在庫ありは描画後DOMで確認。公式URLは個別製品ページではなくカシオ公式ドメイン（casio.com）の電卓総合カタログPDFで、型番 JS-20WKD-BK-N の掲載をPDFのテキスト抽出（pdftotextとPyMuPDFの2経路）で確認した。"
  }
 ]

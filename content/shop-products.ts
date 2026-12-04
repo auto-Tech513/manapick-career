@@ -1,6 +1,6 @@
 import settings from "./affiliate-settings.json";
 export const careerShopPolicy = {
-  checkedAt: "2026-12-04",
+  checkedAt: "2026-12-05",
   associateTag: settings.amazonTag,
   disclosure: "PR：Amazonのアソシエイトとして、manapickは適格販売により収入を得ています。",
   independence: "報酬額、承認状況、EPC、在庫、レビュー数を掲載順に使いません。価格・在庫・配送・仕様は購入前に販売ページとメーカー公式ページで確認してください。",
@@ -76,7 +76,19 @@ export const careerShopPolicy = {
  *  memorization and marking categories align one-to-one with their
  *  scenes; the three writing instruments (Kurutoga Advance, Pro-Use
  *  171, Uni-ball One) moved from 入力・資料整理 to the new category
- *  書く道具. No products, scenes, order or copy were changed. */
+ *  書く道具. No products, scenes, order or copy were changed.
+ *  Also added on 2026-12-05: the Casio business calculator JS-20WKD-BK-N
+ *  (ASIN B0HCTNSZ71, main-image ID 61wBsfWLjlL, the colorImages array's
+ *  first hiRes). Its title, star rating (4.6, 529 reviews, read from the
+ *  page's own review block) and in-stock availability (read from the
+ *  rendered DOM) were confirmed on the live Amazon.co.jp product page
+ *  fetched via the Mac route that day. No individual product page for
+ *  this model could be confirmed on Casio's official site; the official
+ *  reference is Casio's calculator catalog PDF (電卓総合カタログ 2026-08,
+ *  casio.com), whose 本格実務電卓 table lists JS-20WKD-BK-N as a
+ *  12-digit 検算・ジャストタイプ model — the model string was confirmed
+ *  in the PDF's extracted text with two extractors (pdftotext and
+ *  PyMuPDF). The entry opens the new category 計算・実務. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -519,5 +531,23 @@ export const careerShopProducts = [
     sourceId: "sanwa-direct-200-stn077-official",
     officialUrl: "https://direct.sanwa.co.jp/ItemPage/200-STN077",
     amazonUrl: "https://www.amazon.co.jp/dp/B0C9LKWSMT",
+  },
+  {
+    id: "casio-js-20wkd-bk-n",
+    scene: "desk" as ShopScene,
+    image: amazonImage("61wBsfWLjlL"),
+    imageAlt: "カシオ 本格実務電卓 JS-20WKD-BK-N（ブラック）の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "計算・実務",
+    maker: "カシオ",
+    name: "カシオ 本格実務電卓 JS-20WKD-BK-N",
+    hook: "12桁と検算機能で、桁の多い計算をその場で確かめる。",
+    points: ["12桁表示と検算機能で、計算結果をその場で確かめ直せる", "税計算・GTメモリー・独立メモリーを備え、経理・簿記の計算に対応", "キーロールオーバー入力と、数字が消えない2色成型キーで早打ちに対応"],
+    fit: "簿記の学習や経理の仕事で、桁数の多い計算を速く正確にこなしたい人",
+    reason: "カシオの本格実務電卓の現行モデルです。経理・財務・簿記など数字を扱う現場向けに作られたジャストタイプで、12桁表示、検算、税計算を備えます。ツインパワー（ソーラーと電池）で電池寿命は約7年、サイズは177×108×26.1mm、重さは200gです。スマホの電卓で済む場面も多いので、問題集や伝票と並行して計算する頻度が高い場合の候補として整理しました。",
+    checks: ["ジャストタイプのサイズ感とキーの打ち心地", "使う試験・業務での電卓の持ち込み条件", "持ち運ぶ場合のケースの有無"],
+    sourceId: "casio-js-20wkd-official",
+    officialUrl: "https://www.casio.com/content/dam/casio/local/jp/basic-calculators/catalog/cal-catalog.pdf",
+    amazonUrl: "https://www.amazon.co.jp/dp/B0HCTNSZ71",
   },
 ] as const;
