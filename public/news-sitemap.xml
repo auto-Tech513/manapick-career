@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/vital-statistics-september-2026-preliminary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>9月の出生は59,194人、婚姻は1.4％増・離婚は9.8％減——人口動態速報が映す働き手の母数のいま</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/corporate-service-prices-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>企業向けサービス価格は前年比4.2％上昇、派遣は3.8％・職業紹介は4.0％上昇——日銀10月速報が映す「人の値段」の上がり方</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/employment-insurance-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-04</news:publication_date>
+      <news:title>失業給付を受ける人は467,837人で前年より7.0％減、初回受給者は10.0％減——雇用保険事業月報10月分を読む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/medical-base-up-wage-interim-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-03</news:publication_date>
       <news:title>生活保護は196万3743人、世帯の55.1％が高齢者世帯——申請も開始も減った9月分、でも障害者・傷病者世帯だけは増えている</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/corporate-stats-q3-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>経常利益30.8兆円、前年同期比12.0％増でも非製造業は7.5％減——法人企業統計2026年7～9月期、製造業と非製造業で真っ二つ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/consumer-confidence-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>消費者態度指数34.5、3か月連続の低下で基調判断も下方修正——「収入の増え方」39.7が最大の下げ幅、物価は約9割が「上がる」</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/jilpt-work-style-survey-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-02</news:publication_date>
-      <news:title>生成AIを使う職場は46.4％、転職を考える正社員は33.5％——JILPT働き方調査、学び直しの壁は「時間がない」</news:title>
     </news:news>
   </url>
 </urlset>
