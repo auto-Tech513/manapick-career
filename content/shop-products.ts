@@ -69,7 +69,14 @@ export const careerShopPolicy = {
  *  matched and the main-image ID and star rating were read on the live
  *  Amazon.co.jp product page fetched via the Mac route on 2026-12-04,
  *  and the maker's official product or brand page was confirmed the
- *  same day. */
+ *  same day.
+ *  Category corrections on 2026-12-05: the Zebra Mildliner set moved
+ *  from 暗記・要点整理 to 要点整理・マーキング and the Kokuyo Campus
+ *  word cards (タン-201B) from 暗記・要点整理 to 暗記・反復, so the
+ *  memorization and marking categories align one-to-one with their
+ *  scenes; the three writing instruments (Kurutoga Advance, Pro-Use
+ *  171, Uni-ball One) moved from 入力・資料整理 to the new category
+ *  書く道具. No products, scenes, order or copy were changed. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -357,7 +364,7 @@ export const careerShopProducts = [
     image: amazonImage("414kvDavGaL"),
     imageAlt: "三菱鉛筆 クルトガ アドバンス 0.5mm（ネイビー）の商品写真",
     imageCredit: "商品画像：Amazon.co.jp（PR）",
-    category: "入力・資料整理",
+    category: "書く道具",
     maker: "三菱鉛筆",
     name: "三菱鉛筆 クルトガ アドバンス 0.5mm ネイビー",
     hook: "書くたびに芯が回るから、文字の濃さが最後まで均一に。",
@@ -411,7 +418,7 @@ export const careerShopProducts = [
     image: amazonImage("51am1yw68bL"),
     imageAlt: "ゼブラ マイルドライナー ナチュラルマイルド 5色セット（WKT7-5C-NTC）の商品写真",
     imageCredit: "商品画像：Amazon.co.jp（PR）",
-    category: "暗記・要点整理",
+    category: "要点整理・マーキング",
     maker: "ゼブラ",
     name: "ゼブラ マイルドライナー ナチュラルマイルド 5色セット（WKT7-5C-NTC）",
     hook: "目立たせても、読み返すときに目が疲れない色。",
@@ -429,7 +436,7 @@ export const careerShopProducts = [
     image: amazonImage("719F3YnEc8L"),
     imageAlt: "プラチナ万年筆 プロユース171 0.5mm マットブラック（MSDA-2500B）の商品写真",
     imageCredit: "商品画像：Amazon.co.jp（PR）",
-    category: "入力・資料整理",
+    category: "書く道具",
     maker: "プラチナ万年筆",
     name: "プラチナ万年筆 プロユース171 0.5mm マットブラック（MSDA-2500B）",
     hook: "製図用に作られたシャープを、毎日の筆記にも。",
@@ -465,7 +472,7 @@ export const careerShopProducts = [
     image: amazonImage("51Xf1PBmwQL"),
     imageAlt: "三菱鉛筆 ユニボール ワン 0.5mm 黒 3本セット の商品写真",
     imageCredit: "商品画像：Amazon.co.jp（PR）",
-    category: "入力・資料整理",
+    category: "書く道具",
     maker: "三菱鉛筆",
     name: "三菱鉛筆 ユニボール ワン 0.5mm 黒 3本セット",
     hook: "いつもの黒は、切らさない仕組みまでセットで。",
@@ -483,7 +490,7 @@ export const careerShopProducts = [
     image: amazonImage("11NOYeWkjsS"),
     imageAlt: "コクヨ キャンパス 単語カード 中 ブルー（タン-201B）の商品写真",
     imageCredit: "商品画像：Amazon.co.jp（PR）",
-    category: "暗記・要点整理",
+    category: "暗記・反復",
     maker: "コクヨ",
     name: "コクヨ キャンパス 単語カード 中 ブルー（タン-201B）",
     hook: "バンドでまとまるから、カバンの中でバラバラにならない。",
