@@ -88,7 +88,22 @@ export const careerShopPolicy = {
  *  casio.com), whose 本格実務電卓 table lists JS-20WKD-BK-N as a
  *  12-digit 検算・ジャストタイプ model — the model string was confirmed
  *  in the PDF's extracted text with two extractors (pdftotext and
- *  PyMuPDF). The entry opens the new category 計算・実務. */
+ *  PyMuPDF). The entry opens the new category 計算・実務.
+ *  Also added on 2026-12-05 (six accounting and financial-statement
+ *  books handed over from manapick company): 財務3表一体理解法 [発展編]
+ *  (ASIN 4022951133, main-image ID 71NJVF5wIPL), 決算書の比較図鑑
+ *  (4534058837, 81Zd2P1HyWL), 決算分析の地図 (4802614691,
+ *  81AP7SuR8TL), 会計が面白いほどわかるミステリ (4046076097,
+ *  81dZFMF4E1L), 会計指標の比較図鑑 (4534061692, 81lsjkmlj4L), and
+ *  粉飾&黒字倒産を読む (4534057962, 61GA9pwZ4oL). For each, the ASIN,
+ *  title, star rating and main-image ID were verified on the live
+ *  Amazon.co.jp product page by the company team on 2026-12-04 (each
+ *  ASIN matched against the ISBN-10 printed on the page), the
+ *  publisher's official product page was confirmed by title and ISBN
+ *  on 2026-12-05, and in-stock availability was re-confirmed on the
+ *  Amazon product page the same day. A seventh handed-over title,
+ *  マンガ 会計の世界史 (4296121057), was held because no official
+ *  publisher page for the 文庫 edition could be confirmed. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -549,5 +564,113 @@ export const careerShopProducts = [
     sourceId: "casio-js-20wkd-official",
     officialUrl: "https://www.casio.com/content/dam/casio/local/jp/basic-calculators/catalog/cal-catalog.pdf",
     amazonUrl: "https://www.amazon.co.jp/dp/B0HCTNSZ71",
+  },
+  {
+    id: "asahi-zaimu-sanpyo-hatten",
+    scene: "desk" as ShopScene,
+    image: amazonImage("71NJVF5wIPL"),
+    imageAlt: "財務3表一体理解法 [発展編] の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "朝日新聞出版",
+    name: "財務3表一体理解法 [発展編]",
+    hook: "3表のつながりは掴んだ。その先の読み解きへ進む発展編。",
+    points: ["旧版の応用テーマを再編成し、新会計基準を会計ドリルで解説する構成", "「純資産の部」を徹底解明し、3表の読みを一段深める内容", "朝日新書・248ページで、基礎編と並べて学べる分量"],
+    fit: "「財務3表一体理解法」で基礎を掴み、決算書の読みをもう一段深めたい人",
+    reason: "「財務3表一体理解法」で3表のつながりを掴んだ後、もう一段深く読みたい人のための発展編です。旧版の応用テーマを再編成し、会計ドリルで新会計基準を解説、「純資産の部」を徹底解明する構成で、決算を自分の力で読み解く練習に使えます。國貞克則著、朝日新書、248ページ。基礎編と並べて読むことで、入門から実践への流れを作れる一冊として整理しました。",
+    checks: ["基礎編（財務3表一体理解法）を先に読んだか", "新会計基準の扱いが学習目的に合うか", "紙の新書か電子版か"],
+    sourceId: "asahi-zaimu-sanpyo-hatten-official",
+    officialUrl: "https://publications.asahi.com/product/22701.html",
+    amazonUrl: "https://www.amazon.co.jp/dp/4022951133",
+  },
+  {
+    id: "njg-kessansho-hikaku-zukan",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81Zd2P1HyWL"),
+    imageAlt: "見るだけで「儲かるビジネスモデル」までわかる 決算書の比較図鑑 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "日本実業出版社",
+    name: "見るだけで「儲かるビジネスモデル」までわかる 決算書の比較図鑑",
+    hook: "1社ずつ読む読み方から、並べて比べる読み方へ。",
+    points: ["50社以上の決算書をシンプルな図で並べて比較する構成", "売上や利益の大きさだけでなく、収益構造やビジネスモデルの違いを追える", "A5判200ページの入門書で、決算書の比較の入口に置ける"],
+    fit: "気になる会社と同業他社を並べたとき、稼ぎ方の違いがどこにあるのか知りたい人",
+    reason: "気になる会社と同業他社を並べたとき、稼ぎ方の違いがどこにあるのかを知りたい人のための、決算書の比較の本です。50社以上の決算書をシンプルな図で並べて比べ、経営の現実やビジネスモデルの違いを読み解く入門書です。矢部謙介著、日本実業出版社、A5判200ページ。企業ページを行き来しながら会社を比べるときの、比べ方の手引として使えます。",
+    checks: ["比べたい同業他社の決算書が手元にあるか", "1社の読み方の基礎が済んでいるか", "図中心の構成が自分の学習スタイルに合うか"],
+    sourceId: "njg-kessansho-hikaku-zukan-official",
+    officialUrl: "https://www.njg.co.jp/book/9784534058836",
+    amazonUrl: "https://www.amazon.co.jp/dp/4534058837",
+  },
+  {
+    id: "socym-kessan-bunseki-chizu",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81AP7SuR8TL"),
+    imageAlt: "決算分析の地図 財務3表だけではつかめないビジネスモデルを視る技術 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "ソシム",
+    name: "決算分析の地図 財務3表だけではつかめないビジネスモデルを視る技術",
+    hook: "決算書の先にある開示資料まで、読み解く範囲を広げる。",
+    points: ["財務3表にとどまらず、有報・決算短信・中計・統合報告書まで使う分析の進め方", "オリエンタルランドや任天堂、ソニーなど実在企業を章の題材に扱う", "A5判412ページの実務書で、開示資料を読む次の一段に置ける"],
+    fit: "決算書の基本は読めるようになり、会社の実力や将来性まで読み解く方法を知りたい人",
+    reason: "決算書の基本は読めるようになったけれど、会社の実力まで読み解くには何を見ればよいか迷う人のための企業分析の実務書です。財務3表にとどまらず、有価証券報告書や決算短信、株価、決算公告、中期経営計画、統合報告書まで使い、数字の背景にあるビジネスモデルを読む方法を扱います。村上茂久著、ソシム、A5判412ページ。開示資料に触れる読者の、次の一段の読み方として使えます。",
+    checks: ["財務3表の基本的な読み方が済んでいるか", "有報や決算短信など開示資料に触れる機会があるか", "412ページの実務書を通読する時間を取れるか"],
+    sourceId: "socym-kessan-bunseki-chizu-official",
+    officialUrl: "https://www.socym.co.jp/book/1469",
+    amazonUrl: "https://www.amazon.co.jp/dp/4802614691",
+  },
+  {
+    id: "kadokawa-kaikei-mystery",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81dZFMF4E1L"),
+    imageAlt: "会計が面白いほどわかるミステリ 決算書に隠された7つの罪 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "KADOKAWA",
+    name: "会計が面白いほどわかるミステリ 決算書に隠された7つの罪",
+    hook: "粉飾の見抜き方を、マンガとミステリで追う。",
+    points: ["マンガ、会話、クイズ、解説の4ステップで読み進める構成", "財務三表の基本とつながり、黒字倒産の理由、粉飾の兆候を扱う", "EPS・PER・ROE/ROA・PBRなど投資指標の読み方まで含む"],
+    fit: "決算書の数字の不自然さや粉飾の手口を、物語で読みながら知りたい人",
+    reason: "決算書の数字の不自然さや粉飾の手口を、物語で読みながら知りたい人のための、マンガとミステリ形式の一冊です。舞台は過去最高益から巨額赤字へ転落した帝国重工。マンガ、会話、クイズ、解説の4ステップで、財務三表の基本とつながり、黒字倒産の理由、粉飾の兆候を数字から嗅ぎ分ける視点を追えます。白井敬祐著・三ツ矢彰作画、KADOKAWA、A5判272ページ。実務書に入る前の入口になります。",
+    checks: ["マンガ形式の学習が自分のスタイルに合うか", "会計の基礎用語に触れたことがあるか", "物語の後に実務書で深める計画があるか"],
+    sourceId: "kadokawa-kaikei-mystery-official",
+    officialUrl: "https://www.kadokawa.co.jp/product/322503000265/",
+    amazonUrl: "https://www.amazon.co.jp/dp/4046076097",
+  },
+  {
+    id: "njg-kaikei-shihyo-hikaku-zukan",
+    scene: "desk" as ShopScene,
+    image: amazonImage("81lsjkmlj4L"),
+    imageAlt: "見るだけでKPIの構造から使い方までわかる 会計指標の比較図鑑 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "日本実業出版社",
+    name: "見るだけでKPIの構造から使い方までわかる 会計指標の比較図鑑",
+    hook: "指標は暗記で終わらせず、会社を比べる材料にする。",
+    points: ["40社の会計指標と決算書を図で並べて比べる構成", "ROEや営業利益率など指標の共通点と、会社ごとに違って見える理由を解説", "「決算書の比較図鑑」と並べると、決算書と指標の両面から比べられる"],
+    fit: "ROEや営業利益率といった会計指標を、同業他社と比べてどう判断すればよいか知りたい人",
+    reason: "ROEや営業利益率といった会計指標を、同業他社と比べてどう判断すればよいかを知りたい人のための指標の本です。40社の会計指標と決算書を図で並べて比べ、指標の共通点と、ビジネスモデルや戦略の違いで数字が違って見える理由を解説します。矢部謙介著、日本実業出版社、A5判272ページ。「決算書の比較図鑑」と並べると、決算書そのものと指標の両面から比べる読み方ができます。",
+    checks: ["決算書そのものの読み方の基礎が済んでいるか", "比べたい同業他社の指標を自分で拾えるか", "「決算書の比較図鑑」との役割分担"],
+    sourceId: "njg-kaikei-shihyo-hikaku-zukan-official",
+    officialUrl: "https://www.njg.co.jp/book/9784534061690",
+    amazonUrl: "https://www.amazon.co.jp/dp/4534061692",
+  },
+  {
+    id: "njg-funsyoku-kuroji-tosan",
+    scene: "desk" as ShopScene,
+    image: amazonImage("61GA9pwZ4oL"),
+    imageAlt: "粉飾&黒字倒産を読む 「あぶない決算書」を見抜く技術 の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "日本実業出版社",
+    name: "粉飾&黒字倒産を読む 「あぶない決算書」を見抜く技術",
+    hook: "黒字の決算書でも、安心できない兆しがある。",
+    points: ["会計の基礎教養から、粉飾や黒字倒産を見抜く実践ノウハウまでを実例で解説", "経緯や末路だけでなく、防止策・対応策や業績回復のヒントまで扱う", "四六判304ページで、決算ニュースを読むときの点検の物差しになる"],
+    fit: "黒字の決算書でも安心できない場面があると知り、数字の違和感の拾い方を学びたい人",
+    reason: "黒字の決算書でも安心できない場面があると知り、数字の違和感の拾い方を学びたい人のための点検の本です。会計の基礎教養から出発し、決算書から粉飾や黒字倒産を見抜く実践ノウハウ、経緯や末路、防止策・対応策、業績回復の経営改革のヒントまでを実例で解説します。矢部謙介著、日本実業出版社、四六判304ページ。決算ニュースを読むときの点検の物差しとして手元に置けます。",
+    checks: ["決算書の基本的な読み方が済んでいるか", "実例中心の構成が自分の学習スタイルに合うか", "点検の観点を仕事や学習で使う場面があるか"],
+    sourceId: "njg-funsyoku-kuroji-tosan-official",
+    officialUrl: "https://www.njg.co.jp/book/9784534057969",
+    amazonUrl: "https://www.amazon.co.jp/dp/4534057962",
   },
 ] as const;
