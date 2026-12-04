@@ -60,5 +60,7 @@ export default function NewsIndex() {
     </section>
     <AdSlot placement="news-index-before-list" />
     <NewsExplorer items={publishedNews.map((item): NewsCardItem => ({ slug: item.slug, title: item.title, kind: newsTopic(item), summary: item.summary, sourcePublishedAt: item.sourcePublishedAt, publishedAt: item.publishedAt, needsRefresh: newsNeedsRefresh(item), image: `/card/news/${item.slug}.png` }))} kinds={kinds} />
+    {/* rev-1204：一覧の後（カード格子の外）に追加の候補。間隔・最初の画面・リンクの近さを満たすときだけ残す（lib/ad-guard.ts） */}
+    <AdSlot slot="1438236565" fold guard placement="news-index-after-list" />
   </div></>;
 }

@@ -423,6 +423,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               )}
             </section>
 
+            {/* rev-1204：節の切れ目に追加の候補（間隔・最初の画面・リンクの近さを満たすときだけ残す。lib/ad-guard.ts） */}
+            <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-income" />
             {aptitude ? (
               <section className="occ-sec" id="aptitude">
                 <h2><i>{num("aptitude")}</i>向いている作業</h2>
@@ -433,6 +435,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               </section>
             ) : null}
 
+            <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-aptitude" />
             <section className="occ-sec ce-how" id="entry">
               <h2><i>{num("entry")}</i>就くには</h2>
               {/* 制作上の注記（「データの文章をそのまま表示します」）は読者向けでないため表示しない（独立監査 2026-11-18 M5） */}
@@ -473,6 +476,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               ))}
             </section>
 
+            <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-conditions" />
             {occupation.qualifications.length ? (
               <section className="occ-sec" id="qualifications">
                 <h2><i>{num("qualifications")}</i>関連資格</h2>
@@ -499,6 +503,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               </section>
             ) : null}
 
+            <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-qualifications" />
             <section className="occ-sec" id="employers">
               <h2><i>{num("employers")}</i>企業例</h2>
               {employers.length ? (
@@ -592,6 +597,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               ))}
             </section>
 
+            <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-editorial" />
             <section className="occ-sec" id="faq">
               <h2><i>{num("faq")}</i>よくある確認</h2>
               <div className="occ-faq">

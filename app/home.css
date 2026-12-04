@@ -1031,3 +1031,22 @@
 @media (min-width: 1025px) {
   main:has(> .town-hero) > .home-ad { padding-left: 40px; padding-right: 40px; }
 }
+
+/* rev-1204（2026-12-05）トップの商店の入口：職業チップ（.town-quick a）と同じ形・色・高さ。1024px 以下でもメニューを開かずに見える */
+.town-shop { margin: 10px 0 0; }
+.town-shop a {
+  min-height: 44px;
+  padding: 0 16px 0 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+  border-radius: 999px;
+  background: #fff;
+  border: 1.5px solid var(--ink);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+}
+.town-shop a svg { width: 18px; height: 18px; flex: none; }
+.town-shop a small { font-size: 12px; font-weight: 700; color: #4a5468; }

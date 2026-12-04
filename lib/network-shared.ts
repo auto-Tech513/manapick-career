@@ -18,3 +18,12 @@ export function networkUrl(href: string, source: string, content: string) {
 export function amazonUrl(href: string): string {
   return applyAmazonTag(href, affiliate.amazonTag);
 }
+/**
+ * 楽天市場の検索結果へのアフィリエイトリンク（rev-1204、2026-12-05）。登録 ID は affiliate-settings.json の rakutenAffiliateId
+ * （記事の PR 枠 content/pr-links.json と同じ ID）。形は license・company の rakutenSearchUrl と同じ hgc 形式で、短縮URL は作らない。
+ * 商品ページではなく検索結果へのリンクなので、画面では「楽天市場で探す」と書く。
+ */
+export function rakutenSearchUrl(query: string): string {
+  const search = `https://search.rakuten.co.jp/search/mall/${query.split(" ").map(encodeURIComponent).join("+")}/`;
+  return `https://hb.afl.rakuten.co.jp/hgc/${affiliate.rakutenAffiliateId}/?pc=${encodeURIComponent(search)}&link_type=text&ut=eyJwYWdlIjoidXJsIiwidHlwZSI6InRleHQiLCJjb2wiOjF9`;
+}

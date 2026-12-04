@@ -413,3 +413,48 @@
     flex: none;
   }
 }
+
+/* rev-1204（2026-12-05）
+   - 画像の使用可否を確かめていない書籍は画像なしのカード（.no-image）。PR札は画像のカードと同じ札をカードの左上に出す。
+   - 楽天市場の検索結果へのリンク（.buy-rakuten）：Amazon のボタンと同じ形で、地を白にして2つ目のボタンと分かるようにする（場面の切替 .filt2 と同じ白地・黒線）。
+   - 「manapi編集部のいちおし」の理由は、開閉部の外に「こんな人・場面に」と同じ形（.fit）で出す。 */
+.ce-prod.no-image {
+  position: relative;
+}
+.ce-prod.no-image .bd {
+  padding-top: 44px;
+}
+.ce-prod .buy-rakuten {
+  margin-top: 8px;
+  background: #fff;
+}
+.ce-prod .pick-reason p {
+  font-weight: 400;
+}
+@media (max-width: 640px) {
+  .ce-prod.no-image .bd {
+    padding-top: 40px;
+  }
+  .ce-prod .pick-reason {
+    padding: 8px 10px;
+  }
+  .ce-prod .pick-reason p {
+    font-size: 13px;
+  }
+}
+/* いちおし欄は場面の番号（SCENE 01〜）に数えず、見出しの上の小さな札を EDITOR'S PICK にする（札の形・色は場面の見出しと同じ） */
+.career-shop-scene.career-shop-pick {
+  counter-increment: none;
+}
+.career-shop-scene.career-shop-pick .career-shop-scene-head h2::before {
+  content: "EDITOR'S PICK";
+}
+/* SP：いちおし欄は理由の文を読みやすい幅で出すため1列にし、画像の枠は横長（2:1）にして縦に伸びすぎないようにする */
+@media (max-width: 640px) {
+  .career-shop-pick .ce-pgrid {
+    grid-template-columns: 1fr;
+  }
+  .career-shop-pick .ce-prod .im {
+    aspect-ratio: 2 / 1;
+  }
+}

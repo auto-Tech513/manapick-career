@@ -187,6 +187,8 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
             <h2 className="phrase-breaks"><i>01</i><PhraseText text="どういう仕事？ 実際の業務と成果物" /></h2>
             <WorkDepth dossier={dossier} />
           </section>
+          {/* rev-1204：節の切れ目に追加の候補（間隔・最初の画面・リンクの近さを満たすときだけ残す。lib/ad-guard.ts） */}
+          <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-work" />
           <CareerIncome slug={slug} />
           <FitDepth dossier={dossier} />
           <AdSlot unit="career" placement="career-after-section-3" />
@@ -198,6 +200,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
             <div className="insight-lead"><strong>業界での役割</strong><p>{insight.industryRole}</p></div>
             <div className="current-signal"><strong>変化の中で確認すること</strong><p>{insight.currentSignal}</p></div>
           </section>
+          <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-industry" />
 
           <section id="differences">
             <h2 className="phrase-breaks"><i>07</i><PhraseText text="似た職業との違い" /></h2>
@@ -211,11 +214,13 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
             <div className="decision-grid"><div><strong>準備を左右する条件</strong><ul>{insight.transitionFactors.map((item) => <li key={item}>{item}</li>)}</ul></div><div><strong>応募前に作る証拠</strong><ul>{insight.evidenceToPrepare.map((item) => <li key={item}>{item}</li>)}</ul></div></div>
             <div className="caution-box"><CircleAlert aria-hidden="true" /><div><strong>先に知っておきたい注意点</strong>{job.cautions.map((item) => <p key={item}>{item}</p>)}</div></div>
           </section>
+          <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-transition" />
 
           <section id="application">
             <h2 className="phrase-breaks"><i>09</i><PhraseText text="転職と社内での活かし方" /></h2>
             <div className="application-grid"><div><span>転職活動で</span><ul>{insight.jobChangeUse.map((item) => <li key={item}>{item}</li>)}</ul></div><div><span>いまの職場で</span><ul>{insight.internalUse.map((item) => <li key={item}>{item}</li>)}</ul></div></div>
           </section>
+          <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-application" />
 
           <section id="learning">
             <h2 className="phrase-breaks"><i>10</i><PhraseText text="必要スキルと学ぶ順番" /></h2>
@@ -223,6 +228,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
             <ol className="learning-steps">{job.learningSteps.map((item, index) => <li key={item}><span>{String(index + 1).padStart(2, "0")}</span><p>{item}</p></li>)}</ol>
             <div className="time-note"><strong>学習期間の考え方</strong><p>{job.learningTime}</p></div>
           </section>
+          <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-learning" />
 
           <section id="next-steps">
             <h2 className="phrase-breaks"><i>11</i><PhraseText text="動画・AI・資格を、仕事へつなぐ" /></h2>
