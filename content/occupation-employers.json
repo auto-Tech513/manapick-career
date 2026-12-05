@@ -49,6 +49,10 @@
     {
       "catalogId": "130",
       "slug": "childcare-worker"
+    },
+    {
+      "catalogId": "319",
+      "slug": "data-analyst"
     }
   ],
   "items": [
@@ -1573,31 +1577,6 @@
             "title": "システムエンジニアの求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3401042120161",
             "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "319",
-      "employers": [
-        {
-          "name": "株式会社NTTデータ",
-          "role": "データサイエンティスト",
-          "description": "データサイエンスに関する高度な専門性を発揮することで、データ活用によるお客様の課題解決を支援する。",
-          "source": {
-            "title": "株式会社NTT DATA 採用ブックレット（新卒採用サイト配布PDF）",
-            "url": "https://nttdata-recruit.com/book/pdf/2026_mihiraki.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "和歌山太陽誘電株式会社",
-          "role": "データサイエンティスト",
-          "description": "和歌山県日高郡印南町の電子部品メーカーで、生産工程や設備から集まるビッグデータを活用し、品質・生産性向上に向けた改善を担う。蓄積データによる生産のばらつきの見える化・低減や、過去の生産実績データからの不良発生原因の分析のほか、デジタル人材の育成を通じた間接部門の業務課題解決にも取り組む。",
-          "source": {
-            "title": "データサイエンティストの求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3004001733361",
-            "checkedAt": "2026-11-15"
           }
         }
       ]
