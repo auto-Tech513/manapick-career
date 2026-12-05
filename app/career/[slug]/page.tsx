@@ -1,5 +1,5 @@
 import { WorkDepth, FitDepth, QualificationDepth, EmployerDepth } from '@/components/CareerDepth';
-import { careerDossierBySlug, careerEvidenceById } from '@/lib/career-dossiers';
+import { careerDossierBySlug, careerEvidenceById, careerPublishedAtBySlug } from '@/lib/career-dossiers';
 import claimComparisons from "@/content/claim-verification.json";
 import networkMap from "@/content/network-map-shared.json";
 import { TransferCards, type TransferCard } from "@/components/TransferCards";
@@ -70,6 +70,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
   const insight = careerInsightBySlug.get(slug);
   const dossier = careerDossierBySlug.get(slug);
   if (!job || !insight || !dossier) notFound();
+  const publishedAt = careerPublishedAtBySlug.get(slug);
 
   const relation = networkMap.relations.find(group => group.id === `career-${job.slug}`);
   const exactVideos = relation?.nodes.filter(node => node.kind === "video") ?? [];
@@ -130,6 +131,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
         description: job.conclusion.join(" "),
         url,
         image: articleOgUrl("career", job.slug, `${job.name}|${job.checkedAt}|career-depth-v2`),
+        ...(publishedAt ? { datePublished: publishedAt } : {}),
         dateModified: dossier.researchedAt,
         inLanguage: "ja-JP",
         author: { "@type": "Organization", name: job.author, url: absoluteUrl("/operator/") },

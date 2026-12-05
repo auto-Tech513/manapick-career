@@ -11,6 +11,7 @@
 //   c. content/editorial.ts: 差分行の slug 文字列を拾う。news 側の slug は /news/<slug>/、
 //      それ以外は /guide/<slug>/。slug が拾えない変更はフォールバック。
 //   d. content/career-dossiers.json: slug が追加・変更されたレコード → /career/<slug>/
+//      content/career-publication.json（/career/ の公開日台帳）: 同方式 → /career/<slug>/
 //      content/occupation-publication.json: slug を持たないため catalogId で比較し、
 //      同ファイルの publicRoute 宣言どおり /occupation/<catalogId>/ にする。
 //   e. content/shop-products.ts が変わったら /shop/
@@ -170,6 +171,9 @@ if (!beforeValid) {
     // d. 職業・ドシエ
     if (!fallbackReason) {
       for (const slug of diffRecordKeys("content/career-dossiers.json", "slug")) {
+        urls.add(`${SITE}/career/${slug}/`); hasCareer = true;
+      }
+      for (const slug of diffRecordKeys("content/career-publication.json", "slug")) {
         urls.add(`${SITE}/career/${slug}/`); hasCareer = true;
       }
       for (const id of diffRecordKeys("content/occupation-publication.json", "catalogId")) {
