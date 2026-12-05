@@ -58,18 +58,21 @@ export function metaDescription(text: string, max = 160) {
   }
   // 文単位の切り取りでは短すぎる場合、続きを足してスニペットの長さを確保する。
   // 句読点で切って十分な長さになる場合だけ句読点切りを使い、短くなりすぎる場合は上限まで使う。
-  if (out && out.length < max - 12 && out.length < normalized.length) {
+  // 下限は Bing の推奨「150 - 160 文字」に合わせて max - 10（既定 150 字。seo-1205 項目5、2026-12-05）。
+  if (out && out.length < max - 10 && out.length < normalized.length) {
     const rest = normalized.slice(out.length);
     const budget = max - out.length;
     const head = rest.slice(0, budget);
     const comma = head.lastIndexOf("、");
-    if (comma >= Math.floor(budget * 0.6) && out.length + comma + 1 >= max - 12) return `${out}${head.slice(0, comma)}。`;
+    // 文の区切りまでで 148〜149 字だった説明文は、足す部分が短く句読点切りだと「〜は。」のような断片になるため、
+    // 句読点切りにせず上限まで使う（…で終える）。それ以外の句読点切りの条件は従来どおり。
+    if (out.length < max - 12 && comma >= Math.floor(budget * 0.6) && out.length + comma + 1 >= max - 10) return `${out}${head.slice(0, comma)}。`;
     return `${out}${head.slice(0, Math.max(0, budget - 1))}…`;
   }
   if (out) return out;
   const head = normalized.slice(0, max);
   const comma = head.lastIndexOf("、");
-  if (comma >= Math.floor(max * 0.6) && comma + 1 >= max - 12) return `${head.slice(0, comma)}。`;
+  if (comma >= Math.floor(max * 0.6) && comma + 1 >= max - 10) return `${head.slice(0, comma)}。`;
   return `${head.slice(0, max - 1)}…`;
 }
 

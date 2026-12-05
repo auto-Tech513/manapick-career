@@ -13,6 +13,7 @@ import { formatManYen1dp, incomeOccupationByCatalogId, incomeStatisticByCode } f
 import { absoluteUrl, siteOpenGraph } from "@/lib/site";
 import "./ranking.css";
 import { PhraseText } from "@/components/PhraseTitle";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = { title: "人気職業アクセスランキング・年収ランキング", description: "厚生労働省job tagのアクセス履歴に基づく人気職業ランキングと、賃金構造基本統計調査2025年の統計分類で見る年収・ボーナス・平均年齢・働く人数のランキング。ジャンル絞り込み付き。各ランキングには、数字が示す範囲と示さないことも注記しています。ジャンルで絞ると、分野ごとの上位10件も確認できます。", alternates: { canonical: "/ranking/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: siteOpenGraph("/ranking/") };
 
@@ -112,7 +113,7 @@ export default function RankingPage() {
   const genreTopLists = groupByCategory(all, 10);
   return <div className="page-shell ranking-page">
     <JsonLd data={{ "@context": "https://schema.org", "@type": "ItemList", name: "人気職業アクセスランキング", numberOfItems: popularityRanking.length, itemListElement: popularityRanking.map((item) => ({ "@type": "ListItem", position: item.rank, name: item.name, url: item.careerSlug ? absoluteUrl(`/career/${item.careerSlug}/`) : absoluteUrl("/all/") })) }} />
-    <nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">ランキング</span></nav>
+    <BreadcrumbJsonLd trail={[{ name: "トップ", path: "/" }, { name: "ランキング", path: "/ranking/" }]} /><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">ランキング</span></nav>
     <header className="phead"><p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-RANK · ランキング</p><h1 className="phrase-breaks"><PhraseText text="人気職業アクセスランキング" /></h1><p className="phead-lead phrase-breaks"><PhraseChildren>人気の順序はjob tagのアクセス履歴だけを使います。manapickの動画・AI・資格表示は、次に確認できる情報の有無であり、順位には一切加えていません。</PhraseChildren></p><div className="phead-meta"><span><b>根拠</b>公式アクセス履歴 × manapick連携</span></div></header>
     <nav className="ranking-anchor-nav" aria-label="ランキング内メニュー">
       <a href="#popularity">人気ランキング</a>

@@ -26,6 +26,11 @@
 //      規則で URL が 0 件なのに content/ か app/ の変更がある場合、
 //      c で slug が拾えなかった場合、before が不正な場合。
 //      content/ と app/ の変更が一切ない push では送信しない（空配列を返す）。
+//   j. 手動の URL 一覧（scripts/indexnow-manual-urls.json）：その push で追加・変更された場合だけ、
+//      一覧の URL（${SITE}/ で始まるもの）を送信対象に加え、i の「共有描画コードの変更」と
+//      「規則で URL 化できない」フォールバックを行わない。共有部品（components/・lib/ 等）を直して
+//      多数のページが変わるときに、変更前後のビルド出力の全数比較で列挙した「実際に変わった URL」だけを
+//      1回送るための仕組み（seo-1205 項目9、2026-12-05）。一覧が変わらない push では使わない。
 import { execFileSync } from "node:child_process";
 
 const SITE = "https://career.manapick.app";
@@ -98,14 +103,28 @@ if (!beforeValid) {
   const changedFiles = git(["diff", "--name-only", before, after]).split("\n").filter(Boolean);
   notes.push(`changed files: ${changedFiles.length}`);
 
-  // i. 共有描画コードの変更は全ページに影響しうるためフォールバック。
+  // j. 手動の URL 一覧（この push で追加・変更されたときだけ使う）
+  const MANUAL_PATH = "scripts/indexnow-manual-urls.json";
+  let manualUsed = false;
+  if (changedFiles.includes(MANUAL_PATH)) {
+    const manual = readJsonAt(after, MANUAL_PATH);
+    const list = Array.isArray(manual?.urls) ? manual.urls.filter((u) => typeof u === "string" && u.startsWith(`${SITE}/`)) : [];
+    if (list.length > 0) {
+      for (const u of list) urls.add(u);
+      manualUsed = true;
+      notes.push(`manual list: ${list.length} urls (${MANUAL_PATH}${manual?.reason ? `: ${manual.reason}` : ""})`);
+    }
+  }
+
+  // i. 共有描画コードの変更は全ページに影響しうるためフォールバック（j の手動一覧がある push は除く）。
   const sharedHit = changedFiles.find((f) =>
     f.startsWith("components/") ||
     f === "app/layout.tsx" ||
     /^app\/(?:.+\/)?layout\.tsx$/.test(f) ||
     f.startsWith("lib/") ||
     f.endsWith(".css"));
-  if (sharedHit) fallbackReason = `共有描画コードの変更 (${sharedHit}) があるため全 URL を送信`;
+  if (sharedHit && !manualUsed) fallbackReason = `共有描画コードの変更 (${sharedHit}) があるため全 URL を送信`;
+  if (sharedHit && manualUsed) notes.push(`共有描画コードの変更 (${sharedHit}) は手動一覧で送信対象を指定済み`);
 
   if (!fallbackReason) {
     let hasNews = false;
@@ -197,7 +216,7 @@ if (!beforeValid) {
     if (changedFiles.includes("content/occupation-employers.json")) urls.add(`${SITE}/employers/`);
 
     // i. 規則で拾えなかった content/・app/ の変更はフォールバック。
-    if (!fallbackReason && urls.size === 0 && changedFiles.some((f) => f.startsWith("content/") || f.startsWith("app/"))) {
+    if (!fallbackReason && !manualUsed && urls.size === 0 && changedFiles.some((f) => f.startsWith("content/") || f.startsWith("app/"))) {
       fallbackReason = "content/ または app/ の変更があるが規則で URL 化できなかったため全 URL を送信";
     }
     if (!fallbackReason && urls.size === 0) {
