@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-05",
   "source": "manapick company の公開データ（listed.json: 日本取引所グループ（JPX）東証上場銘柄一覧、2026-09-30時点／companies.json）",
   "method": "日本取引所グループの業種分類（東証33業種）に基づく対応表 content/company-industry-map.json で、業種の中核業務になる公開職業へ振り分けた。各職業では売上高（各社の直近決算）が確認できる範囲で大きい順に最大10社を表示し、残りは company の業種別一覧へ案内する。業種分類に基づく関連表示であり、各社の採用有無を示すものではない。",
   "occupations": {
@@ -494,6 +494,67 @@
           "name": "コスモス薬品",
           "code": "3349",
           "slug": "cosmos-yakuhin"
+        }
+      ]
+    },
+    "85": {
+      "industries": [
+        {
+          "name": "不動産業",
+          "total": 161,
+          "directoryUrl": "https://company.manapick.app/directory/industry/8050/"
+        }
+      ],
+      "companies": [
+        {
+          "name": "三井不動産",
+          "code": "8801",
+          "slug": "mitsui-fudosan"
+        },
+        {
+          "name": "大東建託",
+          "code": "1878",
+          "slug": "daito-trust-construction"
+        },
+        {
+          "name": "三菱地所",
+          "code": "8802",
+          "slug": "mitsubishi-estate"
+        },
+        {
+          "name": "飯田グループホールディングス",
+          "code": "3291",
+          "slug": "iida-group-holdings"
+        },
+        {
+          "name": "オープンハウスグループ",
+          "code": "3288",
+          "slug": "open-house-group"
+        },
+        {
+          "name": "東急不動産ホールディングス",
+          "code": "3289",
+          "slug": "tokyu-fudosan-holdings"
+        },
+        {
+          "name": "住友不動産",
+          "code": "8830",
+          "slug": "sumitomo-realty"
+        },
+        {
+          "name": "野村不動産ホールディングス",
+          "code": "3231",
+          "slug": "nomura-real-estate-holdings"
+        },
+        {
+          "name": "ヒューリック",
+          "code": "3003",
+          "slug": "hulic"
+        },
+        {
+          "name": "東京建物",
+          "code": "8804",
+          "slug": "tokyo-tatemono"
         }
       ]
     },
