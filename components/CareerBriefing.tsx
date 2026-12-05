@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, BarChart3, BookOpenCheck, Bot, BriefcaseBusiness, GraduationCap, Newspaper, UsersRound } from "lucide-react";
+import { ArrowRight, BarChart3, BookOpenCheck, Bot, BriefcaseBusiness, GraduationCap, Newspaper, UsersRound } from "@/components/LucideIcons";
 import { newsItems } from "@/content/editorial";
 import { PhraseText } from "./PhraseTitle";
 import { PhraseChildren } from "./PhraseChildren";

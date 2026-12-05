@@ -1,6 +1,10 @@
-import { loadDefaultJapaneseParser } from "budoux";
+// BudouX の入口（"budoux"）は HTML 解析部品（linkedom）と全言語のモデルを読み込み、それがクライアントの共通 JS に入っていた
+// （全ページで約109KB gzip）。文節の分割（parse）は Parser と日本語モデルだけで同じ処理になるので、その2つのファイルを直接読む
+// （package.json の exports に無いため相対パスで指定。分割結果は loadDefaultJapaneseParser() と同じ。perf-1205）。
+import { Parser } from "../node_modules/budoux/module/parser.js";
+import { model as jaModel } from "../node_modules/budoux/module/data/models/ja.js";
 
-const parser = loadDefaultJapaneseParser();
+const parser = new Parser(jaModel);
 
 // BudouX が語の途中で割ってしまう実測パターンへの補正。
 // - 数字列と英字列は境界で再結合する（「202｜6年」「第3｜9回」「IPA D｜X動向」対策）

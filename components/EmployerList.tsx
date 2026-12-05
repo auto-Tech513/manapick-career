@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Fragment } from "react";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "@/components/LucideIcons";
 import companyLinks from "@/content/company-links.json";
 import { occupationById, publishedOccupationIds, type EmployerItem } from "@/lib/employers";
 import { PhraseText } from "@/components/PhraseTitle";

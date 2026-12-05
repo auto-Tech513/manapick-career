@@ -5,7 +5,7 @@ import "../data-room.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowUpRight, CalendarDays, Clock3, ListTree } from "lucide-react";
+import { ArrowUpRight, CalendarDays, Clock3, ListTree } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { DataKpiBand } from "@/components/DataKpiBand";
 import { DataFigure } from "@/components/DataFigure";
