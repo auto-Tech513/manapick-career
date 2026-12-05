@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
-import { ArrowRight, BadgeCheck, BarChart3, Blocks, FileText, MessageCircle, Palette, ShieldCheck } from "lucide-react";
+import { ArrowRight, BadgeCheck, BarChart3, Blocks, FileText, MessageCircle, Palette, ShieldCheck } from "@/components/LucideIcons";
 import { publishedJobs } from "@/content/jobs";
 import { PhraseText } from "@/components/PhraseTitle";
 import { siteOpenGraph } from "@/lib/site";

@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "@/components/LucideIcons";
 import config from "../content/network-site.json";
 import { networkUrl } from "../lib/network-shared";
 import { PhraseText } from "@/components/PhraseTitle";

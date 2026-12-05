@@ -8,7 +8,7 @@
   "scripts": {
     "dev": "next dev --webpack",
     "prebuild": "npm run income:check && npm run catalog:briefs && npm run career-depth:check && npm run og:generate && npm run card:generate && npm run content:check && npm run data-room:check && npm run catalog:check && npm run editorial:check && npm run news-review:check && npm run news-static:check && npm run backlog:check && npm run monetization:check && npm run shop:check && npm run competitive:check && npm run source:check && npm run similarity:check && npm run news:sitemap",
-    "build": "next build --webpack",
+    "build": "next build --webpack && node scripts/inject-jsonld.mjs",
     "postbuild": "node scripts/cleanup-empty-news-route.mjs",
     "start": "next dev --webpack",
     "lint": "eslint . --ignore-pattern out --ignore-pattern .next",

@@ -1,6 +1,6 @@
 import { PhraseText } from "./PhraseTitle";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, CalendarDays, CheckCircle2, Clock3, ListTree } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CalendarDays, CheckCircle2, Clock3, ListTree } from "@/components/LucideIcons";
 import { Fragment } from "react";
 import { AdSenseScript } from "@/components/AdSenseScript";
 import { AdSlot } from "@/components/AdSlot";

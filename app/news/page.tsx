@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
-import { ArrowRight, CalendarCheck2, CalendarDays, Newspaper, ShieldCheck } from "lucide-react";
+import { ArrowRight, CalendarCheck2, CalendarDays, Newspaper, ShieldCheck } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { NewsExplorer, type NewsCardItem } from "@/components/NewsExplorer";
 import { AdSlot } from "@/components/AdSlot";
@@ -59,7 +59,7 @@ export default function NewsIndex() {
       <p><ShieldCheck aria-hidden="true"/>一次資料の公表日、サイトの公開日、出典の記録日を分けて表示します。確認期限を超えた過去資料の記事が{archiveCount}件あります。現在の状況は公式出典をご覧ください。</p>
     </section>
     <AdSlot placement="news-index-before-list" />
-    <NewsExplorer items={publishedNews.map((item): NewsCardItem => ({ slug: item.slug, title: item.title, kind: newsTopic(item), summary: item.summary, sourcePublishedAt: item.sourcePublishedAt, publishedAt: item.publishedAt, needsRefresh: newsNeedsRefresh(item), image: `/card/news/${item.slug}.png` }))} kinds={kinds} />
+    <NewsExplorer items={publishedNews.map((item): NewsCardItem => ({ slug: item.slug, title: item.title, kind: newsTopic(item), summary: item.summary, sourcePublishedAt: item.sourcePublishedAt, publishedAt: item.publishedAt, needsRefresh: newsNeedsRefresh(item), image: `/card/news/${item.slug}.webp` }))} kinds={kinds} />
     {/* rev-1204：一覧の後（カード格子の外）に追加の候補。間隔・最初の画面・リンクの近さを満たすときだけ残す（lib/ad-guard.ts） */}
     <AdSlot slot="1438236565" fold guard placement="news-index-after-list" />
   </div></>;

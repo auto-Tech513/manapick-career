@@ -1,6 +1,6 @@
 import { PhraseText } from "./PhraseTitle";
 import Link from "next/link";
-import { ArrowRight, BookOpenText, CalendarDays, Newspaper } from "lucide-react";
+import { ArrowRight, BookOpenText, CalendarDays, Newspaper } from "@/components/LucideIcons";
 import { guides, newsItems } from "@/content/editorial";
 import { newsTopic } from "@/lib/news-topics";
 

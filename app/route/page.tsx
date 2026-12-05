@@ -2,7 +2,7 @@ import { routeCandidate } from "@/lib/career-card";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowDown } from "lucide-react";
+import { ArrowDown } from "@/components/LucideIcons";
 import "./route.css";
 import { RouteGuide } from "@/components/RouteGuide";
 import { WorkstyleDiagnosis } from "@/components/WorkstyleDiagnosis";

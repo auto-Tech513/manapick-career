@@ -1,4 +1,4 @@
-import { Mail } from "lucide-react";
+import { Mail } from "@/components/LucideIcons";
 import "./newsletter-form.css";
 
 /**
