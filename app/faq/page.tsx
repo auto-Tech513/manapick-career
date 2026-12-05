@@ -4,7 +4,7 @@ import { absoluteUrl, siteOpenGraph } from "@/lib/site";
 import { PhraseText } from "@/components/PhraseTitle";
 const canonical = "/faq/";
 
-export const metadata:Metadata={title:"よくある質問",description:"manapick careerの使い方、出典の確認方法、年収や企業例の読み方、情報の鮮度、訂正依頼の方法など、よくある質問への回答をまとめます。サイトができること・しないことも明記します。載っていない疑問は、訂正・お問い合わせのページから送れます。",alternates:{canonical, types: { "application/rss+xml": "/feed.xml" }}, openGraph: siteOpenGraph(canonical)};
+export const metadata:Metadata={title:"よくある質問",description:"manapick careerの使い方、出典の確認方法、年収や企業例の読み方、情報の鮮度、訂正依頼の方法など、よくある質問への回答をまとめます。サイトができること・しないことも明記します。載っていない疑問は、訂正・お問い合わせのページから送れます。職業ページ、ニュース、ガイド、比較、診断は登録なし・無料で使えます。",alternates:{canonical, types: { "application/rss+xml": "/feed.xml" }}, openGraph: siteOpenGraph(canonical)};
 const groups:{title:string;items:{q:string;a:string}[]}[]=[
 {title:"サイトの基本",items:[
 {q:"このサイトで向いている仕事が分かりますか？",a:"入口案内が、興味や作業の好みと重なる職業を3つ提示し、次に調べるきっかけを作ります。向いているかどうかは、仕事内容や条件を読み、実際の作業を試しながら確かめるのが確実です。"},
@@ -39,4 +39,4 @@ const groups:{title:string;items:{q:string;a:string}[]}[]=[
 {q:"広告はどのように掲載されていますか？",a:"記事ページ・職業詳細ページ・トップページの手動の広告枠と、すべてのページで表示するGoogle AdSenseの自動広告（画面の上端・下端に固定して表示される広告など）を使っています。自動広告がメニューや下部のナビを覆わないよう、表示位置に合わせてサイト側の部品をずらしています。広告の有無で、職業や企業例の掲載内容や順序が変わることはありません。"},
 {q:"入口案内や診断で答えた内容は、運営に送られますか？",a:"送られません。回答は利用している端末の中（localStorage）にだけ保存され、サーバーへもアクセス解析（GA4）へも送信しません。端末やブラウザを変えると、回答は引き継がれません。"}]}];
 const faqs=groups.flatMap(g=>g.items);
-export default function Page(){return <><JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",url:absoluteUrl("/faq/"),inLanguage:"ja-JP",mainEntity:faqs.map(x=>({"@type":"Question",name:x.q,acceptedAnswer:{"@type":"Answer",text:x.a}}))}}/><InfoPage eyebrow="FAQ" title="よくある質問" lead="サイトの使い方と、できること・しないことを整理します。">{groups.map(g=><div key={g.title}><h2 className="phrase-breaks"><PhraseText text={g.title} /></h2><div className="faq-list">{g.items.map(x=><details key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>)}</div></div>)}</InfoPage></>}
+export default function Page(){return <><JsonLd data={{"@context":"https://schema.org","@type":"FAQPage",url:absoluteUrl("/faq/"),inLanguage:"ja-JP",mainEntity:faqs.map(x=>({"@type":"Question",name:x.q,acceptedAnswer:{"@type":"Answer",text:x.a}}))}}/><InfoPage eyebrow="FAQ" title="よくある質問" path="/faq/" lead="サイトの使い方と、できること・しないことを整理します。">{groups.map(g=><div key={g.title}><h2 className="phrase-breaks"><PhraseText text={g.title} /></h2><div className="faq-list">{g.items.map(x=><details key={x.q}><summary>{x.q}</summary><p>{x.a}</p></details>)}</div></div>)}</InfoPage></>}

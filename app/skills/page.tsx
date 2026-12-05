@@ -6,6 +6,7 @@ import { publishedJobs } from "@/content/jobs";
 import { PhraseText } from "@/components/PhraseTitle";
 import { siteOpenGraph } from "@/lib/site";
 import "./skills.css";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = { title: "仕事から見るスキル", description: "職業ページで確認したスキルを、技術、データ、対人、制作、業務運営、安全の6群に整理し、使う職業と場面から探せます。気になるスキルから、関連する職業ページへそのまま進めます。スキルから職業を探すことも、職業ページから必要なスキルを確認することもできます。気になるスキルを選ぶと、そのスキルを使う職業の一覧へ進めます。", alternates: { canonical: "/skills/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: siteOpenGraph("/skills/") };
 
@@ -46,7 +47,7 @@ export default function SkillsPage() {
     return { ...group, skills };
   });
   const foundation = allSkills.filter((skill) => !assigned.has(skill));
-  return <div className="page-shell skills-page"><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">スキル</span></nav><header className="phead"><p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-SKILL · スキル</p><h1 className="phrase-breaks"><PhraseText text="スキルを、使う場面で整理する" /></h1><p className="phead-lead phrase-breaks"><PhraseChildren>似た言葉を一列に並べず、仕事で果たす役割ごとにまとめました。点数や優劣ではなく、どの職業のどの作業で使うかを確認できます。</PhraseChildren></p></header>
+  return <div className="page-shell skills-page"><BreadcrumbJsonLd trail={[{ name: "トップ", path: "/" }, { name: "スキル", path: "/skills/" }]} /><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">スキル</span></nav><header className="phead"><p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-SKILL · スキル</p><h1 className="phrase-breaks"><PhraseText text="スキルを、使う場面で整理する" /></h1><p className="phead-lead phrase-breaks"><PhraseChildren>似た言葉を一列に並べず、仕事で果たす役割ごとにまとめました。点数や優劣ではなく、どの職業のどの作業で使うかを確認できます。</PhraseChildren></p></header>
     <nav className="skill-group-nav" aria-label="スキル分類">{sections.map((section) => <a key={section.key} href={`#${section.key}`}>{section.label}<small>{section.skills.length}</small></a>)}<a href="#foundation">基礎・その他<small>{foundation.length}</small></a></nav>
     {sections.map((section) => { const Icon = section.icon; return <section id={section.key} className="skill-group" key={section.key}><header><span><Icon aria-hidden="true" /></span><div><h2 className="phrase-breaks"><PhraseText text={section.label} /></h2><p>{section.description}</p></div></header><div className="ce-skgrid">{section.skills.map((skill) => <SkillCard key={skill} skill={skill} groupLabel={section.label} />)}</div></section>; })}
     <section id="foundation" className="skill-group"><header><span><BadgeCheck aria-hidden="true" /></span><div><h2 className="phrase-breaks"><PhraseText text="基礎・その他" /></h2><p>複数の仕事を支える、分野固有または横断的な力</p></div></header><div className="ce-skgrid">{foundation.map((skill) => <SkillCard key={skill} skill={skill} groupLabel="基礎・その他" />)}</div></section>

@@ -21,7 +21,12 @@ export async function generateMetadata({ params }: { params: Promise<{ key: stri
   if (!category) return {};
   const title = `${category.label}の企業・法人・公的機関の例がある職業`;
   const examples = category.items.slice(0, 3).map(item => occupationById.get(item.catalogId)?.name).filter(Boolean).join("・");
-  const description = sentencesWithin([`${category.description}。`, `${examples}など${category.items.length}職業について、公式ページで確認した企業・法人・公的機関の例を出典付きで載せています。`, "各職業の個別ページでは、職場の例とあわせて仕事内容、就くには、関連資格も確認できます。", "募集の継続や採用可能性を示すものではありません。"]);
+  const description = sentencesWithin([`${category.description}。`, `${examples}など${category.items.length}職業について、公式ページで確認した企業・法人・公的機関の例を出典付きで載せています。`, "各職業の個別ページでは、職場の例とあわせて仕事内容、就くには、関連資格も確認できます。", "募集の継続や採用可能性を示すものではありません。"], 160, [
+    // 150 字に届かないときだけ足す文（seo-1205 項目5）。ページ下部の「他の分野の企業例」と、確認方法の注記（各組織の公式ページで確認）に表示している事実だけを使う。
+    "他の分野の企業例も確認できます。",
+    "確認日は各職業の解説内に記載しています。",
+    "出典は公式ページです。",
+  ]);
   return {
     title, description,
     alternates: { canonical: `/employers/${key}/`, types: { "application/rss+xml": "/feed.xml" } },

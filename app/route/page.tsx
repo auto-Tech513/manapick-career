@@ -11,6 +11,7 @@ import { buildWorkstyleCards } from "@/lib/workstyle-cards";
 import { publishedJobs, categories } from "@/content/jobs";
 import { PhraseText } from "@/components/PhraseTitle";
 import { siteOpenGraph } from "@/lib/site";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
   title: "キャリア候補の入口案内",
@@ -23,7 +24,7 @@ export default function RoutePage() {
   const cardsByType = buildWorkstyleCards();
   return (
     <div className="page-shell">
-      <nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">入口案内</span></nav>
+      <BreadcrumbJsonLd trail={[{ name: "トップ", path: "/" }, { name: "入口案内", path: "/route/" }]} /><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">入口案内</span></nav>
       <header className="phead">
         <p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-START · 入口案内</p>
         <h1 className="phrase-breaks"><PhraseText text="キャリア候補の入口案内" /></h1>

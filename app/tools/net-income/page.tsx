@@ -5,18 +5,19 @@ import { NetIncomeSimulator } from "@/components/NetIncomeSimulator";
 import "./net-income.css";
 import { PhraseText } from "@/components/PhraseTitle";
 import { siteOpenGraph } from "@/lib/site";
+import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
   title: "手取りシミュレーター｜年収から手取りの目安を試算",
   description:
-    "額面年収から、社会保険料・所得税・住民税を差し引いた手取りの目安を試算します。計算の前提と根拠（国税庁の控除表など）をすべて明示した簡易試算です。年収を変えながら、職業ページで見る年収の目安と並べて確認できます。結果は目安として、働き方を考えるときの材料にできます。",
+    "額面年収から、社会保険料・所得税・住民税を差し引いた手取りの目安を試算します。計算の前提と根拠（国税庁の控除表など）をすべて明示した簡易試算です。年収を変えながら、職業ページで見る年収の目安と並べて確認できます。結果は目安として、働き方を考えるときの材料にできます。年齢と扶養親族の数、保険料率の前提も変更できます。",
   alternates: { canonical: "/tools/net-income/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: siteOpenGraph("/tools/net-income/")
 };
 
 export default function NetIncomePage() {
   return (
     <div className="page-shell narrow">
-      <nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">手取りシミュレーター</span></nav>
+      <BreadcrumbJsonLd trail={[{ name: "トップ", path: "/" }, { name: "手取りシミュレーター", path: "/tools/net-income/" }]} /><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">手取りシミュレーター</span></nav>
       <header className="phead">
         <p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-TOOL · ツール</p>
         <h1 className="phrase-breaks"><PhraseText text="手取りシミュレーター" /></h1>
