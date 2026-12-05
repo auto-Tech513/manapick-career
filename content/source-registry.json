@@ -6689,5 +6689,174 @@
   "updateFrequency": "90d",
   "republication": "製品情報の独自要約と出典リンクのみ",
   "notes": "価格・在庫・レビューは転載しない。商品画像はAmazon公式画像配信で表示し、自サイトへは保存しない。Amazon商品ページ（ASIN 4046076461）のタイトル・画像ID 81GaBBZu9tL・★4.5／99件は2026年12月4日にcompany担当が取得した商品ページで照合し、出版社公式ページでも書名とISBNを確認（2026年12月5日）。在庫ありは2026年12月5日にMac経由で取得した商品ページで再確認（ページ内のISBN-10表示 4046076461 がASINと一致）。"
+ },
+ {
+  "sourceId": "retio-takken-results-2026",
+  "provider": "一般財団法人不動産適正取引推進機構",
+  "url": "http://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026result.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度宅地建物取引士資格試験の申込者数は307,254人、受験者数は246,440人、合格者数は45,847人、合格率は18.6％で、合格者の平均年齢は35.1歳、職業別構成比は不動産業33.1％などと公表された"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "令和8年度宅地建物取引士資格試験結果の概要（2026年11月25日公表）。前年度の申込者数306,099人との比較も同資料の総括表に記載。"
+ },
+ {
+  "sourceId": "retio-takken-answer-2026",
+  "provider": "一般財団法人不動産適正取引推進機構",
+  "url": "http://goukaku.retio.or.jp/exam/pass_2026_1_L2mkgU6Vw4/2026answer.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度宅地建物取引士資格試験の合格判定基準は50問中33問以上の正解（登録講習修了者は45問中28問以上）で、問27は設問文の正誤を問わず選択肢2と3の両方を正解として扱う"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "合否判定基準および試験問題の正解番号（2026年11月25日公表）。問27の扱いの理由（宅地建物取引業法第78条第2項の適用の有無が判別できない）も同資料に明記。"
+ },
+ {
+  "sourceId": "cpaaob-cpa-results-2026",
+  "provider": "金融庁・公認会計士・監査審査会",
+  "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/ronbungoukaku_r08/01.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年公認会計士試験の出願者数は22,657人（名寄せ後）、短答式試験の受験者は20,120人・合格者は2,520人、論文式試験の受験者は5,057人、最終合格者は1,687人で最終合格率は7.4％"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年公認会計士試験の合格発表の概要について」（2026年11月20日公表）。前年値との増減も同資料に記載。"
+ },
+ {
+  "sourceId": "cpaaob-cpa-passmark-2026",
+  "provider": "金融庁・公認会計士・監査審査会",
+  "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/ronbungoukaku_r08/02.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年公認会計士試験の論文式試験の合格点は、偏差値による総合得点比率52.6％以上で、1科目でも40％未満の得点比率がある場合は不合格となり、一部科目免除資格の得点は56.2％以上"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年公認会計士試験（論文式試験）の合格点及び合格率等について」（2026年11月20日公表）。"
+ },
+ {
+  "sourceId": "cpaaob-cpa-passers-2026",
+  "provider": "金融庁・公認会計士・監査審査会",
+  "url": "https://www.fsa.go.jp/cpaaob/kouninkaikeishi-shiken/r8shiken/ronbungoukaku_r08/03.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年公認会計士試験の年齢別合格者では20歳以上25歳未満が964人で合格者の57.1％を占め、合格者の最高年齢は54歳、最低年齢は14歳、女性の合格者は413人"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年公認会計士試験合格者調」（2026年11月20日公表）。最高・最低年齢は年別合格者調の脚注に記載。"
+ },
+ {
+  "sourceId": "nta-tax-accountant-exam-2026",
+  "provider": "国税庁",
+  "url": "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/goukaku/index.htm",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度（第76回）税理士試験の合格者一覧が2026年11月27日に公表され、5科目到達の官報合格者は試験地別の人数の合計で526人、一部科目合格者一覧の掲載人数は11科目の合計で延べ6,857人"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年度（第76回）税理士試験合格者一覧等」のページと各PDF。官報合格者数と一部科目合格の延べ人数は、各PDFに掲載された人数・受験番号を集計したもの。再試験（熊本県）の分は含まない旨がページに明記。受験者数・合格率の集計表は2026年12月5日時点で未公表。"
+ },
+ {
+  "sourceId": "nta-tax-accountant-applicants-2026",
+  "provider": "国税庁",
+  "url": "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/shikenkekka/76/pdf/0026006-102.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度（第76回）税理士試験の受験申込者数は45,954人で前年度比101.0％、科目別の申込者数は簿記論26,001人・財務諸表論20,428人・消費税法9,715人など、延べ72,231人"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年度（第76回）税理士試験 受験申込者数（科目別・試験地別）」。前年度（第75回）の申込者数45,517人との比較も同資料に記載。"
+ },
+ {
+  "sourceId": "nta-tax-accountant-score-notice-2026",
+  "provider": "国税審議会・国税庁",
+  "url": "https://www.nta.go.jp/taxes/zeirishi/zeirishishiken/shikenkekka/76/pdf/0026007-116.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度（第76回）税理士試験から、5科目合格者と一部科目合格者にも得点が通知され、全ての受験者に各受験科目の得点が通知される"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「令和8年度（第76回）税理士試験における試験結果の発表方法の変更について」（2026年8月21日、国税審議会）。"
+ },
+ {
+  "sourceId": "kyoukaikenpo-medical-expense-reimbursement",
+  "provider": "全国健康保険協会（協会けんぽ）",
+  "url": "https://www.kyoukaikenpo.or.jp/benefit/medical_expenses/001/index.html",
+  "isPrimary": true,
+  "claims": [
+   "やむを得ずマイナ保険証等を提示できず医療費を全額自己負担した場合などは、協会けんぽに療養費を申請し、診療報酬点数表に基づいて計算した額から自己負担分を差し引いた額の支給を受けられる"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "協会けんぽ「医療費の立替｜療養費」の公式ページ。支給の対象となる場合、支給金額の計算方法、申請書と添付書類、提出先を確認。"
+ },
+ {
+  "sourceId": "kyoukaikenpo-benefit-application-deadline",
+  "provider": "全国健康保険協会（協会けんぽ）",
+  "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/002/index.html",
+  "isPrimary": true,
+  "claims": [
+   "健康保険給付を受ける権利は受けることができるようになった日の翌日から2年で時効になり、療養費（医療費を自費で支払ったとき）の消滅時効の起算日は医療機関に医療費等を支払った日の翌日"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "協会けんぽ「健康保険療養費支給申請書（立替払等、治療用装具）」の申請書ページ。申請期限（消滅時効の起算日）の一覧を確認。"
+ },
+ {
+  "sourceId": "mhlw-check-roudou-dismissal",
+  "provider": "厚生労働省（確かめよう労働条件）",
+  "url": "https://www.check-roudou.mhlw.go.jp/study/roudousya_taisyoku.html",
+  "isPrimary": true,
+  "claims": [
+   "使用者が労働者を解雇しようとするときは、原則として少なくとも30日前に予告しなければならず、予告しない場合は30日分以上の平均賃金（解雇予告手当）を受け取る権利があり、解雇に客観的に合理的な理由がなく社会通念上相当でない場合は解雇権の濫用として無効になる"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「確かめよう労働条件」の学習ページ「退職、解雇、雇止めなど」。解雇手続（労働基準法第20条）、解雇権の濫用（労働契約法第16条）、雇止めの予告（雇止め基準）を確認。"
+ },
+ {
+  "sourceId": "mhlw-check-roudou-dismissal-qa",
+  "provider": "厚生労働省（確かめよう労働条件）",
+  "url": "https://www.check-roudou.mhlw.go.jp/qa/roudousya/kaiko/q1.html",
+  "isPrimary": true,
+  "claims": [
+   "解雇予告の規定が適用されない労働者は、日々雇い入れられる者（1か月を超えて使用される者を除く）、2か月以内の期間を定めて使用される者、季節的業務に4か月以内の期間を定めて使用される者、試用期間中の者（14日を超えて使用される者を除く）で、労働基準監督署長の解雇予告除外認定を受けた場合は即時解雇ができる"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「確かめよう労働条件」のQ&A「社長から突然解雇を告げられました。労働基準法上問題はない？」。解雇予告の例外2類型を確認。"
+ },
+ {
+  "sourceId": "mhlw-nursing-care-leave",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/koyou_roudou/koyoukintou/ryouritsu/ikuji/nursing/",
+  "isPrimary": true,
+  "claims": [
+   "子の看護等休暇は、小学3年生修了までの子について1年度に5日まで（対象となる子が2人以上の場合は10日まで）取得でき、時間単位でも取得でき、日々雇用を除く労働者が対象で、労使協定がある場合は週の所定労働日数が2日以下の労働者を対象外にできる"
+  ],
+  "checkedAt": "2026-12-05",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「子の看護等休暇」の公式ページ。対象となる労働者・子、取得できる日数と単位、取得できる場合を確認。2025年4月1日の改正内容も同ページに記載。"
  }
 ]
