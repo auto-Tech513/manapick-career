@@ -27,12 +27,23 @@ if (!page.includes("PR・Amazon") || !page.includes("careerShopPolicy.disclosure
 // direct Amazon media-CDN URLs. Image IDs are opaque, so the ASIN-match rule was replaced
 // by a host/format rule; each ID's pairing with its product is documented in
 // content/shop-products.ts and was visually verified on 2026-10-30.
+// rev-1204 (2026-12-05): books added without confirmed image rights carry no image at all.
+// A product either has an Amazon media-CDN image with its credit, or no image fields.
 const images = [...shop.matchAll(/amazonImage\("([A-Za-z0-9+-]+)"\)/g)].map((match) => match[1]);
+const imageLines = [...shop.matchAll(/^\s+image: /gm)].length;
 const imageCredits = [...shop.matchAll(/^\s+imageCredit: "([^\"]+)",$/gm)].map((match) => match[1]);
-if (images.length !== productIds.length) failures.push("every product must use an Amazon media-CDN image URL");
+if (images.length !== imageLines || imageCredits.length !== imageLines) failures.push("every product image must use an Amazon media-CDN image URL with its credit");
 if (new Set(images).size !== images.length) failures.push("duplicate shop image id");
 if (!shop.includes("https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg")) failures.push("shop images must be served from Amazon's media CDN");
-if (imageCredits.length !== productIds.length || imageCredits.some((credit) => !credit.includes("Amazon") || !credit.includes("PR"))) failures.push("every product photo must disclose that the image is served by Amazon (PR)");
+if (imageCredits.some((credit) => !credit.includes("Amazon") || !credit.includes("PR"))) failures.push("every product photo must disclose that the image is served by Amazon (PR)");
+// rev-1204: every product also links to Rakuten Ichiba search via the registered affiliate ID (hgc form), with PR disclosure
+const rakutenQueries = [...shop.matchAll(/^\s+rakutenQuery: "([^"]+)",$/gm)].map((match) => match[1]);
+if (rakutenQueries.length !== productIds.length) failures.push("every product must have a Rakuten search query");
+if (settings.rakutenAffiliateId !== "54a3df97.7b517783.54a3df98.4a5688eb") failures.push("Rakuten affiliate ID is not the registered one");
+if (!page.includes("rakutenSearchUrl(product.rakutenQuery)") || !page.includes("PR・Amazon・楽天") || !shop.includes("楽天アフィリエイト")) failures.push("Rakuten links or their PR disclosure are missing");
+const picks = [...shop.matchAll(/^\s+\{ id: "([^"]+)", reason: /gm)].map((match) => match[1]);
+if (picks.length < 3 || picks.length > 6 || picks.some((id) => !productIds.includes(id))) failures.push("manapi編集部のいちおし must list 3-6 existing products");
+if (/人気|No\.?1|ランキング|売れ|口コミ|レビュー|評価/.test(shop.slice(shop.indexOf("careerShopPicks"), shop.indexOf("export type CareerShopProduct")))) failures.push("pick reasons must not use unverifiable popularity words");
 if (!page.includes("product.image") || !page.includes("product.imageCredit")) failures.push("product image or source credit is not rendered");
 if (page.includes("商品写真は姉妹サイトと同じ") || page.includes("公開前に権利確認が必要")) failures.push("shop page still contains stale unverified-image disclosure");
 

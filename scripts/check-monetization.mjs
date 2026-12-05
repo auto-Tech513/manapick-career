@@ -54,29 +54,46 @@ if (!editorialArticle.includes("<AdSenseScript />")) failures.push("長文記事
 // 本家の汎用レスポンシブユニット 1438236565 を fold（配信まで高さ 0・未配信なら畳む）で、記事の最後の節の後（5節以上）とトップの1か所だけに置く
 const EXTRA_SLOT = "1438236565";
 if (!/index === sections\.length - 1 && sections\.length >= 5 && <AdSlot slot="1438236565" fold /.test(editorialArticle)) failures.push("記事の追加広告枠が最後の節の後（5節以上の記事だけ）でない");
-if ((editorialArticle.match(/<AdSlot\b/g) ?? []).length !== 3) failures.push("記事の広告枠が3つでない");
+// rev-1204（オーナー指示 2026-12-04 23:52）：既存の枠は減らさず・動かさず、節の切れ目・読了直後に guard 付きの追加枠
+// （lib/ad-guard.ts：描画後に間隔 PC 900px・SP 812px 以上、最初の画面の外、リンク・ボタンから 56px（広告が入った後は余白を含めて 64px）以上を確かめた枠だけ残す）を足した。
+// 既存の枠の数は guard の無い AdSlot で数え、guard 付きの枠は汎用ユニット・fold・guard の組で置かれていることを確かめる
+const fixedSlots = (source) => (source.match(/<AdSlot\b(?![^>]*\bguard\b)[^>]*>/g) ?? []).length;
+const guardedSlots = (source) => source.match(/<AdSlot\b[^>]*\bguard\b[^>]*>/g) ?? [];
+if (fixedSlots(editorialArticle) !== 3) failures.push("記事の既存の広告枠が3つでない");
+if (guardedSlots(editorialArticle).length < 2) failures.push("記事の追加広告枠（節の切れ目・読了直後）がない");
 {
-  const slots = (homePage.match(/<AdSlot\b/g) ?? []).length;
-  if (slots !== 2) failures.push(`トップの広告枠が2つでない: ${slots}`);
+  const slots = fixedSlots(homePage);
+  if (slots !== 2) failures.push(`トップの既存の広告枠が2つでない: ${slots}`);
   if (!homePage.includes(`<AdSlot slot="${EXTRA_SLOT}" fold placement="home-after-briefing" />`)) failures.push("トップの広告枠が指定位置・指定ユニットでない");
   // トップにもう1枠（オーナー指示 2026-11-26 で末尾に追加、2026-11-27 の配置の原則で乗り換え案内の前へ移設）
   if (!homePage.includes(`<AdSlot slot="${EXTRA_SLOT}" fold placement="home-before-transfer" />`)) failures.push("トップの広告枠（乗り換え案内の前）が指定位置・指定ユニットでない");
 }
 for (const [label, source] of [["職業ページ", careerPage], ["専門職ページ", professionalCareerPage]]) {
-  const slots = (source.match(/<AdSlot\b/g) ?? []).length;
-  if (slots !== 2) failures.push(`${label}の広告枠が2つでない: ${slots}`);
+  const slots = fixedSlots(source);
+  if (slots !== 2) failures.push(`${label}の既存の広告枠が2つでない: ${slots}`);
   if (!source.includes('placement="career-after-section-3"')) failures.push(`${label}の広告配置が指定位置でない`);
   // 企業例の後・次の節の前に1枠（オーナー指示 2026-11-26 で出典の後に追加、2026-11-27 の配置の原則で企業例の後へ移設）
   if (!source.includes('placement="career-after-employers"')) failures.push(`${label}の広告配置（企業例の後）が指定位置でない`);
   if (!source.includes("<AdSenseScript />")) failures.push(`${label}にAdSense scriptがない`);
 }
 {
-  const slots = (occupationPage.match(/<AdSlot\b/g) ?? []).length;
-  if (slots !== 2) failures.push(`職業個別ページの広告枠が2つでない: ${slots}`);
+  const slots = fixedSlots(occupationPage);
+  if (slots !== 2) failures.push(`職業個別ページの既存の広告枠が2つでない: ${slots}`);
   if (!occupationPage.includes('placement="occupation-after-work"')) failures.push("職業個別ページの広告配置が指定位置でない");
   // 企業例・関連業種の後・編集部の確認ポイントの前に1枠（オーナー指示 2026-11-26 で出典の後に追加、2026-11-27 の配置の原則で企業例の後へ移設）
   if (!occupationPage.includes('placement="occupation-after-employers"')) failures.push("職業個別ページの広告配置（企業例の後）が指定位置でない");
   if (!occupationPage.includes("<AdSenseScript />")) failures.push("職業個別ページにAdSense scriptがない");
+}
+{
+  const adGuard = fs.readFileSync("lib/ad-guard.ts", "utf8");
+  if (!adSlot.includes("registerGuardedAd") || !adGuard.includes("900") || !adGuard.includes("812") || !adGuard.includes("NEAR_PX = 56")) failures.push("追加広告枠の guard（間隔・リンクの近さ）がない");
+  for (const file of [...walk("app"), ...walk("components")].filter((f) => /\.tsx$/.test(f))) {
+    for (const tag of guardedSlots(fs.readFileSync(file, "utf8"))) {
+      if (!tag.includes(`slot="${EXTRA_SLOT}"`) || !/\bfold\b/.test(tag)) failures.push(`${file}: 追加広告枠が汎用ユニット・fold でない`);
+    }
+  }
+  const shopPage = fs.readFileSync("app/shop/page.tsx", "utf8");
+  if (/AdSlot/.test(shopPage)) failures.push("manapi商店に手動の広告枠がある");
 }
 if (!layout.includes('"google-adsense-account"')) failures.push("AdSense accountメタタグがない");
 for (const origin of ["https://www.googletagmanager.com", "https://pagead2.googlesyndication.com", "https://googleads.g.doubleclick.net", "https://tpc.googlesyndication.com"]) {

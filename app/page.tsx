@@ -1,6 +1,7 @@
 import "./home.css";
 import { careerCard } from "@/lib/career-card";
 import Link from "next/link";
+import { ShoppingBag } from "lucide-react";
 import { categories, publishedJobs } from "@/content/jobs";
 import { CareerExplorer } from "@/components/CareerExplorer";
 import { AdSlot } from "@/components/AdSlot";
@@ -83,6 +84,9 @@ export default function Home() {
             <Link href="/compare/">仕事を比べる</Link>
             <Link href="/route/#workstyle">働き方から探す</Link>
           </nav>
+          {/* rev-1204（オーナー指示 2026-12-04 23:52）：1024px 以下ではヘッダーと右の縦ナビの「manapi商店」が隠れ、メニューとフッターにしか無かった。
+              メニューを開かずに見える位置（検索と職業チップの下）に、商店の入口を置く（チップと同じ形・色） */}
+          <p className="town-shop"><Link href="/shop/"><ShoppingBag aria-hidden="true" />manapi商店<small>学び直し・面接・資格の本と道具</small></Link></p>
         </div>
         <div className="town-map" aria-label="しごとの街の地図">
           <TownMap />
@@ -150,6 +154,8 @@ export default function Home() {
         </div>
       </div>
 
+      {/* rev-1204：数値帯と「身近な仕事を、具体的に知る」の間（間隔・最初の画面・リンクの近さを満たすときだけ残す。lib/ad-guard.ts） */}
+      <div className="home-ad"><AdSlot slot="1438236565" fold guard placement="home-after-stats" /></div>
       <ProfessionalEntries />
       <CareerBriefing />
       {/* 追加の手動広告枠（オーナー判断 2026-11-19 14:38：ヘッダー等から外した広告の分を補う）。
@@ -186,6 +192,8 @@ export default function Home() {
         </div>
       </section>
 
+      {/* rev-1204：「3つの質問」と「読んで終わらず、次の確認へ」の間（PC は「入口案内を始める」のリンクが近いので guard が外す） */}
+      <div className="home-ad"><AdSlot slot="1438236565" fold guard placement="home-before-editorial" /></div>
       <EditorialPreview />
 
       <div className="home-ad"><AdSlot slot="1438236565" fold placement="home-before-transfer" /></div>
