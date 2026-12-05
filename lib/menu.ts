@@ -30,7 +30,7 @@ export const menuSections: MenuSection[] = [
       { href: "/guide/", label: "職業ガイド", description: "職業の違いと仕事の読み方を公式出典で確認" },
       { href: "/news/", label: "キャリアニュース", description: "雇用・賃金・制度の一次資料を読み解く" },
       { href: "/research/", label: "キャリアデータ室", description: "一次資料の示すこと・示さないことを読む" },
-      { href: "/glossary/", label: "キャリア用語集", description: "統計・賃金・雇用制度の用語105語" },
+      { href: "/glossary/", label: "キャリア用語集", description: "統計・賃金・雇用制度の用語346語" },
       { href: "/shop/", label: "manapi商店", description: "学び直し・面接・仕事準備の道具" },
     ],
   },
