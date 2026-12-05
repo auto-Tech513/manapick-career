@@ -16,37 +16,37 @@
       "code": "10",
       "key": "security",
       "label": "警備・保安",
-      "description": "人、施設、地域の安全を守る仕事"
+      "description": "警察、消防、自衛隊、海上保安庁など公的機関の例を中心に、人、施設、地域の安全を守る仕事"
     },
     {
       "code": "11",
       "key": "agriculture",
       "label": "農林漁業",
-      "description": "農作物、森林、水産資源の生産と管理を担う仕事"
+      "description": "動物園や水族館の飼育から、酪農、水産養殖、野菜や果樹の栽培まで、農作物、森林、水産資源の生産と管理を担う仕事"
     },
     {
       "code": "12",
       "key": "manufacturing",
       "label": "製造・修理・製図",
-      "description": "製品を作り、加工し、修理・検査する仕事"
+      "description": "食品、自動車、半導体などの製造現場から、整備、修理、検査まで、製品を作り、加工し、修理・検査する仕事"
     },
     {
       "code": "13",
       "key": "transport",
       "label": "配送・輸送・機械運転",
-      "description": "人や物を運び、設備や機械を運転する仕事"
+      "description": "バス、タクシー、鉄道、航空、トラックなど人や物を運ぶ仕事と、発電所など設備や機械を運転する仕事"
     },
     {
       "code": "14",
       "key": "construction",
       "label": "建設・土木・電気工事",
-      "description": "建物、道路、設備を施工・維持する仕事"
+      "description": "大工、電気工事、土木など、工務店や建設会社の現場で建物、道路、設備を施工・維持する仕事"
     },
     {
       "code": "15",
       "key": "logistics-cleaning",
       "label": "運搬・清掃・包装・選別",
-      "description": "物流、清掃、包装、選別など現場を支える仕事"
+      "description": "倉庫や配送の現場、ビルやホテルの清掃、引越、包装、選別など、物流と現場を支える仕事"
     },
     {
       "code": "01",
@@ -58,49 +58,49 @@
       "code": "02",
       "key": "research-engineering",
       "label": "研究・技術",
-      "description": "科学・工学・情報技術を調べ、設計し、実装する仕事"
+      "description": "メーカーやIT企業の技術者、研究機関の研究者など、科学・工学・情報技術を調べ、設計し、実装する仕事"
     },
     {
       "code": "03",
       "key": "professional-creative",
       "label": "法務・経営・文化芸術",
-      "description": "専門知識、相談、表現、報道などを担う仕事"
+      "description": "士業の法人、報道機関、文化・芸術の担い手など、専門知識、相談、表現、報道などを担う仕事"
     },
     {
       "code": "04",
       "key": "medical-health",
       "label": "医療・看護・保健",
-      "description": "診療、看護、検査、健康支援を担う仕事"
+      "description": "大学病院から地域の診療所、薬局、検査機関まで、診療、看護、検査、健康支援を担う仕事"
     },
     {
       "code": "05",
       "key": "education-childcare",
       "label": "保育・教育",
-      "description": "子どもの生活と学び、学校・社会教育を支える仕事"
+      "description": "幼稚園、学校、学習塾、教習所などで、子どもの生活と学び、学校・社会教育を支える仕事"
     },
     {
       "code": "06",
       "key": "office",
       "label": "事務",
-      "description": "文書、会計、調査、連絡、業務運営を支える仕事"
+      "description": "官公庁、金融機関、企業の事務部門などで、文書、会計、調査、連絡、業務運営を支える仕事"
     },
     {
       "code": "07",
       "key": "sales",
       "label": "販売・営業",
-      "description": "商品・サービスを説明し、販売や取引を担う仕事"
+      "description": "メーカーや商社の営業職と、百貨店、専門店、スーパーなど店舗で商品・サービスを説明し、販売や取引を担う仕事"
     },
     {
       "code": "08",
       "key": "welfare-care",
       "label": "福祉・介護",
-      "description": "生活上の相談、支援、介護を担う仕事"
+      "description": "介護事業者や社会福祉法人、自治体の相談窓口などで、生活上の相談、支援、介護を担う仕事"
     },
     {
       "code": "09",
       "key": "service",
       "label": "サービス",
-      "description": "生活、飲食、接客、施設利用を支える仕事"
+      "description": "飲食店、ホテル・旅館、美容室、観光施設などで、生活、飲食、接客、施設利用を支える仕事"
     }
   ],
   "occupations": [

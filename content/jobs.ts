@@ -145,10 +145,10 @@ export const jobs: CareerJob[] = [
 
 export const publishedJobs = jobs.filter((job) => job.status === "published");
 export const categories = [
-  {key:"it-ai",label:"IT・AI",description:"仕組みを作る・変える仕事"},
-  {key:"data",label:"データ",description:"数字を整理し判断につなげる仕事"},
-  {key:"marketing",label:"マーケ",description:"情報を届け、反応から改善する仕事"},
-  {key:"creative",label:"クリエイティブ",description:"目的に合う表現を作る仕事"},
-  {key:"office-accounting",label:"事務・会計",description:"組織の情報とお金を支える仕事"},
-  {key:"people-license",label:"対人・資格",description:"人に向き合い、資格も活かす仕事"},
+  {key:"it-ai",label:"IT・AI",description:"業務の課題を情報技術で解く仕事のカテゴリです。プログラムを作る開発職と、課題を整理して解決策を提案するコンサルティング職では、日常の作業も、入口になるスキルも、学びの進め方も異なります"},
+  {key:"data",label:"データ",description:"数字を集計するだけでなく、判断したい問いに合わせてデータを整え、解釈と限界を伝える仕事のカテゴリです。表計算、SQL、可視化を、実際の問いを使って学ぶ進め方を、各ページで出典とあわせて解説します"},
+  {key:"marketing",label:"マーケ",description:"Web上の接点を使い、誰に何を届け、結果をどう改善するかを考える仕事のカテゴリです。広告、SEO、SNS運用、アクセス解析を横断し、施策を企画から計測、改善まで回す進め方を解説します"},
+  {key:"creative",label:"クリエイティブ",description:"目的に合う表現を作る仕事のカテゴリです。時間軸に沿って映像と音を整える動画編集と、画面の情報構造と操作しやすさを設計するWebデザインでは、制作の工程も、入口になる練習方法も異なります"},
+  {key:"office-accounting",label:"事務・会計",description:"組織の情報とお金を支える仕事のカテゴリです。書類、データ、連絡を正確に扱う事務職と、取引を記録して残高を照合する経理職について、それぞれの仕事の流れと、締切・確認をセットにした学び方を解説します"},
+  {key:"people-license",label:"対人・資格",description:"人に向き合い、資格も活かす仕事のカテゴリです。国家資格の取得が要件になる職種と、語学や接客の力を現場で使う職種があり、資格の取得ルートと日常の仕事の両方を確認できます"},
 ] as const;
