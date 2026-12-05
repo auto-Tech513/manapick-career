@@ -12,6 +12,8 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
@@ -29,5 +31,14 @@ jobs:
           done
           echo "timed out waiting for the Cloudflare Pages check"
           exit 1
-      - name: Submit the live sitemap to IndexNow
-        run: node scripts/indexnow-submit.mjs
+      - name: Build changed URL list
+        id: diff
+        run: |
+          BEFORE="${{ github.event.before }}"
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then
+            BEFORE=$(git rev-parse HEAD~1)
+          fi
+          node scripts/indexnow-diff.mjs "$BEFORE" "${{ github.sha }}" > /tmp/urls.json
+          cat /tmp/urls.json
+      - name: Submit to IndexNow
+        run: node scripts/indexnow-submit.mjs < /tmp/urls.json
