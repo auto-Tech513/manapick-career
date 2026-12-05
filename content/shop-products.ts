@@ -103,7 +103,21 @@ export const careerShopPolicy = {
  *  on 2026-12-05, and in-stock availability was re-confirmed on the
  *  Amazon product page the same day. A seventh handed-over title,
  *  マンガ 会計の世界史 (4296121057), was held because no official
- *  publisher page for the 文庫 edition could be confirmed. */
+ *  publisher page for the 文庫 edition could be confirmed.
+ *  Also added on 2026-12-05 (two more accounting books handed over from
+ *  manapick company): 新版 財務3表一体理解法 (ASIN 4022951125,
+ *  main-image ID 71sW79qVZFL) and 【改訂版】会計クイズを解くだけで
+ *  財務３表がわかる 世界一楽しい決算書の読み方 (ASIN 4046076461,
+ *  main-image ID 81GaBBZu9tL). For each, the ASIN, title, star rating
+ *  and main-image ID were verified on the live Amazon.co.jp product
+ *  page by the company team on 2026-12-04 (each ASIN matched against
+ *  the ISBN-10 printed on the page), the publisher's official product
+ *  page was confirmed by title and ISBN on 2026-12-05, and in-stock
+ *  availability was re-confirmed on the Amazon product page fetched
+ *  via the Mac route the same day (the ISBN-10 printed on each page
+ *  matched its ASIN). A third handed-over title, ざっくり分かる
+ *  ファイナンス (4334033970), was held because no official product
+ *  page for it could be confirmed on Kobunsha's official site. */
 const amazonImage = (imageId: string) =>
   `https://m.media-amazon.com/images/I/${imageId}._SL500_.jpg`;
 
@@ -1042,5 +1056,43 @@ export const careerShopProducts: readonly CareerShopProduct[] = [
     officialUrl: "https://www.sanshusha.co.jp/np/isbn/9784384049558/",
     amazonUrl: "https://www.amazon.co.jp/dp/4384049552",
     rakutenQuery: "図解で早わかり 社会保険・労働保険のしくみと手続き 改訂新版",
+  },
+  {
+    id: "asahi-zaimu-sanpyo",
+    scene: "accounting",
+    image: amazonImage("71sW79qVZFL"),
+    imageAlt: "財務3表一体理解法 [新版] の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "朝日新聞出版",
+    name: "財務3表一体理解法 [新版]",
+    hook: "3表をバラバラに覚えない。つながりで読む会計の基礎固め。",
+    points: ["取引ごとに財務3表をつくる「会計ドリル」で、3表のつながりを学ぶ構成", "初学者を意識し、会計の基本から読み解き方まで基礎重視に再編成した新版", "朝日新書・256ページで、発展編へ進む前の土台づくりに使える"],
+    fit: "貸借対照表・損益計算書・キャッシュフロー計算書を、個々の数字ではなくつながりで理解したい人",
+    reason: "貸借対照表・損益計算書・キャッシュフロー計算書を、バラバラではなく「つながり」で理解したい人のための入門書です。取引ごとに財務3表をつくる「会計ドリル」を通して、3つの表の間でお金と利益がどう結びつくかを一体で解説します。國貞克則著、朝日新書の新版、256ページ。決算短信や有価証券報告書を読む前の会計の基礎固めとして、また掲載中の「財務3表一体理解法 [発展編]」へ進む前の一冊として整理しました。",
+    checks: ["発展編ではなく基礎編（新版）であるか", "会計ドリルで手を動かす学習形式が合うか", "紙の新書か電子版か"],
+    sourceId: "asahi-zaimu-sanpyo-official",
+    officialUrl: "https://publications.asahi.com/product/22700.html",
+    amazonUrl: "https://www.amazon.co.jp/dp/4022951125",
+    rakutenQuery: "財務3表一体理解法 新版",
+  },
+  {
+    id: "kadokawa-sekaiichi-tanoshii-kessansho",
+    scene: "accounting",
+    image: amazonImage("81GaBBZu9tL"),
+    imageAlt: "会計クイズを解くだけで財務３表がわかる 世界一楽しい決算書の読み方 [改訂版] の商品写真",
+    imageCredit: "商品画像：Amazon.co.jp（PR）",
+    category: "資格対策・書籍",
+    maker: "KADOKAWA",
+    name: "会計クイズを解くだけで財務３表がわかる 世界一楽しい決算書の読み方 [改訂版]",
+    hook: "決算書は謎解きだ。クイズで考える入門書の改訂版。",
+    points: ["実在企業の決算を題材にした会計クイズと会話形式で、財務3表の読み方を学ぶ構成", "掲載企業を最新の決算データに更新し、生成AIで決算書を読む新章を追加した改訂版", "A5判240ページで、数字と会計用語への苦手意識がある人の最初の一冊に置ける"],
+    fit: "決算書に興味はあるけれど、数字と会計用語への苦手意識が先に立つ人",
+    reason: "決算書に興味はあるけれど、数字と会計用語への苦手意識が先に立つ人のための入門書です。実在企業を題材にした会計クイズに答えながら財務3表の読み方を学ぶ構成で、自分で考えて解くうちに決算書の基本的な見方が身につきます。大手町のランダムウォーカー著、KADOKAWA、A5判240ページ。2026年2月発売の改訂版では掲載企業が最新の決算データに更新され、生成AIで決算書を読む章が加わりました。企業ページで決算情報に触れ、数字の意味をもっと知りたいと感じたときの最初の一冊として整理しました。",
+    checks: ["旧版ではなく2026年2月発売の改訂版であるか", "クイズ形式の学習が自分の進め方に合うか", "紙の単行本か電子版か"],
+    sourceId: "kadokawa-sekaiichi-tanoshii-kessansho-official",
+    officialUrl: "https://www.kadokawa.co.jp/product/322503001448/",
+    amazonUrl: "https://www.amazon.co.jp/dp/4046076461",
+    rakutenQuery: "世界一楽しい決算書の読み方 改訂版",
   },
 ];
