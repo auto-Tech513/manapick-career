@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
-import { ArrowRight, BarChart3, BookOpenCheck, Building2, CircleAlert, Database, SearchCheck } from "lucide-react";
+import { ArrowRight, BarChart3, BookOpenCheck, Building2, CircleAlert, Database, SearchCheck } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { PhraseText } from "@/components/PhraseTitle";
 import { newsItems } from "@/content/editorial";

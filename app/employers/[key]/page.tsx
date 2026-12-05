@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { EmployerList } from "@/components/EmployerList";
 import { TransferCards } from "@/components/TransferCards";

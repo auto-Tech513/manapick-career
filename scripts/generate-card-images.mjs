@@ -11,6 +11,7 @@ import { createRequire } from "node:module";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { Resvg } from "@resvg/resvg-js";
+import sharp from "sharp";
 import { newsTopicFor } from "./lib/news-topic-map.mjs";
 import { clipLine, extractFigure } from "./lib/card-figure.mjs";
 
@@ -191,7 +192,17 @@ function render(item) {
   const dir = path.join(outputRoot, item.kind);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, `${item.slug}.png`), png);
+  // 一覧（/guide/・/news/）の <img> 用に、同じ画素の可逆 WebP も書き出す（PNG は従来どおり残す。perf-1205）。
+  // PNG は RGBA（アルファあり）。不透明な WebP は Chrome が「不透明画像」として描き、カードの角丸の切り抜きの縁の
+  // アンチエイリアスが PNG と数階調ずれる（実測）。左上の1画素（カードの角丸で切り抜かれて見えない位置）だけアルファを 254 にして
+  // アルファありの WebP にし、PNG と同じ描き方にする（表示の画素差0を 7幅で確認）。
+  webpJobs.push(async () => {
+    const { data, info } = await sharp(png).ensureAlpha().raw().toBuffer({ resolveWithObject: true });
+    data[3] = 254;
+    await sharp(data, { raw: { width: info.width, height: info.height, channels: 4 } }).webp({ lossless: true, exact: true, effort: 6 }).toFile(path.join(dir, `${item.slug}.webp`));
+  });
 }
+const webpJobs = [];
 
 fs.rmSync(outputRoot, { recursive: true, force: true });
 
@@ -214,4 +225,5 @@ for (const item of items) {
   else if (item.kind === "news" && extractFigure(newsAnswerBySlug.get(item.slug) ?? "", item.slug)) typeCount.figure += 1;
   else typeCount.stamp += 1;
 }
+for (let i = 0; i < webpJobs.length; i += 8) await Promise.all(webpJobs.slice(i, i + 8).map((job) => job()));
 console.log(`card images generated: ${count} (chart ${typeCount.chart} / figure ${typeCount.figure} / stamp ${typeCount.stamp})`);

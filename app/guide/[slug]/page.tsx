@@ -4,7 +4,7 @@ import "../../article.css";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, CalendarDays, Clock3 } from "lucide-react";
+import { ArrowLeft, CalendarDays, Clock3 } from "@/components/LucideIcons";
 import { EditorialArticle } from "@/components/EditorialArticle";
 import { AiDeepLinks } from "@/components/AiDeepLinks";
 import { JsonLd } from "@/components/JsonLd";

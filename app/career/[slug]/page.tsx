@@ -6,7 +6,7 @@ import { TransferCards, type TransferCard } from "@/components/TransferCards";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpRight, CircleAlert, Newspaper } from "lucide-react";
+import { ArrowRight, ArrowUpRight, CircleAlert, Newspaper } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { PageEvent, TrackedExternalLink } from "@/components/Tracking";
 import { publishedNews } from "@/content/editorial";

@@ -1,7 +1,7 @@
 import "./home.css";
 import { careerCard } from "@/lib/career-card";
 import Link from "next/link";
-import { ShoppingBag } from "lucide-react";
+import { ShoppingBag } from "@/components/LucideIcons";
 import { categories, publishedJobs } from "@/content/jobs";
 import { CareerExplorer } from "@/components/CareerExplorer";
 import { AdSlot } from "@/components/AdSlot";
@@ -9,9 +9,8 @@ import { CareerBriefing } from "@/components/CareerBriefing";
 import { DailyCareerLoop } from "@/components/DailyCareerLoop";
 import { EditorialPreview } from "@/components/EditorialPreview";
 import { guides, publishedNews } from "@/content/editorial";
-import { humanReviewedSlugByOccupation, occupationCatalog, occupationCatalogCategories, occupationDirectory, publishedOccupationCatalog } from "@/content/catalog";
-import { HomeSearch, type HomeSearchGuide, type HomeSearchItem } from "@/components/HomeSearch";
-import profiles from "@/content/professional-careers.json";
+import { occupationCatalog, publishedOccupationCatalog } from "@/content/catalog";
+import { HomeSearch } from "@/components/HomeSearch";
 
 import { ProfessionalEntries } from "@/components/ProfessionalEntries";
 import { TownMap, TownScene } from "@/components/TownMap";
@@ -41,24 +40,6 @@ const pins = [
 ];
 
 export default function Home() {
-  const detailedLinks: Record<string, string> = { ...humanReviewedSlugByOccupation, ...Object.fromEntries(profiles.items.map(item => [item.name, item.slug])) };
-  const publishedIdSet = new Set(publishedOccupationCatalog.map(item => item.catalogId));
-  const homeSearchItems: HomeSearchItem[] = occupationDirectory.map((occupation) => {
-    const detail = detailedLinks[occupation.name];
-    const hasPage = publishedIdSet.has(occupation.catalogId);
-    return {
-      name: occupation.name,
-      aliases: occupation.aliases,
-      category: occupationCatalogCategories.find(item => item.key === occupation.categoryKey)?.label ?? "",
-      href: detail ? `/career/${detail}/` : hasPage ? `/occupation/${occupation.catalogId}/` : `/all/?q=${encodeURIComponent(occupation.name)}#catalog-title`,
-      note: detail ? "career解説あり" : hasPage ? "個別ページあり" : "職業一覧で見る",
-    };
-  });
-  const homeSearchGuides: HomeSearchGuide[] = guides.map((guide) => ({
-    title: guide.title,
-    category: guide.category,
-    href: `/guide/${guide.slug}/`,
-  }));
   return (
     <>
       <section className="town-hero">
@@ -74,7 +55,7 @@ export default function Home() {
           <p className="town-lead">
             {occupationCatalog.length}職業の名録から、仕事内容・必要な資格・年収の目安まで。地図を歩くように、近い仕事へ寄り道しながら探せます。
           </p>
-          <HomeSearch items={homeSearchItems} guides={homeSearchGuides} />
+          <HomeSearch />
           <nav className="town-quick" aria-label="職業情報の探し方">
             <Link className="k" href="/all/">{occupationCatalog.length}職業から探す</Link>
             <Link href="/career/tax-accountant/">税理士</Link>
