@@ -7806,6 +7806,21 @@
           }
         }
       ]
+    },
+    {
+      "catalogId": "52",
+      "employers": [
+        {
+          "name": "株式会社三菱UFJ銀行",
+          "role": "支店長",
+          "description": "同行の行員紹介に登場する小金井支店の支店長。支店経営運営全般を担い、「お客さま・従業員・銀行経営」の3つの視点を意識した支店の舵取り、人材育成、地域連携（金融教育や特殊詐欺対策の啓発など）に取り組む。",
+          "source": {
+            "title": "行員紹介 詳細 | 三菱ＵＦＪ銀行新卒採用 | MUFG Bank Recruiting",
+            "url": "https://www.saiyo.bk.mufg.jp/interview/cs_04.html",
+            "checkedAt": "2026-12-05"
+          }
+        }
+      ]
     }
   ]
 }
