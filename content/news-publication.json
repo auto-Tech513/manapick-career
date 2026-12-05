@@ -1721,8 +1721,8 @@
       "reviewedAt": "2026-12-05",
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-12-05",
-      "reviewEvidence": "git:PLACEHOLDER",
-      "contentSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "b680170809676444679982dbc685f7cdc4ce53833e3dabfbfd23b36c7e4f9b06"
     },
     {
       "slug": "cpa-exam-results-2026",
@@ -1734,8 +1734,8 @@
       "reviewedAt": "2026-12-05",
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-12-05",
-      "reviewEvidence": "git:PLACEHOLDER",
-      "contentSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "7f3cda21baf9f3cc0896c5cabe5b0cea75249ea83e347721a938b79e5085aa02"
     },
     {
       "slug": "tax-accountant-exam-results-2026",
@@ -1747,8 +1747,8 @@
       "reviewedAt": "2026-12-05",
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-12-05",
-      "reviewEvidence": "git:PLACEHOLDER",
-      "contentSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "e5cef2685323651ba121ecb92376d5e5a902ea27c2601a636846ef3fe309d2fb"
     }
   ]
 }
