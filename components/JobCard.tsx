@@ -1,7 +1,7 @@
 import { NetworkCard } from "./NetworkCard";
 import Link from "next/link";
 import type { CareerCard } from "@/lib/career-card";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "@/components/LucideIcons";
 import { PhraseText } from "@/components/PhraseTitle";
 
 export function JobCard({job}:{job:CareerCard}){return <NetworkCard className="job-card">

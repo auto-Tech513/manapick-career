@@ -1,4 +1,4 @@
-import { CheckCircle2 } from "lucide-react";
+import { CheckCircle2 } from "@/components/LucideIcons";
 import type { ArticleItems as ArticleItemsData } from "../content/article-visuals";
 
 export default function ArticleItems({ data }: { data: ArticleItemsData }) {

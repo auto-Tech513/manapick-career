@@ -3,7 +3,7 @@ import { PhraseChildren } from "@/components/PhraseChildren";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowUpRight, BadgeCheck, Check, ExternalLink, ShoppingBag, Sparkles } from "lucide-react";
+import { ArrowUpRight, BadgeCheck, Check, ExternalLink, ShoppingBag, Sparkles } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { careerShopPicks, careerShopPolicy, careerShopProducts, careerShopScenes, type CareerShopProduct } from "@/content/shop-products";
 import { TransferCards } from "@/components/TransferCards";

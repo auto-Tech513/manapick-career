@@ -55,7 +55,7 @@ export default function GuideIndex() {
     readMinutes: guide.readMinutes,
     checkedAt: guide.checkedAt,
     freshLevel: freshLevel(guide.checkedAt),
-    image: `/card/guide/${guide.slug}.png`,
+    image: `/card/guide/${guide.slug}.webp`,
   }));
 
   const url = absoluteUrl("/guide/");

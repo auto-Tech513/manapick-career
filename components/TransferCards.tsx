@@ -1,4 +1,4 @@
-import { ChevronRight } from "lucide-react";
+import { ChevronRight } from "@/components/LucideIcons";
 import { PhraseText } from "@/components/PhraseTitle";
 import { stations } from "../lib/stations";
 

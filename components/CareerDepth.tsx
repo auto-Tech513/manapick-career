@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight } from '@/components/LucideIcons';
 import { careerEvidenceById, type CareerDossier } from '@/lib/career-dossiers';
 import { networkUrl } from '@/lib/network-shared';
 import licenseLinks from '@/content/license-links.json';

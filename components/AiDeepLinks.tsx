@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight } from "@/components/LucideIcons";
 import deepLinks from "@/content/ai-deep-links.json";
 import { TrackedExternalLink } from "@/components/Tracking";
 
