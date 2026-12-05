@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/cpa-exam-results-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>公認会計士試験の最終合格者は1,687人、最年少は14歳——合格率7.4％と論文式の合格点52.6％、令和8年の結果の読み方</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/tax-accountant-exam-results-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>税理士試験、5科目到達の官報合格は526人——申込者45,954人と、第76回から始まった全受験者への得点通知</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/takken-exam-results-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-05</news:publication_date>
+      <news:title>宅建の合格点は33点、合格率は18.6％——受験者24万6,440人・合格者の平均年齢35.1歳、令和8年度の結果を数字で読む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/vital-statistics-september-2026-preliminary/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-04</news:publication_date>
       <news:title>失業給付を受ける人は467,837人で前年より7.0％減、初回受給者は10.0％減——雇用保険事業月報10月分を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/medical-base-up-wage-interim-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>医療の賃上げは平均4.11％、でも事務職員と看護補助者は目標に届かず——病院の98.4％が届け出たベア評価料の中間実績</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/vital-statistics-2025-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>出生数67万1270人で過去最少、合計特殊出生率は1.14で最低更新——でも婚姻は4066組増え、死亡は5年ぶりに減った2025年確定数</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/protected-persons-september-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-03</news:publication_date>
-      <news:title>生活保護は196万3743人、世帯の55.1％が高齢者世帯——申請も開始も減った9月分、でも障害者・傷病者世帯だけは増えている</news:title>
     </news:news>
   </url>
 </urlset>

@@ -1710,6 +1710,45 @@
       "reviewedByHumanAt": "2026-12-04",
       "reviewEvidence": "git:8dd0dc3",
       "contentSha256": "6ff359b6dbd749568c82a9d4832007f9591c833265a5a0841f81cc9fbe8e58e0"
+    },
+    {
+      "slug": "takken-exam-results-2026",
+      "createdAt": "2026-12-05",
+      "status": "published",
+      "primarySourceId": "retio-takken-results-2026",
+      "sourcePublishedAt": "2026-11-25",
+      "publishedAt": "2026-12-05",
+      "reviewedAt": "2026-12-05",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-05",
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "0d4ba64b58adebe5d019d58e92c73724ddf5deca454e56837acb62730cabf641"
+    },
+    {
+      "slug": "cpa-exam-results-2026",
+      "createdAt": "2026-12-05",
+      "status": "published",
+      "primarySourceId": "cpaaob-cpa-results-2026",
+      "sourcePublishedAt": "2026-11-20",
+      "publishedAt": "2026-12-05",
+      "reviewedAt": "2026-12-05",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-05",
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "7f3cda21baf9f3cc0896c5cabe5b0cea75249ea83e347721a938b79e5085aa02"
+    },
+    {
+      "slug": "tax-accountant-exam-results-2026",
+      "createdAt": "2026-12-05",
+      "status": "published",
+      "primarySourceId": "nta-tax-accountant-exam-2026",
+      "sourcePublishedAt": "2026-11-27",
+      "publishedAt": "2026-12-05",
+      "reviewedAt": "2026-12-05",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-05",
+      "reviewEvidence": "git:cf38ddd",
+      "contentSha256": "e5cef2685323651ba121ecb92376d5e5a902ea27c2601a636846ef3fe309d2fb"
     }
   ]
 }

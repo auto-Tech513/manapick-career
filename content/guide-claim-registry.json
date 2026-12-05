@@ -7001,5 +7001,153 @@
     "text": "配偶者が65歳になると加給年金は打ち切られ、配偶者自身の老齢基礎年金に振替加算が加算される。振替加算の対象は大正15年4月2日から昭和41年4月1日までの間に生まれた人で、額は生年月日により年額243,100円から16,335円まで逓減する。"
    }
   ]
+ },
+ {
+  "guideSlug": "medical-expense-reimbursement-guide",
+  "claims": [
+   {
+    "claimId": "ryoyohi-eligibility",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "kyoukaikenpo-medical-expense-reimbursement"
+    ],
+    "text": "やむを得ずマイナ保険証等を提示できず医療費を全額自己負担した場合などは、加入する保険者に療養費を申請し、保険者がやむを得ないと認めたときに払い戻しを受けられる。"
+   },
+   {
+    "claimId": "ryoyohi-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "kyoukaikenpo-medical-expense-reimbursement"
+    ],
+    "text": "療養費の支給額は、診療報酬点数表に基づいて計算した額（実際に支払った額の方が低いときはその額）から加入者が負担すべき額を差し引いた額で、保険診療が認められていない費用は計算から除かれる。"
+   },
+   {
+    "claimId": "ryoyohi-documents",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "kyoukaikenpo-medical-expense-reimbursement"
+    ],
+    "text": "療養費（立替払）の申請には、健康保険療養費支給申請書に、診療内容を記載した証明書と診療に要した費用を証明した領収書を添付し、加入する保険者へ提出する。"
+   },
+   {
+    "claimId": "ryoyohi-deadline",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "kyoukaikenpo-benefit-application-deadline"
+    ],
+    "text": "療養費を受ける権利は、療養に要した費用を支払った日の翌日から2年で時効になる。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "dismissal-notice-guide",
+  "claims": [
+   {
+    "claimId": "dismissal-notice-30days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-check-roudou-dismissal"
+    ],
+    "text": "使用者が労働者を解雇しようとするときは、原則として少なくとも30日前に予告しなければならず、予告しない場合は30日分以上の平均賃金（解雇予告手当）を支払う必要がある（労働基準法第20条）。"
+   },
+   {
+    "claimId": "dismissal-notice-shortening",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-check-roudou-dismissal",
+     "mhlw-check-roudou-dismissal-qa"
+    ],
+    "text": "解雇の予告の日数が30日に不足する場合は、不足する日数分以上の解雇予告手当を支払うことで足り、予告の日数は手当を支払った日数だけ短縮できる。"
+   },
+   {
+    "claimId": "dismissal-notice-exceptions",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-check-roudou-dismissal-qa"
+    ],
+    "text": "日々雇い入れられる者（1か月を超えて引き続き使用される者を除く）、2か月以内の期間を定めて使用される者（所定の期間を超えて引き続き使用される者を除く）、季節的業務に4か月以内の期間を定めて使用される者、試用期間中の者（14日を超えて引き続き使用される者を除く）には、解雇予告の規定は適用されない。"
+   },
+   {
+    "claimId": "dismissal-notice-exclusion",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-check-roudou-dismissal-qa"
+    ],
+    "text": "天災事変その他やむを得ない事由で事業の継続が不可能となった場合、または労働者の責に帰すべき事由に基づいて解雇する場合は、所轄労働基準監督署長の認定（解雇予告除外認定）を受ければ、予告や解雇予告手当なしに即時解雇ができる。"
+   },
+   {
+    "claimId": "dismissal-validity-abuse",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-check-roudou-dismissal"
+    ],
+    "text": "解雇に客観的に合理的な理由を欠き、社会通念上相当であると認められない場合は、解雇権の濫用としてその解雇は無効になる（労働契約法第16条）。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "child-nursing-leave-guide",
+  "claims": [
+   {
+    "claimId": "nursing-leave-days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-nursing-care-leave"
+    ],
+    "text": "子の看護等休暇は、小学3年生修了までの子を養育する労働者が、1年度に5日まで（対象となる子が2人以上の場合は10日まで）取得でき、時間単位で取得することもできる。"
+   },
+   {
+    "claimId": "nursing-leave-reasons",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-nursing-care-leave"
+    ],
+    "text": "子の看護等休暇を取得できるのは、病気・けがをした子の看護、子に予防接種・健康診断を受けさせる場合、感染症に伴う学級閉鎖等になった子の世話をする場合、子の入園式・卒園式・入学式に参列する場合である。"
+   },
+   {
+    "claimId": "nursing-leave-scope-change",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-nursing-care-leave",
+     "mhlw-childcare-law-amendment-points"
+    ],
+    "text": "2025年4月1日から、子の看護等休暇の対象となる子は小学校就学前から小学3年生修了までに拡大され、感染症に伴う学級閉鎖等への対応と入園式・卒園式への参列が取得事由に追加された。"
+   },
+   {
+    "claimId": "nursing-leave-exclusion",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-05",
+    "sourceIds": [
+     "mhlw-nursing-care-leave",
+     "mhlw-childcare-law-amendment-points"
+    ],
+    "text": "子の看護等休暇は日々雇用される労働者は対象外で、労使協定を締結している場合は週の所定労働日数が2日以下の労働者を対象外にでき、改正により雇用期間6か月未満の労働者は対象外にできなくなった。"
+   }
+  ]
  }
 ]
