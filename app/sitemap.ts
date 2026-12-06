@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { categories, publishedJobs } from "@/content/jobs";
 import { guides, newsItems, newsModifiedAt } from "@/content/editorial";
-import { occupationCatalogSource, publishedOccupationCatalog, publishedOccupationRecord } from "@/content/catalog";
+import { occupationCatalogCategories, occupationCatalogSource, publishedOccupationCatalog, publishedOccupationRecord } from "@/content/catalog";
 import { employerCategories } from "@/lib/employers";
 import { absoluteUrl } from "@/lib/site";
 import profiles from '@/content/professional-careers.json';
@@ -49,6 +49,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }),
     ...employerCategories.map((category) => ({
       url: absoluteUrl(`/employers/${category.key}/`),
+      lastModified: new Date(latest(latestJobCheck ?? "", occupationCatalogSource.datasetUpdatedAt) as string),
+    })),
+    // 職業分類の分野ページ（A-1、2026-12-06）。lastModified は企業例ページと同じ日付根拠を使う。
+    ...occupationCatalogCategories.map((category) => ({
+      url: absoluteUrl(`/fields/${category.key}/`),
       lastModified: new Date(latest(latestJobCheck ?? "", occupationCatalogSource.datasetUpdatedAt) as string),
     })),
     ...publishedOccupationCatalog.map((occupation) => ({
