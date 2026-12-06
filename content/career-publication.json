@@ -97,6 +97,66 @@
       "status": "published",
       "publishedAt": "2026-10-28",
       "firstAppearanceCommit": "a584c9e27c27ef5b8fe6981fa46a5b436aa84def"
+    },
+    {
+      "slug": "certified-public-accountant",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "pharmacist",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "labor-and-social-security-attorney",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "judicial-scrivener",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "administrative-scrivener",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "physical-therapist",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "electrician",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "weather-forecaster",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "pilot",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "construction-manager",
+      "status": "published",
+      "publishedAt": "2026-12-06",
+      "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
     }
   ]
 }
