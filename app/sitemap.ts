@@ -3,6 +3,7 @@ import { categories, publishedJobs } from "@/content/jobs";
 import { guides, newsItems, newsModifiedAt } from "@/content/editorial";
 import { occupationCatalogCategories, occupationCatalogSource, publishedOccupationCatalog, publishedOccupationRecord } from "@/content/catalog";
 import { employerCategories } from "@/lib/employers";
+import { guideTopics, topicForCategory } from "@/lib/guide-topics";
 import { absoluteUrl } from "@/lib/site";
 import profiles from '@/content/professional-careers.json';
 import { publishedDataArticles } from "@/lib/data-room";
@@ -45,6 +46,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       return {
         url: absoluteUrl(`/category/${category.key}/`),
         ...(categoryCheck ? { lastModified: new Date(categoryCheck) } : {}),
+      };
+    }),
+    ...guideTopics.map((topic) => {
+      const topicCheck = latest(...guides.filter((guide) => topicForCategory(guide.category) === topic.id).map((guide) => guide.checkedAt));
+      return {
+        url: absoluteUrl(`/guide/topic/${topic.id}/`),
+        ...(topicCheck ? { lastModified: new Date(topicCheck) } : {}),
       };
     }),
     ...employerCategories.map((category) => ({
