@@ -316,6 +316,26 @@ if (!includeDraftPreviews && fs.existsSync(publicGuideDirectory)) {
 }
 const shopSource = fs.readFileSync(path.join(root, "content/shop-products.ts"), "utf8");
 const shopCheckedAt = shopSource.match(/checkedAt:\s*"([^"]+)"/)?.[1] ?? checkedAtMatch[1];
+// ガイドのテーマ別LP（/guide/topic/[key]/）のOG。テーマ定義と変換は lib/guide-topics.ts と同じ内容。
+const guideTopicLabels = [
+  ["check", "はじめの確認"],
+  ["diff", "職業の違い"],
+  ["try", "小さく試す"],
+  ["learn", "学びを組み立てる"],
+  ["ai", "AIと仕事を見直す"],
+  ["qualification", "資格・応募へつなぐ"],
+];
+function guideTopicForCategory(category) {
+  if (category === "職業の違い") return "diff";
+  if (["AI活用", "AI検証"].includes(category)) return "ai";
+  if (["資格と応募", "資格の確認"].includes(category)) return "qualification";
+  if (["学び方", "学習ルート", "学習計画", "学習設計", "動画学習", "上達確認", "講座比較"].includes(category)) return "learn";
+  if (["職業を試す", "成果物づくり", "経験の棚卸し", "経験の伝え方"].includes(category)) return "try";
+  return "check";
+}
+function guideTopicLatestDate(key) {
+  return guides.filter((item) => guideTopicForCategory(item.label) === key).reduce((latest, item) => (item.date > latest ? item.date : latest), "") || "公開前確認中";
+}
 const staticPages = [
   ...Object.entries(categoryLabels).map(([key, label]) => ({
     slug: `category-${key}`,
@@ -323,6 +343,13 @@ const staticPages = [
     label: "カテゴリ別一覧",
     date: checkedAtMatch[1],
     type: "CATEGORY",
+  })),
+  ...guideTopicLabels.map(([key, label]) => ({
+    slug: `guide-topic-${key}`,
+    title: `${label}のガイド`,
+    label: "テーマ別一覧",
+    date: guideTopicLatestDate(key),
+    type: "GUIDE",
   })),
   {
     slug: "shop",
