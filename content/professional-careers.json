@@ -37,6 +37,96 @@
       "recordNumber": "131",
       "researchedAt": "2026-10-27",
       "humanReview": false
+    },
+    {
+      "slug": "certified-public-accountant",
+      "name": "公認会計士",
+      "categoryLabel": "士業・会計",
+      "summary": "企業が公表する財務諸表が適正かどうかを、独立した第三者の立場で監査し証明する会計の専門家。監査法人に勤務する人が多く、税理士登録による税務や経営コンサルティングを担う人もいる。試験合格後の業務補助と実務補習を経て登録される。",
+      "recordNumber": "90",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "pharmacist",
+      "name": "薬剤師",
+      "categoryLabel": "医療・薬剤",
+      "summary": "薬学の専門家として、病院や薬局で調剤や服薬指導、医薬品の管理を行う医療職。処方の確認から患者への説明までを担い、製薬企業や行政機関で働く人もいる。6年制薬学課程を卒業し、国家試験に合格して免許登録を受ける。",
+      "recordNumber": "158",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "labor-and-social-security-attorney",
+      "name": "社会保険労務士",
+      "categoryLabel": "士業・人事労務",
+      "summary": "労働保険・社会保険の手続などを企業に代わって行い、人事労務の相談・指導にあたる専門家。申請書や届出書の作成と提出の代行、就業規則の整備支援などが仕事で、試験合格後に名簿登録を受けて独立開業する人が多い。",
+      "recordNumber": "83",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "judicial-scrivener",
+      "name": "司法書士",
+      "categoryLabel": "士業・法律",
+      "summary": "不動産や会社の登記を代理し、裁判所に提出する書類を作成する法律手続の専門家。認定を受けた司法書士は簡易裁判所の訴訟代理も行う。国家試験に合格し、司法書士名簿への登録と司法書士会への入会を経て働く。",
+      "recordNumber": "84",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "administrative-scrivener",
+      "name": "行政書士",
+      "categoryLabel": "士業・行政手続",
+      "summary": "県庁や市町村役場、警察署など官公署に提出する書類を作成し、提出手続を代理・代行する専門家。許認可、自動車登録、在留資格など扱う書類は多岐にわたる。資格を取得し、行政書士会に登録・入会して働く。",
+      "recordNumber": "85",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "physical-therapist",
+      "name": "理学療法士（PT）",
+      "categoryLabel": "医療・リハビリ",
+      "summary": "身体に障害がある人などの運動機能の回復や維持・向上を図り、自立した日常生活を支援する医療技術者。医師の指示の下で運動療法や物理療法を行う。養成校で3年以上学び、国家試験に合格して免許を取得する。",
+      "recordNumber": "167",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "electrician",
+      "name": "電気工事士",
+      "categoryLabel": "建設・電気",
+      "summary": "建物へ電気を届ける設備の工事を行う技能職。変電設備の据え付け、幹線の敷設、分電盤や配線、コンセント・照明器具の取り付けなどを担う。第一種・第二種の電気工事士資格を持ち、図面を読んでグループで作業する。",
+      "recordNumber": "46",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "weather-forecaster",
+      "name": "気象予報士",
+      "categoryLabel": "気象・防災",
+      "summary": "気象観測データや数値予報資料を総合的に解析し、気象予報を行う専門家。気象庁や民間気象会社、放送局などで予報の作成と解説を担う。国家試験に合格し、気象庁長官への登録を経て気象予報士となる。",
+      "recordNumber": "94",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "pilot",
+      "name": "パイロット",
+      "categoryLabel": "運輸・航空",
+      "summary": "旅客機を操縦し、乗客や貨物を安全に運ぶ運航乗務員。機長は飛行の全責任を負い、副操縦士と協力して操縦や管制との通信、計器の監視を行う。定期運送用操縦士の技能証明を受け、航空会社や航空大学校で訓練を積む。",
+      "recordNumber": "189",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
+    },
+    {
+      "slug": "construction-manager",
+      "name": "建築施工管理技術者",
+      "categoryLabel": "建設・施工管理",
+      "summary": "住宅や学校、オフィスビルなどの建築現場で、施工が適正かつ計画通りに行われるよう監督・指導する技術者。施工計画の立案から品質・安全・工程の管理、発注者への引き渡しまでを担い、建設会社など多方面で働く。",
+      "recordNumber": "21",
+      "researchedAt": "2026-12-06",
+      "humanReview": false
     }
   ]
 }
