@@ -91,6 +91,7 @@ export default function NetworkFooter() {
           <Link href="/operator/">運営者</Link>
           <Link href="/privacy/">プライバシー</Link>
           <Link href="/affiliate/">広告・PR</Link>
+          <Link href="/business/">法人向け</Link>
           <Link href="/disclaimer/">免責事項</Link>
           <Link href="/contact/">お問い合わせ</Link>
           <span>© manapick career</span>

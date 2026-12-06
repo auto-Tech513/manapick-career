@@ -42,6 +42,7 @@ export const menuSections: MenuSection[] = [
       { href: "/contact/", label: "訂正・お問い合わせ", description: "誤りの報告と問い合わせ" },
       { href: "/operator/", label: "運営者情報", description: "運営体制と姉妹サイトの役割" },
       { href: "/affiliate/", label: "広告・アフィリエイト", description: "PR表示と紹介料の方針" },
+      { href: "/business/", label: "法人向けメニュー", description: "広告・PRのご相談の窓口" },
       { href: "/disclaimer/", label: "免責事項", description: "保証しないことと確認のお願い" },
       { href: "/privacy/", label: "プライバシーポリシー", description: "アクセス解析・Cookieの扱い" },
     ],
