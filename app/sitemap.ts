@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { categories, publishedJobs } from "@/content/jobs";
-import { guides, newsItems, newsModifiedAt } from "@/content/editorial";
+import { guides, newsItems, newsModifiedAt, publishedNews } from "@/content/editorial";
+import { NEWS_TOPIC_KEYS, NEWS_TOPICS, newsTopic } from "@/lib/news-topics";
 import { occupationCatalogCategories, occupationCatalogSource, publishedOccupationCatalog, publishedOccupationRecord } from "@/content/catalog";
 import { employerCategories } from "@/lib/employers";
 import { absoluteUrl } from "@/lib/site";
@@ -64,6 +65,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...publishedJobs.map((job) => ({ url: absoluteUrl(`/career/${job.slug}/`), lastModified: new Date(latest(job.checkedAt, ...profiles.items.map(item=>item.researchedAt))!) })),
     ...guides.map((guide) => ({ url: absoluteUrl(`/guide/${guide.slug}/`), lastModified: new Date(guide.checkedAt) })),
     ...newsItems.map((x) => ({ url: absoluteUrl(`/news/${x.slug}/`), lastModified: new Date(newsModifiedAt(x)) })),
+    // ニュースの分類ページ（A-1、2026-12-06）。lastModified はその分類の記事の最新 newsModifiedAt を使う。
+    ...NEWS_TOPICS.map((topic) => {
+      const topicLatest = latest(...publishedNews.filter((item) => newsTopic(item) === topic).map(newsModifiedAt));
+      return {
+        url: absoluteUrl(`/news/topic/${NEWS_TOPIC_KEYS[topic]}/`),
+        ...(topicLatest ? { lastModified: new Date(topicLatest) } : {}),
+      };
+    }),
     // データ室の記事は status が "published" のものだけ載せる（下書き・見本は載せない）
     ...publishedDataArticles.map((article) => ({ url: absoluteUrl(`/data/${article.slug}/`), lastModified: new Date(article.checkedAt) })),
   ];

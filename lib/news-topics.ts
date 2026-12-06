@@ -3,7 +3,7 @@
  * 記事データの kind（似た名前が多く、1件だけの分類も多い）は変えずに残し、
  * 一覧の絞り込み・カードの札・パンくずでは、ここで決めた少数の分類にまとめて表示する。
  * kind は本文ハッシュ・RSS・JSON-LD（articleSection）・OG 画像で使われるため書き換えない。
- * ニュースの分類ページ（URL）は元から無いため、転送は不要。
+ * 分類ページは /news/topic/[key]/ にある（A-1、2026-12-06 新設。キーは NEWS_TOPIC_KEYS）。
  */
 export const NEWS_TOPICS = [
   "雇用・求人",
@@ -16,6 +16,21 @@ export const NEWS_TOPICS = [
 ] as const;
 
 export type NewsTopic = (typeof NEWS_TOPICS)[number];
+
+/** 分類ページ（/news/topic/[key]/）の URL 用キー。/category/[key]/ の ASCII スラッグの前例に倣う（A-1、2026-12-06）。 */
+export const NEWS_TOPIC_KEYS: Record<NewsTopic, string> = {
+  "雇用・求人": "employment",
+  "賃金・物価": "wages",
+  "働き方・制度": "work-style",
+  "学び直し・資格": "learning",
+  "AI・デジタル": "ai-digital",
+  "新卒・就職": "new-graduates",
+  "白書・産業動向": "whitepaper",
+};
+
+export function newsTopicByKey(key: string): NewsTopic | undefined {
+  return NEWS_TOPICS.find((topic) => NEWS_TOPIC_KEYS[topic] === key);
+}
 
 /** 元の kind → 表示用の分類 */
 const TOPIC_BY_KIND: Record<string, NewsTopic> = {
