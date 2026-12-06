@@ -44,6 +44,7 @@ if (args.has("--internal")) {
       if (!publishedOccupationIds.has(match[1])) failures.push(`${publicFile} exposes unreviewed occupation ${match[1]}`);
     }
     for (const match of body.matchAll(/\/news\/([^/\s<]+)\//g)) {
+      if (match[1] === "topic") continue;
       if (!publishedNewsSlugs.has(match[1])) failures.push(`${publicFile} exposes unreviewed news ${match[1]}`);
     }
   }
