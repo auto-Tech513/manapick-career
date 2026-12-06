@@ -1749,6 +1749,45 @@
       "reviewedByHumanAt": "2026-12-05",
       "reviewEvidence": "git:cf38ddd",
       "contentSha256": "e5cef2685323651ba121ecb92376d5e5a902ea27c2601a636846ef3fe309d2fb"
+    },
+    {
+      "slug": "influenza-week48-2026",
+      "createdAt": "2026-12-06",
+      "status": "published",
+      "primarySourceId": "mhlw-influenza-week48-2026",
+      "sourcePublishedAt": "2026-12-04",
+      "publishedAt": "2026-12-06",
+      "reviewedAt": "2026-12-06",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-06",
+      "reviewEvidence": "git:0c56d40",
+      "contentSha256": "63fb695e13147e6df7418d8ba6f93e56aaef38f866f6a94c8cd79d7cce90d4e1"
+    },
+    {
+      "slug": "architect-exam-results-2026",
+      "createdAt": "2026-12-06",
+      "status": "published",
+      "primarySourceId": "jaeic-architect-exam-results-2026",
+      "sourcePublishedAt": "2026-12-03",
+      "publishedAt": "2026-12-06",
+      "reviewedAt": "2026-12-06",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-06",
+      "reviewEvidence": "git:0c56d40",
+      "contentSha256": "fe16bfe4b4d1a375406fbac0211355308873fc949b59ef690265e2819dcfd444"
+    },
+    {
+      "slug": "lodging-travel-october-2026",
+      "createdAt": "2026-12-06",
+      "status": "published",
+      "primarySourceId": "jta-lodging-2026-10-prelim",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-12-06",
+      "reviewedAt": "2026-12-06",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-06",
+      "reviewEvidence": "git:0c56d40",
+      "contentSha256": "a10b175f6b5b0ff8d6e57b270e2a2cfef66871b4fc24e419ddee21d415d9d17d"
     }
   ]
 }

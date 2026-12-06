@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/lodging-travel-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>10月の宿泊は5,684万人泊、外国人が1,627万人泊で3割近く——客室稼働率66.1%、観光庁の第1次速報を読む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/influenza-week48-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>定点15.74人、学級閉鎖は817件——インフルエンザ第48週、昨年の大流行と違う今年の広がり方と働く親の欠勤段取り</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/architect-exam-results-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-06</news:publication_date>
+      <news:title>二級建築士の最終合格率は23.9%、受験者の4人に3人は届かない——製図47.6%・学科42.5%、令和8年の公式結果を読む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/cpa-exam-results-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-05</news:publication_date>
       <news:title>宅建の合格点は33点、合格率は18.6％——受験者24万6,440人・合格者の平均年齢35.1歳、令和8年度の結果を数字で読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/vital-statistics-september-2026-preliminary/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>9月の出生は59,194人、婚姻は1.4％増・離婚は9.8％減——人口動態速報が映す働き手の母数のいま</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/corporate-service-prices-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>企業向けサービス価格は前年比4.2％上昇、派遣は3.8％・職業紹介は4.0％上昇——日銀10月速報が映す「人の値段」の上がり方</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/employment-insurance-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-04</news:publication_date>
-      <news:title>失業給付を受ける人は467,837人で前年より7.0％減、初回受給者は10.0％減——雇用保険事業月報10月分を読む</news:title>
     </news:news>
   </url>
 </urlset>

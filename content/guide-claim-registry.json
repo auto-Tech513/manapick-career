@@ -7149,5 +7149,130 @@
     "text": "子の看護等休暇は日々雇用される労働者は対象外で、労使協定を締結している場合は週の所定労働日数が2日以下の労働者を対象外にでき、改正により雇用期間6か月未満の労働者は対象外にできなくなった。"
    }
   ]
+ },
+ {
+  "guideSlug": "workers-compensation-disability-benefit-guide",
+  "claims": [
+   {
+    "claimId": "rousai-disability-pension-range",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-rousai-benefits-overview"
+    ],
+    "text": "障害（補償）等年金は、傷病が治ゆ（症状固定）した後に障害等級第1級から第7級に該当する障害が残った場合に、障害の程度に応じ給付基礎日額の313日分から131日分が支給される。"
+   },
+   {
+    "claimId": "rousai-disability-lump-range",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-rousai-benefits-overview"
+    ],
+    "text": "障害（補償）等一時金は、障害等級第8級から第14級に該当する障害が残った場合に、障害の程度に応じ給付基礎日額の503日分から56日分が支給される。"
+   },
+   {
+    "claimId": "rousai-disability-special-payment",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-rousai-benefits-overview"
+    ],
+    "text": "障害特別支給金は、年金対象の場合は342万円から159万円までの一時金、一時金対象の場合は65万円から8万円までの一時金である（令和8年4月1日現在）。"
+   },
+   {
+    "claimId": "rousai-disability-claim-office",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "fukui-roudoukyoku-rousai-shougai"
+    ],
+    "text": "障害（補償）等給付の請求は、所轄の労働基準監督署長へ請求書を提出して行う。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "flextime-settlement-period-guide",
+  "claims": [
+   {
+    "claimId": "flextime-overtime-frame",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-flextime-seisan-kikan"
+    ],
+    "text": "フレックスタイム制における時間外労働は、清算期間における法定労働時間の総枠を超えた時間である。"
+   },
+   {
+    "claimId": "flextime-period-cap",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-flextime-seisan-kikan"
+    ],
+    "text": "フレックスタイム制の清算期間の上限は3か月である。"
+   },
+   {
+    "claimId": "flextime-50hour-rule",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-flextime-seisan-kikan"
+    ],
+    "text": "清算期間が1か月を超える場合は、清算期間全体で週平均40時間以内であることに加え、1か月ごとに週平均50時間以内であることが必要である。"
+   },
+   {
+    "claimId": "flextime-filing-penalty",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "mhlw-flextime-seisan-kikan"
+    ],
+    "text": "清算期間が1か月を超える場合は労使協定を労働基準監督署へ届け出る必要があり、届出をしない場合は30万円以下の罰金の可能性がある。1か月以内の場合は届出は不要である。"
+   }
+  ]
+ },
+ {
+  "guideSlug": "pension-split-on-divorce-guide",
+  "claims": [
+   {
+    "claimId": "pension-split-deadline",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "nenkin-rikon-nenkin-bunkatsu"
+    ],
+    "text": "離婚時の年金分割の請求は、原則として離婚等をした日の翌日から5年以内に行う必要があり、令和8年4月1日前に離婚等をした場合は2年以内である。"
+   },
+   {
+    "claimId": "pension-split-agreement",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "nenkin-rikon-nenkin-bunkatsu"
+    ],
+    "text": "合意分割は、婚姻期間中の厚生年金記録について、当事者の合意または裁判手続きにより定めた按分割合で分割する制度である。"
+   },
+   {
+    "claimId": "pension-split-category3",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-06",
+    "sourceIds": [
+     "nenkin-rikon-nenkin-bunkatsu"
+    ],
+    "text": "3号分割は、平成20年4月1日以後の第3号被保険者期間中の厚生年金記録について2分の1ずつ分割する制度で、相手の合意は不要であり、合意分割の請求があったときは3号分割の請求があったものとみなされる。"
+   }
+  ]
  }
 ]
