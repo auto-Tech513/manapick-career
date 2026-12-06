@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /shop/ はページに表示している掲載内容の確認日（careerShopPolicy.checkedAt）を使う。
     "/shop/": careerShopPolicy.checkedAt,
   };
-  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/contact/", "/all/"];
+  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/contact/", "/business/", "/all/"];
 
   return [
     ...fixed.map((path) => ({
