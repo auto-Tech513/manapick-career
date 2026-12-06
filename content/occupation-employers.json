@@ -53,134 +53,49 @@
     {
       "catalogId": "319",
       "slug": "data-analyst"
-    }
-  ],
-  "items": [
+    },
     {
       "catalogId": "89",
-      "employers": [
-        {
-          "name": "有限責任 あずさ監査法人",
-          "role": "会計士",
-          "description": "監査法人で監査業務と付随業務を担う職種の例。",
-          "source": {
-            "title": "会計士定期採用の募集要項",
-            "url": "https://www.recruit.azsa.or.jp/information/recruiting/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "明治安田生命保険相互会社",
-          "role": "企業内公認会計士",
-          "description": "保険会社内で決算、監査法人・監督官庁への対応などに関わる職種の例。",
-          "source": {
-            "title": "公認会計士の職種紹介",
-            "url": "https://www.meijiyasuda-saiyo.com/career/job/accountant/",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "83",
-      "employers": [
-        {
-          "name": "JFD司法書士法人",
-          "role": "司法書士業務",
-          "description": "不動産・法人登記などを扱う司法書士法人の業務例。",
-          "source": {
-            "title": "仕事を知る",
-            "url": "https://ss.jfd.jp/recruit/job/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "司法書士法人ふなざき総合事務所",
-          "role": "司法書士有資格者",
-          "description": "司法書士有資格者の職種を掲載する司法書士法人の例。",
-          "source": {
-            "title": "採用情報",
-            "url": "https://www.funazaki-office.com/recruit/",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "84",
-      "employers": [
-        {
-          "name": "さむらい行政書士法人",
-          "role": "行政書士",
-          "description": "外国人の就労に関わる在留資格手続きなどを扱う行政書士法人の職種例。",
-          "source": {
-            "title": "中途行政書士の職種紹介",
-            "url": "https://samurai-law.com/recruiting/recruit/career/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "行政書士法人 ORCA",
-          "role": "行政書士",
-          "description": "全国17か所にオフィスを構え相続を専門とする行政書士法人で、行政書士として相談業務を担当する。相続手続きや遺言書作成、書類作成、申請書類の代理業務を行い、行政書士の資格が必須の募集。",
-          "source": {
-            "title": "行政書士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3102013100361",
-            "checkedAt": "2026-11-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "82",
-      "employers": [
-        {
-          "name": "社会保険労務士法人プロジェスト",
-          "role": "社会保険労務士",
-          "description": "人事労務相談や社会保険・労働保険の手続き等を担う法人の例。",
-          "source": {
-            "title": "採用情報",
-            "url": "https://www.proggest-sharou.or.jp/recruit/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "社会保険労務士法人LIA",
-          "role": "社会保険労務士業務",
-          "description": "社会保険手続きや就業規則作成、給与計算などに関わる法人の例。",
-          "source": {
-            "title": "採用情報",
-            "url": "https://www.lia-office.com/recruit/",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
+      "slug": "certified-public-accountant"
     },
     {
       "catalogId": "157",
-      "employers": [
-        {
-          "name": "日本調剤株式会社",
-          "role": "薬剤師",
-          "description": "調剤薬局を展開し、薬剤師を採用している企業の例。",
-          "source": {
-            "title": "人材マネジメント",
-            "url": "https://www.nicho.co.jp/corporate/sustainability/esg/human/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "アイングループ",
-          "role": "薬剤師",
-          "description": "グループの調剤薬局で処方箋に対応する薬剤師の職種例。",
-          "source": {
-            "title": "アイン薬局 薬剤師求人について",
-            "url": "https://hrmos.co/pages/ain/jobs/0000007_2",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
+      "slug": "pharmacist"
     },
+    {
+      "catalogId": "82",
+      "slug": "labor-and-social-security-attorney"
+    },
+    {
+      "catalogId": "83",
+      "slug": "judicial-scrivener"
+    },
+    {
+      "catalogId": "84",
+      "slug": "administrative-scrivener"
+    },
+    {
+      "catalogId": "166",
+      "slug": "physical-therapist"
+    },
+    {
+      "catalogId": "45",
+      "slug": "electrician"
+    },
+    {
+      "catalogId": "93",
+      "slug": "weather-forecaster"
+    },
+    {
+      "catalogId": "187",
+      "slug": "pilot"
+    },
+    {
+      "catalogId": "21",
+      "slug": "construction-manager"
+    }
+  ],
+  "items": [
     {
       "catalogId": "26",
       "employers": [
@@ -201,31 +116,6 @@
           "source": {
             "title": "大工の求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1007002466961",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "45",
-      "employers": [
-        {
-          "name": "株式会社きんでん",
-          "role": "一般内線工事",
-          "description": "ビルや工場、ホテル、病院などの建物の電気設備をつくる仕事で、配管・配線工事、照明器具や通信機器の取付工事、監視・制御設備工事を行う。同社では電気工事士の資格取得を経て入社した社員が照明・コンセントの配線や点灯チェックを行う例も紹介されている。",
-          "source": {
-            "title": "一般内線工事 | 職種紹介 | 施工系採用 | 採用情報 [きんでん]",
-            "url": "https://www.kinden.co.jp/recruit/highschool/occupations/extension/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "協和電気工業株式会社",
-          "role": "電気工事士",
-          "description": "愛知県名古屋市に本社を置く電気工事会社で、民間自動車部品工場の電気設備工事や受変電設備工事、ビル・マンション等の電気設備工事を担当する。就業場所は大府市・安城市・豊田市にある工場などで、お客様の工場担当者と打ち合わせ、見積書を作成してから工事を行う。",
-          "source": {
-            "title": "電気工事士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2301032378761",
             "checkedAt": "2026-11-14"
           }
         }
@@ -512,31 +402,6 @@
       ]
     },
     {
-      "catalogId": "166",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "理学療法士",
-          "description": "リハビリテーション部で個々の患者に理学療法を提供する。理学療法診療のほか、三次元動作分析測定、心肺運動負荷試験補助、臨床研究における運動機能評価・運動指導を行う。",
-          "source": {
-            "title": "リハビリテーション部 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/pt/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人 昌峰会 加藤病院",
-          "role": "理学療法士",
-          "description": "名古屋市千種区の病院で、法人内における理学療法士業務全般を担う。外来、病棟、訪問リハ、介護部門等での業務がある。回復期リハビリテーション病床34床を持つ療養型医療施設で、通所リハビリテーションも併設している。",
-          "source": {
-            "title": "理学療法士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2301032509561",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "167",
       "employers": [
         {
@@ -732,31 +597,6 @@
             "title": "タクシー乗務員の求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2701046572861",
             "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "187",
-      "employers": [
-        {
-          "name": "全日本空輸株式会社（ANA）",
-          "role": "運航乗務職",
-          "description": "お客様を安全かつ快適に目的地に届ける使命を担うパイロットの例。乗務前には航路・気象・機材の情報を確認してフライトの方針を決め、運航の責任者として安全を最優先に運航を支える。",
-          "source": {
-            "title": "運航乗務職｜職種紹介｜ANA 採用情報",
-            "url": "https://www.ana.co.jp/group/recruit/ana-recruit/newgrads/pilot/career/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "日本航空株式会社（JAL）",
-          "role": "運航乗務職（自社養成パイロット）",
-          "description": "入社後は地上業務の実習で運航を支える仕事を学び、国内と米国アリゾナ州フェニックスでの訓練を経て副操縦士を目指す例。副操縦士として国内・国際線に乗務し、機長昇格後は教官や部門のリーダーも担う。",
-          "source": {
-            "title": "職種紹介（自社養成パイロット）｜仕事・人｜新卒既卒採用サイト｜JAL",
-            "url": "https://www.job-jal.com/work-people/jobtype2/",
-            "checkedAt": "2026-11-16"
           }
         }
       ]
@@ -1782,31 +1622,6 @@
       ]
     },
     {
-      "catalogId": "21",
-      "employers": [
-        {
-          "name": "鹿島建設株式会社",
-          "role": "建築技術系",
-          "description": "建築工事における計画、見積り、調達、工務、施工管理、BIM・デジタル技術の研究開発などを担う職種。同社の担当業務の説明では、現場（施工管理）は施工計画・各工程の発注、工程管理、資材・機材の調達、予算・品質・安全・環境管理などとされている。",
-          "source": {
-            "title": "総合職 採用情報｜新卒採用情報｜鹿島建設株式会社",
-            "url": "https://www.kajima.co.jp/prof/recruit/new/information/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "有限会社建徳",
-          "role": "建築施工管理",
-          "description": "群馬県沼田市の工務店で、現場代理人及び主任技術者として建築工事の管理業務に従事する。個人住宅等の新築及び増改築工事が中心で、施工・写真管理や書類作成のほか、見積り作成、CAD図面作成なども担う。",
-          "source": {
-            "title": "建築施工管理の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1007002465861",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "22",
       "employers": [
         {
@@ -2011,31 +1826,6 @@
           "source": {
             "title": "補償コンサルタントの求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4301027068661",
-            "checkedAt": "2026-11-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "93",
-      "employers": [
-        {
-          "name": "一般財団法人日本気象協会",
-          "role": "気象予報士",
-          "description": "経験豊富な先任気象予報士が気象予測の実務を行い、全国のテレビ局・ラジオ局で気象情報を伝える気象キャスターに対し、実践的な知識の指導や技術力向上のサポートを行う。",
-          "source": {
-            "title": "日本気象協会からのお知らせ：気象キャスター募集のお知らせ",
-            "url": "https://www.jwa.or.jp/wp-content/uploads/2017/11/69d3a08f33677fa853627e4973030ffb.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 ウェザーニューズ",
-          "role": "気象キャスター・気象デスク",
-          "description": "民間気象会社ウェザーニューズのキャスター採用による例。気象予報士の資格が必須で、提携するキャスター専門事務所に所属し、国内の放送局へ派遣されて気象キャスターや気象デスクとして番組で気象解説を担う。",
-          "source": {
-            "title": "キャスター採用（ウェザーニューズ）",
-            "url": "https://jp.weathernews.com/recruit/caster/",
             "checkedAt": "2026-11-15"
           }
         }
