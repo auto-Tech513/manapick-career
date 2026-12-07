@@ -157,6 +157,66 @@
       "status": "published",
       "publishedAt": "2026-12-06",
       "firstAppearanceCommit": "37461343bbb6ab9363b1075ca566a618433a489a"
+    },
+    {
+      "slug": "dental-hygienist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "veterinarian",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "patent-attorney",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "dental-technician",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "land-house-surveyor",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "real-estate-appraiser",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "customs-broker",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "surveyor",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "paramedic",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "social-worker",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
     }
   ]
 }
