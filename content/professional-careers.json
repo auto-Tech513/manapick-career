@@ -127,6 +127,96 @@
       "recordNumber": "21",
       "researchedAt": "2026-12-06",
       "humanReview": false
+    },
+    {
+      "slug": "dental-hygienist",
+      "name": "歯科衛生士",
+      "categoryLabel": "医療・歯科",
+      "summary": "歯科医師の直接指導の下で、虫歯や歯周疾患の予防処置、診療の補助、歯科保健指導を行う医療職。歯科診療所を中心に、病院や保健所、訪問の現場でも働く。養成機関を卒業し、国家試験に合格して免許を取得する。",
+      "recordNumber": "166",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "veterinarian",
+      "name": "獣医師",
+      "categoryLabel": "医療・動物",
+      "summary": "動物の病気や傷の治療、伝染病の予防を行う専門職。動物病院の臨床のほか、食肉衛生検査や検疫などの公衆衛生、医薬品開発まで分野は広い。6年間の獣医学教育を履修し、国家試験に合格して免許の登録を受ける。",
+      "recordNumber": "223",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "patent-attorney",
+      "name": "弁理士",
+      "categoryLabel": "士業・知的財産",
+      "summary": "特許・意匠・商標など知的財産について、特許庁への出願手続の代理や権利取得の相談を行う専門職。特許事務所や企業の知的財産部門で働き、独立開業も多い。試験に合格し、実務修習を修了して登録する。",
+      "recordNumber": "91",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "dental-technician",
+      "name": "歯科技工士",
+      "categoryLabel": "医療・歯科",
+      "summary": "歯科医師の指示に従って義歯やクラウンなどの人工の歯を製作・修理する医療職。歯科技工所や歯科診療所で働き、独立開業もできる。教育機関で2年以上学んで国家試験に合格し、登録機関への申請を経て免許が交付される。",
+      "recordNumber": "165",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "land-house-surveyor",
+      "name": "土地家屋調査士",
+      "categoryLabel": "士業・登記測量",
+      "summary": "土地や建物の調査と測量を行い、法務局の登記簿の表題部に関する登記申請手続を代理する専門職。独立開業が中心で、筆界特定にも関わる。試験に合格し、連合会への登録と調査士会への入会を経て働く。",
+      "recordNumber": "86",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "real-estate-appraiser",
+      "name": "不動産鑑定士",
+      "categoryLabel": "士業・不動産",
+      "summary": "不動産鑑定評価基準に基づいて土地や建物の適正な価格を求める専門職。鑑定事務所や金融機関で働き、独立開業もする。試験に合格し、実務修習を修了して国土交通大臣の登録を受ける。",
+      "recordNumber": "93",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "customs-broker",
+      "name": "通関士",
+      "categoryLabel": "貿易・通関",
+      "summary": "輸出入の際に税関へ提出する通関書類の審査や申告を行う専門職。通関業者は営業所に通関士を置く義務があり、通関業務の中核を担う。国家試験に合格して資格を得る。受験に学歴・年齢などの制限はない。",
+      "recordNumber": "202",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "surveyor",
+      "name": "測量士",
+      "categoryLabel": "建設・測量",
+      "summary": "土木・建築工事にあたり土地の位置や形状を正確に測量する技術者。基本測量や公共測量に従事するには資格が必要で、国土地理院に登録して測量士と認められる。測量事務所、建設会社、官公庁など活躍の場は広い。",
+      "recordNumber": "24",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "paramedic",
+      "name": "救急救命士",
+      "categoryLabel": "医療・救急",
+      "summary": "救急現場と搬送中に医師の指示の下で救急救命処置を行う医療職。多くは消防署に勤務して救急車に乗務し、病院で働く人も増えている。国家試験に合格して免許を得る。",
+      "recordNumber": "401",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "social-worker",
+      "name": "福祉ソーシャルワーカー",
+      "categoryLabel": "福祉・相談援助",
+      "summary": "社会生活に困難のある人々の相談に乗り、制度やサービスにつないで自立を支える専門職。病院の医療ソーシャルワーカーや施設の生活相談員などとして働き、社会福祉士の資格を取得していることが多い。",
+      "recordNumber": "409",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
     }
   ]
 }

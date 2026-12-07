@@ -93,6 +93,46 @@
     {
       "catalogId": "21",
       "slug": "construction-manager"
+    },
+    {
+      "catalogId": "165",
+      "slug": "dental-hygienist"
+    },
+    {
+      "catalogId": "221",
+      "slug": "veterinarian"
+    },
+    {
+      "catalogId": "90",
+      "slug": "patent-attorney"
+    },
+    {
+      "catalogId": "164",
+      "slug": "dental-technician"
+    },
+    {
+      "catalogId": "85",
+      "slug": "land-house-surveyor"
+    },
+    {
+      "catalogId": "92",
+      "slug": "real-estate-appraiser"
+    },
+    {
+      "catalogId": "200",
+      "slug": "customs-broker"
+    },
+    {
+      "catalogId": "24",
+      "slug": "surveyor"
+    },
+    {
+      "catalogId": "376",
+      "slug": "paramedic"
+    },
+    {
+      "catalogId": "384",
+      "slug": "social-worker"
     }
   ],
   "items": [
@@ -371,31 +411,6 @@
           "source": {
             "title": "臨床工学技士の求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2804011577461&kjhyoKjKbn=1&kjhyoDtiID=&kjhyoKsNo=",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "165",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "歯科衛生士",
-          "description": "歯科・口腔外科・矯正歯科外来で歯科診療の補助、歯科疾患の予防処置、歯科保健指導を行う。周術期等口腔機能管理外来では全身麻酔を受ける患者の口腔内チェックと入院中の口腔機能管理を担う。",
-          "source": {
-            "title": "歯科技工士・歯科衛生士 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/dental/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人 川上歯科医院",
-          "role": "歯科衛生士",
-          "description": "歯科医師の指示で歯石の除去やフッ素塗布などの予防処置を行い、患者への歯磨き指導や歯の健康指導、治療の準備を担当する。",
-          "source": {
-            "title": "歯科衛生士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4401025113761&kjhyoKjKbn=1&kjhyoDtiID=&kjhyoKsNo=",
             "checkedAt": "2026-11-14"
           }
         }
@@ -1097,31 +1112,6 @@
       ]
     },
     {
-      "catalogId": "164",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "歯科技工士",
-          "description": "患者の口腔顎顔面疾患の治療に用いる補綴物・充塡物・治療用装置・装具などを製作・加工・修理する。手術後の保護やリハビリテーションに関わる製作物の作製、外注製作技工に関する発注・納入・品質管理業務も行う。",
-          "source": {
-            "title": "歯科技工士・歯科衛生士 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/dental/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 サクラ歯研",
-          "role": "歯科技工士（有床義歯部門）",
-          "description": "大阪府堺市の歯科技工所で、有床義歯部門の歯科技工作業を担当する。デンチャー作成（フルデンチャー・パーシャルデンチャー）やバイトプレート作成が仕事。歯科技工士が28名在籍しており、歯科技工業では比較的大手の企業としている。",
-          "source": {
-            "title": "歯科技工士（有床義歯部門）の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2708020210661",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "169",
       "employers": [
         {
@@ -1187,31 +1177,6 @@
             "title": "飼育の日2021〜コロナに負けるな！飼料室のお仕事紹介〜｜オフィシャルブログ｜東山動植物園",
             "url": "https://www.higashiyama.city.nagoya.jp/blog/2021/04/2021.html",
             "checkedAt": "2026-11-16"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "221",
-      "employers": [
-        {
-          "name": "イオンペット株式会社",
-          "role": "獣医師",
-          "description": "全国の動物病院（ペテモ動物病院など）で小動物臨床を担う獣医師の例。同社採用サイトでは、獣医師の仕事として診察、処置、検査、手術や院内症例検討会が挙げられている。",
-          "source": {
-            "title": "インターンシップ｜採用情報｜獣医師採用｜イオンペット株式会社 採用情報サイト",
-            "url": "https://recruit.aeonpet.com/hospital/recruit-info/internship/",
-            "checkedAt": "2026-11-22"
-          }
-        },
-        {
-          "name": "こうたり動物病院",
-          "role": "獣医師",
-          "description": "京都府長岡京市の動物病院で、犬と猫の小動物診療を担当する。診察、診察補助、手術を行い、2020年に開業した一次診療を基本とする病院として地域の診療を担う。",
-          "source": {
-            "title": "獣医師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2602028939961",
-            "checkedAt": "2026-11-15"
           }
         }
       ]
@@ -1416,31 +1381,6 @@
           "source": {
             "title": "システムエンジニアの求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3401042120161",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "376",
-      "employers": [
-        {
-          "name": "京都市消防局",
-          "role": "救急救命士（救急隊）",
-          "description": "各救急隊に配置され、気道確保や薬剤投与などの処置を行うとともに、症状に適した医療機関へ傷病者を迅速に搬送する。",
-          "source": {
-            "title": "業務紹介（京都市消防局 消防職紹介資料・PDF）",
-            "url": "https://www.city.kyoto.lg.jp/shobo/cmsfiles/contents/0000117/117633/syobo.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人社団洛和会 洛和会音羽病院",
-          "role": "救急救命士",
-          "description": "京都市の総合病院で、救急救命士としてドクターカー・病院救急車での転院搬送業務や救急外来での患者対応、開業医・施設からの救急電話対応を担うほか、BLS指導や院内急変対応、DMAT事務、医師事務作業も行う。消防の救急隊とは異なり、搬送から退院・帰宅までを病院内で支える形。",
-          "source": {
-            "title": "救急救命士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2602026223461",
             "checkedAt": "2026-11-14"
           }
         }
@@ -1652,31 +1592,6 @@
       ]
     },
     {
-      "catalogId": "24",
-      "employers": [
-        {
-          "name": "国際航業株式会社",
-          "role": "空間情報基盤コンサルタント",
-          "description": "リモートセンシング・航空写真測量・航空レーザ測量・モバイルマッピング・GNSS等のセンシング技術を用いた地理空間情報の構築、及び業務分析・仕様策定業務に従事する。募集要項の資格欄では、測量士を持つ方が優遇対象として挙げられている。",
-          "source": {
-            "title": "【基盤技術業務（技術職）】 空間情報基盤コンサルタント 募集要項",
-            "url": "https://www.kkc.co.jp/recruit/career/50.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 奥原調査設計",
-          "role": "測量業務",
-          "description": "長野県木曽町の調査設計会社で、公共工事等での測量、調査、設計などの業務全般を担う。現場での測量に基づき、PCで図面作成（CAD）を行い、現場は主に木曽郡内。従業員9人の小規模な会社で、分業に偏ることなく業務全般を担当できるとしている。",
-          "source": {
-            "title": "測量業務の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2010001160961",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "63",
       "employers": [
         {
@@ -1711,31 +1626,6 @@
           "source": {
             "title": "中小企業診断士の求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2302068385461",
-            "checkedAt": "2026-11-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "85",
-      "employers": [
-        {
-          "name": "土地家屋調査士法人ＵＴ",
-          "role": "土地家屋調査士",
-          "description": "登記をするための測量を手がける。建物の新築や土地の売買、境界位置の確定、土地の分筆、農地の宅地利用など、土地の用途や境界を明確にする登記が必要となった場合に、表題登記をはじめとする登記手続きを扱う。",
-          "source": {
-            "title": "主な業務 | 土地家屋調査士法人ＵＴ",
-            "url": "https://ut-chosa.jp/%e4%b8%bb%e3%81%aa%e6%a5%ad%e5%8b%99/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "ＪＦＤ土地家屋調査士法人",
-          "role": "測量・表示登記（上級職）",
-          "description": "大阪・神戸・京都・東京などに事務所を持つ土地家屋調査士法人で、土地家屋調査士業務全般を担当する。主に土地の境界確定業務の案件管理（受注、調査、測量、境界査定、立会、役所・法務局対応、登記申請）を担い、分業制ではなく受注相談から全てのプロセスに関わる。",
-          "source": {
-            "title": "測量・表示登記の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2703033972261",
             "checkedAt": "2026-11-15"
           }
         }
@@ -1777,56 +1667,6 @@
             "title": "遠隔同時通訳・AI通訳ソリューション「SIMUL×interprefy」",
             "url": "https://www.simul.co.jp/interprefy/",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "90",
-      "employers": [
-        {
-          "name": "弁理士法人HARAKENZO WORLD PATENT & TRADEMARK",
-          "role": "Patent attorney (technical)",
-          "description": "特許出願業務全般を担当し、担当案件について明細書作成から中間処理までを扱う。明細書作成にあたっては顧客と直接面談して発明の内容を聞き取り、権利化や権利行使に向けた提案も行う。",
-          "source": {
-            "title": "Recruitment Information | Patent Attorney Corporation HARAKENZO WORLD PATENT & TRADEMARK",
-            "url": "https://www.harakenzo.com/en/recruit/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "アースワン国際特許事務所",
-          "role": "弁理士",
-          "description": "東京都新宿区の国際特許事務所で、弁理士として特許明細書の作成、中間処理、特許技術翻訳、図面作成、知的財産権の取得・保護を担当する。米国・中国・欧州など外国での出願手続きも扱い、弁理士資格と英検2級以上が必須とされている。",
-          "source": {
-            "title": "弁理士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1308003345062",
-            "checkedAt": "2026-11-15"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "92",
-      "employers": [
-        {
-          "name": "国土交通省",
-          "role": "鑑定官",
-          "description": "土地・建設産業局地価調査課地価公示室の鑑定官として、地価公示のための地価の調査（標準地の検討及び選定、鑑定評価結果の審査及び調整等）、都道府県の地価調査の実施及び指導、国土利用計画法に基づく土地取引及び遊休土地の買取りの評価、地価関連情報の収集・分析、不動産鑑定評価基準の検討等を行う。不動産鑑定士として鑑定評価業務等に従事した経験が応募条件とされている。",
-          "source": {
-            "title": "土地・不動産・建設業：任期付職員（不動産鑑定士）の募集について - 国土交通省",
-            "url": "https://www.mlit.go.jp/totikensangyo/totikensangyo_fr4_000028.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社三和不動産鑑定所",
-          "role": "補償コンサルタント・不動産鑑定",
-          "description": "熊本市の不動産鑑定所で、公共事業における補償額の算定と土地評価額の算定を担当する。建物の現地調査（寸法の計測や撮影）、CADによる図面作成、調書の作成、依頼者との打合せなどを行い、依頼のほとんどは国土交通省・熊本県・県内市町村などの官公庁からとされている。",
-          "source": {
-            "title": "補償コンサルタントの求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4301027068661",
-            "checkedAt": "2026-11-15"
           }
         }
       ]
@@ -5292,31 +5132,6 @@
       ]
     },
     {
-      "catalogId": "200",
-      "employers": [
-        {
-          "name": "矢吹海運株式会社",
-          "role": "通関士",
-          "description": "AEO認定通関業者の通関士として、輸出入に関する専門知識を生かし、最新の法令改正を踏まえた実践的なアドバイスを顧客へ直接提供する。",
-          "source": {
-            "title": "通関コンサルティング サービスのご案内",
-            "url": "https://www.yabuki-kaiun.co.jp/pdf/Customs%20Consulting.pdf",
-            "checkedAt": "2026-10-30"
-          }
-        },
-        {
-          "name": "協和海運株式会社",
-          "role": "通関事務",
-          "description": "横浜・みなとみらいの通関業者で、輸出入の通関手続きと付帯する事務を担う。通関士の資格と2年以上の業務経験が必須で、通関士手当が支給される。従業員27人の専門業者で、海運会社の通関部門とは異なる、通関専業の会社の例。",
-          "source": {
-            "title": "通関事務の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1401048321361",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "213",
       "employers": [
         {
@@ -6622,31 +6437,6 @@
             "title": "関東（東京）アルバイト・パートの求人情報 - タワーレコード株式会社 採用サイト",
             "url": "https://www.towerrecords-saiyo.com/jobs/tag_%E9%96%A2%E6%9D%B1%EF%BC%88%E6%9D%B1%E4%BA%AC%EF%BC%89/emtp_%E3%82%A2%E3%83%AB%E3%83%90%E3%82%A4%E3%83%88%E3%83%BB%E3%83%91%E3%83%BC%E3%83%88/",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "384",
-      "employers": [
-        {
-          "name": "医療法人社団三喜会 鶴巻温泉病院",
-          "role": "医療ソーシャルワーカー",
-          "description": "入院患者の退院支援や療養支援、家族支援など医療ソーシャルワーカー業務全般を担当する。社会福祉士の資格を活かせる専門職。",
-          "source": {
-            "title": "募集要項",
-            "url": "https://sankikai.or.jp/tsurumaki/hrm/msw.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "ＭあんどＨ 株式会社",
-          "role": "相談員",
-          "description": "福岡市の相談支援センターで、相談員としてサービス等利用計画の作成補助、定期的に状況を確認するモニタリングや担当者会議への出席、福祉サービス機関との連携を担う。介護保険と障がい者自立支援の両方の指定事業を行う会社で、病院の医療ソーシャルワーカーとは異なる、地域の相談支援の例。",
-          "source": {
-            "title": "相談員の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4001062052761",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
