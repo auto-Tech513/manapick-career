@@ -923,7 +923,7 @@
       "accessedAt": "2026-12-07",
       "method": "AI-readable-primary-source-comparison",
       "humanReview": false,
-      "support": "厚生労働省所管の国家試験の一覧で、歯科衛生士国家試験（令和9年3月7日、問い合わせ先は一般財団法人歯科医療振興財団）と歯科技工士国家試験（令和9年2月21日、同財団）の実施が示されている。"
+      "support": "厚生労働省所管の国家試験の一覧で、歯科衛生士国家試験（令和9年3月7日、問い合わせ先は一般財団法人歯科医療振興財団）と歯科技工士国家試験（令和9年2月21日、同財団）の実施が示されている。また、診療放射線技師国家試験（令和9年2月18日、合格発表は令和9年3月23日）、作業療法士国家試験（令和9年2月21日・22日、同3月23日）、言語聴覚士国家試験（令和9年2月20日、同3月26日、問い合わせ先は公益財団法人医療研修推進財団）、臨床工学技士国家試験（令和9年3月7日、同3月26日、問い合わせ先は公益財団法人医療機器センター）、柔道整復師国家試験（令和9年3月7日、同3月26日、問い合わせ先は公益財団法人柔道整復研修試験財団）、美容師国家試験（問い合わせ先は一般財団法人理容師美容師試験研修センター）の実施も示されている。"
     },
     {
       "id": "maff-veterinarian-exam",
@@ -1221,6 +1221,248 @@
       "method": "AI-readable-primary-source-comparison",
       "humanReview": false,
       "support": "相談支援センターにおける相談員の職種例。"
+    },
+    {
+      "id": "mhlw-midwife-exam",
+      "provider": "厚生労働省",
+      "title": "助産師国家試験の施行",
+      "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/josanpu/",
+      "kind": "qualification",
+      "accessedAt": "2026-12-07",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "第110回助産師国家試験の施行案内。試験科目は基礎助産学、助産診断・技術学、地域母子保健及び助産管理。受験資格は指定学校で1年以上助産に関する学科を修めた者等で、出願書類には看護師国家試験の合格証書の写し等が必要。手数料5,400円。"
+    },
+    {
+      "id": "mhlw-public-health-nurse-exam",
+      "provider": "厚生労働省",
+      "title": "保健師国家試験の施行",
+      "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/hokenshi/",
+      "kind": "qualification",
+      "accessedAt": "2026-12-07",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "第113回保健師国家試験の施行案内。試験科目は公衆衛生看護学、疫学、保健統計学及び保健医療福祉行政論。受験資格は指定学校で1年以上保健師になるのに必要な学科を修めた者等で、出願書類には看護師国家試験の合格証書の写し等が必要。手数料5,400円。"
+    },
+    {
+      "id": "mhlw-dentist-exam",
+      "provider": "厚生労働省",
+      "title": "歯科医師国家試験の施行について",
+      "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaishi/",
+      "kind": "qualification",
+      "accessedAt": "2026-12-07",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "第120回歯科医師国家試験の施行案内。受験資格は大学で歯学の正規の課程を修めて卒業した者等。手数料18,900円。"
+    },
+    {
+      "id": "mhlw-clinical-lab-exam",
+      "provider": "厚生労働省",
+      "title": "臨床検査技師国家試験の施行",
+      "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/rinshoukensagishi/",
+      "kind": "qualification",
+      "accessedAt": "2026-12-07",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "第73回臨床検査技師国家試験の施行案内。受験資格は指定学校又は臨床検査技師養成所で3年以上必要な知識・技能を修得した者等。手数料11,300円。"
+    },
+    {
+      "id": "ash-hair-stylist",
+      "provider": "株式会社アッシュ（美容室アッシュ Ash）",
+      "title": "中途募集要項（スタイリスト・アシスタント） – 美容室アッシュ採用情報サイト｜Hair Make Ash",
+      "url": "https://www.ash-hair.com/recruit/entry/require02/",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "美容室チェーンにおけるスタイリストの職種例。スタイリストの応募資格は美容師免許取得者とされている。"
+    },
+    {
+      "id": "gana-stylist-hellowork",
+      "provider": "GANA",
+      "title": "スタイリストの求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3701025204961",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "地域の美容室におけるスタイリストの職種例。"
+    },
+    {
+      "id": "yokohama-cu-medical-center-midwife",
+      "provider": "横浜市立大学附属市民総合医療センター",
+      "title": "共に成長する看護の力で未来を支える - 教育体制｜横浜市立大学附属 センター病院 看護部",
+      "url": "https://www-user.yokohama-cu.ac.jp/~nurse-mc/education/",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "総合周産期母子医療センターにおける助産師の職種例。"
+    },
+    {
+      "id": "hakodate-central-midwife-hellowork",
+      "provider": "社会福祉法人函館厚生院 函館中央病院",
+      "title": "助産師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=0102011006161",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "総合病院の周産期センターにおける助産師の職種例。"
+    },
+    {
+      "id": "tomita-dental-dentist",
+      "provider": "医療法人 とみた歯科クリニック",
+      "title": "歯科医師求人（正社員・パート・アルバイト）|名古屋市守山区大森の医療法人 とみた歯科クリニック",
+      "url": "https://www.tomitadental.jp/recruit/dentist.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "歯科クリニックにおける歯科医師の職種例。"
+    },
+    {
+      "id": "tanpopo-dental-dentist-hellowork",
+      "provider": "医療法人社団 たんぽぽ歯科",
+      "title": "歯科医師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2820005579261",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "歯科医院における歯科医師の職種例。"
+    },
+    {
+      "id": "okayama-phn",
+      "provider": "岡山県",
+      "title": "県内自治体の保健師について - 岡山県ホームページ（保健医療課）",
+      "url": "https://www.pref.okayama.jp/page/935789.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "自治体における保健師の職種例。"
+    },
+    {
+      "id": "koushu-hoken-phn-hellowork",
+      "provider": "一般財団法人 公衆保健協会",
+      "title": "保健師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2302066948061",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "健診機関における保健師の職種例。"
+    },
+    {
+      "id": "yokohama-cu-technologist",
+      "provider": "横浜市立大学附属病院",
+      "title": "臨床検査技師 | 横浜市立大学附属病院",
+      "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/technologist/index.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "大学病院における臨床検査技師の職種例。"
+    },
+    {
+      "id": "nihon-kenko-clinical-lab-hellowork",
+      "provider": "一般社団法人 日本健康倶楽部 横浜支部",
+      "title": "臨床検査技師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1403009150561",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "健診機関における臨床検査技師の職種例。"
+    },
+    {
+      "id": "yokohama-cu-xray",
+      "provider": "横浜市立大学附属病院",
+      "title": "診療放射線技師 | 横浜市立大学附属病院",
+      "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/xray/index.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "大学病院の放射線部における診療放射線技師の職種例。"
+    },
+    {
+      "id": "eikokai-ono-radiological-hellowork",
+      "provider": "医療法人社団 栄宏会 栄宏会小野病院",
+      "title": "診療放射線技師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2810006578861",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "病院における診療放射線技師の職種例。"
+    },
+    {
+      "id": "yokohama-cu-me",
+      "provider": "横浜市立大学附属病院",
+      "title": "臨床工学技士 | 横浜市立大学附属病院",
+      "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/me/index.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "大学病院における臨床工学技士の職種例。"
+    },
+    {
+      "id": "uegahara-clinical-engineer-hellowork",
+      "provider": "医療法人財団樹徳会 上ヶ原病院",
+      "title": "臨床工学技士の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2804011577461&kjhyoKjKbn=1&kjhyoDtiID=&kjhyoKsNo=",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "病院における臨床工学技士の職種例。"
+    },
+    {
+      "id": "yokohama-cu-medical-center-ot",
+      "provider": "横浜市立大学附属市民総合医療センター",
+      "title": "作業療法士 | 横浜市立大学附属 市民総合医療センター",
+      "url": "https://www.yokohama-cu.ac.jp/urahp/recruit/ot/index.html",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "大学病院における作業療法士の職種例。"
+    },
+    {
+      "id": "kobe-hyakunen-st-hellowork",
+      "provider": "医療法人社団 顕鐘会 神戸百年記念病院",
+      "title": "言語聴覚士の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2801026691661",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "総合病院における言語聴覚士の職種例。"
+    },
+    {
+      "id": "genkido-judo-therapist",
+      "provider": "株式会社GENKIDO",
+      "title": "社員紹介｜株式会社GENKIDO 採用サイト",
+      "url": "https://genkido-job.com/interview/detail.php?id=105",
+      "kind": "employer",
+      "accessedAt": "2026-10-29",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "整骨院における柔道整復師の職種例。"
+    },
+    {
+      "id": "hisashi-seikotsuin-judo-hellowork",
+      "provider": "株式会社マークロス ひさし整骨院",
+      "title": "柔道整復師の求人票（ハローワーク）",
+      "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4003008367261",
+      "kind": "employer",
+      "accessedAt": "2026-11-14",
+      "method": "AI-readable-primary-source-comparison",
+      "humanReview": false,
+      "support": "整骨院における柔道整復師の職種例。"
     }
   ]
 }

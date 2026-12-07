@@ -217,6 +217,96 @@
       "recordNumber": "409",
       "researchedAt": "2026-12-07",
       "humanReview": false
+    },
+    {
+      "slug": "midwife",
+      "name": "助産師",
+      "categoryLabel": "医療・看護",
+      "summary": "出産の介助、妊産婦の相談、妊娠から産後までの母子の保健指導を行う国家資格の医療職。正常な経過であれば助産師の責任で分娩を介助し、新生児の健康診査や育児指導も担う。看護師国家試験の合格を前提に、助産の専門教育を修めて助産師国家試験に合格し、免許を取得する。",
+      "recordNumber": "157",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "public-health-nurse",
+      "name": "保健師",
+      "categoryLabel": "医療・看護",
+      "summary": "地域住民の健康を守るため、家庭訪問や健康診査、講習会などを通じて保健指導を行う国家資格の医療職。自治体の保健所や市区町村を中心に、企業や学校で働く人もいる。看護師国家試験の合格を前提に、保健師の専門教育を修めて保健師国家試験に合格し、免許を取得する。",
+      "recordNumber": "160",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "dentist",
+      "name": "歯科医師",
+      "categoryLabel": "医療・歯科",
+      "summary": "虫歯や歯のまわりの病気を治療し、予防指導にもあたる国家資格の医療職。歯科診療所や病院で診療を行い、開業する人も多い。大学で6年間歯学を学び、歯科医師国家試験に合格して免許を取得し、1年以上の臨床研修を修了して働く。",
+      "recordNumber": "159",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "clinical-laboratory-technologist",
+      "name": "臨床検査技師",
+      "categoryLabel": "医療・技術",
+      "summary": "医師又は歯科医師の指示の下で、血液や尿などの検体検査と、心電図や超音波などの生体検査を行う国家資格の医療技術者。検査結果は診断と治療の判断材料になる。養成所や大学で学び、臨床検査技師国家試験に合格して免許を取得する。",
+      "recordNumber": "161",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "radiological-technologist",
+      "name": "診療放射線技師",
+      "categoryLabel": "医療・技術",
+      "summary": "医師や歯科医師の指示に基づいて、X線撮影やCTなどの放射線による検査や放射線治療に携わる国家資格の医療技術者。被曝を最小限に抑える管理も重要な仕事になる。指定の教育機関で学び、診療放射線技師国家試験に合格して免許を取得する。",
+      "recordNumber": "163",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "speech-language-hearing-therapist",
+      "name": "言語聴覚士",
+      "categoryLabel": "医療・リハビリ",
+      "summary": "ことばによるコミュニケーションや嚥下に困難を抱える人を対象に、検査・評価と訓練、指導を行う国家資格の医療職。失語症やことばの発達の遅れ、摂食・嚥下障害など幅広い問題に対応する。指定の養成校で学び、言語聴覚士国家試験に合格して働く。",
+      "recordNumber": "169",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "occupational-therapist",
+      "name": "作業療法士（OT）",
+      "categoryLabel": "医療・リハビリ",
+      "summary": "身体や精神に障害がある人が日常生活や社会への復帰を目指せるよう、食事や家事、芸術活動などの作業を用いて訓練・指導を行う国家資格の医療技術者。養成課程で3年以上学び、作業療法士国家試験に合格して免許を取得する。",
+      "recordNumber": "168",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "clinical-engineer",
+      "name": "臨床工学技士",
+      "categoryLabel": "医療・技術",
+      "summary": "医師の指示の下で人工呼吸器や人工透析装置、人工心肺などの生命維持管理装置を操作し、医療機器の保守点検・管理も行う国家資格の医療技術者。養成校などで専門教育を受け、臨床工学技士国家試験に合格して免許を取得する。",
+      "recordNumber": "164",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "beautician",
+      "name": "美容師",
+      "categoryLabel": "美容・サービス",
+      "summary": "カット、パーマ、カラーリング、化粧などの技術で容姿を美しくする仕事。美容室に勤務し、顧客の要望を聞きながらヘアスタイルを作り上げる。都道府県知事指定の美容師養成施設で学び、美容師国家試験に合格して免許を取得する。",
+      "recordNumber": "116",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
+    },
+    {
+      "slug": "judo-therapist",
+      "name": "柔道整復師",
+      "categoryLabel": "医療・リハビリ",
+      "summary": "打撲、捻挫、脱臼、骨折などの損傷に対して、手術や薬品を用いず手技による整復・固定・後療法で回復を図る国家資格の医療職。接骨院で働くほか、開業する人も多い。養成施設で3年以上学び、柔道整復師国家試験に合格して資格を得る。",
+      "recordNumber": "173",
+      "researchedAt": "2026-12-07",
+      "humanReview": false
     }
   ]
 }
