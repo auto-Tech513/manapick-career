@@ -133,6 +133,46 @@
     {
       "catalogId": "384",
       "slug": "social-worker"
+    },
+    {
+      "catalogId": "115",
+      "slug": "beautician"
+    },
+    {
+      "catalogId": "160",
+      "slug": "clinical-laboratory-technologist"
+    },
+    {
+      "catalogId": "162",
+      "slug": "radiological-technologist"
+    },
+    {
+      "catalogId": "163",
+      "slug": "clinical-engineer"
+    },
+    {
+      "catalogId": "167",
+      "slug": "occupational-therapist"
+    },
+    {
+      "catalogId": "168",
+      "slug": "speech-language-hearing-therapist"
+    },
+    {
+      "catalogId": "156",
+      "slug": "midwife"
+    },
+    {
+      "catalogId": "158",
+      "slug": "dentist"
+    },
+    {
+      "catalogId": "159",
+      "slug": "public-health-nurse"
+    },
+    {
+      "catalogId": "172",
+      "slug": "judo-therapist"
     }
   ],
   "items": [
@@ -172,31 +212,6 @@
             "title": "H.Y | 三井不動産リアルティ新卒採用サイト",
             "url": "https://www.mf-realty.jp/recruit/shinsotsu/interview/hamada.html",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "115",
-      "employers": [
-        {
-          "name": "株式会社アッシュ（美容室アッシュ Ash）",
-          "role": "スタイリスト",
-          "description": "美容室チェーン「Ash」の店舗に勤務するスタイリストの例。同社の事業内容は美容業・美容フランチャイズチェーンの運営で、スタイリストの応募資格は美容師免許取得者とされている。",
-          "source": {
-            "title": "中途募集要項（スタイリスト・アシスタント） – 美容室アッシュ採用情報サイト｜Hair Make Ash",
-            "url": "https://www.ash-hair.com/recruit/entry/require02/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "GANA",
-          "role": "スタイリスト",
-          "description": "香川県高松市の美容室で、スタイリストとしてカット、カラー、シャンプーなどの美容師業務全般を担当する。セット面12面、シャンプー台3台の店舗で、マンツーマンで一人ひとり丁寧な接客を心がけている。開業6年目の地域の美容室。",
-          "source": {
-            "title": "スタイリストの求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=3701025204961",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
@@ -336,131 +351,6 @@
           "source": {
             "title": "消防職員募集要項（令和9年度採用・宝塚市）",
             "url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/029/998/r9bosyuuyoukou.pdf",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "160",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "臨床検査技師",
-          "description": "採血・検体検査、生理機能検査、輸血検査、病理検査を担う。血液・尿などの検体の検査のほか、心電図・超音波などの生理機能検査、輸血前検査と血液製剤の供給を行う。",
-          "source": {
-            "title": "臨床検査技師 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/technologist/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "一般社団法人 日本健康倶楽部 横浜支部",
-          "role": "臨床検査技師",
-          "description": "企業の巡回健康診断を行う健診機関で、巡回健診及び診療所での心電図・採血業務を担当する。巡回健診の地域は神奈川・東京全域で健診先に直行する場合もあり、診療所勤務より巡回健診の方が多い。",
-          "source": {
-            "title": "臨床検査技師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1403009150561",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "162",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "診療放射線技師",
-          "description": "放射線部で一般撮影・透視、CT・MR・血管造影の撮影業務を行い、放射線治療やPET-CT・SPECT-CTによる核医学検査にも対応する。",
-          "source": {
-            "title": "診療放射線技師 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/xray/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人社団 栄宏会 栄宏会小野病院",
-          "role": "診療放射線技師",
-          "description": "兵庫県小野市の病院で、外来患者様や入院患者様のX-P撮影・CT撮影など、診療放射線技師業務を行う。同じ法人はリハビリテーション病院をはじめ、訪問看護ステーションやデイサービスなども運営している。",
-          "source": {
-            "title": "診療放射線技師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2810006578861",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "163",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "臨床工学技士",
-          "description": "生命維持管理装置の操作と保守点検を担い、院内医療機器の中央管理・点検・修理の統括のほか、血液浄化、体外循環（人工心肺・ECMO等）、呼吸療法の臨床業務を行う。",
-          "source": {
-            "title": "臨床工学技士 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/me/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人財団樹徳会 上ヶ原病院",
-          "role": "臨床工学技士",
-          "description": "124床の病院で、高気圧酸素業務と医療機器の管理業務、患者ケアの補助を担当する。",
-          "source": {
-            "title": "臨床工学技士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2804011577461&kjhyoKjKbn=1&kjhyoDtiID=&kjhyoKsNo=",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "167",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "作業療法士",
-          "description": "作業活動を用いて心身機能やADL・IADLに働きかけ、生活行為やQOLの向上を目指す。脳血管疾患やがんなどの患者への臨床業務、自助具・装具の作成、退院支援を行う。",
-          "source": {
-            "title": "リハビリテーション部 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/pt/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "横浜市立大学附属市民総合医療センター",
-          "role": "作業療法士",
-          "description": "疾病から生じる身体・精神・心理障害を持つクライアントに作業療法を提供する。乳がん患者の術前・術後リハビリテーション、関節リウマチ変形手の術後リハビリテーション（スプリント作成、手の機能訓練、ADL指導）などを実施する。",
-          "source": {
-            "title": "作業療法士 | 横浜市立大学附属 市民総合医療センター",
-            "url": "https://www.yokohama-cu.ac.jp/urahp/recruit/ot/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "168",
-      "employers": [
-        {
-          "name": "横浜市立大学附属病院",
-          "role": "言語聴覚士",
-          "description": "個々の患者に言語聴覚療法を提供する。言語聴覚療法診療、摂食機能療法診療、耳鼻科系検査を行い、摂食嚥下支援チームにも参加する。",
-          "source": {
-            "title": "リハビリテーション部 | 横浜市立大学附属病院",
-            "url": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/pt/index.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人社団 顕鐘会 神戸百年記念病院",
-          "role": "言語聴覚士",
-          "description": "神戸市の総合病院で、言語聴覚士業務全般を行う。入院患者の嚥下機能評価・訓練と食形態調整、脳血管障害後遺症の患者への言語訓練・認知リハビリテーション、顔面神経麻痺および反回神経麻痺患者への機能訓練などが仕事。NST委員会・ラウンドや嚥下内視鏡検査にも参加する。2026年春に脳外科・回復期病棟を新規開設し、病院と訪問看護ステーションを合わせて30名以上のセラピストが在籍している。",
-          "source": {
-            "title": "言語聴覚士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2801026691661",
             "checkedAt": "2026-11-14"
           }
         }
@@ -1032,81 +922,6 @@
             "title": "職種・職域・階級｜自衛隊静岡地方協力本部",
             "url": "https://www.mod.go.jp/pco/sizuoka/learn/syokusyu_kaikyu.html",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "156",
-      "employers": [
-        {
-          "name": "横浜市立大学附属市民総合医療センター",
-          "role": "助産師",
-          "description": "総合周産期母子医療センターの助産師として、24時間体制で産科救急及びハイリスク妊産褥婦に対応する。入職後は周産期センターの病棟・NICU等で基本的知識・技術を習得し、キャリアローテーションで他診療科の経験も積む。",
-          "source": {
-            "title": "共に成長する看護の力で未来を支える - 教育体制｜横浜市立大学附属 センター病院 看護部",
-            "url": "https://www-user.yokohama-cu.ac.jp/~nurse-mc/education/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "社会福祉法人函館厚生院 函館中央病院",
-          "role": "助産師（2交替勤務）",
-          "description": "北海道函館市の総合病院で、周産期センターで助産業務に従事する。2交替勤務で、夜勤は週1回程度。助産師経験が求められる（経験年数は問わない）。",
-          "source": {
-            "title": "助産師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=0102011006161",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "158",
-      "employers": [
-        {
-          "name": "医療法人 とみた歯科クリニック",
-          "role": "歯科医師",
-          "description": "初診時に総合的な治療計画を立て、歯科衛生士と協力しながら診療を進める。一般歯科治療からインプラント、口腔外科、歯周治療、入れ歯・補綴など幅広い診療内容を担当する。",
-          "source": {
-            "title": "歯科医師求人（正社員・パート・アルバイト）|名古屋市守山区大森の医療法人 とみた歯科クリニック",
-            "url": "https://www.tomitadental.jp/recruit/dentist.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "医療法人社団 たんぽぽ歯科",
-          "role": "歯科医師（有期契約社員）",
-          "description": "神戸市西区の歯科医院で、外来においての歯科診療業務及びそれに伴う保険請求算定業務を担う。当院は予防診療を中心にしており、定期検診で多くの患者さんが来られる。訪問歯科や矯正歯科は専任のドクターが担当している。",
-          "source": {
-            "title": "歯科医師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2820005579261",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "159",
-      "employers": [
-        {
-          "name": "岡山県",
-          "role": "保健師",
-          "description": "地域における保健対策の主要な担い手として、地域の健康課題に応じた活動を展開し、個人及び地域全体の健康の保持増進や疾病の予防を図る保健活動を行う。個別的な支援から地域組織等の団体まで関わり、多職種や関係機関、住民等と連携して健康課題の解決に取り組む。",
-          "source": {
-            "title": "県内自治体の保健師について - 岡山県ホームページ（保健医療課）",
-            "url": "https://www.pref.okayama.jp/page/935789.html",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "一般財団法人 公衆保健協会",
-          "role": "保健師",
-          "description": "名古屋市の健診機関で、健康診断に係る保健師業務を担う。特定保健指導・労災二次健診の保健指導・HIV保健指導、受診勧奨・保健指導に係る入力業務などで、企業健診がメインとなる。健診センターでの健康診断のほか、健診バスによる企業や学校での巡回健診も実施している。",
-          "source": {
-            "title": "保健師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2302066948061",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
@@ -4897,31 +4712,6 @@
             "title": "法務省専門職員募集（人間科学）｜法務省",
             "url": "https://www.moj.go.jp/content/001389612.pdf",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "172",
-      "employers": [
-        {
-          "name": "株式会社GENKIDO",
-          "role": "柔道整復師",
-          "description": "整骨院で患者様の治療を担当し、症状に合わせた施術を行い、痛みの改善と表情の変化を支える。",
-          "source": {
-            "title": "社員紹介｜株式会社GENKIDO 採用サイト",
-            "url": "https://genkido-job.com/interview/detail.php?id=105",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社マークロス ひさし整骨院",
-          "role": "柔道整復師",
-          "description": "福岡県柳川市で2026年10月に開業した整骨院で、柔道整復師として働く。施術業務全般のほか、受付業務、カルテ記入、レセプト業務、環境整備、整形外科との連携業務も担う。新規開業の院で、主任・分院長・マネージャーへのキャリアアップの道もあるとしている。",
-          "source": {
-            "title": "柔道整復師の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4003008367261",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
