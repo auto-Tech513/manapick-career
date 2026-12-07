@@ -7274,5 +7274,131 @@
     "text": "3号分割は、平成20年4月1日以後の第3号被保険者期間中の厚生年金記録について2分の1ずつ分割する制度で、相手の合意は不要であり、合意分割の請求があったときは3号分割の請求があったものとみなされる。"
    }
   ]
+ },
+ {
+  "guideSlug": "national-pension-childcare-exemption-guide",
+  "claims": [
+   {
+    "claimId": "childcare-exemption-start",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "nenkin-ikuji-menjo"
+    ],
+    "text": "国民年金保険料の育児免除は2026年10月から始まった制度で、国民年金第1号被保険者が1歳になるまでの子を養育する場合に届出により保険料が免除される。所得要件はない"
+   },
+   {
+    "claimId": "childcare-exemption-reflection",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "nenkin-ikuji-menjo"
+    ],
+    "text": "育児免除の期間は、保険料を納付したものとして老齢基礎年金の受給額に反映される"
+   },
+   {
+    "claimId": "childcare-exemption-period",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "nenkin-ikuji-menjo"
+    ],
+    "text": "実母（産前産後免除がある場合）の育児免除期間は産前産後免除期間に引き続く9か月間であり、実父・養父母は子を養育することとなった日の属する月から1歳の誕生日の前月まで最大12か月間である"
+   }
+  ]
+ },
+ {
+  "guideSlug": "employment-insurance-sickness-benefit-guide",
+  "claims": [
+   {
+    "claimId": "ei-sickness-15days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-hokkaido-sickness-benefit"
+    ],
+    "text": "雇用保険の傷病手当は、受給資格決定日以後に病気やケガのため引き続き15日以上職業に就くことができない場合に、基本手当に代えて支給される"
+   },
+   {
+    "claimId": "ei-sickness-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-hokkaido-sickness-benefit"
+    ],
+    "text": "傷病手当の額は基本手当と同額であり、支給は基本手当の所定給付日数の範囲内で行われる"
+   },
+   {
+    "claimId": "ei-sickness-exclusion",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-hokkaido-sickness-benefit"
+    ],
+    "text": "健康保険の傷病手当金や労災保険の休業補償給付等を受けられる場合は、雇用保険の傷病手当は支給されない"
+   },
+   {
+    "claimId": "ei-sickness-deadline",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-hokkaido-sickness-benefit"
+    ],
+    "text": "傷病手当の申請は、病気やケガが治った後の最初の認定日までに、管轄のハローワークへ行う必要がある"
+   }
+  ]
+ },
+ {
+  "guideSlug": "specific-qualified-recipient-guide",
+  "claims": [
+   {
+    "claimId": "sqr-scope",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-insurance-range"
+    ],
+    "text": "特定受給資格者は、倒産等により離職した者と解雇等により離職した者であり、退職勧奨や長時間労働、ハラスメント等による離職も範囲に含まれる"
+   },
+   {
+    "claimId": "sqr-eligibility",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-insurance-range"
+    ],
+    "text": "特定受給資格者と特定理由離職者の受給資格は、離職前1年間に被保険者期間が6か月以上あれば足りる（通常は離職前2年間に12か月以上）"
+   },
+   {
+    "claimId": "sqr-days",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "hellowork-benefit-days"
+    ],
+    "text": "特定受給資格者（就職困難者を除く）の所定給付日数は年齢と被保険者期間により90日から330日であり、雇止めによる特定理由離職者には離職日が2027年3月31日までの間、同じ日数表が適用される暫定措置がある"
+   },
+   {
+    "claimId": "sqr-judgment",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-07",
+    "sourceIds": [
+     "mhlw-basic-benefit-qa",
+     "hellowork-insurance-range"
+    ],
+    "text": "該当するかどうかの判定はハローワークが行い、給付制限は正当な理由のない自己都合退職等が対象である"
+   }
+  ]
  }
 ]
