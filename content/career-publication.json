@@ -217,6 +217,66 @@
       "status": "published",
       "publishedAt": "2026-12-07",
       "firstAppearanceCommit": "56759139dc96690fa9773b49cacf8b7ee40b235c"
+    },
+    {
+      "slug": "midwife",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "public-health-nurse",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "dentist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "clinical-laboratory-technologist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "radiological-technologist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "speech-language-hearing-therapist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "occupational-therapist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "clinical-engineer",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "beautician",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "judo-therapist",
+      "status": "published",
+      "publishedAt": "2026-12-07",
+      "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
     }
   ]
 }
