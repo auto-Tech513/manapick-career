@@ -6962,5 +6962,135 @@
   "updateFrequency": "365d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "日本年金機構「離婚時の年金分割」（2026年4月1日更新）。請求期限（原則5年、令和8年4月1日前の離婚等は2年）、合意分割と3号分割の仕組みを確認。"
+ },
+ {
+  "sourceId": "cao-di-2026-10-prelim",
+  "provider": "内閣府",
+  "url": "https://www.esri.cao.go.jp/jp/stat/di/202610psummary.pdf",
+  "isPrimary": true,
+  "claims": [
+   "CI一致指数（2026年10月分速報）は119.2（2020年=100）で前月差+0.4ポイント、2か月連続の上昇である",
+   "CI先行指数は117.3（前月差+0.4ポイント）、CI遅行指数は112.0（前月差-1.9ポイント）である",
+   "一致指数の基調判断は「改善を示している」で据え置かれた。一致指数の3か月後方移動平均は-0.36ポイントで2か月連続の下降、7か月後方移動平均は+0.34ポイントで10か月連続の上昇である",
+   "輸出数量指数は106.8で一致指数への寄与度は+0.49、生産指数（鉱工業）は102.2で寄与度は-0.30である"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "30d",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "内閣府経済社会総合研究所「景気動向指数 令和8(2026)年10月分速報 結果の概要」（2026年12月7日公表）。一致・先行・遅行指数、基調判断、個別系列の寄与度を確認。"
+ },
+ {
+  "sourceId": "mlit-construction-orders-big50-2026-10",
+  "provider": "国土交通省",
+  "url": "https://www.mlit.go.jp/report/press/joho04_hh_001403.html",
+  "isPrimary": true,
+  "claims": [
+   "建設工事受注動態統計調査（大手50社調査）2026年10月分の受注総計は前年同月比39.9％増で、4か月ぶりの増加である",
+   "民間工事は前年同月比53.2％増で8か月ぶりの増加であり、国土交通省は製造業、運輸業・郵便業、不動産業等の増加を要因として挙げている"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "30d",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "国土交通省報道発表資料「令和8年10月の建設工事受注動態統計調査（大手50社調査）結果」（2026年11月30日公表）。総計・民間工事の前年同月比と増加要因を確認。受注高の金額内訳は報道発表ページ本文に記載がなく、本記事では扱っていない。"
+ },
+ {
+  "sourceId": "mof-trade-2026-11-early-prelim",
+  "provider": "財務省",
+  "url": "https://www.customs.go.jp/toukei/shinbun/trade-st/2026/2026111.html",
+  "isPrimary": true,
+  "claims": [
+   "2026年11月上旬分の輸出は3,418,332百万円で対前年同期比20.2％増、輸入は3,959,838百万円で同32.4％増、差引は△541,506百万円である",
+   "前年同期（令和7年11月上旬）の差引は△144,898百万円の赤字である",
+   "輸出はFOB価格、輸入はCIF価格で計上される"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "30d",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "財務省関税局「令和8年11月上旬分貿易統計（速報）」（2026年11月27日公表）。総額（原値）表の輸出・輸入・差引と計上方法の注記を確認。"
+ },
+ {
+  "sourceId": "nenkin-ikuji-menjo",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/kokunen/menjo/ikujimenjo.html",
+  "isPrimary": true,
+  "claims": [
+   "育児免除は2026年10月から始まった制度で、対象は国民年金第1号被保険者で1歳になるまでの子を養育する実父母・養父母であり、所得要件はない",
+   "免除期間は保険料を納付したものとして老齢基礎年金の受給額に反映される",
+   "第3号被保険者と任意加入被保険者は対象外である"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本年金機構「国民年金保険料の育児免除制度」（2026年10月1日更新）。対象・要件・期間・届出方法を確認。"
+ },
+ {
+  "sourceId": "mhlw-ikuji-menjo-seido",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000143356_00038.html",
+  "isPrimary": true,
+  "claims": [
+   "国民年金保険料の育児免除制度は2026年10月から実施される"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「国民年金保険料の育児免除制度について」。制度の概要と開始時期を確認。"
+ },
+ {
+  "sourceId": "hellowork-hokkaido-sickness-benefit",
+  "provider": "厚生労働省・北海道労働局（ハローワーク）",
+  "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/sapporo/kyusyokusya/hokenzyukyu/ippan/3-2.html",
+  "isPrimary": true,
+  "claims": [
+   "受給資格決定日以後に病気・ケガで引き続き15日以上職業に就けなくなった場合、基本手当に代えて傷病手当が支給され、その額は基本手当と同額である",
+   "健康保険の傷病手当金や労災保険の休業補償給付等を受けられる場合は支給されない",
+   "申請は病気・ケガが治った後の最初の認定日までに管轄ハローワークへ行う"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "北海道労働局ハローワーク「傷病手当について」（雇用保険の給付案内）。全国共通の制度説明であり、地域固有の条件の記載はないことを確認。"
+ },
+ {
+  "sourceId": "hellowork-insurance-range",
+  "provider": "ハローワークインターネットサービス（厚生労働省）",
+  "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_range.html",
+  "isPrimary": true,
+  "claims": [
+   "特定受給資格者は倒産等により離職した者と解雇等により離職した者であり、特定理由離職者は雇止め（一定の場合）と正当な理由のある自己都合離職者である",
+   "特定受給資格者・特定理由離職者は離職前1年間に被保険者期間6か月以上で受給資格が得られる"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "ハローワークインターネットサービス「特定受給資格者及び特定理由離職者の範囲の概要」。範囲と判断基準を確認。"
+ },
+ {
+  "sourceId": "hellowork-benefit-days",
+  "provider": "ハローワークインターネットサービス（厚生労働省）",
+  "url": "https://www.hellowork.mhlw.go.jp/insurance/insurance_benefitdays.html",
+  "isPrimary": true,
+  "claims": [
+   "特定受給資格者（就職困難者を除く）の所定給付日数は90日から330日であり、一般の受給資格者は90日から150日である",
+   "雇止めによる特定理由離職者は、離職日が2027年3月31日までの間、特定受給資格者と同じ所定給付日数の表が適用される"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "ハローワークインターネットサービス「基本手当の所定給付日数」。区分ごとの日数表を確認。"
+ },
+ {
+  "sourceId": "mhlw-basic-benefit-qa",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000139508.html",
+  "isPrimary": true,
+  "claims": [
+   "給付制限は正当な理由のない自己都合による離職等により受けるもので、退職日が2025年4月1日以降の場合は原則1か月である",
+   "離職理由はハローワークが本人と事業主双方の主張・証拠書類を確認して決定する"
+  ],
+  "checkedAt": "2026-12-07",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「Q＆A～労働者の皆様へ（基本手当、再就職手当）」。給付制限の対象と離職理由の決定方法を確認。"
  }
 ]

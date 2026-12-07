@@ -1788,6 +1788,45 @@
       "reviewedByHumanAt": "2026-12-06",
       "reviewEvidence": "git:0c56d40",
       "contentSha256": "a10b175f6b5b0ff8d6e57b270e2a2cfef66871b4fc24e419ddee21d415d9d17d"
+    },
+    {
+      "slug": "business-conditions-october-2026-prelim",
+      "createdAt": "2026-12-07",
+      "status": "published",
+      "primarySourceId": "cao-di-2026-10-prelim",
+      "sourcePublishedAt": "2026-12-07",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-07",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-07",
+      "reviewEvidence": "git:138dfab",
+      "contentSha256": "6ac37a07695fe9cfc2225226037f362d9e0c5d4a9a3ea16a1338eeb43e6b5c73"
+    },
+    {
+      "slug": "construction-orders-big50-october-2026",
+      "createdAt": "2026-12-07",
+      "status": "published",
+      "primarySourceId": "mlit-construction-orders-big50-2026-10",
+      "sourcePublishedAt": "2026-11-30",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-07",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-07",
+      "reviewEvidence": "git:138dfab",
+      "contentSha256": "516122f482095ee3f10aceb3fe9df44f1ffe8b6f9f95673c32562aadc433a4cf"
+    },
+    {
+      "slug": "trade-statistics-november-2026-early-prelim",
+      "createdAt": "2026-12-07",
+      "status": "published",
+      "primarySourceId": "mof-trade-2026-11-early-prelim",
+      "sourcePublishedAt": "2026-11-27",
+      "publishedAt": "2026-12-07",
+      "reviewedAt": "2026-12-07",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-07",
+      "reviewEvidence": "git:138dfab",
+      "contentSha256": "851c79861df88a3eeeb2bde9e68d414c0427ec89fa47f75ddaca7f7051a0b84f"
     }
   ]
 }

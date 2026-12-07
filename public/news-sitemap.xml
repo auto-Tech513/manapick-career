@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/trade-statistics-november-2026-early-prelim/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>11月上旬の輸出3兆4,183億円・20.2%増、でも輸入の伸びが上回り赤字5,415億円——貿易統計の旬報を読む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/business-conditions-october-2026-prelim/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>景気は「改善」でも、判断の軸は2か月連続で低下——景気動向指数10月分速報、一致指数119.2を読む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/construction-orders-big50-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-07</news:publication_date>
+      <news:title>大手50社の工事受注、前年比39.9%増で4か月ぶりの増加——民間は53.2%増、国土交通省の受注統計を読む</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/lodging-travel-october-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-06</news:publication_date>
       <news:title>二級建築士の最終合格率は23.9%、受験者の4人に3人は届かない——製図47.6%・学科42.5%、令和8年の公式結果を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/cpa-exam-results-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>公認会計士試験の最終合格者は1,687人、最年少は14歳——合格率7.4％と論文式の合格点52.6％、令和8年の結果の読み方</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/tax-accountant-exam-results-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>税理士試験、5科目到達の官報合格は526人——申込者45,954人と、第76回から始まった全受験者への得点通知</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/takken-exam-results-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05</news:publication_date>
-      <news:title>宅建の合格点は33点、合格率は18.6％——受験者24万6,440人・合格者の平均年齢35.1歳、令和8年度の結果を数字で読む</news:title>
     </news:news>
   </url>
 </urlset>
