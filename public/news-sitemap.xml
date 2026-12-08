@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/economy-watchers-november-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>街角景気は45.7で2か月連続低下、でも雇用は49.2へ上昇——景気ウォッチャー2026年11月、家計と現場で割れた判断</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/monthly-earnings-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>現金給与総額31万699円で3.6％増、でも実質は0.9％増どまり——毎月勤労統計2026年10月速報を読む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/household-spending-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08</news:publication_date>
+      <news:title>消費支出31万784円、実質1.4％減で11か月連続マイナス——家計調査2026年10月分、勤労者世帯の実収入も実質3.8％減</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/trade-statistics-november-2026-early-prelim/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-07</news:publication_date>
       <news:title>大手50社の工事受注、前年比39.9%増で4か月ぶりの増加——民間は53.2%増、国土交通省の受注統計を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/lodging-travel-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>10月の宿泊は5,684万人泊、外国人が1,627万人泊で3割近く——客室稼働率66.1%、観光庁の第1次速報を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/influenza-week48-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>定点15.74人、学級閉鎖は817件——インフルエンザ第48週、昨年の大流行と違う今年の広がり方と働く親の欠勤段取り</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/architect-exam-results-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-06</news:publication_date>
-      <news:title>二級建築士の最終合格率は23.9%、受験者の4人に3人は届かない——製図47.6%・学科42.5%、令和8年の公式結果を読む</news:title>
     </news:news>
   </url>
 </urlset>
