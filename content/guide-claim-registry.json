@@ -8232,5 +8232,255 @@
     "critical": true
    }
   ]
- }
+ },
+{
+ "guideSlug": "fp-3-exam-overview",
+ "claims": [
+  {
+   "claimId": "fp3-overview-format",
+   "text": "3級FP技能検定の学科試験は90分・60問・多肢選択式で合格基準は36点以上（60点満点）、日本FP協会の実技試験（資産設計提案業務）は60分・20問・多肢選択式で合格基準は60点以上（100点満点）である",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-overview-two-organizers",
+   "text": "FP技能検定は厚生労働大臣の指定を受けた国家検定で、3級は日本FP協会と金融財政事情研究会の2団体が実施し、実技試験の科目と形式は団体ごとに異なる",
+   "sourceIds": [
+    "jafp-fp-outline",
+    "kinzai-fp3-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-overview-pass-rate",
+   "text": "日本FP協会が公表した3級CBTの合格率は、2026年4月〜8月の実施分で学科86.23%・実技83.29%である",
+   "sourceIds": [
+    "license-fp-3-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 120,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-overview-partial",
+   "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-overview-no-weights",
+   "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
+   "sourceIds": [
+    "license-fp-3-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-3-application-cost",
+ "claims": [
+  {
+   "claimId": "fp3-cost-fee",
+   "text": "3級の受検手数料は学科試験4,000円・実技試験4,000円（いずれも非課税）で合計8,000円であり、日本FP協会と金融財政事情研究会で同額である",
+   "sourceIds": [
+    "jafp-fp-outline",
+    "kinzai-fp3-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-cost-practical-diff",
+   "text": "実技試験は、日本FP協会では資産設計提案業務の1科目、金融財政事情研究会では個人資産相談業務と保険顧客資産相談業務から受検申請時に選択する形である",
+   "sourceIds": [
+    "jafp-fp-outline",
+    "kinzai-fp3-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-cost-reservation",
+   "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
+   "sourceIds": [
+    "jafp-fp-outline",
+    "kinzai-fp3-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-cost-suspension",
+   "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
+   "sourceIds": [
+    "jafp-fp-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-cost-materials",
+   "text": "FP3級の教材費の目安は2,000〜5,000円とされる",
+   "sourceIds": [
+    "license-fp-3-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-cost-no-ticket",
+   "text": "受検票は発行されず、予約の管理は受検者ページで行う",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-3-study-plan",
+ "claims": [
+  {
+   "claimId": "fp3-plan-hours",
+   "text": "FP3級の勉強時間の目安は30〜80時間とされる",
+   "sourceIds": [
+    "license-fp-3-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-plan-cbt-anytime",
+   "text": "3級はCBT方式で休止期間を除き随時受検できるため、受ける日を自分で決めて計画を逆算する",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-plan-split",
+   "text": "学科試験と実技試験は分けて受けることができ、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-3-by-field",
+ "claims": [
+  {
+   "claimId": "fp3-field-six",
+   "text": "3級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
+   "sourceIds": [
+    "jafp-fp-subjects-3"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-field-no-weights",
+   "text": "学科試験の分野別の出題数・配点は公式要綱に明記されていない",
+   "sourceIds": [
+    "license-fp-3-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-field-practical",
+   "text": "日本FP協会の実技試験（資産設計提案業務）は20問・60分・多肢選択式である",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-3-final-phase",
+ "claims": [
+  {
+   "claimId": "fp3-final-id",
+   "text": "試験当日は顔写真付きで有効期限内の本人確認書類の原本が必要で、提示できない場合は受検できない",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "fp3-final-belongings",
+   "text": "スマートフォンや腕時計、筆記用具、計算機などの私物は自席へ持ち込めず、メモ用紙と筆記用具はテストセンターで貸し出される",
+   "sourceIds": [
+    "jafp-fp-outline",
+    "kinzai-fp3-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-final-late",
+   "text": "遅刻は試験開始時間の30分後まで認められるが、試験時間の延長はない",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-final-result",
+   "text": "合否は受検日の翌月中旬の合格発表で確定し、当日渡されるスコアレポートに合否は記載されない",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp3-final-retake",
+   "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
+   "sourceIds": [
+    "jafp-fp-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
+}
 ]
