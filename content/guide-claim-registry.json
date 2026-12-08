@@ -7400,5 +7400,122 @@
     "text": "該当するかどうかの判定はハローワークが行い、給付制限は正当な理由のない自己都合退職等が対象である"
    }
   ]
+ },
+ {
+  "guideSlug": "pension-recipient-support-benefit-guide",
+  "claims": [
+   {
+    "claimId": "psb-amount",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "nenkin-shien-kyufukin-faq",
+     "nenkin-shien-kyufukin-kaitei-r8"
+    ],
+    "text": "令和8年度の年金生活者支援給付金の給付基準額は月額で老齢5,620円、障害1級7,025円・2級5,620円、遺族5,620円である"
+   },
+   {
+    "claimId": "psb-threshold",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "nenkin-shien-kyufukin-faq"
+    ],
+    "text": "老齢の所得基準額は令和8年10月分以降、昭和31年4月2日以後生まれで826,500円以下、補足的老齢は926,500円以下である"
+   },
+   {
+    "claimId": "psb-claim",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "nenkin-shien-kyufukin-leaflet-r8"
+    ],
+    "text": "年金生活者支援給付金は請求しなければ支給されず、支払いは原則として請求した月の翌月分から始まる"
+   },
+   {
+    "claimId": "psb-calc",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "nenkin-shien-kyufukin-faq"
+    ],
+    "text": "老齢の給付額は、給付基準額に保険料納付済期間を掛け480月で割った額と、免除期間に基づく額の合計で計算される"
+   }
+  ]
+ },
+ {
+  "guideSlug": "involuntary-unemployment-nhi-premium-reduction-guide",
+  "claims": [
+   {
+    "claimId": "nhi-mechanism",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "hamamatsu-nhi-keigen"
+    ],
+    "text": "非自発的失業者の国民健康保険料軽減は、対象者本人の前年の給与所得を100分の30とみなして保険料を算定する制度である"
+   },
+   {
+    "claimId": "nhi-eligibility",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "hamamatsu-nhi-keigen",
+     "edogawa-nhi-keigen"
+    ],
+    "text": "対象は雇用保険の特定受給資格者または特定理由離職者で離職日時点で65歳未満の人であり、高年齢受給資格者と特例受給資格者は対象外である"
+   },
+   {
+    "claimId": "nhi-period",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "hamamatsu-nhi-keigen"
+    ],
+    "text": "軽減期間は離職日の翌日の属する月から翌年度末までであり、軽減を受けるには市区町村への届出が必要である"
+   }
+  ]
+ },
+ {
+  "guideSlug": "indefinite-term-conversion-rule-guide",
+  "claims": [
+   {
+    "claimId": "itc-rule",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "mhlw-muki-tenkan-rule"
+    ],
+    "text": "同一の使用者との有期労働契約が更新され通算契約期間が5年を超えた場合、労働者の申込みにより無期労働契約に転換され、使用者は申込みを断ることができない"
+   },
+   {
+    "claimId": "itc-conditions",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "mhlw-muki-tenkan-rule"
+    ],
+    "text": "無期転換後の労働条件は、別段の定めがない限り直前の有期労働契約と同一であり、無期転換は正社員化を保証しない"
+   },
+   {
+    "claimId": "itc-disclosure",
+    "critical": true,
+    "freshnessDays": 365,
+    "lastCheckedAt": "2026-12-08",
+    "sourceIds": [
+     "ehime-roudoukyoku-muki-meiji"
+    ],
+    "text": "2024年4月から、無期転換申込権が発生する契約更新のタイミングごとに、使用者は申込権がある旨と無期転換後の労働条件を書面で明示しなければならない"
+   }
+  ]
  }
 ]
