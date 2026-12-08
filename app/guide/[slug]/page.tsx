@@ -10,6 +10,7 @@ import { AiDeepLinks } from "@/components/AiDeepLinks";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareKit } from "@/components/ShareKit";
 import { guideBySlug, guides } from "@/content/editorial";
+import { qualificationBundleForSlug } from "@/lib/qualification-bundles";
 import sourceRegistry from "@/content/source-registry.json";
 import { absoluteUrl, articleOgUrl, metaDescription } from "@/lib/site";
 import "@/components/article-cover.css";
@@ -35,7 +36,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     <nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><Link href="/guide/">ガイド</Link><span aria-hidden="true">／</span><span aria-current="page">{guide.category}</span></nav>
     <header className="phead"><p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-GUIDE · {guide.category}</p><h1 className="phrase-breaks"><PhraseText text={guide.title} /></h1><p className="phead-lead phrase-breaks"><PhraseChildren>{guide.summary}</PhraseChildren></p><div className="phead-meta"><span><Clock3 aria-hidden="true" />読む・試す目安 {guide.readMinutes}分</span><span><CalendarDays aria-hidden="true" />公開 {guide.publishedAt}</span><span>確認 {guide.checkedAt}</span></div></header>
     <figure className="article-cover"><img src={articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`)} alt={guide.title} width={1200} height={675} /></figure>
-    <EditorialArticle {...guide} pathname={`/guide/${slug}/`} sources={sources} networkLinks={guide.networkLinks} relatedArticles={relatedArticles} estimateLabel="読む・試す目安"/>
+    <EditorialArticle {...guide} pathname={`/guide/${slug}/`} sources={sources} networkLinks={guide.networkLinks} relatedArticles={relatedArticles} bundleNav={qualificationBundleForSlug(slug)} estimateLabel="読む・試す目安"/>
     <ShareKit title={guide.title} summary={guide.summary} url={url} kind="guide" />
     {/* メルマガはフッターに1つだけ置く（記事末と重複していた。独立監査 2026-11-18 M2） */}
     <AiDeepLinks path={`/guide/${slug}/`} />

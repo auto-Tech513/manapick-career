@@ -306,3 +306,24 @@
    紺地でほぼ読めなかった → 紺地の枠ではテーマの黄色に戻す。各リンクの説明は1行で「…」省略されていた → 2行まで見せる */
 .editorial-detail .related-careers .article-section-number { color: var(--primary); }
 .editorial-detail .related-careers > div > a small { overflow: hidden; white-space: normal; text-overflow: clip; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+
+/* 資格バンドルの読み順ナビ（2026-12-09）：関連記事セクションと同じ行の造りで、現在地の行だけ
+   既存パレットの淡色（--primary-soft）で示す。モーションは矢印の transform のみ
+   （prefers-reduced-motion では network.css の全域ルールで無効化される） */
+.editorial-detail .bundle-nav > div > div.bundle-nav-current {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px 14px 18px;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  min-height: 44px;
+  background: var(--primary-soft);
+}
+.editorial-detail .bundle-nav > div > div.bundle-nav-current > span {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.editorial-detail .bundle-nav > div > a svg { transition: transform .2s ease-out; }
+.editorial-detail .bundle-nav > div > a:hover svg { transform: translateX(2px); }
