@@ -7092,5 +7092,145 @@
   "updateFrequency": "365d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "厚生労働省「Q＆A～労働者の皆様へ（基本手当、再就職手当）」。給付制限の対象と離職理由の決定方法を確認。"
+ },
+ {
+  "sourceId": "mhlw-monthly-labor-2026-10",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/monthly/r08/2610p/2610p.html",
+  "isPrimary": true,
+  "claims": [
+   "2026年10月分結果速報の現金給与総額310,699円（前年同月比3.6％増）、所定内給与281,167円（同3.7％増）",
+   "実質賃金指数（現金給与総額）は82.6で前年同月比0.9％増、パートタイム労働者の時間当たり給与は1,482円で同5.8％増、総実労働時間は135.8時間で同3.2％減"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "monthly",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "2026年12月8日公表の速報（概況PDF）で確認。速報値は確報で改訂され得る。事業所規模5人以上の集計。"
+ },
+ {
+  "sourceId": "stat-household-spending-2026-10",
+  "provider": "総務省統計局",
+  "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf",
+  "isPrimary": true,
+  "claims": [
+   "2026年10月分の消費支出（二人以上の世帯）は310,784円で実質1.4％減、11か月連続の実質減少",
+   "勤労者世帯の実収入は592,925円で実質3.8％減、可処分所得は494,304円、平均消費性向は67.7％"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "monthly",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "2026年12月8日公表の家計調査報告（2026年10月分）PDFで確認。当該URLは最新月リンクのため、確認日時点の内容が10月分であることを冒頭日付で照合した。"
+ },
+ {
+  "sourceId": "cao-economy-watchers-2026-11",
+  "provider": "内閣府",
+  "url": "https://www5.cao.go.jp/keizai3/2026/1208watcher/watcher1.pdf",
+  "isPrimary": true,
+  "claims": [
+   "景気ウォッチャー調査2026年11月調査の現状判断DIは45.7（季節調整値、前月差0.4ポイント低下）で2か月連続の低下、先行き判断DIは46.7（同0.2ポイント上昇）",
+   "雇用関連DI（現状）は49.2で1.8ポイント上昇し、内閣府の総括は「景気は、持ち直しの動きがこのところ緩やかになっている」"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "30d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "2026年12月8日公表の調査結果（全体版）PDFで確認。有効回答1,813人（88.4％）。DIは景況感の指標であり実数統計ではない。"
+ },
+ {
+  "sourceId": "nenkin-shien-kyufukin-faq",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/section/faq/jukyu/seido/sonota-kyufu/shienkyufukin/kaiteitsuchi/keisan.html",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度の老齢年金生活者支援給付金の給付基準額は月額5,620円で、保険料納付済期間に基づく額は5,620円に納付済期間を掛け480月で割って計算する",
+   "老齢の所得基準額は令和8年10月分以降、昭和31年4月2日以後生まれで826,500円以下（補足的老齢は926,500円以下）"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本年金機構FAQ（2026年12月7日更新）で令和8年度の計算方法と基準額を確認。"
+ },
+ {
+  "sourceId": "nenkin-shien-kyufukin-leaflet-r8",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/sonota-kyufu/shienkyufukin/seikyu/tokubetsushikyu.files/65hagakileaflet1.pdf",
+  "isPrimary": true,
+  "claims": [
+   "年金生活者支援給付金は請求書を年金事務所へ提出して請求するもので、支払いは原則として偶数月の15日に前月までの2か月分が年金とは別に支払われる",
+   "老齢基礎年金を繰り下げると年金収入金額が増え、所得基準を超えて支給要件を満たさなくなることがある"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本年金機構「年金生活者支援給付金請求書 請求手続きのご案内（令和8年10月改定版）」リーフレットで確認。"
+ },
+ {
+  "sourceId": "nenkin-shien-kyufukin-kaitei-r8",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/jukyu/tuutisyo/shienkyufukin/kaitei.files/kaitei1.pdf",
+  "isPrimary": true,
+  "claims": [
+   "令和8年度の給付基準額は老齢5,620円、障害1級7,025円・2級5,620円、遺族5,620円",
+   "遺族年金生活者支援給付金は、2人以上の子が受ける場合は5,620円を子の数で割った額がそれぞれに支給される"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日本年金機構「年金生活者支援給付金 支給金額（改定）通知書 令和8年度」で確認。"
+ },
+ {
+  "sourceId": "hamamatsu-nhi-keigen",
+  "provider": "浜松市",
+  "url": "https://www.city.hamamatsu.shizuoka.jp/kokuho/kokuho_nenkin/kokuho/situgyou.html",
+  "isPrimary": true,
+  "claims": [
+   "非自発的失業者の国民健康保険料軽減は、前年の給与所得を100分の30とみなして保険料を算定する制度で、市区町村への届出が必要である",
+   "対象は雇用保険の特定受給資格者または特定理由離職者で離職日時点で65歳未満の人であり、軽減期間は離職日の翌日の属する月から翌年度末まで"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "浜松市公式ページ（2026年7月17日更新）で確認。全国共通の法定制度の実施主体である市区町村の公式説明。"
+ },
+ {
+  "sourceId": "edogawa-nhi-keigen",
+  "provider": "江戸川区",
+  "url": "https://www.city.edogawa.tokyo.jp/e053/kurashi/iryohoken/kokuho/hokenryou/keisan/hokenryokegen.html",
+  "isPrimary": true,
+  "claims": [
+   "高年齢受給資格者と特例受給資格者は、特定受給資格者等であっても非自発的失業者の軽減の対象外である",
+   "届出が遅れると保険料の賦課決定の期間制限により減額できない場合があり、所得の申告が済んでいないと軽減の算定ができない"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "江戸川区公式ページで対象外ケースと届出遅延の扱いを確認。"
+ },
+ {
+  "sourceId": "mhlw-muki-tenkan-rule",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_21917.html",
+  "isPrimary": true,
+  "claims": [
+   "同一の使用者との有期労働契約が更新され通算契約期間が5年を超えた場合、労働者の申込みにより無期労働契約に転換され、使用者は申込みを断ることができない",
+   "無期転換後の労働条件は、別段の定めがない限り直前の有期労働契約と同一である"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "厚生労働省「無期転換ルールについて」で確認。研究者等の10年特例も同ページで確認。"
+ },
+ {
+  "sourceId": "ehime-roudoukyoku-muki-meiji",
+  "provider": "厚生労働省 愛媛労働局",
+  "url": "https://jsite.mhlw.go.jp/ehime-roudoukyoku/hourei_seido_tetsuzuki/koyou_kintou/hourei_seido/290814_00027.html",
+  "isPrimary": true,
+  "claims": [
+   "2024年4月から、無期転換申込権が発生する契約更新のタイミングごとに、使用者は申込権がある旨と無期転換後の労働条件を書面で明示しなければならない",
+   "無期転換申込権は労働者自身が申し込まなければ行使されず、申し込むかどうかは労働者の自由である"
+  ],
+  "checkedAt": "2026-12-08",
+  "updateFrequency": "365d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "愛媛労働局の公式ページで2024年4月施行の明示ルールを確認。"
  }
 ]

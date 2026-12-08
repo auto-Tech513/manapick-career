@@ -1827,6 +1827,45 @@
       "reviewedByHumanAt": "2026-12-07",
       "reviewEvidence": "git:138dfab",
       "contentSha256": "851c79861df88a3eeeb2bde9e68d414c0427ec89fa47f75ddaca7f7051a0b84f"
+    },
+    {
+      "slug": "monthly-earnings-october-2026",
+      "createdAt": "2026-12-08",
+      "status": "published",
+      "primarySourceId": "mhlw-monthly-labor-2026-10",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-08",
+      "reviewedAt": "2026-12-08",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-08",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "8ccdf4705e04281b110210f67cb5b5422261ef2081e8ee2d39615ff8b921f231"
+    },
+    {
+      "slug": "household-spending-october-2026",
+      "createdAt": "2026-12-08",
+      "status": "published",
+      "primarySourceId": "stat-household-spending-2026-10",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-08",
+      "reviewedAt": "2026-12-08",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-08",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ddf83b69acacf2987fb4ad4789e4bf879b65cb1f4b2230cf2dce1db914a82e4d"
+    },
+    {
+      "slug": "economy-watchers-november-2026",
+      "createdAt": "2026-12-08",
+      "status": "published",
+      "primarySourceId": "cao-economy-watchers-2026-11",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-08",
+      "reviewedAt": "2026-12-08",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-08",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "f27f644a80cb77474a9d9276be0c46251fe23e584e5881a6a37a84e9d4c0a749"
     }
   ]
 }
