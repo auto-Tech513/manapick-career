@@ -8007,5 +8007,230 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "it-passport-exam-overview",
+  "claims": [
+   {
+    "claimId": "itpass-overview-format",
+    "text": "ITパスポート試験はCBT方式により随時実施され、試験時間は120分、出題形式は多肢選択式（四肢択一）、出題数は100問である",
+    "sourceIds": [
+     "ipa-itpassport-kubun"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-overview-pass-criteria",
+    "text": "ITパスポート試験の合格には、IRT方式による総合評価点600点以上（1,000点満点）と、ストラテジ系・マネジメント系・テクノロジ系の分野別評価点が各300点以上（各1,000点満点）の両方を満たす必要がある",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-overview-field-counts",
+    "text": "ITパスポート試験の分野別の出題数はストラテジ系が約35問、マネジメント系が約20問、テクノロジ系が約45問で、総合評価に使うのは100問中92問である",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-overview-pass-rate-r7",
+    "text": "令和7年度のITパスポート試験の合格率は48.6%で、合格者数は132,012人だった",
+    "sourceIds": [
+     "ipa-itpassport-applicants-2025"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-overview-new-system",
+    "text": "IPAは情報処理技術者試験について2027年度からの新たな試験制度への見直しを検討しており、ITパスポートでは出題分野を現在の3分野から「ビジネス」「テクノロジ」「セキュリティ・倫理」に再整理するなどの出題構成の変更を予定している",
+    "sourceIds": [
+     "ipa-itpassport-applicants-2025"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 90,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "it-passport-application-cost",
+  "claims": [
+   {
+    "claimId": "itpass-cost-fee",
+    "text": "ITパスポート試験を含む情報処理技術者試験の受験手数料は7,500円（消費税込み）で、CBT方式の試験区分には2022年4月から実施する試験に適用されている",
+    "sourceIds": [
+     "ipa-itpassport-fee-revision"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-cost-venues",
+    "text": "ITパスポート試験の試験会場は全国47都道府県すべてに設置されており、申込み時に試験日時や試験会場を選択できる",
+    "sourceIds": [
+     "ipa-itpassport-applicants-2025"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-cost-suspension",
+    "text": "CBT方式で実施するITパスポート試験は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬を予定しており、申込受付は2027年1月中旬以降に開始予定である",
+    "sourceIds": [
+     "ipa-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 45,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-cost-year-end-rule",
+    "text": "年内にITパスポート試験の受験申込みをした人は2026年12月27日までに受験する必要があり、試験再開以降の試験日に変更することはできない",
+    "sourceIds": [
+     "ipa-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 45,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-cost-documents",
+    "text": "ITパスポート試験では受験票は送付されず確認票を自分でダウンロードして印刷し、受験のときは利用者ID・受験番号・確認コードと有効な期限内の顔写真付き本人確認書類（原本）が必要である",
+    "sourceIds": [
+     "ipa-itpassport-jitec"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 90,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "it-passport-study-plan",
+  "claims": [
+   {
+    "claimId": "itpass-plan-field-ratio",
+    "text": "ITパスポート試験の出題数はテクノロジ系が約45問、ストラテジ系が約35問、マネジメント系が約20問の配分であり、学習時間の配分の起点にできる",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-plan-field-criteria",
+    "text": "ITパスポート試験は分野別評価点が3分野とも各300点以上でなければ合格にならないため、特定の分野を切り捨てる学習計画は合格条件と両立しない",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-plan-suspension-window",
+    "text": "ITパスポート試験は2026年12月28日から一時休止し再開は2027年1月下旬の予定であるため、年末年始を挟む学習計画では受験日の選択肢が限られる",
+    "sourceIds": [
+     "ipa-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 45,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "it-passport-by-field",
+  "claims": [
+   {
+    "claimId": "itpass-field-structure",
+    "text": "ITパスポート試験の出題範囲は、ストラテジ系（企業と法務・経営戦略・システム戦略）、マネジメント系（開発技術・プロジェクトマネジメント・サービスマネジメント）、テクノロジ系（基礎理論・コンピュータシステム・技術要素）の3分野・9大分類で構成される",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-field-criteria",
+    "text": "ITパスポート試験の合格には分野別評価点が3分野とも各300点以上（各1,000点満点）必要であり、出題数の少ない分野でも基準を下回る進め方はできない",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-field-past-questions",
+    "text": "IPAのITパスポート試験の試験区分ページからは、試験要綱・シラバスと過去問題への参考リンクが案内されている",
+    "sourceIds": [
+     "ipa-itpassport-kubun"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "it-passport-final-phase",
+  "claims": [
+   {
+    "claimId": "itpass-final-time-per-question",
+    "text": "ITパスポート試験は試験時間120分で100問に解答する形式であり、単純計算では1問あたり約1分12秒の配分になる",
+    "sourceIds": [
+     "ipa-itpassport-kubun"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-final-no-watch",
+    "text": "ITパスポート試験では時計（腕時計を含む）を試験室内へ持ち込むことはできず、試験の残り時間は受験画面上に表示される",
+    "sourceIds": [
+     "ipa-itpassport-jitec"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "itpass-final-documents",
+    "text": "ITパスポート試験の受験には確認票と有効な期限内の顔写真付き本人確認書類（原本）が必要であり、受験票は送付されない",
+    "sourceIds": [
+     "ipa-itpassport-jitec"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 90,
+    "critical": false
+   },
+   {
+    "claimId": "itpass-final-field-criteria",
+    "text": "ITパスポート試験の合格条件には分野別評価点の基準が含まれるため、直前期の配分は総合の得点より先に基準を割っている分野へ向ける根拠がある",
+    "sourceIds": [
+     "ipa-itpassport-youkou"
+    ],
+    "lastCheckedAt": "2026-12-08",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]
