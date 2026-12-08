@@ -11,6 +11,8 @@ import ArticleItems from "@/components/ArticleItems";
 import ArticleSteps from "@/components/ArticleSteps";
 import { articleFiguresForPathname, articleItemsForPathname } from "@/content/article-visuals";
 import type { EditorialNetworkLink, EditorialSection } from "@/content/editorial";
+import type { QualificationBundle } from "@/lib/qualification-bundles";
+import { QualificationBundleNav } from "@/components/QualificationBundleNav";
 import { relatedPublishedOccupationsForCareers } from "@/content/catalog";
 import { publishedJobs } from "@/content/jobs";
 import prLinks from "@/content/pr-links.json";
@@ -49,6 +51,7 @@ export function EditorialArticle({
   pathname,
   networkLinks,
   relatedArticles,
+  bundleNav,
   estimateLabel = "読了目安",
 }: {
   answer: string;
@@ -63,6 +66,7 @@ export function EditorialArticle({
   pathname: string;
   networkLinks?: EditorialNetworkLink[];
   relatedArticles?: { heading: string; links: { href: string; title: string; meta: string }[] };
+  bundleNav?: QualificationBundle;
   estimateLabel?: string;
 }) {
   const chart = articleChartForPathname(pathname);
@@ -92,6 +96,7 @@ export function EditorialArticle({
             （PC 1280 で最小 1,039px、SP 390 で最小 1,245px。第4節の後では PC 691px・SP 741px と画面1枚に2つ入る記事があった） */}
         {sections.map((section, index) => <Fragment key={section.id}>{index === 0 && <AdSlot placement={`${pathname}before-section-1`} />}<section id={section.id} className="article-section"><span className="article-section-number">SECTION {String(index + 1).padStart(2, "0")}</span><h2 className="phrase-breaks"><PhraseText text={section.heading} /></h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.points && <ul>{section.points.map((point) => <li key={point}><CheckCircle2 aria-hidden="true" />{point}</li>)}</ul>}</section>{index === 1 && <AdSlot placement={`${pathname}after-section-2`} />}{index === 1 && offerAsides.slice(0, 1)}{index === sections.length - 1 && sections.length >= 5 && <AdSlot slot="1438236565" fold placement={`${pathname}after-last-section`} />}{index >= 2 && index < sections.length - 1 && <AdSlot slot="1438236565" fold guard placement={`${pathname}after-section-${index + 1}`} />}</Fragment>)}
         {sections.length < 2 ? offerAsides : offerAsides.slice(1)}
+        {bundleNav && <QualificationBundleNav bundle={bundleNav} />}
         {relatedArticles && relatedArticles.links.length > 0 && <section className="related-careers"><span className="article-section-number">MORE READING</span><h2 className="phrase-breaks"><PhraseText text={relatedArticles.heading} /></h2><div>{relatedArticles.links.map((link) => <Link key={link.href} href={link.href}><span><strong className="phrase-breaks"><PhraseText text={link.title} /></strong><small>{link.meta}</small></span><ArrowRight aria-hidden="true" /></Link>)}</div></section>}
         {relatedJobs.length > 0 && <section className="related-careers"><span className="article-section-number">NEXT STEP</span><h2 className="phrase-breaks"><PhraseText text="関連する職業の仕事内容を確認" /></h2><p>記事の内容を、実際の作業・注意点・学び方と結び付けて確認できます。</p><div>{relatedJobs.map((job) => <Link key={job.slug} href={`/career/${job.slug}/`}><span><strong className="phrase-breaks"><PhraseText text={job.name} /></strong><small>{job.conclusion[0]}</small></span><ArrowRight aria-hidden="true" /></Link>)}</div></section>}
         {relatedOccupations.length > 0 && <section className="related-careers"><span className="article-section-number">OCCUPATION PAGES</span><h2 className="phrase-breaks"><PhraseText text="関連する職業ページ" /></h2><p>この記事で触れた分野の職業を、仕事内容・年収の目安・なり方・企業例まで、出典つきの個別ページで読めます。</p><div>{relatedOccupations.map((item) => <Link key={item.catalogId} href={`/occupation/${item.catalogId}/`}><span><strong className="phrase-breaks"><PhraseText text={item.name} /></strong><small>仕事内容・年収・なり方</small></span><ArrowRight aria-hidden="true" /></Link>)}</div></section>}
