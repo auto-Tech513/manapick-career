@@ -7822,5 +7822,190 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "boki-2-exam-overview",
+  "claims": [
+   {
+    "claimId": "boki2-overview-exam-shape",
+    "text": "日商簿記2級の試験科目は商業簿記と工業簿記（原価計算を含む）で、問題数は5題以内、試験時間は90分である。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-overview-pass-standard",
+    "text": "日商簿記2級の合格基準は70%以上で、出題は毎年度4月1日現在施行されている法令等に準拠する。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-overview-level",
+    "text": "日商簿記2級は、高度な商業簿記・工業簿記（原価計算を含む）を修得し、財務諸表の数字から経営内容を把握できるレベルと位置づけられている。",
+    "sourceIds": [
+     "kentei-boki-top"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "boki2-overview-pass-rate",
+    "text": "日商簿記2級の統一試験の合格率は、第173回（2026年6月）と第172回（2026年2月）がどちらも15.1%だった。",
+    "sourceIds": [
+     "kentei-boki-candidate-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "boki-2-application-cost",
+  "claims": [
+   {
+    "claimId": "boki2-application-fee",
+    "text": "日商簿記2級の受験料は5,500円（税込）で、ネット試験では別途、事務手数料550円（税込）がかかる。",
+    "sourceIds": [
+     "kentei-boki-net-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-application-schedule",
+    "text": "統一試験は年3回（ペーパー形式）で、ネット試験は施行機関が設定する日程で随時受けられ、統一試験の前後にはネット試験の施行休止期間がある。",
+    "sourceIds": [
+     "kentei-boki-net-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-application-window",
+    "text": "統一試験の申込受付の日時と方法は商工会議所ごとに異なり、試験日の約2か月前から受験希望地の商工会議所へ問い合わせる。",
+    "sourceIds": [
+     "kentei-boki-class2"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "boki2-application-eligibility",
+    "text": "商工会議所の検定試験では、学歴・年齢・性別・国籍は一切問われない。",
+    "sourceIds": [
+     "kentei-qa"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "boki-2-study-plan",
+  "claims": [
+   {
+    "claimId": "boki2-plan-exam-shape",
+    "text": "日商簿記2級の試験科目は商業簿記と工業簿記（原価計算を含む）で、問題数は5題以内、試験時間は90分である。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-plan-pass-rate-unified",
+    "text": "日商簿記2級の統一試験の合格率は、第173回（2026年6月）と第172回（2026年2月）がどちらも15.1%だった。",
+    "sourceIds": [
+     "kentei-boki-candidate-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-plan-pass-rate-net",
+    "text": "日商簿記2級のネット試験の合格率は、2025年度32.9%、2026年4月から9月は30.7%と公表されている。",
+    "sourceIds": [
+     "kentei-boki-candidate-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "boki-2-by-field",
+  "claims": [
+   {
+    "claimId": "boki2-field-exam-shape",
+    "text": "日商簿記2級は商業簿記と工業簿記（原価計算を含む）の二分野を通して5題以内・90分で出題され、科目別の配点は公式の案内では示されていない。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-field-level",
+    "text": "日商簿記2級は、高度な商業簿記・工業簿記（原価計算を含む）を修得し、財務諸表の数字から経営内容を把握できるレベルと位置づけられている。",
+    "sourceIds": [
+     "kentei-boki-top"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "boki-2-final-phase",
+  "claims": [
+   {
+    "claimId": "boki2-final-calculator",
+    "text": "試験で使える電卓は計算機能のみのものに限られ、プログラム機能や辞書機能などがあるものは持ち込めない。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "boki2-final-booklet",
+    "text": "統一試験の問題用紙・答案用紙・計算用紙は一体の冊子で配られ、試験後に全て回収される。",
+    "sourceIds": [
+     "kentei-boki-class2-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": false
+   },
+   {
+    "claimId": "boki2-final-net-day",
+    "text": "ネット試験では試験会場がA4サイズの紙2枚と筆記具（ボールペン）を用意し、使用した計算・メモ用紙は回収される。",
+    "sourceIds": [
+     "kentei-boki-net-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": false
+   }
+  ]
  }
 ]

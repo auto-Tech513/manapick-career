@@ -128,6 +128,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:boki-2",
+      "url": "https://license.manapick.app/license/boki-2/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:toeic-lr",
       "url": "https://license.manapick.app/license/toeic-lr/",
       "status": 200,
