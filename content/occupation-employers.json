@@ -2437,21 +2437,6 @@
       ]
     },
     {
-      "catalogId": "191",
-      "employers": [
-        {
-          "name": "WILLER TRAINS株式会社（京都丹後鉄道）",
-          "role": "車掌",
-          "description": "列車の安全運行に関わる安全確認作業を担う。ドアの開け閉めや停車時・発車時などのホーム上の安全確認、危険を察知した際の非常ブレーキ対応などを行うほか、特急列車などの車内で切符の改札業務やアナウンスも担当する。",
-          "source": {
-            "title": "車掌 - 採用情報 - 京都丹後鉄道（丹鉄/TANTETSU）",
-            "url": "https://trains.willer.co.jp/recruit-info/conductor/",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "235",
       "employers": [
         {
@@ -2502,11 +2487,11 @@
         {
           "name": "株式会社カインズ",
           "role": "販売接客（パート）",
-          "description": "担当売場の接客販売やレジ、品出し、発注などの売場管理を担当する。パート社員は担当売場の管理からアルバイトのフォローまで幅広い業務を担う。",
+          "description": "担当売場の接客販売やレジ・品出し・発注業務などの売場管理を担当する。パート社員は担当売場の管理からアルバイトのフォローまで幅広い業務を担う。",
           "source": {
-            "title": "カインズ 佐久町店の求人情報｜カインズ採用サイト",
-            "url": "https://www.cainz-saiyo.com/job/bc009bc7-d6b8-4745-bacc-3d91a9053baf/",
-            "checkedAt": "2026-10-29"
+            "title": "カインズ　朝霞店の求人情報 - カインズ - パート・アルバイト・専任社員 採用サイト",
+            "url": "https://www.cainz-saiyo.com/job/929af6c5-ea39-4554-91af-fc79dd32bc1c/",
+            "checkedAt": "2026-12-08"
           }
         }
       ]
@@ -3426,21 +3411,6 @@
           "source": {
             "title": "医師看護士の求人情報｜寺田病院",
             "url": "https://www.terada-hospital.or.jp/recruit_doctor/",
-            "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "380",
-      "employers": [
-        {
-          "name": "東京都立小児総合医療センター",
-          "role": "シニアレジデント（児童・思春期精神科）",
-          "description": "児童・思春期精神科のシニアレジデントとして3年間研修し、子どものこころ専門医または精神科専門医の資格取得を目指す。採用人数は5名。",
-          "source": {
-            "title": "シニアレジデント（児童・思春期精神科）を志望される方へ｜東京都立病院機構",
-            "url": "https://www.tmhp.jp/shouni/recruit/doctor3/senior-psychiatry/psychiatry01.html",
             "checkedAt": "2026-10-29"
           }
         }
