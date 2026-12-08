@@ -8483,4 +8483,284 @@
   }
  ]
 }
+,
+{
+ "guideSlug": "fp-2-exam-overview",
+ "claims": [
+  {
+   "claimId": "fp2-overview-format",
+   "text": "2級FP技能検定の学科試験は120分・60問・多肢選択式で合格基準は36点以上（60点満点）、実技試験（資産設計提案業務）は90分・40問・多肢選択式及び記述式で合格基準は60点以上（100点満点）である",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-overview-eligibility",
+   "text": "2級の受検資格は、3級FP技能検定の合格者、FP業務に関し2年以上の実務経験を有する者、日本FP協会認定のAFP認定研修修了者、金融渉外技能審査3級の合格者のいずれかである",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-overview-afp",
+   "text": "2級FP技能検定はAFP資格審査試験を兼ねている",
+   "sourceIds": [
+    "jafp-fp-about"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-overview-pass-rate",
+   "text": "日本FP協会が公表した2級CBTの合格率は、2026年4月〜8月の実施分で学科50.36%・実技56.73%である",
+   "sourceIds": [
+    "license-fp-2-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 120,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-overview-partial",
+   "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-overview-fields",
+   "text": "2級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
+   "sourceIds": [
+    "jafp-fp-subjects-2"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-2-application-cost",
+ "claims": [
+  {
+   "claimId": "fp2-cost-fee",
+   "text": "2級の受検手数料は学科試験5,700円・実技試験6,000円（いずれも非課税）で合計11,700円であり、日本FP協会と金融財政事情研究会で同額である",
+   "sourceIds": [
+    "jafp-fp2-outline",
+    "kinzai-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-cost-eligibility",
+   "text": "2級の受検資格は4つのルートのいずれかで、3級合格者は申請時に合格番号を入力し、合格発表日より前は申請できない",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-cost-practical-diff",
+   "text": "実技試験は、日本FP協会では資産設計提案業務の1科目（40問・多肢選択式及び記述式）、金融財政事情研究会では4科目から受検申請時に選択する形（事例形式5題）である",
+   "sourceIds": [
+    "jafp-fp-about",
+    "kinzai-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-cost-reservation",
+   "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
+   "sourceIds": [
+    "jafp-fp2-outline",
+    "kinzai-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-cost-suspension",
+   "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
+   "sourceIds": [
+    "jafp-fp-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-cost-materials",
+   "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
+   "sourceIds": [
+    "license-fp-2-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-cost-no-ticket",
+   "text": "受検票は発行されず、予約の管理は受検者ページで行う",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-2-study-plan",
+ "claims": [
+  {
+   "claimId": "fp2-plan-hours",
+   "text": "FP2級の勉強時間の目安は150〜300時間とされる",
+   "sourceIds": [
+    "license-fp-2-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-plan-materials",
+   "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
+   "sourceIds": [
+    "license-fp-2-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-plan-reservation",
+   "text": "予約は受検日の属する月を含んで4カ月前の月初から受検日の3日前まで可能で、2026年度には3回の休止期間がある",
+   "sourceIds": [
+    "jafp-fp2-outline",
+    "jafp-fp-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-plan-partial",
+   "text": "一部合格は合格した試験実施日の翌々年度末まで免除に使えるため、学科と実技を分けて受ける場合も期限がある",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fp-2-by-field",
+ "claims": [
+  {
+   "claimId": "fp2-field-no-weights",
+   "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
+   "sourceIds": [
+    "license-fp-2-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-field-scope",
+   "text": "2級の学科試験の範囲は6分野で、タックスプランニングには法人税や決算書と法人税申告書が含まれ、実技試験の範囲は資産設計提案業務の分析と評価、プランの検討・作成と提示などである",
+   "sourceIds": [
+    "jafp-fp-subjects-2"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-field-law-date",
+   "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
+   "sourceIds": [
+    "jafp-fp-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-field-practical-format",
+   "text": "日本FP協会の実技試験は90分・40問・多肢選択式及び記述式で、合格基準は60点以上（100点満点）である",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "fp-2-final-phase",
+ "claims": [
+  {
+   "claimId": "fp2-final-day-items",
+   "text": "試験当日は本人確認書類の原本が必須で、私物はブースへ持ち込めず、メモ用紙・筆記用具は貸し出され、計算は画面上の計算機を使う",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "fp2-final-announcement",
+   "text": "合格発表は受検日の翌月中旬に行われ、合格者には合格発表日に合格証書が普通郵便で発送される",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-final-retry",
+   "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
+   "sourceIds": [
+    "jafp-fp2-outline"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fp2-final-law-date",
+   "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
+   "sourceIds": [
+    "jafp-fp-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": false
+  }
+ ]
+}
 ]
