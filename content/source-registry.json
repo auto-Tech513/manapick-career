@@ -7364,5 +7364,88 @@
   "updateFrequency": "180d",
   "republication": "独自要約と出典リンクのみ",
   "notes": "姉妹サイト manapick license の検証済み資格データ（2026-12-07切り出し）に基づく目安値。実施団体の公式数値ではないため、本文では目安として扱う。"
+ },
+ {
+  "sourceId": "kentei-boki-class2-exam",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/bookkeeping/class2/exam",
+  "isPrimary": true,
+  "claims": [
+   "日商簿記2級の試験科目は商業簿記・工業簿記（原価計算を含む）で5題以内、試験時間90分、合格基準70%以上",
+   "出題は毎年度4月1日現在施行されている法令等に準拠する",
+   "試験で使える電卓は計算機能のみのものに限られ、プログラム機能等があるものは持ち込めない"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「試験科目（2級）」ページを2026-12-09に実際に開いて確認。身分証明書・筆記用具の条件と、問題用紙・答案用紙・計算用紙が一体の冊子で全て回収されることも同ページで確認。"
+ },
+ {
+  "sourceId": "kentei-boki-top",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/bookkeeping",
+  "isPrimary": true,
+  "claims": [
+   "日商簿記2級は、高度な商業簿記・工業簿記（原価計算を含む）を修得し、財務諸表の数字から経営内容を把握できるレベルと位置づけられている"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "日商簿記検定のトップページを2026-12-09に実際に開いて確認。級ごとのレベル定義のうち2級分を転記。"
+ },
+ {
+  "sourceId": "kentei-boki-class2",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/bookkeeping/class2",
+  "isPrimary": true,
+  "claims": [
+   "統一試験の申込受付日時・方法は商工会議所ごとに異なり、試験日の約2か月前から受験希望地の商工会議所へ問い合わせる"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "2級の案内ページを2026-12-09に実際に開いて確認。申込方法の段落を転記。"
+ },
+ {
+  "sourceId": "kentei-boki-net-exam",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/33013",
+  "isPrimary": true,
+  "claims": [
+   "日商簿記2級の受験料は5,500円（税込）で、ネット試験では事務手数料550円（税込）が別途かかる",
+   "ネット試験は施行機関が設定する日程で随時実施され、年3回の統一試験の前後には施行休止期間が設定される",
+   "ネット試験では試験会場がA4サイズの紙2枚と筆記具（ボールペン）を用意し、使用した計算・メモ用紙は回収される"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "90d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "「日商簿記検定試験（2級・3級・初級・原価計算初級）ネット試験について」の案内ページを2026-12-09に実際に開いて確認。受験料の表と当日の用紙の扱いを転記。"
+ },
+ {
+  "sourceId": "kentei-boki-candidate-data",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/bookkeeping/candidate-data",
+  "isPrimary": true,
+  "claims": [
+   "日商簿記2級の統一試験の合格率は第173回（2026年6月）15.1%、第172回（2026年2月）15.1%",
+   "日商簿記2級のネット試験の合格率は2025年度32.9%、2026年4月から9月は30.7%"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "90d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "受験者データのページを2026-12-09に実際に開いて確認。2級の統一試験・ネット試験の表から直近分を転記。"
+ },
+ {
+  "sourceId": "kentei-qa",
+  "provider": "日本商工会議所",
+  "url": "https://www.kentei.ne.jp/qa",
+  "isPrimary": true,
+  "claims": [
+   "商工会議所の検定試験では、学歴・年齢・性別・国籍は一切問われない"
+  ],
+  "checkedAt": "2026-12-09",
+  "updateFrequency": "180d",
+  "republication": "独自要約と出典リンクのみ",
+  "notes": "検定試験のQ&Aページを2026-12-09に実際に開いて確認。「受験するための条件はありますか？」への回答を転記。"
  }
 ]
