@@ -28,7 +28,7 @@
     "ai:canva":{"siteId":"ai","path":"/tool/canva/"},
     "ai:deepl":{"siteId":"ai","path":"/tool/deepl/"},
     "license:it-passport":{"siteId":"license","path":"/license/it-passport/"},
-    "license:fe":{"siteId":"license","path":"/license/fe/"},"license:ap":{"siteId":"license","path":"/license/ap/"},
+    "license:fe":{"siteId":"license","path":"/license/fe/"},"license:ap":{"siteId":"license","path":"/license/ap/"},"license:sg":{"siteId":"license","path":"/license/sg/"},
     "license:g-kentei":{"siteId":"license","path":"/license/g-kentei/"},
     "license:boki-3":{"siteId":"license","path":"/license/boki-3/"},
     "license:boki-2":{"siteId":"license","path":"/license/boki-2/"},
