@@ -5,6 +5,7 @@ import evidence from "./career-evidence.json";
 import publication from "./occupation-publication.json";
 import employerRegistry from "./occupation-employers.json";
 import aptitudeRegistry from "./occupation-aptitude.json";
+import notFitRegistry from "./occupation-notfit.json";
 import dossiers from "./career-dossiers.json";
 import professionalCareers from "./professional-careers.json";
 import { createHash } from "node:crypto";
@@ -150,6 +151,23 @@ export const occupationAptitudeDisclosure = aptitudeRegistry.disclosure;
 export function occupationAptitude(catalogId: string): OccupationAptitudeEntry | null {
   const item = aptitudeRegistry.items.find((entry) => entry.catalogId === catalogId);
   return item ? { paragraphs: item.paragraphs, checkedAt: item.checkedAt } : null;
+}
+
+export type OccupationNotFitPoint = {
+  text: string;
+  evidence: string;
+};
+
+export type OccupationNotFitEntry = {
+  points: OccupationNotFitPoint[];
+  checkedAt: string;
+};
+
+export const occupationNotFitDisclosure = notFitRegistry.disclosure;
+
+export function occupationNotFit(catalogId: string): OccupationNotFitEntry | null {
+  const item = notFitRegistry.items.find((entry) => entry.catalogId === catalogId);
+  return item ? { points: item.points, checkedAt: item.checkedAt } : null;
 }
 
 export function careerSlugCatalogId(slug: string): string | null {
