@@ -8762,7 +8762,252 @@
    "critical": false
   }
  ]
-},
+}
+,
+ {
+  "guideSlug": "takken-exam-overview",
+  "claims": [
+   {
+    "claimId": "takken-overview-format",
+    "text": "宅地建物取引士資格試験は四肢択一の筆記50問・試験時間2時間・50点満点（1問1点）で、登録講習修了者は45問・1時間50分である",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "takken-overview-passline",
+    "text": "令和8年度の合格判定基準は50問中33問以上の正解（登録講習修了者は45問中28問以上）である",
+    "sourceIds": [
+     "retio-takken-answer-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "takken-overview-pass-rate",
+    "text": "令和8年度の申込者数は307,254人、受験者数は246,440人、合格者数は45,847人で、合格率は18.6%である",
+    "sourceIds": [
+     "retio-takken-results-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-overview-fields",
+    "text": "出題範囲は宅地建物取引業法及び関係法令に関すること、土地及び建物についての権利及び権利の変動に関する法令に関すること、土地及び建物についての法令上の制限に関すること、土地及び建物についての税に関する法令に関すること、土地及び建物についての形質、地積、地目、構造等に関することの5分野で、分野別の出題数は公式案内に明記がない",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-overview-eligibility",
+    "text": "受験資格に制限はなく、日本国内に住所を有すれば年齢・学歴を問わず受験できる",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-overview-past-exams",
+    "text": "実施団体は過去の試験問題と正解番号表を公式サイトでPDF公開している",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "takken-application-cost",
+  "claims": [
+   {
+    "claimId": "takken-cost-exam-fee",
+    "text": "宅地建物取引士資格試験の受験手数料は8,200円（非課税）である",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "takken-cost-registration-fee",
+    "text": "資格登録の手数料は東京都の場合37,000円で、手数料は登録先の都道府県ごとに定められる",
+    "sourceIds": [
+     "tokyo-takken-registration"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "takken-cost-delivery-fee",
+    "text": "宅地建物取引士証の交付手数料は東京都の場合4,500円である",
+    "sourceIds": [
+     "tokyo-takken-license-delivery"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "takken-cost-registration-route",
+    "text": "登録は試験を受けた都道府県知事へ申請し、登録資格は実務経験2年以上、登録実務講習の修了、国や地方公共団体等における2年以上の実務経験のいずれかで証する",
+    "sourceIds": [
+     "tokyo-takken-registration",
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-cost-course-fees",
+    "text": "登録実務講習の受講料は実施機関ごとに異なり、法定講習の受講料は東京都の案内で12,000円とされている",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-cost-materials",
+    "text": "宅建士の教材費の目安は5,000〜20,000円とされる",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "takken-study-plan",
+  "claims": [
+   {
+    "claimId": "takken-plan-study-hours",
+    "text": "宅建士の勉強時間の目安は300〜400時間とされる",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "takken-plan-weekly",
+    "text": "目安時間300〜400時間を26週間で進めると週12〜16時間、52週間では週6〜8時間の計算になる",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "takken-plan-exam-timing",
+    "text": "宅建士試験は年1回、10月の第3日曜が中心の日程で実施される",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "takken-by-field",
+  "claims": [
+   {
+    "claimId": "takken-field-five",
+    "text": "出題範囲は宅地建物取引業法及び関係法令に関すること、土地及び建物についての権利及び権利の変動に関する法令に関すること、土地及び建物についての法令上の制限に関すること、土地及び建物についての税に関する法令に関すること、土地及び建物についての形質、地積、地目、構造等に関することの5分野である",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-field-no-count",
+    "text": "宅建士試験の分野別の出題数は、実施団体の公式案内に明記されていない",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-field-format",
+    "text": "宅建士試験は四肢択一の筆記50問・試験時間2時間である",
+    "sourceIds": [
+     "license-takken-data",
+     "retio-takken-exam-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "takken-final-phase",
+  "claims": [
+   {
+    "claimId": "takken-final-passline",
+    "text": "合格点は年度ごとに公表され、令和8年度は50問中33点（登録講習修了者は45問中28点）であった",
+    "sourceIds": [
+     "retio-takken-answer-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-final-past-exams",
+    "text": "実施団体は昭和63年度から令和7年度までの試験問題と正解番号表を公式サイトでPDF公開している",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "takken-final-exclusive-work",
+    "text": "重要事項説明などの独占業務は、登録を受け宅地建物取引士証の交付を受けた者が行える",
+    "sourceIds": [
+     "license-takken-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
 {
  "guideSlug": "fe-exam-overview",
  "claims": [

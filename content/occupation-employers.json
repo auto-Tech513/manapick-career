@@ -173,6 +173,46 @@
     {
       "catalogId": "172",
       "slug": "judo-therapist"
+    },
+    {
+      "catalogId": "46",
+      "slug": "plumber"
+    },
+    {
+      "catalogId": "401",
+      "slug": "secretary"
+    },
+    {
+      "catalogId": "170",
+      "slug": "dietitian"
+    },
+    {
+      "catalogId": "133",
+      "slug": "facility-care-worker"
+    },
+    {
+      "catalogId": "190",
+      "slug": "train-driver"
+    },
+    {
+      "catalogId": "176",
+      "slug": "kindergarten-teacher"
+    },
+    {
+      "catalogId": "428",
+      "slug": "insurance-sales"
+    },
+    {
+      "catalogId": "195",
+      "slug": "auto-mechanic"
+    },
+    {
+      "catalogId": "114",
+      "slug": "barber"
+    },
+    {
+      "catalogId": "260",
+      "slug": "mechanical-design-engineer"
     }
   ],
   "items": [
@@ -267,31 +307,6 @@
       ]
     },
     {
-      "catalogId": "133",
-      "employers": [
-        {
-          "name": "ＳＯＭＰＯケア株式会社",
-          "role": "施設介護（介護職）",
-          "description": "施設の入居者一人ひとりに合わせた援助を行い、趣味活動やレクリエーションを通じて、その人らしく充実した生活を送れるようサポートする仕事として同社採用サイトが紹介している。",
-          "source": {
-            "title": "施設介護のお仕事 | 介護職・看護師の求人・転職なら「ＳＯＭＰＯケア」のキャリア（中途）採用サイト",
-            "url": "https://recruit.sompocare.com/staff/caregiver/institutional",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "ベネッセスタイルケア",
-          "role": "介護スタッフ",
-          "description": "老人ホームなどの高齢者福祉施設で高齢者のケアを行う職種。ケアプランに基づいた排泄・入浴・食事・着替えなどの介助に加え、レクリエーションの企画や実施、メンタルケア、身の回りの手伝いなど幅広い業務があると同社採用サイトが説明している。",
-          "source": {
-            "title": "ベネッセの介護スタッフについて|ベネッセスタイルケア介護採用サイト",
-            "url": "https://saiyo.benesse-style-care.co.jp/kaigo/job/search/occupation_nursing_staff/details",
-            "checkedAt": "2026-10-30"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "139",
       "employers": [
         {
@@ -351,31 +366,6 @@
           "source": {
             "title": "消防職員募集要項（令和9年度採用・宝塚市）",
             "url": "https://www.city.takarazuka.hyogo.jp/_res/projects/default_project/_page_/001/029/998/r9bosyuuyoukou.pdf",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "176",
-      "employers": [
-        {
-          "name": "大和すみれ幼稚園",
-          "role": "幼稚園教諭",
-          "description": "子どもの「やってみたい！」という気持ちを引き出すプロジェクト保育を行い、先輩教員と一緒にクラスを担当するチーム保育で園児の成長を見守る仕事の例。",
-          "source": {
-            "title": "大和すみれ幼稚園 採用サイト",
-            "url": "https://recruit.yamato-sumire.info/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "学校法人たみ学園 認定こども園ほほえみ 学びの森わかば園",
-          "role": "幼稚園教諭・保育士",
-          "description": "茨城県日立市の幼保連携型認定こども園（定員93名）で、幼児教育・保育の仕事です。子ども達に歌や絵、文字などを指導し、自園調理による完全給食となっています。幼稚園教諭免許と保育士資格の両方が求められます。",
-          "source": {
-            "title": "幼稚園教諭・保育士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=0802004439061",
             "checkedAt": "2026-11-14"
           }
         }
@@ -507,56 +497,6 @@
       ]
     },
     {
-      "catalogId": "190",
-      "employers": [
-        {
-          "name": "東日本旅客鉄道株式会社（JR東日本）",
-          "role": "運転士",
-          "description": "信号や標識を確認しながら列車の操縦を行い、お客さまを安全・快適に目的地へ送る運転士の例。",
-          "source": {
-            "title": "地域ソリューション・駅・乗務員 | 仕事を知る",
-            "url": "https://recruit.jreast.co.jp/positions/train_staff/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "肥薩おれんじ鉄道株式会社",
-          "role": "鉄道総合職（運転士見習い）",
-          "description": "熊本・鹿児島両県と沿線7市町が出資する第三セクター鉄道で、列車運転士見習いとして操車や連結作業、給油、構内入れ替えを担う。入社後は約7か月の研修（費用は会社負担）で運転士の免許取得を目指す。JRのような大規模事業者とは異なる、地域鉄道の運転士の例。",
-          "source": {
-            "title": "鉄道総合職の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=4302004865761",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "195",
-      "employers": [
-        {
-          "name": "ネッツトヨタ神戸株式会社",
-          "role": "サービスエンジニア（自動車整備士）",
-          "description": "店舗で自動車の修理・点検・車検等の作業を行うほか、お客様と対話してニーズを把握し、車の状態を分かりやすく説明して健康状態を維持する。",
-          "source": {
-            "title": "採用情報 | ネッツ神戸",
-            "url": "https://www.netzkobe.co.jp/corporate/recruit",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 ＧＡＲＡＧＥ ＨＩＲＯＨＡＭＡ",
-          "role": "自動車整備士",
-          "description": "愛知県蒲郡市の自動車販売・整備会社で、整備士として自動車の整備、修理、定期点検、洗車のほか、お客様への整備結果の説明などの接客対応や、新車・中古車の販売対応も担う。定期点検整備・故障箇所の修理・車検のサポート・装備品取付が主な整備内容。",
-          "source": {
-            "title": "自動車整備士の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2314101441861",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "203",
       "employers": [
         {
@@ -652,31 +592,6 @@
             "title": "銀行業務の求人票（ハローワーク）",
             "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=0301020038561",
             "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "428",
-      "employers": [
-        {
-          "name": "日本生命保険相互会社",
-          "role": "ニッセイトータルパートナー",
-          "description": "地域社会に密着し、お客様の考え方やニーズ、公的保険等を踏まえた生命保険商品・サービスの案内を通じて「安心・安全」を届ける営業の仕事。",
-          "source": {
-            "title": "「お客様」に寄り添う | 日本生命保険相互会社",
-            "url": "https://www.nissay.co.jp/kaisha/saiyo/chuto/totalpart/customer/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "東京海上日動火災保険株式会社",
-          "role": "総合職（オープンコース）",
-          "description": "営業部門等に配属され、損害保険の引受やリスクマネジメント・ソリューションの提供といった国内・海外の営業関連業務を担う。",
-          "source": {
-            "title": "オープン｜2027年度新卒採用 応募方法｜東京海上日動",
-            "url": "https://saiyou.tokiomarine-nichido.co.jp/recruiting/oubo/open.html",
-            "checkedAt": "2026-10-29"
           }
         }
       ]
@@ -942,31 +857,6 @@
       ]
     },
     {
-      "catalogId": "170",
-      "employers": [
-        {
-          "name": "イフスコヘルスケア株式会社",
-          "role": "栄養士／老人ホーム",
-          "description": "給食受託先の老人ホーム厨房で、献立作成を中心とする栄養士業務を行うほか、調理、盛り付け、洗浄、仕込み、配膳・下膳も担当する。",
-          "source": {
-            "title": "老人ホーム厨房での栄養士募集 - 採用情報詳細 | イフスコヘルスケア採用サイト",
-            "url": "https://www.ifscohc-job.jp/ifsco2/AD0206676246/MDkyujin_d.htm",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 ニッコクトラスト金沢営業所",
-          "role": "栄養士業務（金沢大学附属病院内）",
-          "description": "金沢大学附属病院内の厨房で、入院患者様への食事の調理・盛付・配膳・点検業務と、食材発注・衛生事務・社内事務など、給食業務に関わる栄養士業務を全般に担う。食堂の受託運営を行う会社の地域限定正社員の募集。",
-          "source": {
-            "title": "栄養士業務の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1701026057161",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "204",
       "employers": [
         {
@@ -1016,31 +906,6 @@
           "source": {
             "title": "サンシャイン水族館・しながわ水族館 飼育展示（海獣）担当者の求人票",
             "url": "https://www.sunshine-ep.co.jp/wp-content/uploads/2025/11/info_202511_2.pdf",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "260",
-      "employers": [
-        {
-          "name": "株式会社国際電機",
-          "role": "機械設計",
-          "description": "河川・道路・鉄道などの社会インフラ製品について、構想設計から基本/詳細設計、解析検証（CAE）、生産設計、試作・評価までを担当する。",
-          "source": {
-            "title": "職種紹介 機械設計(公共・鉄道・DX)",
-            "url": "https://www.kokusaidenki.co.jp/kde/careers/data/Job_mechanical-design-public.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "ニューロング工業株式会社",
-          "role": "機械設計",
-          "description": "東京都葛飾区の本社で、自動包装機・製袋機・印刷機の機械設計を担う。使用CADはAdvanceCAD（2D）。設計から開発、部品製造、組み立て、納品後のアフターサービスまでを一貫して自社で行う包装機械のプラントメーカーで、創業85年・従業員360人。",
-          "source": {
-            "title": "機械設計の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1312020246061",
             "checkedAt": "2026-11-14"
           }
         }
@@ -2617,31 +2482,6 @@
       ]
     },
     {
-      "catalogId": "46",
-      "employers": [
-        {
-          "name": "株式会社大川工業",
-          "role": "配管工",
-          "description": "公共・民間の設備工事にかかわる配管の施工を担当する。対象は空調設備や給排水衛生設備などで、現場は沖縄県内の住宅・商業施設・公共施設など。",
-          "source": {
-            "title": "配管工の募集要項｜株式会社大川工業 採用サイト",
-            "url": "https://clients.itszai.jp/4e4459784d513d3d/recruitments/62?ref=true",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "平工業株式会社",
-          "role": "配管工（熔接・切断）",
-          "description": "大阪府泉佐野市の会社で、自社工場で配管を加工して建設現場やプラント工場に設置する仕事。設計図に従って切断、曲げ、ねじ切り、溶接を行い、構造物に取り付ける。最初は切断から始め、研磨、組立、溶接とスキルアップしていく。",
-          "source": {
-            "title": "配管工（熔接・切断）の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2714006782061",
-            "checkedAt": "2026-11-14"
-          }
-        }
-      ]
-    },
-    {
       "catalogId": "50",
       "employers": [
         {
@@ -3247,31 +3087,6 @@
             "title": "求人採用情報｜朝日ビルメンテナンス",
             "url": "https://www.asahibm.co.jp/recruit/",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "114",
-      "employers": [
-        {
-          "name": "阪南理美容株式会社（理容プラージュ）",
-          "role": "理容師（スタイリスト）",
-          "description": "理容師の仕事はカット、シェービング、シャンプーを基本的に分業で行い、理容プラージュでは理容師がカットやシェービングなどを担当する。",
-          "source": {
-            "title": "理容・美容プラージュ 正社員・アルバイト・パート求人サイト",
-            "url": "https://plage-job.net/jobfind-pc/",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "サロン・ド・ジュン 深澤 勤",
-          "role": "理容師スタイリスト",
-          "description": "埼玉県坂戸市の理容室（サロン・ド・ジュン坂戸店）で、理容師スタイリストとして働く。カット、シャンプー、お顔そり、カラー等の理容業務全般に加え、窓口業務として電話応対、受付と接客、店内清掃、レジ作業も担当する。理容・美容のチェーンを展開する事業者の店舗。",
-          "source": {
-            "title": "理容師スタイリストの求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=1002017202361",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
@@ -5137,31 +4952,6 @@
             "title": "パラリーガル（法律事務職員）の採用・求人｜ベリーベスト法律事務所",
             "url": "https://www.vbest.jp/recruit/staff/",
             "checkedAt": "2026-10-29"
-          }
-        }
-      ]
-    },
-    {
-      "catalogId": "401",
-      "employers": [
-        {
-          "name": "弁護士法人大江橋法律事務所",
-          "role": "弁護士秘書",
-          "description": "担当弁護士の秘書業務全般として電話対応、スケジュール調整、会議アレンジ、出張手配・精算、資料整理や請求書作成、法律事務の補助を行う。",
-          "source": {
-            "title": "募集要項（弁護士秘書）",
-            "url": "https://www.ohebashi.com/jp/recruit/532c35c4e6c1a184f4b437b7855871dab30918f6.pdf",
-            "checkedAt": "2026-10-29"
-          }
-        },
-        {
-          "name": "株式会社 ハホニコ",
-          "role": "社長秘書",
-          "description": "大阪市の化粧品メーカーで、社長秘書としてスケジュールの確認・日程調整や社内外への連絡、来客対応、打合せの準備・片付け、資料やサンプルの準備を行う。外出・商談・出張への同行や移動時の車の運転もあり、慣れてきたら営業・商品開発の事務サポートも担う。",
-          "source": {
-            "title": "社長秘書の求人票（ハローワーク）",
-            "url": "https://www.hellowork.mhlw.go.jp/kensaku/GECA110020.do?screenId=GECA110020&action=kyujinhyoBtn&kjhyoKjNo=2701048676261",
-            "checkedAt": "2026-11-14"
           }
         }
       ]
