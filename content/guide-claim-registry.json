@@ -9903,5 +9903,210 @@
    "critical": false
   }
  ]
-}
+},
+ {
+  "guideSlug": "ap-exam-overview",
+  "claims": [
+   {
+    "claimId": "ap-overview-format",
+    "text": "応用情報技術者試験は科目A試験（150分・四肢択一・出題80問）と科目B試験（150分・記述式・出題11問／解答5問）で構成される",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-overview-scoring",
+    "text": "応用情報技術者試験の配点は科目Aが各1.25点、科目Bが各20点で、合格基準は科目A・科目Bとも60点以上（各100点満点）の素点方式である",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-overview-selection",
+    "text": "応用情報技術者試験は多段階選抜を行い、科目Aの得点が基準点に満たない場合は科目Bを採点せず不合格となる",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-overview-pass-rate",
+    "text": "応用情報技術者試験の令和7年度秋期（ペーパー方式）の合格率は24.5%で、応募者66,835人、受験者44,005人、合格者10,792人である",
+    "sourceIds": [
+     "ipa-ap-result-r7-autumn"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "ap-overview-target",
+    "text": "応用情報技術者試験の対象者像は、ITを活用したサービス、製品、システム及びソフトウェアを作る人材に必要な応用的知識・技能をもち、高度IT人材としての方向性を確立した者である",
+    "sourceIds": [
+     "ipa-ap-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "ap-overview-exemption-benefit",
+    "text": "応用情報技術者試験に合格すると、高度試験及び情報処理安全確保支援士試験の科目A-1が合格した日から2年間免除される",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "ap-application-cost",
+  "claims": [
+   {
+    "claimId": "ap-cost-fee",
+    "text": "情報処理技術者試験の受験手数料は7,500円（消費税込み）である",
+    "sourceIds": [
+     "ipa-ap-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "ap-cost-late-term",
+    "text": "応用情報技術者試験の令和8年度後期は、申込期間が2027年1月27日から2月16日、科目Aの実施期間が2027年2月6日から19日、科目Bの実施期間が2027年3月3日から15日である",
+    "sourceIds": [
+     "ipa-ap-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "ap-cost-materials-estimate",
+    "text": "応用情報技術者試験の教材費の目安は8,000〜20,000円とされ、受験手数料と合わせた総額の目安は15,500〜27,500円である",
+    "sourceIds": [
+     "license-ap-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "ap-study-plan",
+  "claims": [
+   {
+    "claimId": "ap-plan-hours-estimate",
+    "text": "応用情報技術者試験の勉強時間の目安は200〜500時間とされる（実施団体の公式数値ではない目安）",
+    "sourceIds": [
+     "license-ap-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "ap-plan-selection",
+    "text": "応用情報技術者試験は多段階選抜を行い、科目Aの得点が基準点に満たない場合は科目Bを採点せず不合格となるため、計画では科目Aを先に基準点の安全圏へ乗せる必要がある",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-plan-term-dates",
+    "text": "応用情報技術者試験の令和8年度後期は科目Aの実施期間が2027年2月6日から19日、科目Bの実施期間が2027年3月3日から15日で、2科目の実施期間が分かれている",
+    "sourceIds": [
+     "ipa-ap-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "ap-by-field",
+  "claims": [
+   {
+    "claimId": "ap-field-a-fields",
+    "text": "応用情報技術者試験の科目Aの出題範囲はテクノロジ系・マネジメント系・ストラテジ系の3分野である",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-field-b-format",
+    "text": "応用情報技術者試験の科目Bは11問が出題され5問に解答する記述式で、問1の情報セキュリティは必須、問2から問11のうち4問を選択する",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-field-pass-line",
+    "text": "応用情報技術者試験の合格基準は科目A・科目Bとも60点以上（各100点満点）で、科目Aが各1.25点、科目Bが各20点の配点である",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "ap-final-phase",
+  "claims": [
+   {
+    "claimId": "ap-final-term-split",
+    "text": "応用情報技術者試験の令和8年度後期は科目Aの実施期間が2027年2月6日から19日、科目Bの実施期間が2027年3月3日から15日で、2科目を別々の期間に受験する",
+    "sourceIds": [
+     "ipa-ap-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "ap-final-pass-line",
+    "text": "応用情報技術者試験は科目A・科目Bの両方で60点以上（各100点満点）が必要で、科目Aが基準点に満たない場合は科目Bは採点されない",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "ap-final-exemption-benefit",
+    "text": "応用情報技術者試験に合格すると、高度試験及び情報処理安全確保支援士試験の科目A-1が合格した日から2年間免除される",
+    "sourceIds": [
+     "ipa-ap-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ }
 ]
