@@ -10108,5 +10108,234 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "sg-exam-overview",
+  "claims": [
+   {
+    "claimId": "sg-overview-format",
+    "text": "情報セキュリティマネジメント試験は、科目A試験（多肢選択式（四肢択一）48問）と科目B試験（多肢選択式12問）を合わせて120分で実施する",
+    "sourceIds": [
+     "ipa-sg-pamphlet",
+     "ipa-sg-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-overview-scoring",
+    "text": "情報セキュリティマネジメント試験の合格基準は総合評価点600点以上（1,000点満点）で、科目ごとの基準点はなく、得点はIRT方式で算出される",
+    "sourceIds": [
+     "ipa-sg-pamphlet",
+     "ipa-sg-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-overview-evaluation-count",
+    "text": "情報セキュリティマネジメント試験は出題60問のうち54問で評価する",
+    "sourceIds": [
+     "license-sg-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "sg-overview-pass-rate",
+    "text": "情報セキュリティマネジメント試験の合格率は令和7年度で70.0%であり、推移は令和6年度69.0%、令和5年度72.6%、令和4年度78.0%である",
+    "sourceIds": [
+     "license-sg-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "sg-overview-target",
+    "text": "情報セキュリティマネジメント試験の対象者像は、情報システムの利用部門における情報セキュリティリーダーである",
+    "sourceIds": [
+     "ipa-sg-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "sg-overview-suspension",
+    "text": "情報セキュリティマネジメント試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬を予定、申込受付は2027年1月中旬以降に開始予定である",
+    "sourceIds": [
+     "ipa-sg-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sg-application-cost",
+  "claims": [
+   {
+    "claimId": "sg-cost-fee",
+    "text": "情報セキュリティマネジメント試験の受験手数料は7,500円（消費税込み）である",
+    "sourceIds": [
+     "ipa-sg-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "sg-cost-flow",
+    "text": "情報セキュリティマネジメント試験は申込時に希望の試験日と会場を選択し、成績は受験した月の翌月中旬に発表され、受験者マイページでも確認できる",
+    "sourceIds": [
+     "ipa-sg-cbt-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": false
+   },
+   {
+    "claimId": "sg-cost-estimates",
+    "text": "情報セキュリティマネジメント試験の教材費の目安は3,000〜6,000円で、受験手数料と合わせた総額の目安は約10,500〜13,500円とされる",
+    "sourceIds": [
+     "license-sg-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "sg-cost-suspension",
+    "text": "年内に受験申込みをした人は2026年12月27日までに受験する必要があり、試験再開以降の試験日に変更することはできず、受験できない場合も受験手数料及び申込に要した費用の返還は行われない。今年発行されたバウチャーは再開後の試験に使用できない",
+    "sourceIds": [
+     "ipa-sg-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   },
+   {
+    "claimId": "sg-cost-eligibility",
+    "text": "情報セキュリティマネジメント試験に受験資格の制限はなく、年齢・学歴・実務経験は問われず、下位の試験区分の合格も不要で、独学で受験できる",
+    "sourceIds": [
+     "license-sg-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "sg-study-plan",
+  "claims": [
+   {
+    "claimId": "sg-plan-hours",
+    "text": "情報セキュリティマネジメント試験の勉強時間の目安は60〜120時間とされる",
+    "sourceIds": [
+     "license-sg-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "sg-plan-priority",
+    "text": "情報セキュリティマネジメント試験の科目Aでは、技術要素・中分類セキュリティが重点分野とされ、法務とその他の分野も出題範囲に含まれる",
+    "sourceIds": [
+     "ipa-sg-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-plan-suspension",
+    "text": "情報セキュリティマネジメント試験は2026年12月28日から一時休止し、再開は2027年1月下旬を予定しているため、受験日の置き方で逆算の起点が変わる",
+    "sourceIds": [
+     "ipa-sg-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sg-by-field",
+  "claims": [
+   {
+    "claimId": "sg-field-allocation",
+    "text": "情報セキュリティマネジメント試験は科目A48問・科目B12問の合わせて60問で、出題のうち評価対象は54問であり、配点割合は示されていない",
+    "sourceIds": [
+     "ipa-sg-pamphlet",
+     "license-sg-data",
+     "ipa-sg-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-field-scope-a",
+    "text": "情報セキュリティマネジメント試験の科目Aの出題範囲は、重点分野である技術要素・中分類セキュリティの5小分類に、企業と法務・中分類法務と、その他の分野（システム構成要素・データベース・ネットワーク、プロジェクトマネジメント・サービスマネジメント・システム監査、システム戦略・システム企画・企業活動）を加えた構成である",
+    "sourceIds": [
+     "ipa-sg-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-field-scope-b",
+    "text": "情報セキュリティマネジメント試験の科目Bは、情報セキュリティマネジメントの計画、情報セキュリティ要求事項に関することと、情報セキュリティマネジメントの運用・継続的改善に関することの2領域から事例問題を出題する",
+    "sourceIds": [
+     "ipa-sg-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sg-final-phase",
+  "claims": [
+   {
+    "claimId": "sg-final-format",
+    "text": "情報セキュリティマネジメント試験は科目A・科目Bを合わせて120分で実施し、科目ごとに試験時間は区切られていない",
+    "sourceIds": [
+     "ipa-sg-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sg-final-results",
+    "text": "情報セキュリティマネジメント試験の成績は受験した月の翌月中旬に発表される",
+    "sourceIds": [
+     "ipa-sg-cbt-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": false
+   },
+   {
+    "claimId": "sg-final-suspension",
+    "text": "年内の受験は2026年12月27日までで、会場によっては12月27日まで試験を実施していない場合がある",
+    "sourceIds": [
+     "ipa-sg-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   }
+  ]
  }
 ]

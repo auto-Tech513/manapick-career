@@ -777,7 +777,12 @@
         "/guide/ap-application-cost/",
         "/guide/ap-study-plan/",
         "/guide/ap-by-field/",
-        "/guide/ap-final-phase/"
+        "/guide/ap-final-phase/",
+        "/guide/sg-exam-overview/",
+        "/guide/sg-application-cost/",
+        "/guide/sg-study-plan/",
+        "/guide/sg-by-field/",
+        "/guide/sg-final-phase/"
       ]
     },
     {
@@ -809,7 +814,12 @@
         "/guide/ap-application-cost/",
         "/guide/ap-study-plan/",
         "/guide/ap-by-field/",
-        "/guide/ap-final-phase/"
+        "/guide/ap-final-phase/",
+        "/guide/sg-exam-overview/",
+        "/guide/sg-application-cost/",
+        "/guide/sg-study-plan/",
+        "/guide/sg-by-field/",
+        "/guide/sg-final-phase/"
       ]
     },
     {

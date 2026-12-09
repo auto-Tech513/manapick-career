@@ -122,6 +122,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:sg",
+      "url": "https://license.manapick.app/license/sg/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:g-kentei",
       "url": "https://license.manapick.app/license/g-kentei/",
       "status": 200,
