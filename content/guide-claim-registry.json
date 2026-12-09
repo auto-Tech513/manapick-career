@@ -10622,5 +10622,275 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "denkikouji-2-exam-overview",
+  "claims": [
+   {
+    "claimId": "denki2-overview-subjects",
+    "text": "第二種電気工事士の学科試験は7科目の四肢択一で、CBT方式と筆記方式の選択制である",
+    "sourceIds": [
+     "ecee-denki2-overview"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-overview-skills",
+    "text": "技能試験は学科合格者・免除者が対象で、公表された候補問題No.1〜No.13から出題され、持参工具と支給材料で制限時間内に完成させる",
+    "sourceIds": [
+     "ecee-denki2-overview",
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-overview-pass-standard",
+    "text": "合格基準は学科試験が60点、技能試験は作品に欠陥がないことと受験案内に明記されている",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-overview-cbt-shift",
+    "text": "令和9年度から学科試験はCBT方式へ移行することが公式の日程表に明記されている",
+    "sourceIds": [
+     "ecee-denki2-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-overview-pass-rate",
+    "text": "令和8年度下期学科試験の合格率は59.4%で、受験者76,269人・合格者45,311人であった",
+    "sourceIds": [
+     "ecee-denki2-results-r8-shimoki"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-overview-exemption",
+    "text": "学科試験には免除の仕組みがあり、前回又は前々回の学科合格者や電気主任技術者免状の取得者などが申請により免除される",
+    "sourceIds": [
+     "ecee-denki2-overview"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-2-application-cost",
+  "claims": [
+   {
+    "claimId": "denki2-cost-fee",
+    "text": "受験手数料はインターネット申込み11,100円・書面申込み12,500円でいずれも非課税、学科免除者も同額である",
+    "sourceIds": [
+     "ecee-denki2-guide-r8",
+     "ecee-denki2-top"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-cost-charge",
+    "text": "受験手数料の納付には別途事務手数料が必要で、申込者の負担になる",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-cost-schedule-r9",
+    "text": "令和9年度上期の申込は2027年3月15日〜4月5日、学科CBTは4月20日〜6月4日、技能試験は7月17日又は18日である",
+    "sourceIds": [
+     "ecee-denki2-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-cost-cbt-reservation",
+    "text": "令和8年度下期のCBT方式は会場予約が必要で、予約できなければCBT・筆記とも受験できなかった",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-cost-materials",
+    "text": "教材費の目安は工具・練習材料を含めて10,000〜25,000円で、総額の目安は約21,100〜36,100円である",
+    "sourceIds": [
+     "license-denki-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "denki2-cost-eligibility",
+    "text": "受験資格に制限や条件はなく、どなたでも受験できると受験案内に明記されている",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-2-study-plan",
+  "claims": [
+   {
+    "claimId": "denki2-plan-hours",
+    "text": "勉強時間の目安は技能練習を含めて50〜100時間とされている",
+    "sourceIds": [
+     "license-denki-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "denki2-plan-two-stage",
+    "text": "技能試験は学科の合格者と免除者が対象であり、学科と技能は別の時期に実施される二段構えである",
+    "sourceIds": [
+     "ecee-denki2-overview",
+     "ecee-denki2-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-plan-candidates",
+    "text": "技能試験の候補問題はNo.1〜No.13の13問が公表され、制限時間40分で欠陥なく仕上げることが求められる",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-plan-materials-cost",
+    "text": "教材費の目安は工具・練習材料を含めて10,000〜25,000円である",
+    "sourceIds": [
+     "license-denki-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-2-by-field",
+  "claims": [
+   {
+    "claimId": "denki2-field-subjects",
+    "text": "学科試験は7科目で構成され、合格基準は60点と受験案内に定められている",
+    "sourceIds": [
+     "ecee-denki2-overview",
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-field-skills-scope",
+    "text": "技能試験の出題事項は電線の接続、配線工事、電気機器及び配線器具の設置など9項目である",
+    "sourceIds": [
+     "ecee-denki2-overview"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-field-candidates",
+    "text": "技能試験は候補問題No.1〜No.13から出題され、合否は公表されている欠陥の判断基準に基づき判定される",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-field-pass-rates",
+    "text": "学科試験の合格率は令和8年度下期が59.4%、技能試験の合格率は令和8年度上期が73.4%であった",
+    "sourceIds": [
+     "ecee-denki2-results-r8-shimoki",
+     "ecee-denki2-results-r8-kamiki-ginou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-2-final-phase",
+  "claims": [
+   {
+    "claimId": "denki2-final-skills-time",
+    "text": "令和8年度下期の技能試験は12月12日又は13日に実施され、時間割は着席10:50・開始11:30・終了12:10の40分である",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-final-pass-standard",
+    "text": "学科試験の合格基準は60点であり、技能試験は欠陥の判断基準で判定される",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki2-final-exemption-right",
+    "text": "学科試験免除の権利は次々回の試験まで有効である",
+    "sourceIds": [
+     "ecee-denki2-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "denki2-final-cbt-shift",
+    "text": "令和9年度から学科試験はCBT方式へ移行し、筆記方式は選べなくなる",
+    "sourceIds": [
+     "ecee-denki2-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]

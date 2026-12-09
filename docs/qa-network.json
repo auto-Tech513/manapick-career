@@ -134,6 +134,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:denki-2",
+      "url": "https://license.manapick.app/license/denki-2/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:g-kentei",
       "url": "https://license.manapick.app/license/g-kentei/",
       "status": 200,
