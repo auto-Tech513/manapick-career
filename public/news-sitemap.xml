@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/sna-annual-fy2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>2025年度の実質GDPは1.2％増へ上方修正、雇用者報酬は326.9兆円で3.9％増——年次推計で固まった『働く人への分配』</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/balance-of-payments-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>経常黒字1兆9,034億円でも貿易収支は5,421億円の赤字に転化——2026年10月国際収支、輸出入とも2桁増の裏側</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/gdp-q3-2026-second/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-09</news:publication_date>
+      <news:title>実質GDPは0.2％減へ下方修正、でも設備投資は1.8％増に上方修正——2026年7-9月期GDP2次速報の読み方</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/economy-watchers-november-2026/</loc>
     <news:news>
       <news:publication>
