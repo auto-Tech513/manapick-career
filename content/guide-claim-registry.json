@@ -8771,7 +8771,8 @@
     "claimId": "takken-overview-format",
     "text": "宅地建物取引士資格試験は四肢択一の筆記50問・試験時間2時間・50点満点（1問1点）で、登録講習修了者は45問・1時間50分である",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 180,
@@ -8801,7 +8802,8 @@
     "claimId": "takken-overview-fields",
     "text": "出題範囲は宅地建物取引業法及び関係法令に関すること、土地及び建物についての権利及び権利の変動に関する法令に関すること、土地及び建物についての法令上の制限に関すること、土地及び建物についての税に関する法令に関すること、土地及び建物についての形質、地積、地目、構造等に関することの5分野で、分野別の出題数は公式案内に明記がない",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 365,
@@ -8811,7 +8813,8 @@
     "claimId": "takken-overview-eligibility",
     "text": "受験資格に制限はなく、日本国内に住所を有すれば年齢・学歴を問わず受験できる",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 365,
@@ -8836,7 +8839,8 @@
     "claimId": "takken-cost-exam-fee",
     "text": "宅地建物取引士資格試験の受験手数料は8,200円（非課税）である",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 180,
@@ -8922,7 +8926,8 @@
     "claimId": "takken-plan-exam-timing",
     "text": "宅建士試験は年1回、10月の第3日曜が中心の日程で実施される",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 365,
@@ -8937,7 +8942,8 @@
     "claimId": "takken-field-five",
     "text": "出題範囲は宅地建物取引業法及び関係法令に関すること、土地及び建物についての権利及び権利の変動に関する法令に関すること、土地及び建物についての法令上の制限に関すること、土地及び建物についての税に関する法令に関すること、土地及び建物についての形質、地積、地目、構造等に関することの5分野である",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 365,
@@ -8947,7 +8953,8 @@
     "claimId": "takken-field-no-count",
     "text": "宅建士試験の分野別の出題数は、実施団体の公式案内に明記されていない",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 365,
@@ -8957,7 +8964,8 @@
     "claimId": "takken-field-format",
     "text": "宅建士試験は四肢択一の筆記50問・試験時間2時間である",
     "sourceIds": [
-     "license-takken-data"
+     "license-takken-data",
+     "retio-takken-exam-guide"
     ],
     "lastCheckedAt": "2026-12-09",
     "freshnessDays": 180,
