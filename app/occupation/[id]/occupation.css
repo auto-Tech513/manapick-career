@@ -643,6 +643,19 @@
   overflow-wrap: anywhere;
 }
 
+/* 向いていないと感じやすい面 */
+.occ-notfit {
+  list-style: none;
+  margin: 0 0 14px;
+  padding: 0;
+  border-top: 2px solid var(--ink);
+}
+.occ-notfit li {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--celine);
+  line-height: 1.85;
+}
+
 /* ---------- サイドバー ---------- */
 .occ-side {
   position: sticky;

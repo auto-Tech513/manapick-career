@@ -17,6 +17,8 @@ import {
   occupationDossierSlug,
   occupationEmployers,
   occupationJobTagUrl,
+  occupationNotFit,
+  occupationNotFitDisclosure,
   publishedCatalogOccupation,
   publishedOccupationCatalog,
   publishedOccupationRecord,
@@ -131,6 +133,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
   const statistic = occupationIncome(id);
   const employers = occupationEmployers(id);
   const aptitude = occupationAptitude(id);
+  const notFit = occupationNotFit(id);
   const dossierSlug = occupationDossierSlug(id);
   const sources = record.officialSourceIds.flatMap((sourceId) => {
     const entry = sourceRegistry.find((item) => item.sourceId === sourceId);
@@ -189,6 +192,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
     ...(aptitude ? [{ id: "aptitude", label: "向いている作業" }] : []),
     { id: "entry", label: "就くには" },
     { id: "conditions", label: "労働条件の特徴" },
+    ...(notFit ? [{ id: "notfit", label: "向いていないと感じやすい面" }] : []),
     ...(occupation.qualifications.length ? [{ id: "qualifications", label: "関連資格" }] : []),
     { id: "employers", label: "企業例" },
     ...(industryEntry ? [{ id: "industry-companies", label: "関連業種の上場企業" }] : []),
@@ -304,6 +308,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               {occupation.qualifications.length ? <a href="#qualifications">必要な資格</a> : null}
               <a href="#income">年収の目安</a>
               {aptitude ? <a href="#aptitude">向いている作業</a> : null}
+              {notFit ? <a href="#notfit">向いていないと感じやすい面</a> : null}
               <a href="#employers">企業例</a>
             </div>
           </div>
@@ -477,6 +482,18 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
             </section>
 
             <AdSlot unit="career" slot="1438236565" fold guard placement="occupation-after-conditions" />
+            {notFit ? (
+              <section className="occ-sec" id="notfit">
+                <h2><i>{num("notfit")}</i>向いていないと感じやすい面</h2>
+                <ul className="occ-notfit">
+                  {notFit.points.map((point, index) => (
+                    <li key={index}>{point.text}</li>
+                  ))}
+                </ul>
+                <p className="occ-note">{occupationNotFitDisclosure}</p>
+              </section>
+            ) : null}
+
             {occupation.qualifications.length ? (
               <section className="occ-sec" id="qualifications">
                 <h2><i>{num("qualifications")}</i>関連資格</h2>
