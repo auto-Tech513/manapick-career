@@ -182,6 +182,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:gyoseishoshi",
+      "url": "https://license.manapick.app/license/gyoseishoshi/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "company:home",
       "url": "https://company.manapick.app/",
       "status": 200,

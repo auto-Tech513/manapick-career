@@ -7893,5 +7893,64 @@
  "updateFrequency": "90d",
  "republication": "自社データとして要約と出典明記",
  "notes": "合格率は厚生労働省の第38回合格発表をもとにmanapick licenseが検証済みのデータ。勉強時間と教材費は公式数値ではない目安のため、本文では目安として扱う。"
+},
+{
+ "sourceId": "gyosei-shiken-guide",
+ "provider": "一般財団法人行政書士試験研究センター",
+ "url": "https://gyosei-shiken.or.jp/doc/guide/guide.html",
+ "isPrimary": true,
+ "claims": [
+  "令和8年度行政書士試験の受験案内（受験資格は制限なし、試験日11月8日、申込期間、受験手数料10,400円とインターネット申込のシステム手数料370円）",
+  "試験科目と形式（法令等46題・基礎知識14題、法令等は択一式及び記述式、基礎知識は択一式、記述式は40字程度）",
+  "合格基準（法令等50%以上・基礎知識40%以上・全体60%以上をすべて満たすこと、補正的措置あり）と合格発表日（令和9年1月27日）",
+  "当日の流れと持ち物（入室11時50分、集合12時20分、試験13時〜16時、受験票・BかHBの黒鉛筆又はシャープペンシル・プラスチック消しゴム）"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "要約と出典明記",
+ "notes": "行政書士試験の令和8年度受験案内ページ。2026-12-09に直接開いて確認した。"
+},
+{
+ "sourceId": "gyosei-shiken-basis",
+ "provider": "一般財団法人行政書士試験研究センター",
+ "url": "https://gyosei-shiken.or.jp/pdf/basis.pdf",
+ "isPrimary": true,
+ "claims": [
+  "配点（法令等は5肢択一式40問160点・多肢選択式3問24点・記述式3問60点の244点、基礎知識は5肢択一式14問56点、合計300点）",
+  "令和7年度の合格基準点（法令等122点以上・基礎知識24点以上・試験全体180点以上）"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "要約と出典明記",
+ "notes": "令和7年度行政書士試験の合否判定基準PDF。2026-12-09に直接開いて確認した。"
+},
+{
+ "sourceId": "gyosei-shiken-summary",
+ "provider": "一般財団法人行政書士試験研究センター",
+ "url": "https://www.gyosei-shiken.or.jp/pdf/summary.pdf",
+ "isPrimary": true,
+ "claims": [
+  "令和7年度の実施結果（申込者63,845人・受験者50,163人・合格者7,292人・合格率14.54%・合格者平均得点197点）"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "要約と出典明記",
+ "notes": "令和7年度行政書士試験の実施結果PDF。2026-12-09に確認した。"
+},
+{
+ "sourceId": "license-gyoseishoshi-data",
+ "provider": "manapick license",
+ "url": "https://license.manapick.app/license/gyoseishoshi/",
+ "isPrimary": false,
+ "claims": [
+  "合格率14.54%（令和7年度）と推移（令和6年度12.90%、令和5年度13.98%、令和4年度12.13%、令和3年度11.18%）",
+  "勉強時間の目安600〜1,000時間",
+  "教材費の目安10,000〜30,000円",
+  "試験は年1回（11月の第2日曜）"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "自社データとして要約と出典明記",
+ "notes": "合格率は実施団体の実施結果をもとにmanapick licenseが検証済みのデータ。勉強時間と教材費は公式数値ではない目安のため、本文では目安として扱う。"
 }
 ]

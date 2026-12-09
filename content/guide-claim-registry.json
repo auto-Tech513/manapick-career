@@ -9521,5 +9521,262 @@
    "critical": true
   }
  ]
+},
+{
+ "guideSlug": "gyoseishoshi-exam-overview",
+ "claims": [
+  {
+   "claimId": "gyosei-overview-format",
+   "text": "行政書士試験は法令等46題と基礎知識14題の合計60題で、法令等は択一式及び記述式、基礎知識は択一式で出題される",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-overview-pass-rule",
+   "text": "合格には法令等が満点の50%以上、基礎知識が満点の40%以上、試験全体が満点の60%以上をすべて満たす必要があり、難易度により補正的措置が加わることがある",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-overview-points",
+   "text": "配点は法令等244点・基礎知識56点の300点満点で、令和7年度の合格基準点は法令等122点・基礎知識24点・全体180点だった",
+   "sourceIds": [
+    "gyosei-shiken-basis"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-overview-eligibility",
+   "text": "行政書士試験の受験資格に年齢・学歴・国籍等の制限はなく、誰でも受験できる",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-overview-results-r7",
+   "text": "令和7年度行政書士試験は申込者63,845人・受験者50,163人・合格者7,292人で、合格率は14.54%だった",
+   "sourceIds": [
+    "gyosei-shiken-summary"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-overview-descriptive-skip",
+   "text": "択一式の採点を完了した段階で合格基準を満たしていないと認められる場合は、記述式の採点を行わないことがある",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "gyoseishoshi-application-cost",
+ "claims": [
+  {
+   "claimId": "gyosei-cost-schedule",
+   "text": "令和8年度の試験日は11月8日で、申込はインターネットが7月21日9時から8月24日17時まで、郵送が7月21日から8月17日の消印有効である",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-cost-fee",
+   "text": "受験手数料は10,400円で、インターネット申込では別途システム手数料370円が申込者負担となり、払い込んだ手数料は原則として返還されない",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-cost-total",
+   "text": "教材費の目安10,000〜30,000円と受験手数料を合わせた総額の目安は20,400〜40,400円である",
+   "sourceIds": [
+    "license-gyoseishoshi-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "gyosei-cost-venue",
+   "text": "試験場は申込時に先着順で選択し、申込後は申込者側の事情による試験場の変更はできない",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-cost-ticket",
+   "text": "受験票は令和8年10月19日に発送予定で、合格発表と合格基準点の公表は令和9年1月27日である",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "gyoseishoshi-study-plan",
+ "claims": [
+  {
+   "claimId": "gyosei-plan-hours",
+   "text": "行政書士の勉強時間の目安は600〜1,000時間で、公式数値ではない目安として扱う",
+   "sourceIds": [
+    "license-gyoseishoshi-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "gyosei-plan-pass-rate-trend",
+   "text": "行政書士試験の合格率は令和3年度11.18%から令和7年度14.54%の範囲で推移している",
+   "sourceIds": [
+    "license-gyoseishoshi-data",
+    "gyosei-shiken-summary"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-plan-law-date",
+   "text": "行政書士試験で出題される法令は、令和8年4月1日現在施行されている法令が基準になる",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-plan-annual",
+   "text": "行政書士試験は年1回、11月の第2日曜日に行われる",
+   "sourceIds": [
+    "license-gyoseishoshi-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "gyoseishoshi-by-field",
+ "claims": [
+  {
+   "claimId": "gyosei-field-points",
+   "text": "法令等は5肢択一式40問160点・多肢選択式3問24点・記述式3問60点の244点、基礎知識は5肢択一式14問56点である",
+   "sourceIds": [
+    "gyosei-shiken-basis"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-field-subjects",
+   "text": "法令等は憲法・行政法・民法・商法・基礎法学から、基礎知識は一般知識・行政書士法等業務関連諸法令・情報通信・個人情報保護・文章理解から出題される",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-field-descriptive",
+   "text": "記述式は40字程度で記述する形式で、法令等のうち3問60点（1問20点）を占める",
+   "sourceIds": [
+    "gyosei-shiken-guide",
+    "gyosei-shiken-basis"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-field-admin-law-scope",
+   "text": "行政法は行政手続法・行政不服審査法・行政事件訴訟法・国家賠償法・地方自治法を中心に出題される",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "gyoseishoshi-final-phase",
+ "claims": [
+  {
+   "claimId": "gyosei-final-day",
+   "text": "試験は午後1時から4時までで、集合は午後0時20分、試験室への入室は午前11時50分から、注意事項の説明は午後0時30分から始まる",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-final-items",
+   "text": "当日の持参物は受験票、BかHBの黒鉛筆又はシャープペンシル、プラスチック消しゴムなどで、腕時計は計算・通信機能付きのものは使えない",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-final-announcement",
+   "text": "合格発表は令和9年1月27日に行われ、合格基準点も同日に公表される",
+   "sourceIds": [
+    "gyosei-shiken-guide"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "gyosei-final-r7-average",
+   "text": "令和7年度行政書士試験の合格者平均得点は197点だった",
+   "sourceIds": [
+    "gyosei-shiken-summary"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
 }
 ]
