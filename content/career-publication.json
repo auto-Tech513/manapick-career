@@ -277,6 +277,66 @@
       "status": "published",
       "publishedAt": "2026-12-07",
       "firstAppearanceCommit": "b404f920a3a7a4173ef24ca15d564c452e730650"
+    },
+    {
+      "slug": "plumber",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "secretary",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "dietitian",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "facility-care-worker",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "train-driver",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "kindergarten-teacher",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "insurance-sales",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "auto-mechanic",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "barber",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
+    },
+    {
+      "slug": "mechanical-design-engineer",
+      "status": "published",
+      "publishedAt": "2026-12-08",
+      "firstAppearanceCommit": "99941fb076f7800f27388adb6985a8817ce6bc9b"
     }
   ]
 }
