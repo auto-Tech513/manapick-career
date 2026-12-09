@@ -9007,4 +9007,250 @@
     "critical": false
    }
   ]
- }]
+ },
+{
+ "guideSlug": "fe-exam-overview",
+ "claims": [
+  {
+   "claimId": "fe-overview-format",
+   "text": "基本情報技術者試験は科目A試験（90分・多肢選択式（四肢択一）・60問）と科目B試験（100分・多肢選択式・20問）を同日に実施する",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-overview-scoring",
+   "text": "基本情報技術者試験の合格基準は、科目A・科目Bとも科目評価点600点以上（各1,000点満点）で、各科目の評価点が全て基準点以上の場合に合格となる",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-overview-subject-b-split",
+   "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問であり、科目Aは60問中56問、科目Bは20問中19問で評価する",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-overview-pass-rate",
+   "text": "基本情報技術者試験の合格率は令和7年度・通年合計で38.3%であり、推移は令和6年度40.8%、令和5年度47.1%、令和4年度37.4%、令和3年度40.7%である",
+   "sourceIds": [
+    "license-fe-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 120,
+   "critical": false
+  },
+  {
+   "claimId": "fe-overview-organizer",
+   "text": "基本情報技術者試験は、情報処理の促進に関する法律に基づき経済産業省が実施する国家試験で、IPAは試験の実施に係る事務を行っている",
+   "sourceIds": [
+    "ipa-fe-faq"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  },
+  {
+   "claimId": "fe-overview-target",
+   "text": "基本情報技術者試験の対象者像は、ITを活用したサービス、製品、システム及びソフトウェアを作る人材に必要な基本的知識・技能をもち、実践的な活用能力を身に付けた者である",
+   "sourceIds": [
+    "ipa-fe-exam"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fe-application-cost",
+ "claims": [
+  {
+   "claimId": "fe-cost-fee",
+   "text": "情報処理技術者試験の受験手数料は7,500円（消費税込み）である",
+   "sourceIds": [
+    "ipa-fe-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": true
+  },
+  {
+   "claimId": "fe-cost-cbt-year-round",
+   "text": "基本情報技術者試験はCBT方式で年間を通じて随時受付・実施しており、申込みのときに試験日時と会場を選ぶ形である",
+   "sourceIds": [
+    "ipa-fe-schedule"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 90,
+   "critical": true
+  },
+  {
+   "claimId": "fe-cost-suspension",
+   "text": "基本情報技術者試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬の予定、申込受付は2027年1月中旬以降に開始予定である",
+   "sourceIds": [
+    "ipa-fe-cbt-schedule-2027"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 30,
+   "critical": true
+  },
+  {
+   "claimId": "fe-cost-year-end-deadline",
+   "text": "年内に受験申込みをした人は2026年12月27日までに受験する必要があり、試験再開以降の試験日に変更することはできず、受験できない場合も受験手数料の返還は行われない",
+   "sourceIds": [
+    "ipa-fe-cbt-schedule-2027"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 30,
+   "critical": true
+  },
+  {
+   "claimId": "fe-cost-exemption",
+   "text": "基本情報技術者試験の科目A試験免除は、IPAに認定された講座を受講し修了試験に合格して修了を認められた後、免除有効期間の開始日から1年間受けることができ、申込時の申請と修了認定者管理番号が必要である",
+   "sourceIds": [
+    "ipa-fe-faq"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-cost-materials-estimate",
+   "text": "基本情報技術者試験の教材費の目安は5,000〜15,000円（テキスト＋問題集）とされ、受験手数料と合わせた総額の目安は12,500〜22,500円である",
+   "sourceIds": [
+    "license-fe-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "fe-study-plan",
+ "claims": [
+  {
+   "claimId": "fe-plan-hours-estimate",
+   "text": "基本情報技術者試験の勉強時間の目安は150〜200時間とされる（実施団体の公式数値ではない目安）",
+   "sourceIds": [
+    "license-fe-data"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  },
+  {
+   "claimId": "fe-plan-suspension-window",
+   "text": "基本情報技術者試験は2026年12月28日から試験実施が一時休止し、再開は2027年1月下旬の予定であるため、この期間にかかる受験計画は組めない",
+   "sourceIds": [
+    "ipa-fe-cbt-schedule-2027"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 30,
+   "critical": true
+  },
+  {
+   "claimId": "fe-plan-eval-counts",
+   "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価され、科目Bは100分で20問を解く形である",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "fe-by-field",
+ "claims": [
+  {
+   "claimId": "fe-field-a-fields",
+   "text": "基本情報技術者試験の科目Aの出題範囲はテクノロジ系・マネジメント系・ストラテジ系の3分野である",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-field-b-split",
+   "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問である",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-field-eval-counts",
+   "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価する",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-field-pass-line",
+   "text": "基本情報技術者試験の合格基準は科目A・科目Bとも科目評価点600点以上（各1,000点満点）である",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "fe-final-phase",
+ "claims": [
+  {
+   "claimId": "fe-final-same-day",
+   "text": "基本情報技術者試験は同日に科目Aと科目Bを実施し、科目A終了後、科目Bを開始するまでの間に最長で10分の休憩を取得することができる",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-final-pass-line",
+   "text": "基本情報技術者試験は科目A・科目Bの両方で科目評価点600点以上（各1,000点満点）が必要で、片方だけでは合格にならない",
+   "sourceIds": [
+    "ipa-fe-youkou"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "fe-final-suspension",
+   "text": "基本情報技術者試験は2026年12月28日から一時休止に入るため、年内に受験する場合は2026年12月27日までに受験する必要があり、会場によってはそれより前に年内の実施を終える場合がある",
+   "sourceIds": [
+    "ipa-fe-cbt-schedule-2027"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 30,
+   "critical": true
+  }
+ ]
+}
+]
