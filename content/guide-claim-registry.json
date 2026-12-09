@@ -9778,5 +9778,130 @@
    "critical": false
   }
  ]
+},
+{
+ "guideSlug": "national-pension-student-deferment-guide",
+ "claims": [
+  {
+   "claimId": "student-deferment-income-standard",
+   "text": "学生納付特例の所得基準は、本人の前年所得が128万円に扶養親族等の数×38万円と社会保険料控除等を加えた額以下であり、家族の所得は問われない",
+   "sourceIds": [
+    "nenkin-student-deferment-2026"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "student-deferment-qualification-period",
+   "text": "学生納付特例の承認期間は老齢基礎年金の受給資格期間に算入されるが、年金額の計算には反映されない",
+   "sourceIds": [
+    "nenkin-student-deferment-2026"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "student-deferment-tsuinou",
+   "text": "学生納付特例の承認期間の保険料は10年以内に追納でき、3年度目以降の追納では当時の保険料額に加算額が上乗せされる",
+   "sourceIds": [
+    "nenkin-student-deferment-2026"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "student-deferment-disability-coverage",
+   "text": "学生納付特例の承認期間は、障害基礎年金・遺族基礎年金の納付要件で保険料納付済期間と同様に扱われる",
+   "sourceIds": [
+    "nenkin-student-deferment-2026"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
+},
+{
+ "guideSlug": "disability-tax-deduction-guide",
+ "claims": [
+  {
+   "claimId": "disability-deduction-amounts",
+   "text": "所得税の障害者控除の控除額は、障害者27万円、特別障害者40万円、同居特別障害者75万円である",
+   "sourceIds": [
+    "nta-tax-answer-1160"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "disability-deduction-under16",
+   "text": "障害者控除は、扶養控除の適用がない16歳未満の扶養親族を有する場合においても適用される",
+   "sourceIds": [
+    "nta-tax-answer-1160"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  },
+  {
+   "claimId": "disability-deduction-special-criteria",
+   "text": "特別障害者には、精神障害者保健福祉手帳の障害等級が1級の人、身体障害者手帳の障害の程度が1級または2級の人などが当たる",
+   "sourceIds": [
+    "nta-tax-answer-1160"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 365,
+   "critical": true
+  }
+ ]
+},
+{
+ "guideSlug": "small-business-mutual-aid-guide",
+ "claims": [
+  {
+   "claimId": "skyosai-premium-range",
+   "text": "小規模企業共済の掛金は月額1,000円から70,000円まで500円単位で設定でき、加入後も増減可能で、その全額を所得控除できる",
+   "sourceIds": [
+    "smrj-skyosai-features"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "skyosai-eligibility-employees",
+   "text": "小規模企業共済の加入資格には常時使用する従業員数の条件があり、建設業・製造業などは20人以下、商業とサービス業の一部は5人以下である",
+   "sourceIds": [
+    "smrj-skyosai-portal"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "skyosai-benefit-tax-treatment",
+   "text": "小規模企業共済の共済金は退職・廃業時に受け取り可能で、一括受取りは退職所得扱い、分割受取りは公的年金等の雑所得扱いとなる",
+   "sourceIds": [
+    "smrj-skyosai-features"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": true
+  },
+  {
+   "claimId": "skyosai-members-count",
+   "text": "小規模企業共済の在籍者数は約172万人（令和8年3月時点）である",
+   "sourceIds": [
+    "smrj-skyosai-portal"
+   ],
+   "lastCheckedAt": "2026-12-09",
+   "freshnessDays": 180,
+   "critical": false
+  }
+ ]
 }
 ]

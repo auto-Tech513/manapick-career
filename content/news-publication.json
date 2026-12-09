@@ -1866,6 +1866,45 @@
       "reviewedByHumanAt": "2026-12-08",
       "reviewEvidence": "git:fd2fc02",
       "contentSha256": "f27f644a80cb77474a9d9276be0c46251fe23e584e5881a6a37a84e9d4c0a749"
+    },
+    {
+      "slug": "gdp-q3-2026-second",
+      "createdAt": "2026-12-09",
+      "status": "published",
+      "primarySourceId": "cao-gdp-2026-q3-second",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
+      "reviewedAt": "2026-12-09",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-09",
+      "reviewEvidence": "git:44b109d",
+      "contentSha256": "776468494f3f64f6d1943c6b639a8bbe14daa314d33eecac3e45bbbec187c2bc"
+    },
+    {
+      "slug": "balance-of-payments-october-2026",
+      "createdAt": "2026-12-09",
+      "status": "published",
+      "primarySourceId": "mof-bop-2026-10",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
+      "reviewedAt": "2026-12-09",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-09",
+      "reviewEvidence": "git:44b109d",
+      "contentSha256": "1c56a545dfc43e7ec9ceb88d8915fa892beb720439797cd8a13c0e7225ca4491"
+    },
+    {
+      "slug": "sna-annual-fy2025",
+      "createdAt": "2026-12-09",
+      "status": "published",
+      "primarySourceId": "cao-sna-annual-fy2025",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-09",
+      "reviewedAt": "2026-12-09",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-09",
+      "reviewEvidence": "git:44b109d",
+      "contentSha256": "6be932abc2768cd81dad8d0ff19240abb5bcee0beedf51dd0ece2d1fe6d2860a"
     }
   ]
 }
