@@ -10338,4 +10338,289 @@
    }
   ]
  }
+,
+ {
+  "guideSlug": "denkikouji-1-exam-overview",
+  "claims": [
+   {
+    "claimId": "denki1-overview-subjects",
+    "text": "第一種電気工事士の学科試験は9科目の四肢択一で、試験時間140分・出題数50問（一般問題40問程度と配線図問題10問程度）である",
+    "sourceIds": [
+     "ecee-denki1-overview",
+     "ecee-denki1-points"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-overview-skills",
+    "text": "技能試験は学科合格者・免除者が対象で、公表された候補問題No.1〜No.10から出題され、試験時間は60分の予定である",
+    "sourceIds": [
+     "ecee-denki1-overview",
+     "ecee-denki1-candidates-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-overview-pass-standard",
+    "text": "合格基準は学科試験が60点、技能試験は作品に欠陥がないことと受験案内に明記されている",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-overview-license-experience",
+    "text": "第一種電気工事士免状は試験合格に加えて実務経験3年以上が必要で、実務経験は試験合格以前のものも対象になる",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-overview-pass-rate",
+    "text": "令和8年度下期学科試験の合格率は58.6%で、受験者23,382人・合格者13,692人であった",
+    "sourceIds": [
+     "ecee-denki1-results-r8-shimoki-gakka"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-overview-exemption",
+    "text": "学科試験には免除の仕組みがあり、前回又は前々回の学科合格者や電気主任技術者免状の取得者などが申請により免除されるが、学校卒業による免除はない",
+    "sourceIds": [
+     "ecee-denki1-overview"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-1-application-cost",
+  "claims": [
+   {
+    "claimId": "denki1-cost-fee",
+    "text": "受験手数料はインターネット申込み13,000円・書面申込み14,400円でいずれも非課税、学科免除者も同額である",
+    "sourceIds": [
+     "ecee-denki1-top",
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-cost-charge",
+    "text": "受験手数料の納付には別途事務手数料が必要で、申込者の負担になる",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-cost-schedule-r9",
+    "text": "令和9年度上期の申込は2027年2月12日〜3月1日、学科CBTは4月1日〜5月8日、技能試験は7月3日である",
+    "sourceIds": [
+     "ecee-denki1-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-cost-cbt-shift",
+    "text": "令和9年度から学科試験はCBT方式へ移行し、筆記方式は選べなくなる",
+    "sourceIds": [
+     "ecee-denki1-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-cost-license-experience",
+    "text": "第一種電気工事士免状の交付には、試験合格に加えて電気に関する工事の実務経験3年以上が必要である",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-cost-eligibility",
+    "text": "受験に対して制限や条件はなく、どなたでも受験できると受験案内に明記されている",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-1-study-plan",
+  "claims": [
+   {
+    "claimId": "denki1-plan-no-standard-hours",
+    "text": "第一種電気工事士について実施団体が公表する標準学習時間はなく、勉強時間の目安は学習経路により異なる",
+    "sourceIds": [
+     "license-denki-1-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "denki1-plan-two-stage",
+    "text": "技能試験は学科の合格者と免除者が対象であり、学科と技能は別の時期に実施される二段構えである",
+    "sourceIds": [
+     "ecee-denki1-overview",
+     "ecee-denki1-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-plan-candidates",
+    "text": "技能試験の候補問題はNo.1〜No.10の10問が公表され、試験時間60分で欠陥なく仕上げることが求められる",
+    "sourceIds": [
+     "ecee-denki1-candidates-r8",
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-plan-schedule-r9",
+    "text": "令和9年度上期は学科試験（CBT方式）が4月1日〜5月8日、技能試験が7月3日である",
+    "sourceIds": [
+     "ecee-denki1-schedule-r9"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-1-by-field",
+  "claims": [
+   {
+    "claimId": "denki1-field-subjects",
+    "text": "学科試験は9科目で構成され、四肢択一50問・140分で、合格基準は60点と定められている",
+    "sourceIds": [
+     "ecee-denki1-overview",
+     "ecee-denki1-points",
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-field-skills-scope",
+    "text": "技能試験の出題事項は電線の接続、配線工事、自家用電気工作物の検査、自家用電気工作物の操作及び故障箇所の修理など10項目である",
+    "sourceIds": [
+     "ecee-denki1-overview"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-field-candidates",
+    "text": "技能試験は候補問題No.1〜No.10から出題され、合否は公表されている欠陥の判断基準に基づき判定される",
+    "sourceIds": [
+     "ecee-denki1-candidates-r8",
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-field-pass-rates",
+    "text": "学科試験の合格率は令和8年度下期が58.6%、技能試験の合格率は令和8年度上期が56.1%であった",
+    "sourceIds": [
+     "ecee-denki1-results-r8-shimoki-gakka",
+     "ecee-denki1-results-r8-kamiki-ginou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "denkikouji-1-final-phase",
+  "claims": [
+   {
+    "claimId": "denki1-final-skills-date",
+    "text": "令和8年度下期の技能試験は2026年11月21日に全国一斉で実施された",
+    "sourceIds": [
+     "ecee-denki1-top"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-final-tools",
+    "text": "技能試験の指定工具はペンチ、ドライバー、電工ナイフ、スケール、ウォーターポンププライヤー、リングスリーブ用圧着工具で、電動工具は使用できない",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-final-pass-standard",
+    "text": "学科試験の合格基準は60点であり、技能試験は欠陥の判断基準で判定される",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "denki1-final-exemption-right",
+    "text": "学科試験免除の権利は次々回の試験まで有効である",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "denki1-final-license",
+    "text": "第一種電気工事士免状の交付申請には実務経験3年以上の確認が必要で、申請先は居住地の都道府県知事である",
+    "sourceIds": [
+     "ecee-denki1-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ }
 ]
