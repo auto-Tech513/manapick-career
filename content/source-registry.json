@@ -7831,5 +7831,67 @@
  "updateFrequency": "180d",
  "republication": "独自要約と出典リンクのみ",
  "notes": "姉妹サイト manapick license の検証済み資格データ（2026-12-09切り出し）に基づく合格率（令和7年度・通年合計の確定値。年度途中の累計値は使わない）と目安値。目安値は実施団体の公式数値ではないため、本文では目安として扱う。"
+},
+{
+ "sourceId": "sssc-kaigo-exam-39",
+ "provider": "社会福祉振興・試験センター",
+ "url": "https://www.sssc.or.jp/kaigo/tetsuzuki.html",
+ "isPrimary": true,
+ "claims": [
+  "第39回介護福祉士国家試験の日程（試験日2027年1月31日、申込受付2026年7月22日〜9月2日、受験票発送2026年12月11日、合格発表2027年3月23日）",
+  "筆記試験のみ・125問・五肢択一を基本とする多肢選択形式であること",
+  "受験手数料20,510円と支払い方法（クレジットカード決済・コンビニエンスストア決済）",
+  "受験資格のルートと実務経験の条件（従業期間1,095日以上・従事日数540日以上＋実務者研修の修了）",
+  "合格後は登録を受けなければ介護福祉士の名称を用いることができないこと"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "要約と出典明記",
+ "notes": "介護福祉士国家試験の受験手続き公式ページ。第39回の案内として2026-12-09に直接開いて確認した。"
+},
+{
+ "sourceId": "sssc-kaigo-criteria",
+ "provider": "社会福祉振興・試験センター",
+ "url": "https://www.sssc.or.jp/kaigo/kijun/kijun_02.html",
+ "isPrimary": true,
+ "claims": [
+  "合格基準（総得点の60%程度を基準に難易度で補正した合格基準点以上、かつ11試験科目群すべてで得点）",
+  "配点（Aパート60点・Bパート45点・Cパート20点、1問1点・125点満点）",
+  "パート別の合格判定と、合格したパートの有効期限が翌々年までであること"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "要約と出典明記",
+ "notes": "介護福祉士国家試験の合格基準の公式ページ。2026-12-09に直接開いて確認した。"
+},
+{
+ "sourceId": "sssc-kaigo-results-38",
+ "provider": "社会福祉振興・試験センター",
+ "url": "https://www.sssc.or.jp/kaigo/past_exam/pdf/no38/k_kijun_seitou.pdf",
+ "isPrimary": true,
+ "claims": [
+  "第38回介護福祉士国家試験の合格基準点は125点中64点",
+  "第38回のパート別合格基準点（Aパート32.23点、Bパート20.43点、Cパート11.33点）",
+  "第38回の科目別出題数（生活支援技術26問、総合問題・社会の理解・こころとからだのしくみ各12問など全13科目）"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "180d",
+ "republication": "要約と出典明記",
+ "notes": "第38回介護福祉士国家試験の合格基準及び正答の公式PDF。2026-12-09に直接開いて確認した。"
+},
+{
+ "sourceId": "license-kaigo-fukushi-data",
+ "provider": "manapick license",
+ "url": "https://license.manapick.app/license/kaigo-fukushi/",
+ "isPrimary": false,
+ "claims": [
+  "第38回介護福祉士国家試験の合格率70.1%（受験者78,469人・合格者54,987人）と近年の推移（第37回78.3%、第36回82.8%、第35回84.3%、第34回72.3%）",
+  "勉強時間の目安200〜300時間",
+  "教材費の目安5,000〜15,000円"
+ ],
+ "checkedAt": "2026-12-09",
+ "updateFrequency": "90d",
+ "republication": "自社データとして要約と出典明記",
+ "notes": "合格率は厚生労働省の第38回合格発表をもとにmanapick licenseが検証済みのデータ。勉強時間と教材費は公式数値ではない目安のため、本文では目安として扱う。"
 }
 ]
