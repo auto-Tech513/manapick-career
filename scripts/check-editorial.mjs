@@ -425,6 +425,23 @@ function validateNetworkLinks(guide) {
 
 for (const link of newsNetworkReferenceByItemId.values()) validateResolvedNetworkLink(link, "news/networkLinks");
 
+function validateFaq(guide) {
+  if (guide.faq === undefined) return;
+  const label = `guides/${guide.slug}`;
+  if (!Array.isArray(guide.faq)) {
+    failures.push(`${label}: FAQが配列ではない`);
+    return;
+  }
+  if (guide.faq.length < 1 || guide.faq.length > 5) failures.push(`${label}: FAQが${guide.faq.length}件（1〜5件必須）`);
+  const questions = guide.faq.map((item) => String(item?.question ?? ""));
+  if (new Set(questions).size !== questions.length) failures.push(`${label}: FAQの質問が重複`);
+  guide.faq.forEach((item, index) => {
+    if (!item || typeof item.question !== "string" || item.question.trim().length === 0) failures.push(`${label}: FAQ${index + 1}件目の質問が空`);
+    if (!item || typeof item.answer !== "string" || item.answer.trim().length < 20) failures.push(`${label}: FAQ${index + 1}件目の回答が20字未満`);
+    if (item && typeof item.answer === "string" && item.answer.includes("[source:")) failures.push(`${label}: FAQ${index + 1}件目の回答に出典タグが残っている`);
+  });
+}
+
 function validateGuide(guide) {
   if (!guide.slug || !guide.title) failures.push("guides: slugまたはtitleなし");
   if (String(guide.sectionsText ?? "").length < 1000) failures.push(`guides/${guide.slug}: 本文が${String(guide.sectionsText ?? "").length}字で1000字未満`);
@@ -443,6 +460,7 @@ function validateGuide(guide) {
   }
   validateClaimSet(guide);
   validateNetworkLinks(guide);
+  validateFaq(guide);
   try {
     const layout = layoutOgTitle(guide.title);
     for (const error of validateOgTitleLayout(guide.title, layout.lines)) failures.push(`guides/${guide.slug}: OG改行 ${error}`);
