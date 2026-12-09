@@ -34,6 +34,11 @@ export type EditorialNetworkLinkReference = {
 
 export type EditorialNetworkLink = EditorialNetworkLinkReference & { href: string };
 
+export type EditorialFaqItem = {
+  question: string;
+  answer: string;
+};
+
 export type Guide = {
   slug: string;
   title: string;
@@ -55,6 +60,7 @@ export type Guide = {
   reviewedByHumanAt: string;
   claims: EditorialClaim[];
   networkLinks?: EditorialNetworkLink[];
+  faq?: EditorialFaqItem[];
 };
 
 export type NewsItem = {
