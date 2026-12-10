@@ -15,7 +15,7 @@ import type { QualificationBundle } from "@/lib/qualification-bundles";
 import { QualificationBundleNav } from "@/components/QualificationBundleNav";
 import { relatedPublishedOccupationsForCareers } from "@/content/catalog";
 import { publishedJobs } from "@/content/jobs";
-import prLinks from "@/content/pr-links.json";
+import { prOfferAsides } from "@/components/PrOffers";
 import { externalRel } from "@/lib/network-links";
 
 type Source = { sourceId: string; provider: string; url: string; checkedAt: string; notes: string };
@@ -77,8 +77,7 @@ export function EditorialArticle({
   const showSteps = !chart && !figures && !items && pathname.startsWith("/guide/");
   const relatedJobs = publishedJobs.filter((job) => relatedCareerSlugs.includes(job.slug));
   const relatedOccupations = relatedPublishedOccupationsForCareers(relatedCareerSlugs).slice(0, 6);
-  const offers = prLinks.enabled ? prLinks.items.filter((offer) => offer.placements.includes(pathname)) : [];
-  const offerAsides = offers.map((offer) => <aside className="learning-offer" key={offer.offerId} aria-label={`${offer.provider}のPR情報`}><span>PR</span><div><h2 className="phrase-breaks"><PhraseText text={offer.label} /></h2><p>{offer.description}</p><small>{offer.disclosure}</small><p className="offer-caution">価格・無料体験・給付対象・申込条件は、リンク先の公式表示が最新です。</p></div><a href={offer.url} target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-network={offer.network.includes("Amazon") ? "amazon" : offer.network.includes("楽天") ? "rakuten" : "a8"} data-affiliate-program={offer.provider} data-affiliate-placement="article-pr-offer">詳細と費用を公式ページで確認 <ArrowUpRight aria-hidden="true" /></a></aside>);
+  const offerAsides = prOfferAsides(pathname);
   const toc = <ol>{sections.map((section, index) => <li key={section.id}><a href={`#${section.id}`}><span>{String(index + 1).padStart(2, "0")}</span><em className="phrase-breaks"><PhraseText text={section.heading.replace(/^\d+\.\s*/, "")} /></em></a></li>)}</ol>;
   return <>
     <AdSenseScript />
@@ -86,7 +85,7 @@ export function EditorialArticle({
     <div className="article-layout">
       <aside className="article-toc" aria-label="この記事の目次"><p><ListTree aria-hidden="true" />目次</p>{toc}<small><Clock3 aria-hidden="true" />{estimateLabel} {readMinutes}分</small></aside>
       <article className="editorial-article">
-        {offers.length > 0 && <p className="article-pr-notice"><strong>PRを含みます</strong> 記事の結論・掲載順・比較結果は、広告と切り分けて編集しています。</p>}
+        {offerAsides.length > 0 && <p className="article-pr-notice"><strong>PRを含みます</strong> 記事の結論・掲載順・比較結果は、広告と切り分けて編集しています。</p>}
         <section className="article-answer" aria-labelledby="article-answer-title"><span>先に結論</span><h2 id="article-answer-title" className="phrase-breaks"><PhraseText text="この記事の答え" /></h2><p>{conclusionText(answer)}</p></section>
         <section className="article-key-points"><h2 className="phrase-breaks"><PhraseText text="この記事の要点" /></h2><ul>{keyPoints.map((point) => <li key={point}><CheckCircle2 aria-hidden="true" />{point}</li>)}</ul></section>
         {chart && <ArticleChart chart={chart} />}
