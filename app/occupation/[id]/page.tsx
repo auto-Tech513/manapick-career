@@ -9,6 +9,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { AdSenseScript } from "@/components/AdSenseScript";
 import { IsoBuilding } from "@/components/IsoBuilding";
 import { TransferCards, type TransferCard } from "@/components/TransferCards";
+import { PrOffers } from "@/components/PrOffers";
 import {
   catalogCategory,
   helloworkSearchUrl,
@@ -465,6 +466,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
                 </a>
               </p>
             </section>
+
+            <PrOffers pathname={`/occupation/${id}/`} />
 
             <section className="occ-sec" id="conditions">
               <h2><i>{num("conditions")}</i>労働条件の特徴</h2>

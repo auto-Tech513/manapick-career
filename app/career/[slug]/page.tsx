@@ -20,6 +20,7 @@ import { absoluteUrl, articleOgUrl, metaDescription } from "@/lib/site";
 
 import profiles from '@/content/professional-careers.json';
 import { ProfessionalCareerPage } from '@/components/ProfessionalCareerPage';
+import { PrOffers } from '@/components/PrOffers';
 import { AdSlot } from "@/components/AdSlot";
 import { AdSenseScript } from "@/components/AdSenseScript";
 import { CareerIncome } from '@/components/CareerIncome';
@@ -243,6 +244,8 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
             <AiDeepLinks path={`/career/${job.slug}/`} />
             {insight.qualificationUses.length ? <div className="qualification-uses"><h3 className="phrase-breaks"><PhraseText text="licenseをどう活かす？" /></h3>{insight.qualificationUses.map((item) => { const qualification = job.qualifications.find((candidate) => candidate.networkId === item.networkId); return qualification ? <div key={item.networkId}><Link href={networkUrl(item.networkId)} target="_blank" rel={externalRel(networkUrl(item.networkId))}>{qualification.label}<ArrowUpRight aria-hidden="true" /></Link><dl><div><dt>転職で</dt><dd>{item.jobChangeUse}</dd></div><div><dt>社内で</dt><dd>{item.internalUse}</dd></div></dl></div> : null; })}</div> : null}
           </section>
+
+          <PrOffers pathname={`/career/${job.slug}/`} />
 
           <section id="news">
             <h2 className="phrase-breaks"><i>12</i><PhraseText text="この職業に関連する公開済みニュース" /></h2>
