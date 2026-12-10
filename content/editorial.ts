@@ -567,7 +567,7 @@ const newsItemsData: NewsContent[] = [
     answer: "2026年5月の有効求人倍率（季節調整値）は1.17倍で、前月より0.01ポイント低下しました。ただし全国平均は、希望職種・地域・経験年数ごとの採用しやすさを示しません。景気の結論や転職成功率として使わず、地域と職種の情報を追加で確認する入口にします。",
     kind: "雇用統計",
     publishedAt: "2026-10-29",
-    checkedAt: "2026-10-26",
+    checkedAt: "2026-12-11",
     author,
     editor,
     sourceIds: ["mhlw-job-openings-2026-05"],
