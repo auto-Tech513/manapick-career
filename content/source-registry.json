@@ -8469,5 +8469,121 @@
   "updateFrequency": "90d",
   "republication": "自社データとして要約と出典明記",
   "notes": "manapick licenseが検証済みのデータ。勉強時間・教材費は公式数値ではない目安のため、本文では目安として扱う。合格率の掲載値は過去6年平均。"
+ },
+ {
+  "sourceId": "sharoshi-siken-top",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/",
+  "isPrimary": true,
+  "claims": [
+   "第58回（令和8年度）の申込受付期間（4月13日〜5月31日）、試験日（8月23日）、合格発表日（10月1日）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "社会保険労務士試験オフィシャルサイトのトップページ。2026-12-10に直接開いて確認した。"
+ },
+ {
+  "sourceId": "sharoshi-siken-outline",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/about/outline/",
+  "isPrimary": true,
+  "claims": [
+   "試験科目と配点（選択式8科目・各5点・合計40点、択一式7科目70問・各10点・合計70点。一般常識は択一式で2区分合わせて10問、徴収法は選択式に出題されず択一式では労災・雇用の問8〜問10の計6問）",
+   "合格基準の決め方（選択式・択一式それぞれの総得点と科目ごとに定め、合格発表日に公表する）",
+   "受験手数料15,000円（払込みに係る手数料は受験申込者負担）",
+   "申込期間（厚生労働大臣の官報公示が行われてから5月31日まで）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "試験の概要ページ。2026-12-10に直接開いて科目表と合格基準の決め方を確認した。"
+ },
+ {
+  "sourceId": "sharoshi-siken-eligibility",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/exam/",
+  "isPrimary": true,
+  "claims": [
+   "受験資格の3経路（学歴／実務経験／厚生労働大臣の認めた国家試験合格）のいずれか1つが必要で、申込時に受験資格証明書を提出すること",
+   "学歴の経路の要件（大学・短大・高専（5年制）卒業、大学で62単位以上の修得、修業年限2年以上・総授業時間数1,700時間以上の専修学校専門課程の修了など）と経路ごとの証明書",
+   "実務経験の経路の要件（労働社会保険諸法令に関する事務などに従事した期間が通算3年以上、対象者の区分）と試験センター様式の実務経験証明書",
+   "国家試験合格の経路（行政書士試験、司法試験予備試験、厚生労働大臣が認めた国家試験）と合格証明書等の証明書"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "受験資格についてのページ。2026-12-10に直接開いて3経路の要件と証明書を確認した。"
+ },
+ {
+  "sourceId": "sharoshi-siken-application",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/application/",
+  "isPrimary": true,
+  "claims": [
+   "申込方法（原則インターネット申込み、当面の間は郵送申込みも受付。インターネットはマイページ登録→申込み情報の入力→顔写真・必要書類のアップロード→手数料の支払い（クレジットカード決済又はコンビニ/銀行ATM（Pay-easy））の順で、5月31日23時59分までに完了した分まで受付。郵送は受験案内の請求から簡易書留までの手順で5月31日の消印有効）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "申込方法のページ。2026-12-10に直接開いて手順を確認した。"
+ },
+ {
+  "sourceId": "sharoshi-siken-confirmation",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/exam-confirmation/",
+  "isPrimary": true,
+  "claims": [
+   "受験資格・免除資格の事前確認（随時受付。様式と送付状を試験センターへ送付し、通常は書類到着から1週間以内に電話で回答。事前確認時点では証明印は不要だが、実際の受験申込時には証明印が必要）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "受験資格の事前確認のページ。2026-12-10に直接開いて留意事項を確認した。"
+ },
+ {
+  "sourceId": "sharoshi-siken-criteria-58",
+  "provider": "全国社会保険労務士会連合会 試験センター",
+  "url": "https://www.sharosi-siken.or.jp/wp-content/uploads/2026/09/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%BA%E5%8A%B4%E5%8B%99%E5%A3%AB%E8%A9%A6%E9%A8%93%E3%81%AE%E5%90%88%E6%A0%BC%E5%9F%BA%E6%BA%96%E5%8F%8A%E3%81%B3%E6%AD%A3%E7%AD%94%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6_2026.pdf",
+  "isPrimary": true,
+  "claims": [
+   "第58回（令和8年度）の合格基準（選択式は総得点25点以上かつ各科目3点以上・ただし雇用保険法は2点以上、択一式は総得点47点以上かつ各科目4点以上）と、難易度に差が生じたため昨年度の基準を補正した旨の明記",
+   "配点（選択式は各問1点・1科目5点満点・合計40点満点、択一式は各問1点・1科目10点満点・合計70点満点）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "第58回（令和8年度）社会保険労務士試験の合格基準及び正答（公式PDF）。2026-12-10に取得して本文を確認した。"
+ },
+ {
+  "sourceId": "mhlw-sharoshi-result-58",
+  "provider": "厚生労働省",
+  "url": "https://www.sharosi-siken.or.jp/wp-content/uploads/2026/09/%E7%A4%BE%E4%BC%9A%E4%BF%9D%E9%99%BA%E5%8A%B4%E5%8B%99%E5%A3%AB%E8%A9%A6%E9%A8%93%E3%81%AE%E5%90%88%E6%A0%BC%E8%80%85%E3%81%AE%E7%99%BA%E8%A1%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6_2026.pdf",
+  "isPrimary": true,
+  "claims": [
+   "第58回社会保険労務士試験の実施結果（2026年8月23日に全国19都道府県の会場で実施。受験申込者数52,842人、受験者数42,510人、合格者数3,961人、合格率9.3%。科目免除者は受験者のうち822人）",
+   "合格後の名簿登録の要件（労働社会保険諸法令の事務に2年以上従事した者、または厚生労働大臣が指定した講習を修了した者が登録できる）と社会保険労務士登録者数47,407人（令和8年8月31日現在）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "要約と出典明記",
+  "notes": "厚生労働省の第58回社会保険労務士試験の合格者発表資料（令和8年10月1日付、公式PDF）。2026-12-10に取得して本文を確認した。"
+ },
+ {
+  "sourceId": "license-sharoshi-data",
+  "provider": "manapick license",
+  "url": "https://license.manapick.app/license/sharoshi/",
+  "isPrimary": false,
+  "claims": [
+   "合格率の推移（第54回5.3%、第55回6.4%、第56回6.9%、第57回5.5%、第58回9.3%）",
+   "勉強時間の目安800〜1,000時間",
+   "教材費の目安15,000〜40,000円",
+   "試験時間（選択式80分・択一式210分）",
+   "試験は年1回（8月の第4日曜が中心）"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "90d",
+  "republication": "自社データとして要約と出典明記",
+  "notes": "合格率は実施団体の公表をもとにmanapick licenseが検証済みのデータ。勉強時間と教材費は公式数値ではない目安のため、本文では目安として扱う。試験時間は受験案内に基づくlicense掲載値。"
  }
 ]

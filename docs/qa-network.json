@@ -140,6 +140,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:sharoshi",
+      "url": "https://license.manapick.app/license/sharoshi/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:g-kentei",
       "url": "https://license.manapick.app/license/g-kentei/",
       "status": 200,

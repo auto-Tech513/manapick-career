@@ -10892,5 +10892,274 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "sharoshi-exam-overview",
+  "claims": [
+   {
+    "claimId": "sharoshi-overview-format",
+    "text": "社会保険労務士試験は選択式8科目（各5点・合計40点・80分）と択一式7科目70問（各10点・合計70点・210分）の二本立てで行われる",
+    "sourceIds": [
+     "sharoshi-siken-outline",
+     "license-sharoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-overview-pass-rule",
+    "text": "合格基準は選択式・択一式それぞれの総得点と科目ごとに定められ、合格発表日に公表される。年度の難易度に応じて補正される",
+    "sourceIds": [
+     "sharoshi-siken-outline",
+     "sharoshi-siken-criteria-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-overview-criteria-58",
+    "text": "第58回（令和8年度）の合格基準は、選択式が総得点25点以上かつ各科目3点以上（雇用保険法は2点以上）、択一式が総得点47点以上かつ各科目4点以上だった",
+    "sourceIds": [
+     "sharoshi-siken-criteria-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-overview-results-58",
+    "text": "第58回（令和8年度）は2026年8月23日に実施され、受験者42,510人・合格者3,961人で合格率は9.3%だった",
+    "sourceIds": [
+     "mhlw-sharoshi-result-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-overview-eligibility",
+    "text": "受験資格は学歴、通算3年以上の実務経験、厚生労働大臣の認めた国家試験の合格のいずれかが必要で、申込時に受験資格証明書を提出する",
+    "sourceIds": [
+     "sharoshi-siken-eligibility"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-overview-trend",
+    "text": "合格率の推移は第54回5.3%、第55回6.4%、第56回6.9%、第57回5.5%、第58回9.3%で、回によって幅がある",
+    "sourceIds": [
+     "license-sharoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "sharoshi-application-cost",
+  "claims": [
+   {
+    "claimId": "sharoshi-application-education",
+    "text": "学歴の経路には大学・短期大学・高等専門学校（5年制）の卒業のほか、大学で62単位以上を修得した場合や、修業年限2年以上で総授業時間数1,700時間以上の専修学校専門課程の修了も含まれる",
+    "sourceIds": [
+     "sharoshi-siken-eligibility"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-experience",
+    "text": "実務経験の経路は、労働社会保険諸法令に関する事務などに従事した期間が通算3年以上で、証明には試験センター様式の実務経験証明書を使う",
+    "sourceIds": [
+     "sharoshi-siken-eligibility"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-exams",
+    "text": "国家試験合格の経路には行政書士試験や司法試験予備試験などの合格が含まれ、証明には合格証明書や合格証書の写しを用いる",
+    "sourceIds": [
+     "sharoshi-siken-eligibility"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-schedule",
+    "text": "申込期間は厚生労働大臣の官報公示（毎年4月中旬）から5月31日までで、第58回は4月13日から5月31日、試験日8月23日、合格発表日10月1日だった",
+    "sourceIds": [
+     "sharoshi-siken-outline",
+     "sharoshi-siken-top"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-method",
+    "text": "申込みは原則インターネット申込みで、マイページ登録、申込み情報の入力、顔写真・必要書類のアップロード、受験手数料の支払いの順に進み、5月31日23時59分までに完了した分が受け付けられる",
+    "sourceIds": [
+     "sharoshi-siken-application"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-fee",
+    "text": "受験手数料は15,000円で、払込みに係る手数料は受験申込者の負担となる",
+    "sourceIds": [
+     "sharoshi-siken-outline"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-confirmation",
+    "text": "受験資格の事前確認は随時受け付けられており、様式と送付状を試験センターへ送ると、通常は書類到着から1週間以内に電話で回答がある",
+    "sourceIds": [
+     "sharoshi-siken-confirmation"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-exemption",
+    "text": "科目免除の制度があり、第58回では受験者42,510人のうち科目免除者は822人だった",
+    "sourceIds": [
+     "mhlw-sharoshi-result-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-application-registration",
+    "text": "合格後に社会保険労務士となるには名簿への登録が必要で、登録には労働社会保険諸法令の事務に2年以上従事したこと、または厚生労働大臣が指定した講習の修了が求められる",
+    "sourceIds": [
+     "mhlw-sharoshi-result-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sharoshi-study-plan",
+  "claims": [
+   {
+    "claimId": "sharoshi-plan-hours",
+    "text": "社会保険労務士の勉強時間の目安は800〜1,000時間とされる（公式に定められた数値ではない目安）",
+    "sourceIds": [
+     "license-sharoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "sharoshi-plan-subject-floor",
+    "text": "第58回（令和8年度）の選択式は各科目3点以上（雇用保険法は2点以上）という科目ごとの基準があり、1科目の取りこぼしがそのまま不合格につながる",
+    "sourceIds": [
+     "sharoshi-siken-criteria-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-plan-cycle",
+    "text": "社会保険労務士試験は年1回で、申込は5月31日に締め切られ、試験は8月下旬に行われる",
+    "sourceIds": [
+     "sharoshi-siken-outline"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sharoshi-by-field",
+  "claims": [
+   {
+    "claimId": "sharoshi-field-allocation",
+    "text": "択一式は7科目70問で、労働基準法及び労働安全衛生法、労働者災害補償保険法、雇用保険法、健康保険法、厚生年金保険法、国民年金法が各10問、一般常識は2区分合わせて10問である",
+    "sourceIds": [
+     "sharoshi-siken-outline"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-field-choshu",
+    "text": "労働保険の保険料の徴収等に関する法律は選択式では独立科目がなく、択一式では労働者災害補償保険法と雇用保険法の各10問のうち問8から問10の計6問で出題される",
+    "sourceIds": [
+     "sharoshi-siken-outline"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-field-sentaku",
+    "text": "選択式は8科目から各1問（5点）が出題され、一般常識は労務管理その他の労働に関する一般常識と社会保険に関する一般常識が別科目として立つ",
+    "sourceIds": [
+     "sharoshi-siken-outline"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "sharoshi-final-phase",
+  "claims": [
+   {
+    "claimId": "sharoshi-final-criteria",
+    "text": "第58回（令和8年度）の合格基準は選択式25点以上かつ各科目3点以上（雇用保険法は2点以上）、択一式47点以上かつ各科目4点以上だった",
+    "sourceIds": [
+     "sharoshi-siken-criteria-58"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-final-duration",
+    "text": "試験時間は選択式80分、択一式210分で、合わせて290分の長丁場になる",
+    "sourceIds": [
+     "license-sharoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "sharoshi-final-announce",
+    "text": "第58回（令和8年度）の合格発表は2026年10月1日に行われ、合格者は厚生労働省と試験オフィシャルサイトで公表された",
+    "sourceIds": [
+     "mhlw-sharoshi-result-58",
+     "sharoshi-siken-top"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]
