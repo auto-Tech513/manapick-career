@@ -8233,537 +8233,535 @@
    }
   ]
  },
-{
- "guideSlug": "fp-3-exam-overview",
- "claims": [
-  {
-   "claimId": "fp3-overview-format",
-   "text": "3級FP技能検定の学科試験は90分・60問・多肢選択式で合格基準は36点以上（60点満点）、日本FP協会の実技試験（資産設計提案業務）は60分・20問・多肢選択式で合格基準は60点以上（100点満点）である",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-overview-two-organizers",
-   "text": "FP技能検定は厚生労働大臣の指定を受けた国家検定で、3級は日本FP協会と金融財政事情研究会の2団体が実施し、実技試験の科目と形式は団体ごとに異なる",
-   "sourceIds": [
-    "jafp-fp-outline",
-    "kinzai-fp3-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-overview-pass-rate",
-   "text": "日本FP協会が公表した3級CBTの合格率は、2026年4月〜8月の実施分で学科86.23%・実技83.29%である",
-   "sourceIds": [
-    "license-fp-3-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 120,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-overview-partial",
-   "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-overview-no-weights",
-   "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
-   "sourceIds": [
-    "license-fp-3-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-3-application-cost",
- "claims": [
-  {
-   "claimId": "fp3-cost-fee",
-   "text": "3級の受検手数料は学科試験4,000円・実技試験4,000円（いずれも非課税）で合計8,000円であり、日本FP協会と金融財政事情研究会で同額である",
-   "sourceIds": [
-    "jafp-fp-outline",
-    "kinzai-fp3-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-cost-practical-diff",
-   "text": "実技試験は、日本FP協会では資産設計提案業務の1科目、金融財政事情研究会では個人資産相談業務と保険顧客資産相談業務から受検申請時に選択する形である",
-   "sourceIds": [
-    "jafp-fp-outline",
-    "kinzai-fp3-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-cost-reservation",
-   "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
-   "sourceIds": [
-    "jafp-fp-outline",
-    "kinzai-fp3-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-cost-suspension",
-   "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
-   "sourceIds": [
-    "jafp-fp-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-cost-materials",
-   "text": "FP3級の教材費の目安は2,000〜5,000円とされる",
-   "sourceIds": [
-    "license-fp-3-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-cost-no-ticket",
-   "text": "受検票は発行されず、予約の管理は受検者ページで行う",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-3-study-plan",
- "claims": [
-  {
-   "claimId": "fp3-plan-hours",
-   "text": "FP3級の勉強時間の目安は30〜80時間とされる",
-   "sourceIds": [
-    "license-fp-3-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-plan-cbt-anytime",
-   "text": "3級はCBT方式で休止期間を除き随時受検できるため、受ける日を自分で決めて計画を逆算する",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-plan-split",
-   "text": "学科試験と実技試験は分けて受けることができ、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-3-by-field",
- "claims": [
-  {
-   "claimId": "fp3-field-six",
-   "text": "3級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
-   "sourceIds": [
-    "jafp-fp-subjects-3"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-field-no-weights",
-   "text": "学科試験の分野別の出題数・配点は公式要綱に明記されていない",
-   "sourceIds": [
-    "license-fp-3-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-field-practical",
-   "text": "日本FP協会の実技試験（資産設計提案業務）は20問・60分・多肢選択式である",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-3-final-phase",
- "claims": [
-  {
-   "claimId": "fp3-final-id",
-   "text": "試験当日は顔写真付きで有効期限内の本人確認書類の原本が必要で、提示できない場合は受検できない",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "fp3-final-belongings",
-   "text": "スマートフォンや腕時計、筆記用具、計算機などの私物は自席へ持ち込めず、メモ用紙と筆記用具はテストセンターで貸し出される",
-   "sourceIds": [
-    "jafp-fp-outline",
-    "kinzai-fp3-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-final-late",
-   "text": "遅刻は試験開始時間の30分後まで認められるが、試験時間の延長はない",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-final-result",
-   "text": "合否は受検日の翌月中旬の合格発表で確定し、当日渡されるスコアレポートに合否は記載されない",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp3-final-retake",
-   "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
-   "sourceIds": [
-    "jafp-fp-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-}
-,
-{
- "guideSlug": "fp-2-exam-overview",
- "claims": [
-  {
-   "claimId": "fp2-overview-format",
-   "text": "2級FP技能検定の学科試験は120分・60問・多肢選択式で合格基準は36点以上（60点満点）、実技試験（資産設計提案業務）は90分・40問・多肢選択式及び記述式で合格基準は60点以上（100点満点）である",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-overview-eligibility",
-   "text": "2級の受検資格は、3級FP技能検定の合格者、FP業務に関し2年以上の実務経験を有する者、日本FP協会認定のAFP認定研修修了者、金融渉外技能審査3級の合格者のいずれかである",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-overview-afp",
-   "text": "2級FP技能検定はAFP資格審査試験を兼ねている",
-   "sourceIds": [
-    "jafp-fp-about"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-overview-pass-rate",
-   "text": "日本FP協会が公表した2級CBTの合格率は、2026年4月〜8月の実施分で学科50.36%・実技56.73%である",
-   "sourceIds": [
-    "license-fp-2-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 120,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-overview-partial",
-   "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-overview-fields",
-   "text": "2級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
-   "sourceIds": [
-    "jafp-fp-subjects-2"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-2-application-cost",
- "claims": [
-  {
-   "claimId": "fp2-cost-fee",
-   "text": "2級の受検手数料は学科試験5,700円・実技試験6,000円（いずれも非課税）で合計11,700円であり、日本FP協会と金融財政事情研究会で同額である",
-   "sourceIds": [
-    "jafp-fp2-outline",
-    "kinzai-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-cost-eligibility",
-   "text": "2級の受検資格は4つのルートのいずれかで、3級合格者は申請時に合格番号を入力し、合格発表日より前は申請できない",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-cost-practical-diff",
-   "text": "実技試験は、日本FP協会では資産設計提案業務の1科目（40問・多肢選択式及び記述式）、金融財政事情研究会では4科目から受検申請時に選択する形（事例形式5題）である",
-   "sourceIds": [
-    "jafp-fp-about",
-    "kinzai-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-cost-reservation",
-   "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
-   "sourceIds": [
-    "jafp-fp2-outline",
-    "kinzai-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-cost-suspension",
-   "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
-   "sourceIds": [
-    "jafp-fp-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-cost-materials",
-   "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
-   "sourceIds": [
-    "license-fp-2-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-cost-no-ticket",
-   "text": "受検票は発行されず、予約の管理は受検者ページで行う",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-2-study-plan",
- "claims": [
-  {
-   "claimId": "fp2-plan-hours",
-   "text": "FP2級の勉強時間の目安は150〜300時間とされる",
-   "sourceIds": [
-    "license-fp-2-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-plan-materials",
-   "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
-   "sourceIds": [
-    "license-fp-2-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-plan-reservation",
-   "text": "予約は受検日の属する月を含んで4カ月前の月初から受検日の3日前まで可能で、2026年度には3回の休止期間がある",
-   "sourceIds": [
-    "jafp-fp2-outline",
-    "jafp-fp-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-plan-partial",
-   "text": "一部合格は合格した試験実施日の翌々年度末まで免除に使えるため、学科と実技を分けて受ける場合も期限がある",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fp-2-by-field",
- "claims": [
-  {
-   "claimId": "fp2-field-no-weights",
-   "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
-   "sourceIds": [
-    "license-fp-2-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-field-scope",
-   "text": "2級の学科試験の範囲は6分野で、タックスプランニングには法人税や決算書と法人税申告書が含まれ、実技試験の範囲は資産設計提案業務の分析と評価、プランの検討・作成と提示などである",
-   "sourceIds": [
-    "jafp-fp-subjects-2"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-field-law-date",
-   "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
-   "sourceIds": [
-    "jafp-fp-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-field-practical-format",
-   "text": "日本FP協会の実技試験は90分・40問・多肢選択式及び記述式で、合格基準は60点以上（100点満点）である",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "fp-2-final-phase",
- "claims": [
-  {
-   "claimId": "fp2-final-day-items",
-   "text": "試験当日は本人確認書類の原本が必須で、私物はブースへ持ち込めず、メモ用紙・筆記用具は貸し出され、計算は画面上の計算機を使う",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "fp2-final-announcement",
-   "text": "合格発表は受検日の翌月中旬に行われ、合格者には合格発表日に合格証書が普通郵便で発送される",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-final-retry",
-   "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
-   "sourceIds": [
-    "jafp-fp2-outline"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fp2-final-law-date",
-   "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
-   "sourceIds": [
-    "jafp-fp-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": false
-  }
- ]
-}
-,
+ {
+  "guideSlug": "fp-3-exam-overview",
+  "claims": [
+   {
+    "claimId": "fp3-overview-format",
+    "text": "3級FP技能検定の学科試験は90分・60問・多肢選択式で合格基準は36点以上（60点満点）、日本FP協会の実技試験（資産設計提案業務）は60分・20問・多肢選択式で合格基準は60点以上（100点満点）である",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-overview-two-organizers",
+    "text": "FP技能検定は厚生労働大臣の指定を受けた国家検定で、3級は日本FP協会と金融財政事情研究会の2団体が実施し、実技試験の科目と形式は団体ごとに異なる",
+    "sourceIds": [
+     "jafp-fp-outline",
+     "kinzai-fp3-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-overview-pass-rate",
+    "text": "日本FP協会が公表した3級CBTの合格率は、2026年4月〜8月の実施分で学科86.23%・実技83.29%である",
+    "sourceIds": [
+     "license-fp-3-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-overview-partial",
+    "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-overview-no-weights",
+    "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
+    "sourceIds": [
+     "license-fp-3-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-3-application-cost",
+  "claims": [
+   {
+    "claimId": "fp3-cost-fee",
+    "text": "3級の受検手数料は学科試験4,000円・実技試験4,000円（いずれも非課税）で合計8,000円であり、日本FP協会と金融財政事情研究会で同額である",
+    "sourceIds": [
+     "jafp-fp-outline",
+     "kinzai-fp3-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-cost-practical-diff",
+    "text": "実技試験は、日本FP協会では資産設計提案業務の1科目、金融財政事情研究会では個人資産相談業務と保険顧客資産相談業務から受検申請時に選択する形である",
+    "sourceIds": [
+     "jafp-fp-outline",
+     "kinzai-fp3-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-cost-reservation",
+    "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
+    "sourceIds": [
+     "jafp-fp-outline",
+     "kinzai-fp3-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-cost-suspension",
+    "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
+    "sourceIds": [
+     "jafp-fp-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-cost-materials",
+    "text": "FP3級の教材費の目安は2,000〜5,000円とされる",
+    "sourceIds": [
+     "license-fp-3-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-cost-no-ticket",
+    "text": "受検票は発行されず、予約の管理は受検者ページで行う",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-3-study-plan",
+  "claims": [
+   {
+    "claimId": "fp3-plan-hours",
+    "text": "FP3級の勉強時間の目安は30〜80時間とされる",
+    "sourceIds": [
+     "license-fp-3-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-plan-cbt-anytime",
+    "text": "3級はCBT方式で休止期間を除き随時受検できるため、受ける日を自分で決めて計画を逆算する",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-plan-split",
+    "text": "学科試験と実技試験は分けて受けることができ、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-3-by-field",
+  "claims": [
+   {
+    "claimId": "fp3-field-six",
+    "text": "3級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
+    "sourceIds": [
+     "jafp-fp-subjects-3"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-field-no-weights",
+    "text": "学科試験の分野別の出題数・配点は公式要綱に明記されていない",
+    "sourceIds": [
+     "license-fp-3-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-field-practical",
+    "text": "日本FP協会の実技試験（資産設計提案業務）は20問・60分・多肢選択式である",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-3-final-phase",
+  "claims": [
+   {
+    "claimId": "fp3-final-id",
+    "text": "試験当日は顔写真付きで有効期限内の本人確認書類の原本が必要で、提示できない場合は受検できない",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "fp3-final-belongings",
+    "text": "スマートフォンや腕時計、筆記用具、計算機などの私物は自席へ持ち込めず、メモ用紙と筆記用具はテストセンターで貸し出される",
+    "sourceIds": [
+     "jafp-fp-outline",
+     "kinzai-fp3-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-final-late",
+    "text": "遅刻は試験開始時間の30分後まで認められるが、試験時間の延長はない",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-final-result",
+    "text": "合否は受検日の翌月中旬の合格発表で確定し、当日渡されるスコアレポートに合否は記載されない",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp3-final-retake",
+    "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
+    "sourceIds": [
+     "jafp-fp-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-2-exam-overview",
+  "claims": [
+   {
+    "claimId": "fp2-overview-format",
+    "text": "2級FP技能検定の学科試験は120分・60問・多肢選択式で合格基準は36点以上（60点満点）、実技試験（資産設計提案業務）は90分・40問・多肢選択式及び記述式で合格基準は60点以上（100点満点）である",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-overview-eligibility",
+    "text": "2級の受検資格は、3級FP技能検定の合格者、FP業務に関し2年以上の実務経験を有する者、日本FP協会認定のAFP認定研修修了者、金融渉外技能審査3級の合格者のいずれかである",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-overview-afp",
+    "text": "2級FP技能検定はAFP資格審査試験を兼ねている",
+    "sourceIds": [
+     "jafp-fp-about"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-overview-pass-rate",
+    "text": "日本FP協会が公表した2級CBTの合格率は、2026年4月〜8月の実施分で学科50.36%・実技56.73%である",
+    "sourceIds": [
+     "license-fp-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-overview-partial",
+    "text": "学科試験と実技試験の両方に合格してFP技能士となり、一部合格は合格した試験実施日の翌々年度末まで免除に使える",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-overview-fields",
+    "text": "2級の学科試験の範囲は、ライフプランニングと資金計画、リスク管理、金融資産運用、タックスプランニング、不動産、相続・事業承継の6分野で構成される",
+    "sourceIds": [
+     "jafp-fp-subjects-2"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-2-application-cost",
+  "claims": [
+   {
+    "claimId": "fp2-cost-fee",
+    "text": "2級の受検手数料は学科試験5,700円・実技試験6,000円（いずれも非課税）で合計11,700円であり、日本FP協会と金融財政事情研究会で同額である",
+    "sourceIds": [
+     "jafp-fp2-outline",
+     "kinzai-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-cost-eligibility",
+    "text": "2級の受検資格は4つのルートのいずれかで、3級合格者は申請時に合格番号を入力し、合格発表日より前は申請できない",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-cost-practical-diff",
+    "text": "実技試験は、日本FP協会では資産設計提案業務の1科目（40問・多肢選択式及び記述式）、金融財政事情研究会では4科目から受検申請時に選択する形（事例形式5題）である",
+    "sourceIds": [
+     "jafp-fp-about",
+     "kinzai-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-cost-reservation",
+    "text": "予約は、日本FP協会では受検日の属する月を含んで4カ月前の月初から受検日の3日前まで、金融財政事情研究会では申込日の3日後から3か月先の月末まで可能である",
+    "sourceIds": [
+     "jafp-fp2-outline",
+     "kinzai-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-cost-suspension",
+    "text": "2026年度のCBT試験には5月24日〜31日、12月28日〜2027年1月5日、2027年3月25日〜31日の休止期間がある",
+    "sourceIds": [
+     "jafp-fp-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-cost-materials",
+    "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
+    "sourceIds": [
+     "license-fp-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-cost-no-ticket",
+    "text": "受検票は発行されず、予約の管理は受検者ページで行う",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-2-study-plan",
+  "claims": [
+   {
+    "claimId": "fp2-plan-hours",
+    "text": "FP2級の勉強時間の目安は150〜300時間とされる",
+    "sourceIds": [
+     "license-fp-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-plan-materials",
+    "text": "FP2級の教材費の目安は4,000〜10,000円とされる",
+    "sourceIds": [
+     "license-fp-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-plan-reservation",
+    "text": "予約は受検日の属する月を含んで4カ月前の月初から受検日の3日前まで可能で、2026年度には3回の休止期間がある",
+    "sourceIds": [
+     "jafp-fp2-outline",
+     "jafp-fp-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-plan-partial",
+    "text": "一部合格は合格した試験実施日の翌々年度末まで免除に使えるため、学科と実技を分けて受ける場合も期限がある",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-2-by-field",
+  "claims": [
+   {
+    "claimId": "fp2-field-no-weights",
+    "text": "学科試験は6分野から出題され、分野別の出題数・配点は公式要綱に明記されていない",
+    "sourceIds": [
+     "license-fp-2-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-field-scope",
+    "text": "2級の学科試験の範囲は6分野で、タックスプランニングには法人税や決算書と法人税申告書が含まれ、実技試験の範囲は資産設計提案業務の分析と評価、プランの検討・作成と提示などである",
+    "sourceIds": [
+     "jafp-fp-subjects-2"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-field-law-date",
+    "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
+    "sourceIds": [
+     "jafp-fp-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-field-practical-format",
+    "text": "日本FP協会の実技試験は90分・40問・多肢選択式及び記述式で、合格基準は60点以上（100点満点）である",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "fp-2-final-phase",
+  "claims": [
+   {
+    "claimId": "fp2-final-day-items",
+    "text": "試験当日は本人確認書類の原本が必須で、私物はブースへ持ち込めず、メモ用紙・筆記用具は貸し出され、計算は画面上の計算機を使う",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "fp2-final-announcement",
+    "text": "合格発表は受検日の翌月中旬に行われ、合格者には合格発表日に合格証書が普通郵便で発送される",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-final-retry",
+    "text": "不合格でも受検日の翌日から次の予約ができ、2回目以降の受検日は受検済みの試験の合格発表日の翌日以後になる",
+    "sourceIds": [
+     "jafp-fp2-outline"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fp2-final-law-date",
+    "text": "2026年度の2級・3級CBTでは、法令基準日は2026年5月23日までの受検分が2025年4月1日、2026年6月1日以降の受検分が2026年4月1日である",
+    "sourceIds": [
+     "jafp-fp-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": false
+   }
+  ]
+ },
  {
   "guideSlug": "takken-exam-overview",
   "claims": [
@@ -9008,902 +9006,902 @@
    }
   ]
  },
-{
- "guideSlug": "fe-exam-overview",
- "claims": [
-  {
-   "claimId": "fe-overview-format",
-   "text": "基本情報技術者試験は科目A試験（90分・多肢選択式（四肢択一）・60問）と科目B試験（100分・多肢選択式・20問）を同日に実施する",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-overview-scoring",
-   "text": "基本情報技術者試験の合格基準は、科目A・科目Bとも科目評価点600点以上（各1,000点満点）で、各科目の評価点が全て基準点以上の場合に合格となる",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-overview-subject-b-split",
-   "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問であり、科目Aは60問中56問、科目Bは20問中19問で評価する",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-overview-pass-rate",
-   "text": "基本情報技術者試験の合格率は令和7年度・通年合計で38.3%であり、推移は令和6年度40.8%、令和5年度47.1%、令和4年度37.4%、令和3年度40.7%である",
-   "sourceIds": [
-    "license-fe-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 120,
-   "critical": false
-  },
-  {
-   "claimId": "fe-overview-organizer",
-   "text": "基本情報技術者試験は、情報処理の促進に関する法律に基づき経済産業省が実施する国家試験で、IPAは試験の実施に係る事務を行っている",
-   "sourceIds": [
-    "ipa-fe-faq"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  },
-  {
-   "claimId": "fe-overview-target",
-   "text": "基本情報技術者試験の対象者像は、ITを活用したサービス、製品、システム及びソフトウェアを作る人材に必要な基本的知識・技能をもち、実践的な活用能力を身に付けた者である",
-   "sourceIds": [
-    "ipa-fe-exam"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fe-application-cost",
- "claims": [
-  {
-   "claimId": "fe-cost-fee",
-   "text": "情報処理技術者試験の受験手数料は7,500円（消費税込み）である",
-   "sourceIds": [
-    "ipa-fe-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": true
-  },
-  {
-   "claimId": "fe-cost-cbt-year-round",
-   "text": "基本情報技術者試験はCBT方式で年間を通じて随時受付・実施しており、申込みのときに試験日時と会場を選ぶ形である",
-   "sourceIds": [
-    "ipa-fe-schedule"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 90,
-   "critical": true
-  },
-  {
-   "claimId": "fe-cost-suspension",
-   "text": "基本情報技術者試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬の予定、申込受付は2027年1月中旬以降に開始予定である",
-   "sourceIds": [
-    "ipa-fe-cbt-schedule-2027"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 30,
-   "critical": true
-  },
-  {
-   "claimId": "fe-cost-year-end-deadline",
-   "text": "年内に受験申込みをした人は2026年12月27日までに受験する必要があり、試験再開以降の試験日に変更することはできず、受験できない場合も受験手数料の返還は行われない",
-   "sourceIds": [
-    "ipa-fe-cbt-schedule-2027"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 30,
-   "critical": true
-  },
-  {
-   "claimId": "fe-cost-exemption",
-   "text": "基本情報技術者試験の科目A試験免除は、IPAに認定された講座を受講し修了試験に合格して修了を認められた後、免除有効期間の開始日から1年間受けることができ、申込時の申請と修了認定者管理番号が必要である",
-   "sourceIds": [
-    "ipa-fe-faq"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-cost-materials-estimate",
-   "text": "基本情報技術者試験の教材費の目安は5,000〜15,000円（テキスト＋問題集）とされ、受験手数料と合わせた総額の目安は12,500〜22,500円である",
-   "sourceIds": [
-    "license-fe-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "fe-study-plan",
- "claims": [
-  {
-   "claimId": "fe-plan-hours-estimate",
-   "text": "基本情報技術者試験の勉強時間の目安は150〜200時間とされる（実施団体の公式数値ではない目安）",
-   "sourceIds": [
-    "license-fe-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "fe-plan-suspension-window",
-   "text": "基本情報技術者試験は2026年12月28日から試験実施が一時休止し、再開は2027年1月下旬の予定であるため、この期間にかかる受験計画は組めない",
-   "sourceIds": [
-    "ipa-fe-cbt-schedule-2027"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 30,
-   "critical": true
-  },
-  {
-   "claimId": "fe-plan-eval-counts",
-   "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価され、科目Bは100分で20問を解く形である",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "fe-by-field",
- "claims": [
-  {
-   "claimId": "fe-field-a-fields",
-   "text": "基本情報技術者試験の科目Aの出題範囲はテクノロジ系・マネジメント系・ストラテジ系の3分野である",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-field-b-split",
-   "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問である",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-field-eval-counts",
-   "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価する",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-field-pass-line",
-   "text": "基本情報技術者試験の合格基準は科目A・科目Bとも科目評価点600点以上（各1,000点満点）である",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "fe-final-phase",
- "claims": [
-  {
-   "claimId": "fe-final-same-day",
-   "text": "基本情報技術者試験は同日に科目Aと科目Bを実施し、科目A終了後、科目Bを開始するまでの間に最長で10分の休憩を取得することができる",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-final-pass-line",
-   "text": "基本情報技術者試験は科目A・科目Bの両方で科目評価点600点以上（各1,000点満点）が必要で、片方だけでは合格にならない",
-   "sourceIds": [
-    "ipa-fe-youkou"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "fe-final-suspension",
-   "text": "基本情報技術者試験は2026年12月28日から一時休止に入るため、年内に受験する場合は2026年12月27日までに受験する必要があり、会場によってはそれより前に年内の実施を終える場合がある",
-   "sourceIds": [
-    "ipa-fe-cbt-schedule-2027"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 30,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "kaigo-fukushi-exam-overview",
- "claims": [
-  {
-   "claimId": "kaigo-overview-format",
-   "text": "介護福祉士国家試験は筆記試験のみで、全125問・五肢択一を基本とする多肢選択形式・1問1点の125点満点である",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-overview-parts",
-   "text": "試験はA・B・Cの3パート4領域13科目で構成され、配点はAパート60点・Bパート45点・Cパート20点である",
-   "sourceIds": [
-    "sssc-kaigo-exam-39",
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-overview-pass-standard",
-   "text": "合格には、総得点の60%程度を基準に難易度で補正した合格基準点以上の得点と、11試験科目群すべてでの得点が必要である",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-overview-part-pass",
-   "text": "合格したパートは翌々年まで有効で、第38回でパート合格した人は第39回でそのパートの受験が免除される",
-   "sourceIds": [
-    "sssc-kaigo-criteria",
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-overview-pass-rate",
-   "text": "第38回介護福祉士国家試験の合格率は70.1%で、受験者78,469人・合格者54,987人であった",
-   "sourceIds": [
-    "license-kaigo-fukushi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-overview-schedule",
-   "text": "試験は年1回1月下旬に行われ、第39回は2027年1月31日に実施される",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "kaigo-fukushi-application-cost",
- "claims": [
-  {
-   "claimId": "kaigo-cost-eligibility-routes",
-   "text": "介護福祉士国家試験は独学のみでは受験できず、養成施設の卒業、実務経験と実務者研修の修了、福祉系高校の卒業、EPA候補者のルートのいずれかで受験資格を得る必要がある",
-   "sourceIds": [
-    "sssc-care-worker",
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-cost-work-experience",
-   "text": "実務経験ルートでは、介護等の業務に従事した期間が従業期間3年以上（1,095日以上）かつ従事日数540日以上であることと、実務者研修の修了が必要で、実務経験3年以上だけでは受験できない",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-cost-fee",
-   "text": "第39回介護福祉士国家試験の受験手数料は20,510円で、申込受付期間内にクレジットカード決済またはコンビニエンスストア決済で支払う",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-cost-application-window",
-   "text": "第39回の受験申込受付期間は2026年7月22日から9月2日までで、試験センターのホームページからインターネットで申し込む",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-cost-materials-estimate",
-   "text": "教材費の目安は5,000〜15,000円とされ、受験手数料と合わせた総額の目安は25,510〜35,510円である",
-   "sourceIds": [
-    "license-kaigo-fukushi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "kaigo-cost-registration",
-   "text": "試験に合格した後は登録を受けなければ「介護福祉士」の名称を用いることはできない",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "kaigo-fukushi-study-plan",
- "claims": [
-  {
-   "claimId": "kaigo-plan-study-hours",
-   "text": "介護福祉士試験の勉強時間の目安は200〜300時間とされる（実施団体の公式数値ではなく目安）",
-   "sourceIds": [
-    "license-kaigo-fukushi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "kaigo-plan-exam-date",
-   "text": "試験は年1回・1月下旬の実施で、第39回は2027年1月31日に行われる",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-plan-no-zero-group",
-   "text": "合格には11試験科目群すべてで得点が必要なため、特定の科目群を捨てる計画は立てられない",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-plan-part-exemption",
-   "text": "合格したパートは翌々年まで有効なため、不合格の場合は残ったパートに絞った計画に切り替えられる",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "kaigo-fukushi-by-field",
- "claims": [
-  {
-   "claimId": "kaigo-field-distribution",
-   "text": "第38回の科目別出題数は、生活支援技術26問が最も多く、総合問題12問、社会の理解12問、こころとからだのしくみ12問と続いた",
-   "sourceIds": [
-    "sssc-kaigo-results-38"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-field-part-points",
-   "text": "配点はAパート60点・Bパート45点・Cパート20点で、1問1点の125点満点である",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-field-groups",
-   "text": "合否は11試験科目群で判定され、人間の尊厳と自立と介護の基本、人間関係とコミュニケーションとコミュニケーション技術のように、隣り合う科目が1つの科目群にまとめられているものがある",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-field-format",
-   "text": "出題形式は五肢択一を基本とする多肢選択形式で、総合問題は全領域の知識と技術を横断的に問う事例形式である",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "kaigo-fukushi-final-phase",
- "claims": [
-  {
-   "claimId": "kaigo-final-exam-day",
-   "text": "第39回の試験日は2027年1月31日で、午前はAパート（10時00分〜11時45分）、午後はB・Cパート（13時40分〜15時35分）の実施である",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-final-pass-line-38",
-   "text": "第38回の合格基準点は125点中64点で、回ごとに問題の難易度で補正して決められるため、第39回の基準点は合格発表まで分からない",
-   "sourceIds": [
-    "sssc-kaigo-results-38",
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-final-results",
-   "text": "第39回の合格発表は2027年3月23日に試験センターのホームページへ掲載され、結果通知は2027年3月26日に発送される",
-   "sourceIds": [
-    "sssc-kaigo-exam-39"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "kaigo-final-part-pass",
-   "text": "総得点の基準に届かない場合でも、パートごとの合格基準をすべて満たせば合格となり、パート合格は翌々年まで有効である",
-   "sourceIds": [
-    "sssc-kaigo-criteria"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "gyoseishoshi-exam-overview",
- "claims": [
-  {
-   "claimId": "gyosei-overview-format",
-   "text": "行政書士試験は法令等46題と基礎知識14題の合計60題で、法令等は択一式及び記述式、基礎知識は択一式で出題される",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-overview-pass-rule",
-   "text": "合格には法令等が満点の50%以上、基礎知識が満点の40%以上、試験全体が満点の60%以上をすべて満たす必要があり、難易度により補正的措置が加わることがある",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-overview-points",
-   "text": "配点は法令等244点・基礎知識56点の300点満点で、令和7年度の合格基準点は法令等122点・基礎知識24点・全体180点だった",
-   "sourceIds": [
-    "gyosei-shiken-basis"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-overview-eligibility",
-   "text": "行政書士試験の受験資格に年齢・学歴・国籍等の制限はなく、誰でも受験できる",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-overview-results-r7",
-   "text": "令和7年度行政書士試験は申込者63,845人・受験者50,163人・合格者7,292人で、合格率は14.54%だった",
-   "sourceIds": [
-    "gyosei-shiken-summary"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-overview-descriptive-skip",
-   "text": "択一式の採点を完了した段階で合格基準を満たしていないと認められる場合は、記述式の採点を行わないことがある",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "gyoseishoshi-application-cost",
- "claims": [
-  {
-   "claimId": "gyosei-cost-schedule",
-   "text": "令和8年度の試験日は11月8日で、申込はインターネットが7月21日9時から8月24日17時まで、郵送が7月21日から8月17日の消印有効である",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-cost-fee",
-   "text": "受験手数料は10,400円で、インターネット申込では別途システム手数料370円が申込者負担となり、払い込んだ手数料は原則として返還されない",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-cost-total",
-   "text": "教材費の目安10,000〜30,000円と受験手数料を合わせた総額の目安は20,400〜40,400円である",
-   "sourceIds": [
-    "license-gyoseishoshi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "gyosei-cost-venue",
-   "text": "試験場は申込時に先着順で選択し、申込後は申込者側の事情による試験場の変更はできない",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-cost-ticket",
-   "text": "受験票は令和8年10月19日に発送予定で、合格発表と合格基準点の公表は令和9年1月27日である",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "gyoseishoshi-study-plan",
- "claims": [
-  {
-   "claimId": "gyosei-plan-hours",
-   "text": "行政書士の勉強時間の目安は600〜1,000時間で、公式数値ではない目安として扱う",
-   "sourceIds": [
-    "license-gyoseishoshi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  },
-  {
-   "claimId": "gyosei-plan-pass-rate-trend",
-   "text": "行政書士試験の合格率は令和3年度11.18%から令和7年度14.54%の範囲で推移している",
-   "sourceIds": [
-    "license-gyoseishoshi-data",
-    "gyosei-shiken-summary"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-plan-law-date",
-   "text": "行政書士試験で出題される法令は、令和8年4月1日現在施行されている法令が基準になる",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-plan-annual",
-   "text": "行政書士試験は年1回、11月の第2日曜日に行われる",
-   "sourceIds": [
-    "license-gyoseishoshi-data"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "gyoseishoshi-by-field",
- "claims": [
-  {
-   "claimId": "gyosei-field-points",
-   "text": "法令等は5肢択一式40問160点・多肢選択式3問24点・記述式3問60点の244点、基礎知識は5肢択一式14問56点である",
-   "sourceIds": [
-    "gyosei-shiken-basis"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-field-subjects",
-   "text": "法令等は憲法・行政法・民法・商法・基礎法学から、基礎知識は一般知識・行政書士法等業務関連諸法令・情報通信・個人情報保護・文章理解から出題される",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-field-descriptive",
-   "text": "記述式は40字程度で記述する形式で、法令等のうち3問60点（1問20点）を占める",
-   "sourceIds": [
-    "gyosei-shiken-guide",
-    "gyosei-shiken-basis"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-field-admin-law-scope",
-   "text": "行政法は行政手続法・行政不服審査法・行政事件訴訟法・国家賠償法・地方自治法を中心に出題される",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "gyoseishoshi-final-phase",
- "claims": [
-  {
-   "claimId": "gyosei-final-day",
-   "text": "試験は午後1時から4時までで、集合は午後0時20分、試験室への入室は午前11時50分から、注意事項の説明は午後0時30分から始まる",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-final-items",
-   "text": "当日の持参物は受験票、BかHBの黒鉛筆又はシャープペンシル、プラスチック消しゴムなどで、腕時計は計算・通信機能付きのものは使えない",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-final-announcement",
-   "text": "合格発表は令和9年1月27日に行われ、合格基準点も同日に公表される",
-   "sourceIds": [
-    "gyosei-shiken-guide"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "gyosei-final-r7-average",
-   "text": "令和7年度行政書士試験の合格者平均得点は197点だった",
-   "sourceIds": [
-    "gyosei-shiken-summary"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "national-pension-student-deferment-guide",
- "claims": [
-  {
-   "claimId": "student-deferment-income-standard",
-   "text": "学生納付特例の所得基準は、本人の前年所得が128万円に扶養親族等の数×38万円と社会保険料控除等を加えた額以下であり、家族の所得は問われない",
-   "sourceIds": [
-    "nenkin-student-deferment-2026"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "student-deferment-qualification-period",
-   "text": "学生納付特例の承認期間は老齢基礎年金の受給資格期間に算入されるが、年金額の計算には反映されない",
-   "sourceIds": [
-    "nenkin-student-deferment-2026"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "student-deferment-tsuinou",
-   "text": "学生納付特例の承認期間の保険料は10年以内に追納でき、3年度目以降の追納では当時の保険料額に加算額が上乗せされる",
-   "sourceIds": [
-    "nenkin-student-deferment-2026"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "student-deferment-disability-coverage",
-   "text": "学生納付特例の承認期間は、障害基礎年金・遺族基礎年金の納付要件で保険料納付済期間と同様に扱われる",
-   "sourceIds": [
-    "nenkin-student-deferment-2026"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
-{
- "guideSlug": "disability-tax-deduction-guide",
- "claims": [
-  {
-   "claimId": "disability-deduction-amounts",
-   "text": "所得税の障害者控除の控除額は、障害者27万円、特別障害者40万円、同居特別障害者75万円である",
-   "sourceIds": [
-    "nta-tax-answer-1160"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "disability-deduction-under16",
-   "text": "障害者控除は、扶養控除の適用がない16歳未満の扶養親族を有する場合においても適用される",
-   "sourceIds": [
-    "nta-tax-answer-1160"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  },
-  {
-   "claimId": "disability-deduction-special-criteria",
-   "text": "特別障害者には、精神障害者保健福祉手帳の障害等級が1級の人、身体障害者手帳の障害の程度が1級または2級の人などが当たる",
-   "sourceIds": [
-    "nta-tax-answer-1160"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 365,
-   "critical": true
-  }
- ]
-},
-{
- "guideSlug": "small-business-mutual-aid-guide",
- "claims": [
-  {
-   "claimId": "skyosai-premium-range",
-   "text": "小規模企業共済の掛金は月額1,000円から70,000円まで500円単位で設定でき、加入後も増減可能で、その全額を所得控除できる",
-   "sourceIds": [
-    "smrj-skyosai-features"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "skyosai-eligibility-employees",
-   "text": "小規模企業共済の加入資格には常時使用する従業員数の条件があり、建設業・製造業などは20人以下、商業とサービス業の一部は5人以下である",
-   "sourceIds": [
-    "smrj-skyosai-portal"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "skyosai-benefit-tax-treatment",
-   "text": "小規模企業共済の共済金は退職・廃業時に受け取り可能で、一括受取りは退職所得扱い、分割受取りは公的年金等の雑所得扱いとなる",
-   "sourceIds": [
-    "smrj-skyosai-features"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": true
-  },
-  {
-   "claimId": "skyosai-members-count",
-   "text": "小規模企業共済の在籍者数は約172万人（令和8年3月時点）である",
-   "sourceIds": [
-    "smrj-skyosai-portal"
-   ],
-   "lastCheckedAt": "2026-12-09",
-   "freshnessDays": 180,
-   "critical": false
-  }
- ]
-},
+ {
+  "guideSlug": "fe-exam-overview",
+  "claims": [
+   {
+    "claimId": "fe-overview-format",
+    "text": "基本情報技術者試験は科目A試験（90分・多肢選択式（四肢択一）・60問）と科目B試験（100分・多肢選択式・20問）を同日に実施する",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-overview-scoring",
+    "text": "基本情報技術者試験の合格基準は、科目A・科目Bとも科目評価点600点以上（各1,000点満点）で、各科目の評価点が全て基準点以上の場合に合格となる",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-overview-subject-b-split",
+    "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問であり、科目Aは60問中56問、科目Bは20問中19問で評価する",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-overview-pass-rate",
+    "text": "基本情報技術者試験の合格率は令和7年度・通年合計で38.3%であり、推移は令和6年度40.8%、令和5年度47.1%、令和4年度37.4%、令和3年度40.7%である",
+    "sourceIds": [
+     "license-fe-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 120,
+    "critical": false
+   },
+   {
+    "claimId": "fe-overview-organizer",
+    "text": "基本情報技術者試験は、情報処理の促進に関する法律に基づき経済産業省が実施する国家試験で、IPAは試験の実施に係る事務を行っている",
+    "sourceIds": [
+     "ipa-fe-faq"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "fe-overview-target",
+    "text": "基本情報技術者試験の対象者像は、ITを活用したサービス、製品、システム及びソフトウェアを作る人材に必要な基本的知識・技能をもち、実践的な活用能力を身に付けた者である",
+    "sourceIds": [
+     "ipa-fe-exam"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fe-application-cost",
+  "claims": [
+   {
+    "claimId": "fe-cost-fee",
+    "text": "情報処理技術者試験の受験手数料は7,500円（消費税込み）である",
+    "sourceIds": [
+     "ipa-fe-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "fe-cost-cbt-year-round",
+    "text": "基本情報技術者試験はCBT方式で年間を通じて随時受付・実施しており、申込みのときに試験日時と会場を選ぶ形である",
+    "sourceIds": [
+     "ipa-fe-schedule"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 90,
+    "critical": true
+   },
+   {
+    "claimId": "fe-cost-suspension",
+    "text": "基本情報技術者試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬の予定、申込受付は2027年1月中旬以降に開始予定である",
+    "sourceIds": [
+     "ipa-fe-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   },
+   {
+    "claimId": "fe-cost-year-end-deadline",
+    "text": "年内に受験申込みをした人は2026年12月27日までに受験する必要があり、試験再開以降の試験日に変更することはできず、受験できない場合も受験手数料の返還は行われない",
+    "sourceIds": [
+     "ipa-fe-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   },
+   {
+    "claimId": "fe-cost-exemption",
+    "text": "基本情報技術者試験の科目A試験免除は、IPAに認定された講座を受講し修了試験に合格して修了を認められた後、免除有効期間の開始日から1年間受けることができ、申込時の申請と修了認定者管理番号が必要である",
+    "sourceIds": [
+     "ipa-fe-faq"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-cost-materials-estimate",
+    "text": "基本情報技術者試験の教材費の目安は5,000〜15,000円（テキスト＋問題集）とされ、受験手数料と合わせた総額の目安は12,500〜22,500円である",
+    "sourceIds": [
+     "license-fe-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "fe-study-plan",
+  "claims": [
+   {
+    "claimId": "fe-plan-hours-estimate",
+    "text": "基本情報技術者試験の勉強時間の目安は150〜200時間とされる（実施団体の公式数値ではない目安）",
+    "sourceIds": [
+     "license-fe-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fe-plan-suspension-window",
+    "text": "基本情報技術者試験は2026年12月28日から試験実施が一時休止し、再開は2027年1月下旬の予定であるため、この期間にかかる受験計画は組めない",
+    "sourceIds": [
+     "ipa-fe-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   },
+   {
+    "claimId": "fe-plan-eval-counts",
+    "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価され、科目Bは100分で20問を解く形である",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "fe-by-field",
+  "claims": [
+   {
+    "claimId": "fe-field-a-fields",
+    "text": "基本情報技術者試験の科目Aの出題範囲はテクノロジ系・マネジメント系・ストラテジ系の3分野である",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-field-b-split",
+    "text": "科目Bの分野別の出題数はアルゴリズムとプログラミング分野16問、情報セキュリティ分野4問である",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-field-eval-counts",
+    "text": "基本情報技術者試験は科目Aが60問中56問、科目Bが20問中19問で評価する",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-field-pass-line",
+    "text": "基本情報技術者試験の合格基準は科目A・科目Bとも科目評価点600点以上（各1,000点満点）である",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "fe-final-phase",
+  "claims": [
+   {
+    "claimId": "fe-final-same-day",
+    "text": "基本情報技術者試験は同日に科目Aと科目Bを実施し、科目A終了後、科目Bを開始するまでの間に最長で10分の休憩を取得することができる",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-final-pass-line",
+    "text": "基本情報技術者試験は科目A・科目Bの両方で科目評価点600点以上（各1,000点満点）が必要で、片方だけでは合格にならない",
+    "sourceIds": [
+     "ipa-fe-youkou"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fe-final-suspension",
+    "text": "基本情報技術者試験は2026年12月28日から一時休止に入るため、年内に受験する場合は2026年12月27日までに受験する必要があり、会場によってはそれより前に年内の実施を終える場合がある",
+    "sourceIds": [
+     "ipa-fe-cbt-schedule-2027"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 30,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "kaigo-fukushi-exam-overview",
+  "claims": [
+   {
+    "claimId": "kaigo-overview-format",
+    "text": "介護福祉士国家試験は筆記試験のみで、全125問・五肢択一を基本とする多肢選択形式・1問1点の125点満点である",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-overview-parts",
+    "text": "試験はA・B・Cの3パート4領域13科目で構成され、配点はAパート60点・Bパート45点・Cパート20点である",
+    "sourceIds": [
+     "sssc-kaigo-exam-39",
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-overview-pass-standard",
+    "text": "合格には、総得点の60%程度を基準に難易度で補正した合格基準点以上の得点と、11試験科目群すべてでの得点が必要である",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-overview-part-pass",
+    "text": "合格したパートは翌々年まで有効で、第38回でパート合格した人は第39回でそのパートの受験が免除される",
+    "sourceIds": [
+     "sssc-kaigo-criteria",
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-overview-pass-rate",
+    "text": "第38回介護福祉士国家試験の合格率は70.1%で、受験者78,469人・合格者54,987人であった",
+    "sourceIds": [
+     "license-kaigo-fukushi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-overview-schedule",
+    "text": "試験は年1回1月下旬に行われ、第39回は2027年1月31日に実施される",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "kaigo-fukushi-application-cost",
+  "claims": [
+   {
+    "claimId": "kaigo-cost-eligibility-routes",
+    "text": "介護福祉士国家試験は独学のみでは受験できず、養成施設の卒業、実務経験と実務者研修の修了、福祉系高校の卒業、EPA候補者のルートのいずれかで受験資格を得る必要がある",
+    "sourceIds": [
+     "sssc-care-worker",
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cost-work-experience",
+    "text": "実務経験ルートでは、介護等の業務に従事した期間が従業期間3年以上（1,095日以上）かつ従事日数540日以上であることと、実務者研修の修了が必要で、実務経験3年以上だけでは受験できない",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cost-fee",
+    "text": "第39回介護福祉士国家試験の受験手数料は20,510円で、申込受付期間内にクレジットカード決済またはコンビニエンスストア決済で支払う",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cost-application-window",
+    "text": "第39回の受験申込受付期間は2026年7月22日から9月2日までで、試験センターのホームページからインターネットで申し込む",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cost-materials-estimate",
+    "text": "教材費の目安は5,000〜15,000円とされ、受験手数料と合わせた総額の目安は25,510〜35,510円である",
+    "sourceIds": [
+     "license-kaigo-fukushi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "kaigo-cost-registration",
+    "text": "試験に合格した後は登録を受けなければ「介護福祉士」の名称を用いることはできない",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "kaigo-fukushi-study-plan",
+  "claims": [
+   {
+    "claimId": "kaigo-plan-study-hours",
+    "text": "介護福祉士試験の勉強時間の目安は200〜300時間とされる（実施団体の公式数値ではなく目安）",
+    "sourceIds": [
+     "license-kaigo-fukushi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "kaigo-plan-exam-date",
+    "text": "試験は年1回・1月下旬の実施で、第39回は2027年1月31日に行われる",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-plan-no-zero-group",
+    "text": "合格には11試験科目群すべてで得点が必要なため、特定の科目群を捨てる計画は立てられない",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-plan-part-exemption",
+    "text": "合格したパートは翌々年まで有効なため、不合格の場合は残ったパートに絞った計画に切り替えられる",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "kaigo-fukushi-by-field",
+  "claims": [
+   {
+    "claimId": "kaigo-field-distribution",
+    "text": "第38回の科目別出題数は、生活支援技術26問が最も多く、総合問題12問、社会の理解12問、こころとからだのしくみ12問と続いた",
+    "sourceIds": [
+     "sssc-kaigo-results-38"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-field-part-points",
+    "text": "配点はAパート60点・Bパート45点・Cパート20点で、1問1点の125点満点である",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-field-groups",
+    "text": "合否は11試験科目群で判定され、人間の尊厳と自立と介護の基本、人間関係とコミュニケーションとコミュニケーション技術のように、隣り合う科目が1つの科目群にまとめられているものがある",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-field-format",
+    "text": "出題形式は五肢択一を基本とする多肢選択形式で、総合問題は全領域の知識と技術を横断的に問う事例形式である",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "kaigo-fukushi-final-phase",
+  "claims": [
+   {
+    "claimId": "kaigo-final-exam-day",
+    "text": "第39回の試験日は2027年1月31日で、午前はAパート（10時00分〜11時45分）、午後はB・Cパート（13時40分〜15時35分）の実施である",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-final-pass-line-38",
+    "text": "第38回の合格基準点は125点中64点で、回ごとに問題の難易度で補正して決められるため、第39回の基準点は合格発表まで分からない",
+    "sourceIds": [
+     "sssc-kaigo-results-38",
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-final-results",
+    "text": "第39回の合格発表は2027年3月23日に試験センターのホームページへ掲載され、結果通知は2027年3月26日に発送される",
+    "sourceIds": [
+     "sssc-kaigo-exam-39"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-final-part-pass",
+    "text": "総得点の基準に届かない場合でも、パートごとの合格基準をすべて満たせば合格となり、パート合格は翌々年まで有効である",
+    "sourceIds": [
+     "sssc-kaigo-criteria"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "gyoseishoshi-exam-overview",
+  "claims": [
+   {
+    "claimId": "gyosei-overview-format",
+    "text": "行政書士試験は法令等46題と基礎知識14題の合計60題で、法令等は択一式及び記述式、基礎知識は択一式で出題される",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-overview-pass-rule",
+    "text": "合格には法令等が満点の50%以上、基礎知識が満点の40%以上、試験全体が満点の60%以上をすべて満たす必要があり、難易度により補正的措置が加わることがある",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-overview-points",
+    "text": "配点は法令等244点・基礎知識56点の300点満点で、令和7年度の合格基準点は法令等122点・基礎知識24点・全体180点だった",
+    "sourceIds": [
+     "gyosei-shiken-basis"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-overview-eligibility",
+    "text": "行政書士試験の受験資格に年齢・学歴・国籍等の制限はなく、誰でも受験できる",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-overview-results-r7",
+    "text": "令和7年度行政書士試験は申込者63,845人・受験者50,163人・合格者7,292人で、合格率は14.54%だった",
+    "sourceIds": [
+     "gyosei-shiken-summary"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-overview-descriptive-skip",
+    "text": "択一式の採点を完了した段階で合格基準を満たしていないと認められる場合は、記述式の採点を行わないことがある",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "gyoseishoshi-application-cost",
+  "claims": [
+   {
+    "claimId": "gyosei-cost-schedule",
+    "text": "令和8年度の試験日は11月8日で、申込はインターネットが7月21日9時から8月24日17時まで、郵送が7月21日から8月17日の消印有効である",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-cost-fee",
+    "text": "受験手数料は10,400円で、インターネット申込では別途システム手数料370円が申込者負担となり、払い込んだ手数料は原則として返還されない",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-cost-total",
+    "text": "教材費の目安10,000〜30,000円と受験手数料を合わせた総額の目安は20,400〜40,400円である",
+    "sourceIds": [
+     "license-gyoseishoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "gyosei-cost-venue",
+    "text": "試験場は申込時に先着順で選択し、申込後は申込者側の事情による試験場の変更はできない",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-cost-ticket",
+    "text": "受験票は令和8年10月19日に発送予定で、合格発表と合格基準点の公表は令和9年1月27日である",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "gyoseishoshi-study-plan",
+  "claims": [
+   {
+    "claimId": "gyosei-plan-hours",
+    "text": "行政書士の勉強時間の目安は600〜1,000時間で、公式数値ではない目安として扱う",
+    "sourceIds": [
+     "license-gyoseishoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "gyosei-plan-pass-rate-trend",
+    "text": "行政書士試験の合格率は令和3年度11.18%から令和7年度14.54%の範囲で推移している",
+    "sourceIds": [
+     "license-gyoseishoshi-data",
+     "gyosei-shiken-summary"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-plan-law-date",
+    "text": "行政書士試験で出題される法令は、令和8年4月1日現在施行されている法令が基準になる",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-plan-annual",
+    "text": "行政書士試験は年1回、11月の第2日曜日に行われる",
+    "sourceIds": [
+     "license-gyoseishoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "gyoseishoshi-by-field",
+  "claims": [
+   {
+    "claimId": "gyosei-field-points",
+    "text": "法令等は5肢択一式40問160点・多肢選択式3問24点・記述式3問60点の244点、基礎知識は5肢択一式14問56点である",
+    "sourceIds": [
+     "gyosei-shiken-basis"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-field-subjects",
+    "text": "法令等は憲法・行政法・民法・商法・基礎法学から、基礎知識は一般知識・行政書士法等業務関連諸法令・情報通信・個人情報保護・文章理解から出題される",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-field-descriptive",
+    "text": "記述式は40字程度で記述する形式で、法令等のうち3問60点（1問20点）を占める",
+    "sourceIds": [
+     "gyosei-shiken-guide",
+     "gyosei-shiken-basis"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-field-admin-law-scope",
+    "text": "行政法は行政手続法・行政不服審査法・行政事件訴訟法・国家賠償法・地方自治法を中心に出題される",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "gyoseishoshi-final-phase",
+  "claims": [
+   {
+    "claimId": "gyosei-final-day",
+    "text": "試験は午後1時から4時までで、集合は午後0時20分、試験室への入室は午前11時50分から、注意事項の説明は午後0時30分から始まる",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-final-items",
+    "text": "当日の持参物は受験票、BかHBの黒鉛筆又はシャープペンシル、プラスチック消しゴムなどで、腕時計は計算・通信機能付きのものは使えない",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-final-announcement",
+    "text": "合格発表は令和9年1月27日に行われ、合格基準点も同日に公表される",
+    "sourceIds": [
+     "gyosei-shiken-guide"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "gyosei-final-r7-average",
+    "text": "令和7年度行政書士試験の合格者平均得点は197点だった",
+    "sourceIds": [
+     "gyosei-shiken-summary"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "national-pension-student-deferment-guide",
+  "claims": [
+   {
+    "claimId": "student-deferment-income-standard",
+    "text": "学生納付特例の所得基準は、本人の前年所得が128万円に扶養親族等の数×38万円と社会保険料控除等を加えた額以下であり、家族の所得は問われない",
+    "sourceIds": [
+     "nenkin-student-deferment-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "student-deferment-qualification-period",
+    "text": "学生納付特例の承認期間は老齢基礎年金の受給資格期間に算入されるが、年金額の計算には反映されない",
+    "sourceIds": [
+     "nenkin-student-deferment-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "student-deferment-tsuinou",
+    "text": "学生納付特例の承認期間の保険料は10年以内に追納でき、3年度目以降の追納では当時の保険料額に加算額が上乗せされる",
+    "sourceIds": [
+     "nenkin-student-deferment-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "student-deferment-disability-coverage",
+    "text": "学生納付特例の承認期間は、障害基礎年金・遺族基礎年金の納付要件で保険料納付済期間と同様に扱われる",
+    "sourceIds": [
+     "nenkin-student-deferment-2026"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "disability-tax-deduction-guide",
+  "claims": [
+   {
+    "claimId": "disability-deduction-amounts",
+    "text": "所得税の障害者控除の控除額は、障害者27万円、特別障害者40万円、同居特別障害者75万円である",
+    "sourceIds": [
+     "nta-tax-answer-1160"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "disability-deduction-under16",
+    "text": "障害者控除は、扶養控除の適用がない16歳未満の扶養親族を有する場合においても適用される",
+    "sourceIds": [
+     "nta-tax-answer-1160"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "disability-deduction-special-criteria",
+    "text": "特別障害者には、精神障害者保健福祉手帳の障害等級が1級の人、身体障害者手帳の障害の程度が1級または2級の人などが当たる",
+    "sourceIds": [
+     "nta-tax-answer-1160"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "small-business-mutual-aid-guide",
+  "claims": [
+   {
+    "claimId": "skyosai-premium-range",
+    "text": "小規模企業共済の掛金は月額1,000円から70,000円まで500円単位で設定でき、加入後も増減可能で、その全額を所得控除できる",
+    "sourceIds": [
+     "smrj-skyosai-features"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "skyosai-eligibility-employees",
+    "text": "小規模企業共済の加入資格には常時使用する従業員数の条件があり、建設業・製造業などは20人以下、商業とサービス業の一部は5人以下である",
+    "sourceIds": [
+     "smrj-skyosai-portal"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "skyosai-benefit-tax-treatment",
+    "text": "小規模企業共済の共済金は退職・廃業時に受け取り可能で、一括受取りは退職所得扱い、分割受取りは公的年金等の雑所得扱いとなる",
+    "sourceIds": [
+     "smrj-skyosai-features"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "skyosai-members-count",
+    "text": "小規模企業共済の在籍者数は約172万人（令和8年3月時点）である",
+    "sourceIds": [
+     "smrj-skyosai-portal"
+    ],
+    "lastCheckedAt": "2026-12-09",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
  {
   "guideSlug": "ap-exam-overview",
   "claims": [
@@ -10337,8 +10335,7 @@
     "critical": true
    }
   ]
- }
-,
+ },
  {
   "guideSlug": "denkikouji-1-exam-overview",
   "claims": [
@@ -11399,6 +11396,287 @@
     "lastCheckedAt": "2026-12-10",
     "freshnessDays": 180,
     "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "hoikushi-exam-overview",
+  "claims": [
+   {
+    "claimId": "hoikushi-overview-two-routes",
+    "text": "保育士資格の取得には指定保育士養成施設を卒業するルートと保育士試験に合格するルートがあり、働くには保育士登録と保育士証の交付が必要である。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-qualify",
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-overview-format",
+    "text": "保育士試験は年2回実施され、筆記試験は9科目すべてマークシート方式で、教育原理と社会的養護が各50点、ほかの7科目が各100点である。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-exam",
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-overview-pass-standard",
+    "text": "筆記試験の合格基準は各科目とも満点の6割以上で、教育原理と社会的養護は同一の試験で両方とも6割以上が必要である。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-overview-subject-pass",
+    "text": "合格した科目は合格した年を含めて3年間有効で、前年度・前々年度の合格科目は免除願により受験が免除される。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo",
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-overview-practical",
+    "text": "実技試験は筆記の全科目合格者だけが受けられ、音楽・造形・言語の3分野から2分野を選び、両分野とも満点の6割以上が必要である。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-overview-rate-r7",
+    "text": "令和7年度の保育士試験の合格率は19.4パーセントで、合格者10,621人を年間の受験申請者数54,807人で割った値である。",
+    "sourceIds": [
+     "cfa-hoikushi-results-r7"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "hoikushi-application-cost",
+  "claims": [
+   {
+    "claimId": "hoikushi-cost-eligibility-degree",
+    "text": "受験資格の学歴区分には、大学に2年以上在学し62単位以上を修得した人や、短期大学・高等専門学校・専修学校専門課程の卒業者が含まれる。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-qualify"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-cost-eligibility-work",
+    "text": "高等学校卒業者は児童福祉施設などで2年以上かつ総勤務時間数2,880時間以上の実務経験が必要で、5年以上かつ7,200時間以上の実務経験でも学歴を問わず受験できる。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-qualify"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-cost-window-r9",
+    "text": "令和9年前期の受験申請はオンライン申請が2027年1月7日10時から1月27日17時まで、郵送申請は1月27日の消印有効である。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-exam"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-cost-fee",
+    "text": "保育士試験の受験手数料は12,700円で、教材費の目安5,000円から15,000円と合わせた総額の目安は約17,700円から27,700円である。",
+    "sourceIds": [
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-cost-exemption-docs",
+    "text": "科目の免除を受けるには、受験申請のときに保育士試験受験科目免除願と免除対象であることを証する書類を提出する必要がある。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "hoikushi-study-plan",
+  "claims": [
+   {
+    "claimId": "hoikushi-plan-hours",
+    "text": "保育士試験の勉強時間の目安は100時間から180時間で、公式の公表値ではなく資格データとして整理された目安である。",
+    "sourceIds": [
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-plan-split",
+    "text": "科目合格は合格した年を含めて3年間有効であり、年2回の実施と組み合わせて前期・後期に科目を分ける計画が立てられる。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo",
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-plan-pair",
+    "text": "教育原理と社会的養護は同一の試験で両方とも満点の6割以上が必要なため、分割計画では同じ回にまとめて受験する必要がある。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-plan-extension",
+    "text": "科目合格の免除期間は、対象施設での実務経験（1年以上かつ1,440時間以上で1年、2年以上かつ2,880時間以上で2年）により延長できる。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "hoikushi-plan-syllabus-date",
+    "text": "筆記試験の出題は、受験する年の4月1日現在で施行されている法令や保育所保育指針などをもとに行われる。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "hoikushi-by-field",
+  "claims": [
+   {
+    "claimId": "hoikushi-field-marks",
+    "text": "筆記9科目の満点は、保育の心理学・保育原理・子ども家庭福祉・社会福祉・子どもの保健・子どもの食と栄養・保育実習理論が各100点、教育原理と社会的養護が各50点である。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-field-timetable",
+    "text": "令和8年後期の筆記試験は2日間で行われ、1日目に100点科目4科目、2日目に教育原理・社会的養護と100点科目3科目が実施された。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-field-pair-rule",
+    "text": "教育原理と社会的養護は、同一の試験で両方とも満点の6割以上を取らなければ両方とも合格にならない。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written",
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-field-exemptions",
+    "text": "幼稚園教諭免許状の保有者は保育の心理学と教育原理が、社会福祉士・介護福祉士・精神保健福祉士の保有者は社会的養護、子ども家庭福祉、社会福祉が免除の対象になる。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-field-practical-scoring",
+    "text": "実技試験は3分野から2分野を選んで受験し、各分野とも満点の6割以上が必要で、採点は正副2人の試験委員の平均点による。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "hoikushi-final-phase",
+  "claims": [
+   {
+    "claimId": "hoikushi-final-pair",
+    "text": "教育原理と社会的養護は同一の試験で両方とも満点の6割以上が必要で、直前期は2科目の到達度を並べて確認する必要がある。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-final-items",
+    "text": "筆記試験の持ち物は受験票、HBからBの鉛筆またはシャープペンシル、消しゴム、腕時計で、各科目の開始30分前から入室が始まる。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-written"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "hoikushi-final-gap",
+    "text": "令和8年後期は筆記試験の結果発表が2026年11月30日で、実技試験の受験票は同日から12月7日にかけて筆記の全科目合格者へ発送された。",
+    "sourceIds": [
+     "hoyokyo-hoikushi-exam"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "hoikushi-final-carryover",
+    "text": "合格した科目は合格した年を含めて3年間有効で、不合格の科目だけを次の回に持ち越して受験できる。",
+    "sourceIds": [
+     "mhlw-hoikushi-youryo",
+     "license-hoikushi-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
    }
   ]
  }
