@@ -224,6 +224,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:dental-hygienist",
+      "url": "https://license.manapick.app/license/dental-hygienist/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:gyoseishoshi",
       "url": "https://license.manapick.app/license/gyoseishoshi/",
       "status": 200,

@@ -8734,5 +8734,79 @@
   "updateFrequency": "event",
   "republication": "internal-summary",
   "notes": "受験手数料、教材費・勉強時間の目安、合格率の推移はmanapick licenseが検証済みのデータ。教材費と勉強時間は公式の公表値ではなく目安として扱う。"
+ },
+ {
+  "sourceId": "mhlw-dental-hygienist-exam-36",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/shikaeiseishi/",
+  "isPrimary": true,
+  "claims": [
+   "第36回歯科衛生士国家試験は2027年3月7日に北海道、宮城県、東京都、新潟県、愛知県、大阪府、広島県、香川県、福岡県、沖縄県の10都道府県で実施される",
+   "第36回の受験に関する書類の受付期間は2027年1月5日から1月14日までで、受験手数料は14,300円である",
+   "受験資格は文部科学大臣の指定した歯科衛生士学校または都道府県知事の指定した歯科衛生士養成所の卒業（見込み）が中心で、外国の歯科衛生士学校を卒業した者等への認定の経路もある",
+   "合格発表は2027年3月26日午後2時に、厚生労働省と一般財団法人歯科医療振興財団のホームページへ受験地と受験番号を掲載して行われる",
+   "試験の実施に関する事務は、指定試験機関として指定された一般財団法人歯科医療振興財団が行う"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "歯科衛生士国家試験の施行案内（第36回、令和8年9月1日公示）。日程・試験地・試験科目・受験資格・受付期間・手数料・提出手順の一次情報。"
+ },
+ {
+  "sourceId": "mhlw-dental-hygienist-results-35",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken19/about.html",
+  "isPrimary": true,
+  "claims": [
+   "第35回歯科衛生士国家試験は受験者7,882人、合格者7,452人、合格率94.5パーセントである",
+   "第35回の合否基準は、配点を1問題1点、合計220点満点とし、132点以上を合格とするものである",
+   "第35回では午前の第97問について採点除外等の取扱いがされた"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "第35回歯科衛生士国家試験の合格発表（令和8年3月26日）。受験者数・合格者数・合格率と合否基準の公表値。"
+ },
+ {
+  "sourceId": "mhlw-dental-hygienist-results-34",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2025/siken19/about.html",
+  "isPrimary": true,
+  "claims": [
+   "第34回歯科衛生士国家試験は受験者8,026人、合格者7,300人、合格率91.0パーセントである",
+   "第34回の合否基準は215点満点で129点以上を合格とするもので、満点は採点除外等の取扱いにより回ごとに変動する"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "第34回歯科衛生士国家試験の合格発表（令和7年3月26日）。合格基準の満点が回で変動することの裏づけ。"
+ },
+ {
+  "sourceId": "dc-training-dental-hygienist-syllabus-r4",
+  "provider": "一般財団法人歯科医療振興財団",
+  "url": "https://www.dc-training.or.jp/pdf/r4kijun1.pdf",
+  "isPrimary": true,
+  "claims": [
+   "歯科衛生士国家試験出題基準は令和4年版が第32回から適用され、試験科目は歯科衛生士法施行規則第11条に基づく9科目である",
+   "出題総数は220問で、出題形式は4肢択1問題と4肢択2問題のいずれかである"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "歯科衛生士国家試験出題基準（令和4年版、一般財団法人歯科医療振興財団編）。9科目の正式名と出題形式の正本。"
+ },
+ {
+  "sourceId": "license-dental-hygienist-data",
+  "provider": "manapick license",
+  "url": "https://license.manapick.app/license/dental-hygienist/",
+  "isPrimary": false,
+  "claims": [
+   "歯科衛生士国家試験の合格率は第31回95.6パーセント、第32回93.0パーセント、第33回92.4パーセント、第34回91.0パーセント、第35回94.5パーセントと推移している",
+   "歯科衛生士国家試験について教材費と勉強時間は公式の目安が示されておらず、数値の目安は置かれていない"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "internal-summary",
+  "notes": "合格率の推移はmanapick licenseが検証済みのデータ。教材費・勉強時間は公式数値ではないため数値の目安を置かない扱いもlicense掲載に基づく。"
  }
 ]

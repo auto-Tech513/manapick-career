@@ -11679,5 +11679,283 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "dental-hygienist-exam-overview",
+  "claims": [
+   {
+    "claimId": "dental-overview-format",
+    "text": "歯科衛生士国家試験は9科目から全220問が出題され、配点は1問1点、出題形式は4肢択1問題と4肢択2問題である。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4",
+     "mhlw-dental-hygienist-results-35"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-overview-criteria",
+    "text": "歯科衛生士国家試験の合格基準に固定値はなく、回ごとに決まって合格発表時に公表される。第35回は220点満点で132点以上が合格とされた。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-results-35"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-overview-criteria-varies",
+    "text": "第34回歯科衛生士国家試験の合否基準は215点満点で129点以上であり、満点は採点除外等の取扱いにより回ごとに変動する。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-results-34"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-overview-rate",
+    "text": "第35回歯科衛生士国家試験の合格率は94.5パーセントで、受験者7,882人、合格者7,452人である。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-results-35"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-overview-eligibility",
+    "text": "歯科衛生士国家試験は独学だけでは受験できず、指定された歯科衛生士学校・養成所の卒業（見込み）が受験資格の前提である。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-overview-schedule",
+    "text": "第36回歯科衛生士国家試験は2027年3月7日に全国10都道府県で実施される。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "dental-hygienist-application-cost",
+  "claims": [
+   {
+    "claimId": "dental-cost-eligibility",
+    "text": "歯科衛生士国家試験の受験資格は、文部科学大臣指定の歯科衛生士学校の卒業者、都道府県知事指定の歯科衛生士養成所の卒業者、外国の学校卒業者等で厚生労働大臣の認定を受けた者の3区分である。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-cost-window",
+    "text": "第36回の受験書類の受付期間は2027年1月5日から1月14日までで、提出は原則として書留郵便により、1月14日までの消印のあるものに限り受け付けられる。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-cost-fee",
+    "text": "歯科衛生士国家試験の受験手数料は14,300円で、所定の払込用紙で振り込み、書類が受理された後は返還されない。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-cost-graduation-deadline",
+    "text": "卒業見込証明書を提出した者は、2027年3月15日午後5時までに卒業証明書を提出しないとき、受験は原則として無効になる。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-cost-ticket",
+    "text": "第36回の受験票は2027年2月8日に投函され、郵送により交付される。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-cost-materials",
+    "text": "歯科衛生士国家試験の教材費について、公式の目安は示されておらず、数値の目安は置かれていない。",
+    "sourceIds": [
+     "license-dental-hygienist-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "dental-hygienist-study-plan",
+  "claims": [
+   {
+    "claimId": "dental-plan-no-hours",
+    "text": "歯科衛生士国家試験について、公式の標準学習時間は公表されておらず、勉強時間の数値の目安は置かれていない。",
+    "sourceIds": [
+     "license-dental-hygienist-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-plan-syllabus",
+    "text": "歯科衛生士国家試験の出題範囲の正本は出題基準（令和4年版）で、第32回から適用されている。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-plan-measure",
+    "text": "歯科衛生士国家試験の合格判定は総得点で行われ、直近の第35回の基準は220点満点で132点以上である。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-results-35"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-plan-schedule",
+    "text": "第36回歯科衛生士国家試験は2027年3月7日に実施され、受験書類の受付期間は2027年1月5日から1月14日までである。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "dental-hygienist-by-field",
+  "claims": [
+   {
+    "claimId": "dental-field-subjects",
+    "text": "歯科衛生士国家試験の試験科目は、歯科衛生士法施行規則第11条に基づく9科目で、出題基準（令和4年版）に定められている。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-field-allocation",
+    "text": "歯科衛生士国家試験の科目ごとの出題数や配点は、出題基準などの公式資料に公表されていない。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-field-format",
+    "text": "歯科衛生士国家試験は全220問、1問1点で、出題形式は4肢択1問題と4肢択2問題である。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4",
+     "mhlw-dental-hygienist-results-35"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-field-duties",
+    "text": "歯科衛生士として必要な知識及び技能は、歯及び口腔の疾患の予防処置、歯科診療の補助、歯科保健指導を行うために必要なものである。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "dental-hygienist-final-phase",
+  "claims": [
+   {
+    "claimId": "dental-final-criteria",
+    "text": "歯科衛生士国家試験の合格基準は回ごとに決まり、第35回は220点満点で132点以上、第34回は215点満点で129点以上と公表されている。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-results-35",
+     "mhlw-dental-hygienist-results-34"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-final-ticket",
+    "text": "第36回歯科衛生士国家試験の受験票は、2027年2月8日に投函され郵送により交付される。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-final-results",
+    "text": "第36回の合格発表は2027年3月26日午後2時に、厚生労働省と歯科医療振興財団のホームページへ受験地と受験番号を掲載して行われる。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-final-format",
+    "text": "歯科衛生士国家試験の出題形式は4肢択1問題と4肢択2問題のいずれかである。",
+    "sourceIds": [
+     "dc-training-dental-hygienist-syllabus-r4"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "dental-final-graduation",
+    "text": "卒業見込証明書で出願した者の卒業証明書の提出期限は、2027年3月15日午後5時である。",
+    "sourceIds": [
+     "mhlw-dental-hygienist-exam-36"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]
