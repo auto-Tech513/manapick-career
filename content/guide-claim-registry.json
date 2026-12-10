@@ -11161,5 +11161,245 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "nurse-exam-overview",
+  "claims": [
+   {
+    "claimId": "nurse-overview-format",
+    "text": "看護師国家試験は必修問題50問、一般問題130問、状況設定問題60問の全240問で、必修問題と一般問題は1問1点、状況設定問題は1問2点、満点300点である。",
+    "sourceIds": [
+     "mhlw-nurse-results-115",
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-overview-pass-standard",
+    "text": "看護師国家試験の合格基準は必修問題の基準と一般・状況設定問題の基準の両方を満たす必要があり、回ごとに決まって合格発表時に公表される。",
+    "sourceIds": [
+     "mhlw-nurse-results-115"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-overview-115-criteria",
+    "text": "第115回看護師国家試験の合格基準は必修問題40点以上/50点、一般・状況設定問題166点以上/249点で、満点は採点除外のため249点となった。",
+    "sourceIds": [
+     "mhlw-nurse-results-115"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-overview-115-rate",
+    "text": "第115回看護師国家試験の合格率は全体で88.3パーセント（受験者59,614人、合格者52,666人）、新卒者は94.1パーセントである。",
+    "sourceIds": [
+     "mhlw-nurse-results-115"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-overview-eligibility",
+    "text": "看護師国家試験は独学だけでは受験できず、指定大学・指定学校・看護師養成所など養成課程の修了が受験資格の前提である。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-overview-syllabus",
+    "text": "看護師国家試験の出題範囲の正本は厚生労働省が公表する看護師国家試験出題基準で、現行は令和5年版である。",
+    "sourceIds": [
+     "mhlw-nurse-syllabus-r5"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "nurse-application-cost",
+  "claims": [
+   {
+    "claimId": "nurse-application-fee",
+    "text": "看護師国家試験の受験手数料は5,400円で、収入印紙により納付し、書類が受理された後は返還されない。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-application-period",
+    "text": "第116回看護師国家試験の受験書類の受付期間は2026年11月6日から11月27日までで、郵送の場合は書留郵便で期間内の消印が有効である。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-application-date",
+    "text": "第116回看護師国家試験は2027年2月14日に12都道府県で実施され、合格発表は2027年3月24日午後2時である。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-application-associate-route",
+    "text": "看護師国家試験の受験資格には准看護師の経路があり、免許後の業務経験3年以上、または高等学校等を卒業した准看護師の指定校での2年以上の修業が定められている。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-application-ticket",
+    "text": "看護師国家試験の受験票は試験の前月中旬に郵送で交付される予定で、第116回は2027年1月中旬の交付予定である。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "nurse-application-no-material-cost",
+    "text": "看護師国家試験の教材費について公式の目安は示されておらず、manapick license でも学習経路により異なるとして数値の目安を置いていない。",
+    "sourceIds": [
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "nurse-study-plan",
+  "claims": [
+   {
+    "claimId": "nurse-study-no-official-hours",
+    "text": "看護師国家試験の公式の標準学習時間は公表されていないため、学習計画は時間数の目安ではなく試験日からの逆算と科目配分で組む。",
+    "sourceIds": [
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "nurse-study-past-questions",
+    "text": "看護師国家試験の過去の試験問題と正答は厚生労働省が公開しており、演習と現在地の測定に使える。",
+    "sourceIds": [
+     "mhlw-nurse-results-115",
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "nurse-study-allocation-basis",
+    "text": "看護師国家試験の学習配分は、必修50問・一般130問・状況設定60問の構成と一般問題の11科目を基準に置く。",
+    "sourceIds": [
+     "license-nurse-data",
+     "mhlw-nurse-syllabus-r5"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "nurse-by-field",
+  "claims": [
+   {
+    "claimId": "nurse-byfield-11-subjects",
+    "text": "看護師国家試験の一般問題は人体の構造と機能から看護の統合と実践まで11科目で構成され、出題基準に沿って科目ごとに範囲が定められている。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116",
+     "mhlw-nurse-syllabus-r5"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-byfield-situational",
+    "text": "看護師国家試験の状況設定問題は60問で1問2点であり、一般問題と合わせて合格判定に使われる。",
+    "sourceIds": [
+     "mhlw-nurse-results-115",
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-byfield-required",
+    "text": "看護師国家試験の必修問題は50問で独立した合格基準があり、第115回の基準は40点以上/50点だった。",
+    "sourceIds": [
+     "mhlw-nurse-results-115"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "nurse-final-phase",
+  "claims": [
+   {
+    "claimId": "nurse-final-required-reference",
+    "text": "第115回看護師国家試験の必修問題の合格基準は40点以上/50点であり、第116回の基準は合格発表時に公表される。",
+    "sourceIds": [
+     "mhlw-nurse-results-115"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-final-schedule",
+    "text": "第116回看護師国家試験は2027年2月14日に実施され、合格発表は2027年3月24日午後2時に厚生労働省ホームページへ掲載される。",
+    "sourceIds": [
+     "mhlw-nurse-exam-116"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "nurse-final-duration",
+    "text": "看護師国家試験の試験時間は第115回で午前・午後各2時間40分であり、第116回の時間割は受験票などで案内される。",
+    "sourceIds": [
+     "license-nurse-data"
+    ],
+    "lastCheckedAt": "2026-12-10",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
  }
 ]

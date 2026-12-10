@@ -212,6 +212,12 @@
       "state": "ok"
     },
     {
+      "itemId": "license:nurse",
+      "url": "https://license.manapick.app/license/nurse/",
+      "status": 200,
+      "state": "ok"
+    },
+    {
       "itemId": "license:gyoseishoshi",
       "url": "https://license.manapick.app/license/gyoseishoshi/",
       "status": 200,

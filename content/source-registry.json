@@ -8585,5 +8585,65 @@
   "updateFrequency": "90d",
   "republication": "自社データとして要約と出典明記",
   "notes": "合格率は実施団体の公表をもとにmanapick licenseが検証済みのデータ。勉強時間と教材費は公式数値ではない目安のため、本文では目安として扱う。試験時間は受験案内に基づくlicense掲載値。"
+ },
+ {
+  "sourceId": "mhlw-nurse-exam-116",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/kouseiroudoushou/shikaku_shiken/kangoshi/",
+  "isPrimary": true,
+  "claims": [
+   "第116回看護師国家試験は2027年2月14日に実施され、試験地は12都道府県である",
+   "第116回の受験書類の受付期間は2026年11月6日から11月27日までで、受験手数料は5,400円である",
+   "受験資格は指定の大学・学校・看護師養成所の修了が中心で、准看護師の経路も定められている",
+   "合格発表は2027年3月24日午後2時に厚生労働省ホームページへ掲載される"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "看護師国家試験の施行案内（第116回）。日程・受験資格・受付期間・手数料・提出手順の一次情報。"
+ },
+ {
+  "sourceId": "mhlw-nurse-results-115",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/general/sikaku/successlist/2026/siken03_04_05/about.html",
+  "isPrimary": true,
+  "claims": [
+   "第115回看護師国家試験の合格率は88.3パーセント（受験者59,614人、合格者52,666人）で、新卒者は94.1パーセントである",
+   "第115回の合格基準は必修問題40点以上/50点かつ一般・状況設定問題166点以上/249点で、採点除外により満点は249点となった",
+   "看護師国家試験は必修50問・一般130問・状況設定60問で、状況設定問題は1問2点である"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "第115回看護師国家試験の合格発表資料。合格者数・合格率・合格基準と、厚生労働省が公開する過去の試験問題・正答への導線を確認。"
+ },
+ {
+  "sourceId": "mhlw-nurse-syllabus-r5",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/shingi2/0000159020_00001.html",
+  "isPrimary": true,
+  "claims": [
+   "看護師国家試験の現行の出題基準は令和5年版であり、厚生労働省が公表している",
+   "看護師国家試験の一般問題は11科目で構成される"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "prohibited",
+  "notes": "看護師国家試験出題基準（令和5年版）の公表ページ。出題範囲と11科目の構成の一次情報。"
+ },
+ {
+  "sourceId": "license-nurse-data",
+  "provider": "manapick license",
+  "url": "https://license.manapick.app/license/nurse/",
+  "isPrimary": false,
+  "claims": [
+   "看護師国家試験の合格率は第112回90.8パーセント、第113回87.8パーセント、第114回90.1パーセント、第115回88.3パーセントと推移している",
+   "看護師国家試験の試験時間は午前・午後各2時間40分である",
+   "看護師国家試験について教材費と勉強時間は公式の目安が示されておらず、数値の目安は置かれていない"
+  ],
+  "checkedAt": "2026-12-10",
+  "updateFrequency": "event",
+  "republication": "internal-summary",
+  "notes": "合格率の推移、試験時間はmanapick licenseが検証済みのデータ。教材費・勉強時間は公式数値ではないため数値の目安を置かない扱いもlicense掲載に基づく。"
  }
 ]
