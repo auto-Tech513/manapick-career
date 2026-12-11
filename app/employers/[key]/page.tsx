@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
+import { PrOffers } from "@/components/PrOffers";
 import { EmployerList } from "@/components/EmployerList";
 import { TransferCards } from "@/components/TransferCards";
 import { employerCategories, occupationById } from "@/lib/employers";
@@ -58,6 +59,7 @@ export default async function EmployerCategoryPage({ params }: { params: Promise
       <ul>{siblings.map(item => <li key={item.key}><Link href={`/employers/${item.key}/`}>{item.label}<small>{item.items.length}職業</small></Link></li>)}</ul>
     </nav>
     <p><Link className="text-link" href="/employers/"><ArrowLeft aria-hidden="true" /> 企業例のある職業の一覧へ戻る</Link></p>
+    <PrOffers pathname={`/employers/${key}/`} />
     <section className="transfer-sec" aria-label="ほかの駅へ">
       <div className="sh"><div><p className="sh-k">TRANSFER — 乗り換え</p><h2 className="phrase-breaks"><PhraseText text="ほかの駅へ進む" /></h2></div></div>
       <TransferCards cards={[

@@ -6,6 +6,7 @@ import { TransferCards, type TransferCard } from "@/components/TransferCards";
 import { employerCategories, employerDossiers, employerTotal, occupationById } from "@/lib/employers";
 import { absoluteUrl } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
+import { PrOffers } from "@/components/PrOffers";
 import "./employers.css";
 import { PhraseText } from "@/components/PhraseTitle";
 
@@ -54,6 +55,7 @@ export default function EmployersPage() {
       </li>)}</ul>
     </section>
     <p className="employers-note">企業例の確認方法：各組織の公式ページ（採用・職種紹介・業務紹介など）を開き、職種名と業務内容が本文にあることを確認しています。確認日は各職業の解説内に記載しています。</p>
+    <PrOffers pathname="/employers/" />
     <section className="transfer-sec" aria-label="ほかの駅へ">
       <div className="sh"><div><p className="sh-k">TRANSFER — 乗り換え</p><h2 className="phrase-breaks"><PhraseText text="ほかの駅へ進む" /></h2></div></div>
       <TransferCards cards={[

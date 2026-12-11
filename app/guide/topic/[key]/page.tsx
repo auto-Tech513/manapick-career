@@ -6,6 +6,7 @@ import { ArrowRight, Clock3 } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { PhraseText } from "@/components/PhraseTitle";
 import { AiDeepLinks } from "@/components/AiDeepLinks";
+import { PrOffers } from "@/components/PrOffers";
 import { guides } from "@/content/editorial";
 import { guideTopics, topicForCategory, type GuideTopicId } from "@/lib/guide-topics";
 import { absoluteUrl, pageOgUrl } from "@/lib/site";
@@ -124,6 +125,7 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ key
       <div className="phead-meta"><span><b>このテーマのガイド</b>{list.length}件</span>{latest ? <span><b>最新の確認日</b>{latest}</span> : null}</div>
     </header>
     <div className="article-grid">{list.map((guide) => <GuideTopicCard key={guide.slug} guide={guide} />)}</div>
+    <PrOffers pathname={`/guide/topic/${topic.id}/`} />
     <AiDeepLinks path={`/guide/topic/${topic.id}/`} />
     <Link className="text-link" href="/guide/">すべてのガイドを見る</Link>
   </div></>;

@@ -23,7 +23,8 @@
         "/guide/training-benefit-before-application/",
         "/guide/video-ai-license-learning-route/",
         "/news/reskilling-support-2026/",
-        "/guide/seven-day-skill-gap-plan/"
+        "/guide/seven-day-skill-gap-plan/",
+        "/career/it-consultant/"
       ]
     },
     {
@@ -46,7 +47,9 @@
         "/guide/shiho-shoshi-vs-land-surveyor/",
         "/guide/land-surveyor-vs-surveyor/",
         "/guide/police-officer-vs-self-defense-force/",
-        "/guide/firefighter-vs-police-officer/"
+        "/guide/firefighter-vs-police-officer/",
+        "/career/accounting/",
+        "/career/lawyer/"
       ]
     },
     {
@@ -63,7 +66,8 @@
         "/guide/software-engineer-first-small-app/",
         "/guide/first-portfolio-without-private-data/",
         "/guide/se-vs-programmer/",
-        "/guide/data-engineer-vs-data-analyst/"
+        "/guide/data-engineer-vs-data-analyst/",
+        "/career/data-analyst/"
       ]
     },
     {
@@ -77,7 +81,8 @@
       "disclosure": "PR：このリンクを経由した申込み等により、運営者が報酬を受け取る場合があります。",
       "verifiedAt": "2026-11-15",
       "placements": [
-        "/guide/web-marketer-first-measurement-plan/"
+        "/guide/web-marketer-first-measurement-plan/",
+        "/career/social-media-manager/"
       ]
     },
     {
@@ -110,7 +115,8 @@
         "/guide/hoikushi-vs-yochien-kyoin/",
         "/guide/childcare-worker-vs-babysitter/",
         "/guide/certified-care-worker-vs-childcare-worker/",
-        "/guide/real-estate-agent-vs-appraiser/"
+        "/guide/real-estate-agent-vs-appraiser/",
+        "/career/childcare-worker/"
       ]
     },
     {
@@ -601,7 +607,58 @@
         "/news/price-negotiation-followup-september-2026/",
         "/guide/unclaimed-pension-claim-guide/",
         "/guide/life-insurance-premium-deduction-guide/",
-        "/guide/national-pension-death-lump-sum-guide/"
+        "/guide/national-pension-death-lump-sum-guide/",
+        "/category/creative/",
+        "/category/data/",
+        "/category/it-ai/",
+        "/category/marketing/",
+        "/category/office-accounting/",
+        "/category/people-license/",
+        "/data/specified-skilled-worker-by-field-2026-08/",
+        "/employers/",
+        "/employers/agriculture/",
+        "/employers/construction/",
+        "/employers/education-childcare/",
+        "/employers/logistics-cleaning/",
+        "/employers/management/",
+        "/employers/manufacturing/",
+        "/employers/medical-health/",
+        "/employers/office/",
+        "/employers/professional-creative/",
+        "/employers/research-engineering/",
+        "/employers/sales/",
+        "/employers/security/",
+        "/employers/service/",
+        "/employers/transport/",
+        "/employers/welfare-care/",
+        "/fields/agriculture/",
+        "/fields/construction/",
+        "/fields/education-childcare/",
+        "/fields/logistics-cleaning/",
+        "/fields/management/",
+        "/fields/manufacturing/",
+        "/fields/medical-health/",
+        "/fields/office/",
+        "/fields/professional-creative/",
+        "/fields/research-engineering/",
+        "/fields/sales/",
+        "/fields/security/",
+        "/fields/service/",
+        "/fields/transport/",
+        "/fields/welfare-care/",
+        "/guide/topic/ai/",
+        "/guide/topic/check/",
+        "/guide/topic/diff/",
+        "/guide/topic/learn/",
+        "/guide/topic/qualification/",
+        "/guide/topic/try/",
+        "/news/topic/ai-digital/",
+        "/news/topic/employment/",
+        "/news/topic/learning/",
+        "/news/topic/new-graduates/",
+        "/news/topic/wages/",
+        "/news/topic/whitepaper/",
+        "/news/topic/work-style/"
       ]
     },
     {
@@ -1520,7 +1577,58 @@
         "/news/price-negotiation-followup-september-2026/",
         "/guide/unclaimed-pension-claim-guide/",
         "/guide/life-insurance-premium-deduction-guide/",
-        "/guide/national-pension-death-lump-sum-guide/"
+        "/guide/national-pension-death-lump-sum-guide/",
+        "/category/creative/",
+        "/category/data/",
+        "/category/it-ai/",
+        "/category/marketing/",
+        "/category/office-accounting/",
+        "/category/people-license/",
+        "/data/specified-skilled-worker-by-field-2026-08/",
+        "/employers/",
+        "/employers/agriculture/",
+        "/employers/construction/",
+        "/employers/education-childcare/",
+        "/employers/logistics-cleaning/",
+        "/employers/management/",
+        "/employers/manufacturing/",
+        "/employers/medical-health/",
+        "/employers/office/",
+        "/employers/professional-creative/",
+        "/employers/research-engineering/",
+        "/employers/sales/",
+        "/employers/security/",
+        "/employers/service/",
+        "/employers/transport/",
+        "/employers/welfare-care/",
+        "/fields/agriculture/",
+        "/fields/construction/",
+        "/fields/education-childcare/",
+        "/fields/logistics-cleaning/",
+        "/fields/management/",
+        "/fields/manufacturing/",
+        "/fields/medical-health/",
+        "/fields/office/",
+        "/fields/professional-creative/",
+        "/fields/research-engineering/",
+        "/fields/sales/",
+        "/fields/security/",
+        "/fields/service/",
+        "/fields/transport/",
+        "/fields/welfare-care/",
+        "/guide/topic/ai/",
+        "/guide/topic/check/",
+        "/guide/topic/diff/",
+        "/guide/topic/learn/",
+        "/guide/topic/qualification/",
+        "/guide/topic/try/",
+        "/news/topic/ai-digital/",
+        "/news/topic/employment/",
+        "/news/topic/learning/",
+        "/news/topic/new-graduates/",
+        "/news/topic/wages/",
+        "/news/topic/whitepaper/",
+        "/news/topic/work-style/"
       ]
     }
   ]

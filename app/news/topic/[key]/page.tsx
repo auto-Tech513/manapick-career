@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CalendarDays } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { AiDeepLinks } from "@/components/AiDeepLinks";
+import { PrOffers } from "@/components/PrOffers";
 import { newsModifiedAt, newsNeedsRefresh, publishedNews } from "@/content/editorial";
 import { NEWS_TOPIC_KEYS, NEWS_TOPICS, newsTopic, newsTopicByKey, type NewsTopic } from "@/lib/news-topics";
 import { absoluteUrl } from "@/lib/site";
@@ -128,6 +129,7 @@ export default async function NewsTopicPage({ params }: { params: Promise<{ key:
         </Link>
       ))}</div>
     </section>
+    <PrOffers pathname={`/news/topic/${key}/`} />
     <nav aria-label="他の分類のニュース" className="employers-siblings">
       <div className="sh"><div><p className="sh-k">TOPICS — 分類</p><h2 className="phrase-breaks"><PhraseText text="他の分類のニュース" /></h2></div></div>
       <ul>{siblings.map((item) => <li key={item.key}><Link href={`/news/topic/${item.key}/`}>{item.topic}<small>{item.count}件</small></Link></li>)}</ul>
