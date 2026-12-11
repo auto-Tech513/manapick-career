@@ -11957,5 +11957,141 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "unclaimed-pension-claim-guide",
+  "claims": [
+   {
+    "claimId": "unclaimed-pension-definition",
+    "text": "未支給年金は、まだ受け取っていない年金や、亡くなった日より後に振り込まれた年金のうち亡くなった月分までの年金を、生計を同じくしていた遺族が受け取る制度である",
+    "sourceIds": [
+     "nenkin-unclaimed-pension-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unclaimed-pension-order",
+    "text": "未支給年金を受け取れる遺族の順位は、配偶者、子、父母、孫、祖父母、兄弟姉妹、その他3親等内の親族の順である",
+    "sourceIds": [
+     "nenkin-unclaimed-pension-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unclaimed-pension-form",
+    "text": "未支給年金の請求には「年金受給権者死亡届（報告書）兼 未支給年金・未支払給付金請求書」の提出が必要である",
+    "sourceIds": [
+     "nenkin-unclaimed-pension-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unclaimed-pension-tax",
+    "text": "未支給年金は受け取った遺族の一時所得に該当し、支給金を含む一時所得の合計額が50万円以下の場合は確定申告が不要である",
+    "sourceIds": [
+     "nenkin-unclaimed-pension-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "life-insurance-premium-deduction-guide",
+  "claims": [
+   {
+    "claimId": "life-deduction-cap",
+    "text": "生命保険料控除は3区分の控除額の合計で計算し、合計が12万円を超える場合は所得税の控除額は12万円になる",
+    "sourceIds": [
+     "nta-life-insurance-deduction-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "life-deduction-new-formula",
+    "text": "新契約の控除額は、年間支払保険料2万円以下で全額、2万円超4万円以下で支払保険料×2分の1＋1万円、4万円超8万円以下で支払保険料×4分の1＋2万円、8万円超で一律4万円である",
+    "sourceIds": [
+     "nta-life-insurance-deduction-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "life-deduction-old-formula",
+    "text": "旧契約の控除額は、年間支払保険料2万5千円以下で全額、2万5千円超5万円以下で支払保険料×2分の1＋1万2,500円、5万円超10万円以下で支払保険料×4分の1＋2万5千円、10万円超で一律5万円である",
+    "sourceIds": [
+     "nta-life-insurance-deduction-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "life-deduction-mixed",
+    "text": "新契約と旧契約の双方がある区分の控除額は原則として合計の最高4万円で、旧契約のみの計算が有利な場合は旧のみで最高5万円を受けることができる",
+    "sourceIds": [
+     "nta-life-insurance-deduction-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "national-pension-death-lump-sum-guide",
+  "claims": [
+   {
+    "claimId": "death-lump-sum-amount",
+    "text": "死亡一時金の額は保険料納付月数に応じて12万円から32万円の6段階で、付加保険料を36月以上納めた場合は8,500円が加算される",
+    "sourceIds": [
+     "tokyo-death-lump-sum-detail-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "death-lump-sum-order",
+    "text": "死亡一時金を受けることができる人の順位は、死亡当時その人と生計を同じくしていた配偶者、子、父母、孫、祖父母、兄弟姉妹の順である",
+    "sourceIds": [
+     "nenkin-death-lump-sum-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "death-lump-sum-deadline",
+    "text": "死亡一時金の請求は死亡日の翌日から2年以内に、市区町村役場の国民年金担当係へ請求書を提出して行う",
+    "sourceIds": [
+     "nenkin-death-lump-sum-2026",
+     "tokyo-death-lump-sum-detail-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "death-lump-sum-exclusion",
+    "text": "死亡一時金は、遺族基礎年金の受給権がある場合は受け取ることができない",
+    "sourceIds": [
+     "nenkin-death-lump-sum-2026"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
