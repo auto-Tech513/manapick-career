@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { NetIncomeSimulator } from "@/components/NetIncomeSimulator";
@@ -55,6 +56,7 @@ export default function NetIncomePage() {
           各職業ページの年収欄からは、その金額を入れた状態でこのシミュレーターを開けます。
         </p>
       </section>
+      <PrOffers pathname="/tools/net-income/" />
     </div>
   );
 }

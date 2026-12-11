@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { ArrowRight, BadgeCheck, BarChart3, Blocks, FileText, MessageCircle, Palette, ShieldCheck } from "@/components/LucideIcons";
@@ -52,5 +53,6 @@ export default function SkillsPage() {
     {sections.map((section) => { const Icon = section.icon; return <section id={section.key} className="skill-group" key={section.key}><header><span><Icon aria-hidden="true" /></span><div><h2 className="phrase-breaks"><PhraseText text={section.label} /></h2><p>{section.description}</p></div></header><div className="ce-skgrid">{section.skills.map((skill) => <SkillCard key={skill} skill={skill} groupLabel={section.label} />)}</div></section>; })}
     <section id="foundation" className="skill-group"><header><span><BadgeCheck aria-hidden="true" /></span><div><h2 className="phrase-breaks"><PhraseText text="基礎・その他" /></h2><p>複数の仕事を支える、分野固有または横断的な力</p></div></header><div className="ce-skgrid">{foundation.map((skill) => <SkillCard key={skill} skill={skill} groupLabel="基礎・その他" />)}</div></section>
     <section className="skill-learning"><div><span className="eyebrow">次の一歩</span><h2 className="phrase-breaks"><PhraseText text="覚える前に、1つの作業で試す" /></h2><p>ツール名だけを覚えず、仕事の課題を1つ選び、成果物・確認手順・注意点まで一周します。</p></div><Link className="button primary" href="/all/">556職業から使う場面を見る <ArrowRight aria-hidden="true" /></Link></section>
+    <PrOffers pathname="/skills/" />
   </div>;
 }

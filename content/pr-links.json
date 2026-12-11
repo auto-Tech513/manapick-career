@@ -658,7 +658,19 @@
         "/news/topic/new-graduates/",
         "/news/topic/wages/",
         "/news/topic/whitepaper/",
-        "/news/topic/work-style/"
+        "/news/topic/work-style/",
+        "/",
+        "/all/",
+        "/compare/",
+        "/faq/",
+        "/glossary/",
+        "/guide/",
+        "/news/",
+        "/ranking/",
+        "/research/",
+        "/route/",
+        "/skills/",
+        "/tools/net-income/"
       ]
     },
     {
@@ -1628,7 +1640,19 @@
         "/news/topic/new-graduates/",
         "/news/topic/wages/",
         "/news/topic/whitepaper/",
-        "/news/topic/work-style/"
+        "/news/topic/work-style/",
+        "/",
+        "/all/",
+        "/compare/",
+        "/faq/",
+        "/glossary/",
+        "/guide/",
+        "/news/",
+        "/ranking/",
+        "/research/",
+        "/route/",
+        "/skills/",
+        "/tools/net-income/"
       ]
     }
   ]
