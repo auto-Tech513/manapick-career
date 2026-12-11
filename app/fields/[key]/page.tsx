@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowUpRight } from "lucide-react";
 import { JsonLd } from "@/components/JsonLd";
 import { AiDeepLinks } from "@/components/AiDeepLinks";
+import { PrOffers } from "@/components/PrOffers";
 import { occupationCatalog, occupationCatalogCategories, publishedOccupationCatalog } from "@/content/catalog";
 import { employerCategories } from "@/lib/employers";
 import { absoluteUrl } from "@/lib/site";
@@ -125,6 +126,7 @@ export default async function FieldPage({ params }: { params: Promise<{ key: str
       <div className="sh"><div><p className="sh-k">FIELDS — 分野</p><h2 className="phrase-breaks"><PhraseText text="他の分野の職業一覧" /></h2></div></div>
       <ul>{siblings.map((item) => <li key={item.key}><Link href={`/fields/${item.key}/`}>{item.label}<small>個別ページ{item.publishedCount}職業</small></Link></li>)}</ul>
     </nav>
+    <PrOffers pathname={`/fields/${key}/`} />
     <AiDeepLinks path={`/fields/${key}/`} />
     <p><Link className="text-link" href="/all/"><ArrowLeft aria-hidden="true" /> 職業一覧へ戻る</Link></p>
   </div></>;
