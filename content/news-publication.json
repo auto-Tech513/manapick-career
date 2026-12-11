@@ -1905,6 +1905,45 @@
       "reviewedByHumanAt": "2026-12-09",
       "reviewEvidence": "git:44b109d",
       "contentSha256": "6be932abc2768cd81dad8d0ff19240abb5bcee0beedf51dd0ece2d1fe6d2860a"
+    },
+    {
+      "slug": "corporate-goods-prices-november-2026",
+      "createdAt": "2026-12-11",
+      "status": "published",
+      "primarySourceId": "boj-cgpi-2026-11",
+      "sourcePublishedAt": "2026-12-10",
+      "publishedAt": "2026-12-11",
+      "reviewedAt": "2026-12-11",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-11",
+      "reviewEvidence": "git:f51901cef717ac057321610f21ba97dd87df7f06",
+      "contentSha256": "9c82c1f58dec81724dcb2caf1bc96c91458d19541443a61568d9ced6df7fcfc3"
+    },
+    {
+      "slug": "influenza-week49-2026",
+      "createdAt": "2026-12-11",
+      "status": "published",
+      "primarySourceId": "mhlw-influenza-week49-2026",
+      "sourcePublishedAt": "2026-12-11",
+      "publishedAt": "2026-12-11",
+      "reviewedAt": "2026-12-11",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-11",
+      "reviewEvidence": "git:f51901cef717ac057321610f21ba97dd87df7f06",
+      "contentSha256": "76ef3e2c2104600c973734cae3014178fec11b1dd1d8d8e9f44e5a9e6a27e639"
+    },
+    {
+      "slug": "price-negotiation-followup-september-2026",
+      "createdAt": "2026-12-11",
+      "status": "published",
+      "primarySourceId": "smea-price-negotiation-2026-09",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-11",
+      "reviewedAt": "2026-12-11",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-11",
+      "reviewEvidence": "git:f51901cef717ac057321610f21ba97dd87df7f06",
+      "contentSha256": "a68213cfae2e82e0aa45316909f2b67819b00cb4903237d79ca0a0c2ca4dab5a"
     }
   ]
 }
