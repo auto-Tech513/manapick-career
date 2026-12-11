@@ -1,4 +1,5 @@
 import { WorkDepth, FitDepth, QualificationDepth, EmployerDepth } from '@/components/CareerDepth';
+import { ShareKit } from "@/components/ShareKit";
 import { careerDossierBySlug, careerEvidenceById, careerPublishedAtBySlug } from '@/lib/career-dossiers';
 import claimComparisons from "@/content/claim-verification.json";
 import networkMap from "@/content/network-map-shared.json";
@@ -246,6 +247,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
           </section>
 
           <PrOffers pathname={`/career/${job.slug}/`} />
+          <ShareKit title={`${job.name}の仕事内容・向いている人・資格・日本企業の例`} summary={dossier.summary} url={absoluteUrl(`/career/${job.slug}/`)} kind="page" />
 
           <section id="news">
             <h2 className="phrase-breaks"><i>12</i><PhraseText text="この職業に関連する公開済みニュース" /></h2>

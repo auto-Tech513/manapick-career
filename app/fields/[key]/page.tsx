@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ShareKit } from "@/components/ShareKit";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -127,6 +128,7 @@ export default async function FieldPage({ params }: { params: Promise<{ key: str
       <ul>{siblings.map((item) => <li key={item.key}><Link href={`/fields/${item.key}/`}>{item.label}<small>個別ページ{item.publishedCount}職業</small></Link></li>)}</ul>
     </nav>
     <PrOffers pathname={`/fields/${key}/`} />
+    <ShareKit title={`${category.label}の職業一覧`} summary={category.description} url={url} kind="page" />
     <AiDeepLinks path={`/fields/${key}/`} />
     <p><Link className="text-link" href="/all/"><ArrowLeft aria-hidden="true" /> 職業一覧へ戻る</Link></p>
   </div></>;
