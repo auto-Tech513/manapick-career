@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { BookmarkPlus, BriefcaseBusiness, Copy, Mail, MessageCircle, MessagesSquare, Send, Share2, Sparkles } from "lucide-react";
 
-type ShareKind = "news" | "guide";
+type ShareKind = "news" | "guide" | "page";
 
 function compact(value: string, max = 78) {
   const text = value.replace(/\s+/g, " ").trim();

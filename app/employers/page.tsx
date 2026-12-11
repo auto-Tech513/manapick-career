@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ShareKit } from "@/components/ShareKit";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { ArrowUpRight } from "@/components/LucideIcons";
@@ -56,6 +57,7 @@ export default function EmployersPage() {
     </section>
     <p className="employers-note">企業例の確認方法：各組織の公式ページ（採用・職種紹介・業務紹介など）を開き、職種名と業務内容が本文にあることを確認しています。確認日は各職業の解説内に記載しています。</p>
     <PrOffers pathname="/employers/" />
+    <ShareKit title="企業・法人・公的機関の例がある職業一覧" summary="各職業について、その仕事を行っている具体的な企業・法人・公的機関の例を公式ページで確認し、出典付きで載せた職業の一覧です。" url={absoluteUrl("/employers/")} kind="page" />
     <section className="transfer-sec" aria-label="ほかの駅へ">
       <div className="sh"><div><p className="sh-k">TRANSFER — 乗り換え</p><h2 className="phrase-breaks"><PhraseText text="ほかの駅へ進む" /></h2></div></div>
       <TransferCards cards={[

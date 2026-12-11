@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ShareKit } from "@/components/ShareKit";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -60,6 +61,7 @@ export default async function EmployerCategoryPage({ params }: { params: Promise
     </nav>
     <p><Link className="text-link" href="/employers/"><ArrowLeft aria-hidden="true" /> 企業例のある職業の一覧へ戻る</Link></p>
     <PrOffers pathname={`/employers/${key}/`} />
+    <ShareKit title={`${category.label}の企業・法人・公的機関の例がある職業`} summary={category.description} url={url} kind="page" />
     <section className="transfer-sec" aria-label="ほかの駅へ">
       <div className="sh"><div><p className="sh-k">TRANSFER — 乗り換え</p><h2 className="phrase-breaks"><PhraseText text="ほかの駅へ進む" /></h2></div></div>
       <TransferCards cards={[

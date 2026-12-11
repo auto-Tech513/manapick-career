@@ -1,4 +1,5 @@
 import "./occupation.css";
+import { ShareKit } from "@/components/ShareKit";
 import type { Metadata } from "next";
 import { Fragment } from "react";
 import Link from "next/link";
@@ -468,6 +469,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
             </section>
 
             <PrOffers pathname={`/occupation/${id}/`} />
+            <ShareKit title={`${occupation.name}の仕事内容・年収・なり方`} summary={occupation.summary} url={pageUrl} kind="page" />
 
             <section className="occ-sec" id="conditions">
               <h2><i>{num("conditions")}</i>労働条件の特徴</h2>
