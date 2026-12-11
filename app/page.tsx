@@ -1,4 +1,5 @@
 import "./home.css";
+import { PrOffers } from "@/components/PrOffers";
 import { careerCard } from "@/lib/career-card";
 import Link from "next/link";
 import { ShoppingBag } from "@/components/LucideIcons";
@@ -196,6 +197,7 @@ export default function Home() {
           ]}
         />
       </section>
+      <PrOffers pathname="/" />
     </>
   );
 }

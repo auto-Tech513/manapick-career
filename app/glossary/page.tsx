@@ -1,4 +1,5 @@
 import type { Metadata } from "next";import { InfoPage } from "@/components/InfoPage";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseText } from "@/components/PhraseTitle";
 import { absoluteUrl, siteOpenGraph } from "@/lib/site";
 import { JsonLd } from "@/components/JsonLd";
@@ -367,4 +368,4 @@ const groups:{title:string;terms:{t:string;d:string}[]}[]=[
 {t:"Off-JT",d:"業務命令に基づき、通常の仕事を一時的に離れて行う教育訓練（研修）。能力開発基本調査などで、OJT（日常の業務に就きながら行われる教育訓練）と対比して使われる。"},
 ]},
 ];
-export default function Page(){return <><JsonLd data={{"@context":"https://schema.org","@type":"DefinedTermSet",name:"キャリア用語集",url:absoluteUrl("/glossary/"),hasDefinedTerm:groups.flatMap(g=>g.terms.map(x=>({"@type":"DefinedTerm",name:x.t,description:x.d,url:absoluteUrl(`/glossary/#${x.t}`)})))}} /><InfoPage eyebrow="Glossary" title="キャリア用語集" path="/glossary/" lead="職業情報を読むときに迷いやすい言葉を、分野別に短く整理します。">{groups.map(g=><div key={g.title}><h2 className="phrase-breaks"><PhraseText text={g.title} /></h2><dl className="glossary-list">{g.terms.map(x=><div key={x.t} id={x.t}><dt>{x.t}</dt><dd>{x.d}</dd></div>)}</dl></div>)}</InfoPage></>}
+export default function Page(){return <><JsonLd data={{"@context":"https://schema.org","@type":"DefinedTermSet",name:"キャリア用語集",url:absoluteUrl("/glossary/"),hasDefinedTerm:groups.flatMap(g=>g.terms.map(x=>({"@type":"DefinedTerm",name:x.t,description:x.d,url:absoluteUrl(`/glossary/#${x.t}`)})))}} /><InfoPage eyebrow="Glossary" title="キャリア用語集" path="/glossary/" lead="職業情報を読むときに迷いやすい言葉を、分野別に短く整理します。">{groups.map(g=><div key={g.title}><h2 className="phrase-breaks"><PhraseText text={g.title} /></h2><dl className="glossary-list">{g.terms.map(x=><div key={x.t} id={x.t}><dt>{x.t}</dt><dd>{x.d}</dd></div>)}</dl></div>)}<PrOffers pathname="/glossary/" /></InfoPage></>}

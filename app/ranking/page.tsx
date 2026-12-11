@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import { JsonLd } from "@/components/JsonLd";
 import { PopularityRanking } from "@/components/PopularityRanking";
@@ -136,6 +137,7 @@ export default function RankingPage() {
         { siteId: "company", title: "上場企業ランキング", description: "業界の企業を読む", href: "https://company.manapick.app/ranking/" },
       ]} />
     </section>
+    <PrOffers pathname="/ranking/" />
   </div>;
 }
 

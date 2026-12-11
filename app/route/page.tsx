@@ -1,4 +1,5 @@
 import { routeCandidate } from "@/lib/career-card";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -66,6 +67,7 @@ export default function RoutePage() {
           <PathwayForm />
         </div>
       </section>
+      <PrOffers pathname="/route/" />
     </div>
   );
 }

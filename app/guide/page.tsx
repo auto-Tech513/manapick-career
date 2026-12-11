@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
@@ -76,5 +77,6 @@ export default function GuideIndex() {
     <GuideExplorer items={items} topics={topics} />
     {/* rev-1204：一覧の後（カード格子の外）に追加の候補。間隔・最初の画面・リンクの近さを満たすときだけ残す（lib/ad-guard.ts） */}
     <AdSlot slot="1438236565" fold guard placement="guide-index-after-list" />
+    <PrOffers pathname="/guide/" />
   </div></>;
 }

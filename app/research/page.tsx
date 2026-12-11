@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { ArrowRight, BarChart3, BookOpenCheck, Building2, CircleAlert, Database, SearchCheck } from "@/components/LucideIcons";
@@ -43,5 +44,6 @@ export default function ResearchPage() {
       : <Link href="/news/"><small>公開準備状況</small><h3 className="phrase-breaks"><PhraseText text="公開条件を満たす記事を案内します。" /></h3><p>出典、数字の対象範囲、示さないこと、関連リンクまで確認してから公開へ進めます。</p><span>ニュースの公開基準を見る <ArrowRight aria-hidden="true" /></span></Link>}</div><Link className="text-link" href={hasPublishedBriefings ? "/news/" : "/guide/"}>{hasPublishedBriefings ? "公開中のキャリアニュースを見る" : "先に読み方ガイドを見る"} <ArrowRight aria-hidden="true" /></Link></section>
     <section className="research-difference" aria-labelledby="research-difference-title"><div><span className="eyebrow">work-to-learning</span><h2 id="research-difference-title" className="phrase-breaks"><PhraseText text="仕事を調べた後に、試せる学びへ。" /></h2><p>求人応募、個別マッチング、根拠のない年収・将来性順位、診断による適性断定は実装していません。広い職業名録と、出典付きの詳細記事を分け、一次情報から小さな試作へつなぐことを差別化の中心にしました。</p></div><div className="research-principles"><span><Building2 aria-hidden="true" /><strong>求人サービスではない</strong><small>応募・職業紹介・求職者情報の送信なし</small></span><span><BookOpenCheck aria-hidden="true" /><strong>編集と広告を分離</strong><small>報酬額で職業や記事の順番を変えない</small></span><span><BarChart3 aria-hidden="true" /><strong>平均を個人へ直結しない</strong><small>職種・地域・条件へ分けて確認</small></span></div></section>
     <section className="research-next"><div><span className="eyebrow">from evidence to action</span><h2 className="phrase-breaks"><PhraseText text="読んだら、職業の作業を一つ試す。" /></h2><p>統計を集め続けず、気になる仕事を三候補へ絞り、30〜90分で終わる成果物を作ります。</p></div><div><Link className="button primary" href="/all/">556職業名録へ <ArrowRight aria-hidden="true" /></Link><Link className="button secondary" href="/guide/">読み方ガイドへ</Link></div></section>
+    <PrOffers pathname="/research/" />
   </div></>;
 }
