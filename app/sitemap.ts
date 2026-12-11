@@ -19,8 +19,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const latestNewsCheck = latest(...newsItems.map(newsModifiedAt));
   const latestEditorialCheck = latest(latestGuideCheck ?? "", latestNewsCheck ?? "");
   const latestSiteCheck = latest(latestJobCheck ?? "", latestEditorialCheck ?? "", occupationCatalogSource.datasetUpdatedAt);
-  // lastModified は、コンテンツ由来の日付を引けるページにだけ付ける。
-  // 日付の根拠がない固定ページ（/privacy/ など）には付けない。
+  // lastModified は、コンテンツ由来の日付を引けるページにはその日付を付ける。
+  // 固定ページには、そのページ自体が最後に変わった日（リポジトリ履歴の実測）を付ける。
+  const staticPageDates: Record<string, string> = {
+    "/tools/net-income/": "2026-12-05",
+    "/glossary/": "2026-12-06",
+    "/faq/": "2026-12-05",
+    "/about-method/": "2026-12-05",
+    "/operator/": "2026-12-05",
+    "/privacy/": "2026-12-05",
+    "/affiliate/": "2026-12-05",
+    "/disclaimer/": "2026-12-05",
+    "/contact/": "2026-12-05",
+    "/business/": "2026-12-06",
+  };
   const contentDerivedDates: Record<string, string | undefined> = {
     "/": latestSiteCheck,
     "/route/": latestJobCheck,
@@ -38,10 +50,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/contact/", "/business/", "/all/"];
 
   return [
-    ...fixed.map((path) => ({
-      url: absoluteUrl(path),
-      ...(contentDerivedDates[path] ? { lastModified: new Date(contentDerivedDates[path]) } : {}),
-    })),
+    ...fixed.map((path) => {
+      const date = contentDerivedDates[path] ?? staticPageDates[path];
+      return {
+        url: absoluteUrl(path),
+        ...(date ? { lastModified: new Date(date) } : {}),
+      };
+    }),
     ...categories.map((category) => {
       const categoryCheck = latest(...publishedJobs.filter((job) => job.category === category.key).map((job) => job.checkedAt));
       return {
