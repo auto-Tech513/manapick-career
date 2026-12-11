@@ -12093,5 +12093,283 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "medical-technologist-exam-overview",
+  "claims": [
+   {
+    "claimId": "medtech-overview-format",
+    "text": "臨床検査技師国家試験は10科目から全200問が出題され、配点は1問1点の五肢択一式で、午前と午後の2部に分けて実施される。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73",
+     "mhlw-medical-technologist-syllabus-r7"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-overview-criteria",
+    "text": "臨床検査技師国家試験の合格基準に固定値はなく回ごとの合格発表で公表され、第72回は199点満点で120点以上が合格とされた。満点は採点除外等の取扱いで変動する。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-overview-rate",
+    "text": "第72回臨床検査技師国家試験の合格率は84.7パーセントで、受験者4,693人、合格者3,976人、新卒者の合格率は93.3パーセントである。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-overview-eligibility",
+    "text": "臨床検査技師国家試験は独学だけでは受験できず、指定された学校・養成所で3年以上修得することが受験資格の前提である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-overview-schedule",
+    "text": "第73回臨床検査技師国家試験は2027年2月17日に実施され、合格発表は2027年3月23日午後2時に行われる。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "medical-technologist-application-cost",
+  "claims": [
+   {
+    "claimId": "medtech-application-eligibility",
+    "text": "受験資格の基本は臨床検査技師等に関する法律第15条第1号で、文部科学大臣の指定した学校または都道府県知事の指定した臨床検査技師養成所で3年以上修得した者（令和9年3月11日までの修業・卒業見込みを含む）である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-application-window",
+    "text": "第73回の受験に関する書類の受付期間は2026年12月14日から2027年1月4日までで、郵送は臨床検査技師国家試験運営本部事務所宛・1月4日までの消印有効である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-application-fee",
+    "text": "受験手数料は11,300円で、受験願書に収入印紙を貼付して納付し、書類が受理された後は返還されない。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-application-venues",
+    "text": "第73回の試験地は北海道、宮城県、東京都、愛知県、大阪府、広島県、香川県、福岡県、沖縄県の9都道府県である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-application-routes",
+    "text": "受験資格には医学・歯学課程の卒業者や指定科目を修めた者などの経路区分があるが、実務経験のみで受験資格になる区分はない。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "medical-technologist-study-plan",
+  "claims": [
+   {
+    "claimId": "medtech-plan-no-standard-hours",
+    "text": "臨床検査技師国家試験について、公式に示された標準学習時間はなく、教材費の数値の目安も示されていない。",
+    "sourceIds": [
+     "license-medical-technologist-data"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-plan-newgrad-rate",
+    "text": "第72回臨床検査技師国家試験の新卒者の合格率は93.3パーセントで、全体の合格率84.7パーセントを上回る。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-plan-syllabus",
+    "text": "臨床検査技師国家試験の出題基準は令和7年版が現行である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-syllabus-r7"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-plan-exam-date",
+    "text": "第73回臨床検査技師国家試験は2027年2月17日に実施される。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-plan-criteria-ref",
+    "text": "第72回の合否基準である199点満点・120点以上は、採点除外等の取扱いを含むその回限りの公表値である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "medical-technologist-by-field",
+  "claims": [
+   {
+    "claimId": "medtech-field-subjects",
+    "text": "試験科目は医用工学概論（情報科学概論及び検査機器総論を含む。）、公衆衛生学（関係法規を含む。）、臨床検査医学総論（臨床医学総論及び医学概論を含む。）、臨床検査総論（検査管理総論及び医動物学を含む。）、病理組織細胞学、臨床生理学、臨床化学（放射性同位元素検査技術学を含む。）、臨床血液学、臨床微生物学、臨床免疫学の10科目である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-field-format",
+    "text": "臨床検査技師国家試験は全200問、配点は1問1点の五肢択一式である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73",
+     "mhlw-medical-technologist-syllabus-r7"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-field-distribution",
+    "text": "科目ごとの問題数の配分は、2026年12月11日時点で厚生労働省の公表資料からは確定できない。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-field-rate",
+    "text": "第72回臨床検査技師国家試験の合格率は84.7パーセントである。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-field-syllabus",
+    "text": "出題基準は令和7年版が現行で、2025年8月27日付で一部誤植修正のお知らせがある。",
+    "sourceIds": [
+     "mhlw-medical-technologist-syllabus-r7"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "medical-technologist-final-phase",
+  "claims": [
+   {
+    "claimId": "medtech-final-date",
+    "text": "第73回臨床検査技師国家試験は2027年2月17日に9都道府県で実施される。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-final-results",
+    "text": "第73回の合格発表は2027年3月23日午後2時に厚生労働省ホームページの資格・試験情報のページで行われる。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-final-criteria",
+    "text": "合格基準は回ごとの合格発表で公表され、第72回は199点満点で120点以上、第71回は200点満点で120点以上であった。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-72",
+     "mhlw-medical-technologist-results-71"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-final-format",
+    "text": "試験は全200問を午前と午後の2部に分けて実施する。",
+    "sourceIds": [
+     "mhlw-medical-technologist-exam-73"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "medtech-final-past-rate",
+    "text": "第71回臨床検査技師国家試験の合格率は84.6パーセントで、受験者5,131人、合格者4,340人である。",
+    "sourceIds": [
+     "mhlw-medical-technologist-results-71"
+    ],
+    "lastCheckedAt": "2026-12-11",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]

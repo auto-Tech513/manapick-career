@@ -396,6 +396,12 @@
       "url": "https://manapick.app/learn/benkyo-hajimekata/",
       "status": 200,
       "state": "ok"
+    },
+    {
+      "itemId": "license:medical-technologist",
+      "url": "https://license.manapick.app/license/medical-technologist/",
+      "status": 200,
+      "state": "ok"
     }
   ]
 }
