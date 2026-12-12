@@ -12371,5 +12371,131 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "post-birth-leave-support-benefit-guide",
+  "claims": [
+   {
+    "claimId": "post-birth-rate",
+    "text": "出生後休業支援給付金の支給額は休業開始時賃金日額に支給日数（28日が上限）と13パーセントを掛けて算出し、育児休業給付と合わせると80パーセントになる。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "post-birth-14days",
+    "text": "出生後休業支援給付金は、子の出生直後の一定期間内に両親ともに14日以上の育児休業を取得するなどの要件を満たす場合に支給される。",
+    "sourceIds": [
+     "mhlw-bosei-post-birth-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "post-birth-zero",
+    "text": "育児休業給付の支給額が0円となった場合は出生後休業支援給付金の支給額も0円となり、出生後休業支援給付金のみが支給されることはない。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "post-birth-created",
+    "text": "出生後休業支援給付金は令和7年（2025年）4月から新設された給付金である。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "childbirth-allowance-guide",
+  "claims": [
+   {
+    "claimId": "childbirth-allowance-period",
+    "text": "出産手当金の対象は、出産の日（予定日後のときは出産予定日）以前42日（多胎妊娠の場合98日）から出産の翌日以後56日目までの範囲内で会社を休んだ期間である。",
+    "sourceIds": [
+     "mhlw-bosei-childbirth-allowance-2026",
+     "kyoukaikenpo-childbirth-allowance-faq-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-allowance-amount",
+    "text": "出産手当金は1日につき標準報酬日額の3分の2に相当する額が支給され、標準報酬日額は標準報酬月額の30分の1である。",
+    "sourceIds": [
+     "mhlw-bosei-childbirth-allowance-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-allowance-short-history",
+    "text": "支給開始日の以前の期間が12か月に満たない場合は、継続した各月の標準報酬月額の平均額と標準報酬月額の平均額（支給開始日が2025年4月1日以降は32万円）のいずれか低い額で計算する。",
+    "sourceIds": [
+     "kyoukaikenpo-childbirth-allowance-faq-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-allowance-difference",
+    "text": "休んだ日に出産手当金の額より少ない給与が支払われているときは、その差額が出産手当金として支払われる。",
+    "sourceIds": [
+     "kyoukaikenpo-childbirth-allowance-faq-2026"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "single-parent-widow-deduction-guide",
+  "claims": [
+   {
+    "claimId": "single-parent-amount",
+    "text": "ひとり親控除の控除額は35万円で、合計所得金額500万円以下であることと、総所得金額等58万円以下の生計を一にする子がいることが要件である（令和7年分）。",
+    "sourceIds": [
+     "nta-single-parent-widow-2025"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "widow-amount",
+    "text": "寡婦控除の控除額は27万円で、ひとり親に当たらない方で合計所得金額が500万円以下であることが要件である（令和7年分）。",
+    "sourceIds": [
+     "nta-single-parent-widow-2025"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "widow-bereaved",
+    "text": "寡婦控除では、夫と死別した後婚姻をしていない場合は扶養親族の有無は要件にならず、夫と離別した後婚姻をしていない場合は扶養親族を有することが要件になる。",
+    "sourceIds": [
+     "nta-single-parent-widow-2025"
+    ],
+    "lastCheckedAt": "2026-12-12",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]

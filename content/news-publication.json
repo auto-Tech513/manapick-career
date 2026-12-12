@@ -1944,6 +1944,45 @@
       "reviewedByHumanAt": "2026-12-11",
       "reviewEvidence": "git:f51901cef717ac057321610f21ba97dd87df7f06",
       "contentSha256": "a68213cfae2e82e0aa45316909f2b67819b00cb4903237d79ca0a0c2ca4dab5a"
+    },
+    {
+      "slug": "business-outlook-q4-2026",
+      "createdAt": "2026-12-12",
+      "status": "published",
+      "primarySourceId": "mof-business-outlook-2026-q4",
+      "sourcePublishedAt": "2026-12-10",
+      "publishedAt": "2026-12-12",
+      "reviewedAt": "2026-12-12",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-12",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "35200aa0e9a4c444fbd8ceacb4b400138bf42351cca4b6f39a522bed45a97da3"
+    },
+    {
+      "slug": "whistleblower-protection-revision-2026",
+      "createdAt": "2026-12-12",
+      "status": "published",
+      "primarySourceId": "caa-whistleblower-revision-2026",
+      "sourcePublishedAt": "2026-12-01",
+      "publishedAt": "2026-12-12",
+      "reviewedAt": "2026-12-12",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-12",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "14b69dd68ed2940394eeabce6d6bcea9d3c6bf9ff027504f19848ec2bac96776"
+    },
+    {
+      "slug": "working-hours-reform-issues-2026",
+      "createdAt": "2026-12-12",
+      "status": "published",
+      "primarySourceId": "mhlw-roudoujouken-217-2026",
+      "sourcePublishedAt": "2026-12-09",
+      "publishedAt": "2026-12-12",
+      "reviewedAt": "2026-12-12",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-12",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "f75a3115b20086e9805131aca907b1565f8195b1d4aaac69c9bb799212798f75"
     }
   ]
 }
