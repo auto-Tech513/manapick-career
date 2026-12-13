@@ -12497,5 +12497,130 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "disaster-loss-deduction-guide",
+  "claims": [
+   {
+    "claimId": "disaster-loss-causes",
+    "text": "雑損控除の対象となる損害の原因は、自然現象の異変による災害、人為による異常な災害、生物による異常な災害、盗難、横領に限られ、詐欺や恐喝では受けられない。",
+    "sourceIds": [
+     "nta-disaster-loss-deduction-1110"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "disaster-loss-formula",
+    "text": "雑損控除の控除額は、（損害金額＋災害等関連支出－保険金等）－総所得金額等×10％と、（災害関連支出－保険金等）－5万円の、いずれか多い方の金額である。",
+    "sourceIds": [
+     "nta-disaster-loss-deduction-1110"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "disaster-loss-carryover",
+    "text": "雑損控除で控除しきれない損失は翌年以後3年間繰り越すことができ、東日本大震災又は令和5年4月1日以後に発生する特定非常災害による損失は5年間繰り越せる。",
+    "sourceIds": [
+     "nta-disaster-loss-deduction-1110"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "disaster-loss-assets",
+    "text": "雑損控除の対象資産は、所有者が納税者または生計を一にする配偶者・親族（総所得金額等58万円以下、令和8年分から62万円以下）で、棚卸資産・事業用固定資産等と生活に通常必要でない資産は対象外である。",
+    "sourceIds": [
+     "nta-disaster-loss-deduction-1110"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "earthquake-insurance-premium-deduction-guide",
+  "claims": [
+   {
+    "claimId": "earthquake-insurance-amount",
+    "text": "地震保険料控除の控除額は、地震保険料の年間支払額が50,000円以下なら全額、50,000円超なら一律50,000円である。",
+    "sourceIds": [
+     "nta-earthquake-insurance-deduction-1145"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "earthquake-insurance-old-long-term",
+    "text": "旧長期損害保険料の控除額は、10,000円以下なら全額、10,000円超20,000円以下なら支払金額×1/2＋5,000円、20,000円超なら15,000円で、地震保険料との合計の最高は50,000円である。",
+    "sourceIds": [
+     "nta-earthquake-insurance-deduction-1145"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "earthquake-insurance-transitional",
+    "text": "旧長期損害保険の経過措置は、平成18年12月31日までに締結し、満期返戻金等のある保険期間10年以上の契約で、平成19年1月1日以後に契約変更をしていないものが対象である。",
+    "sourceIds": [
+     "nta-earthquake-insurance-deduction-1145"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "pension-lump-sum-withdrawal-guide",
+  "claims": [
+   {
+    "claimId": "lump-sum-withdrawal-requirements",
+    "text": "脱退一時金の支給要件は、日本国籍を有しないこと、公的年金の被保険者でないこと、加入・納付期間の合計が6か月以上あること、老齢年金の受給資格期間（10年）を満たしていないこと、年金を受ける権利を有したことがないこと、日本国内に住所を有しないことである。",
+    "sourceIds": [
+     "nenkin-lump-sum-withdrawal-2026"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "lump-sum-withdrawal-deadline",
+    "text": "脱退一時金は、日本に住所を有しなくなった日から2年以内に請求する必要があり、最後に被保険者資格を喪失した日から2年以上経過した場合は請求できない。",
+    "sourceIds": [
+     "nenkin-lump-sum-withdrawal-2026"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "lump-sum-withdrawal-cap",
+    "text": "脱退一時金の支給額計算に用いる月数の上限は2021年4月より36か月から60か月に引き上げられ、国民年金の支給額は令和8年度で6か月以上12か月未満が53,760円、60か月以上が537,600円である。",
+    "sourceIds": [
+     "nenkin-lump-sum-withdrawal-2026"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "lump-sum-withdrawal-kosei-rate",
+    "text": "厚生年金保険の脱退一時金の支給額は、被保険者であった期間の平均標準報酬額×支給率で、支給率は最終月が2021年4月以降の場合、6か月以上12か月未満で0.5、60か月以上で5.5である。",
+    "sourceIds": [
+     "nenkin-lump-sum-withdrawal-2026"
+    ],
+    "lastCheckedAt": "2026-12-13",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]

@@ -1983,6 +1983,45 @@
       "reviewedByHumanAt": "2026-12-12",
       "reviewEvidence": "git:266a50904d5bf10afc1c52bb9ff44416f2163dd1",
       "contentSha256": "f75a3115b20086e9805131aca907b1565f8195b1d4aaac69c9bb799212798f75"
+    },
+    {
+      "slug": "employment-insurance-reform-report-2026",
+      "createdAt": "2026-12-13",
+      "status": "published",
+      "primarySourceId": "mhlw-employment-insurance-council-report-draft-2026",
+      "sourcePublishedAt": "2026-12-11",
+      "publishedAt": "2026-12-13",
+      "reviewedAt": "2026-12-13",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-13",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "929c369fec29c64043dc169e4e74083a82fe14b03e27e70597ff682742f61c12"
+    },
+    {
+      "slug": "construction-orders-october-2026",
+      "createdAt": "2026-12-13",
+      "status": "published",
+      "primarySourceId": "mlit-construction-orders-2026-10",
+      "sourcePublishedAt": "2026-12-10",
+      "publishedAt": "2026-12-13",
+      "reviewedAt": "2026-12-13",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-13",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "f8bc30b21605c71c8dc80f9ee54224e24061f709895c0afc478568181a89b4c9"
+    },
+    {
+      "slug": "online-shopping-october-2026",
+      "createdAt": "2026-12-13",
+      "status": "published",
+      "primarySourceId": "mic-household-consumption-online-2026-10",
+      "sourcePublishedAt": "2026-12-08",
+      "publishedAt": "2026-12-13",
+      "reviewedAt": "2026-12-13",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-13",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "0c80cbc6affcf9486c0ed42270db18487935b05c2d9358d2b876dfb97e5d8589"
     }
   ]
 }
