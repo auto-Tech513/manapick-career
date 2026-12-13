@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/employment-insurance-reform-report-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>「早く再就職した方が損」をなくす——再就職手当は80％基準へ、賃金日額は最終月を除く3か月で計算。雇用保険部会報告（素案）の全貌</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/online-shopping-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>ネットショッピング支出は1世帯26,182円で1.4％減、利用世帯は55.5％に低下——家計消費状況調査10月分</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/construction-orders-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13</news:publication_date>
+      <news:title>建設工事の受注高11兆4,482億円、9.4％増で7か月連続プラス——下請は22.2％増、製造業の大型建築発注は前年の3.2倍に</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/working-hours-reform-issues-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-12</news:publication_date>
       <news:title>通報したら解雇は犯罪に、フリーランスも保護対象へ——改正公益通報者保護法が12月1日に施行された</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/influenza-week49-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>インフルエンザ定点当たり22.63人、7週連続増で今シーズン最多。欠勤と休業に備える時期に入った</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/price-negotiation-followup-september-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>価格転嫁率は57.5%に上がったのに、労務費の転嫁は51.2%止まり。賃上げの原資はまだ道半ば</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/corporate-goods-prices-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11</news:publication_date>
-      <news:title>企業物価7.7%上昇、輸入物価は28.0%の急騰。電気・ガス補助の終了が川上の価格を押し上げた</news:title>
     </news:news>
   </url>
 </urlset>
