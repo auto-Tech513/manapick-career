@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/reform-renovation-survey-fy2026-q2/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14</news:publication_date>
+      <news:title>リフォーム受注4兆8,842億円、7.4％増の裏で住宅は25.4％減——非住宅が21.1％増と市場を押し上げた第2四半期</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/real-estate-price-index-august-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14</news:publication_date>
+      <news:title>住宅価格は8月に1.9％下落、マンションだけは0.2％上昇——不動産価格指数、住宅地は4.1％減と内訳で明暗</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/long-term-care-insurance-september-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-14</news:publication_date>
+      <news:title>要介護認定は747.3万人、給付費は1兆234億円——介護保険の暫定月報は「いつの数字か」の混在に注意</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/employment-insurance-reform-report-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-13</news:publication_date>
       <news:title>建設工事の受注高11兆4,482億円、9.4％増で7か月連続プラス——下請は22.2％増、製造業の大型建築発注は前年の3.2倍に</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/working-hours-reform-issues-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>14日連続で働かせるのは当たり前？ 13日超の連続勤務規制と法定休日の特定が論点に——労働時間法制の見直し審議を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/business-outlook-q4-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>人手不足は62期連続、それでも中小企業の景況はマイナス圏——法人企業景気予測調査10〜12月期の温度差を読む</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/whistleblower-protection-revision-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-12</news:publication_date>
-      <news:title>通報したら解雇は犯罪に、フリーランスも保護対象へ——改正公益通報者保護法が12月1日に施行された</news:title>
     </news:news>
   </url>
 </urlset>
