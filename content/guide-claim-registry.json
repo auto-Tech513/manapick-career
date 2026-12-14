@@ -12622,5 +12622,140 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "social-insurance-premium-deduction-guide",
+  "claims": [
+   {
+    "claimId": "social-insurance-full-amount",
+    "text": "社会保険料控除で控除できる金額は、その年に実際に支払った金額または給与や公的年金から差し引かれた金額の全額であり、上限は設けられていない。",
+    "sourceIds": [
+     "nta-social-insurance-premium-deduction-1130"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "social-insurance-scope",
+    "text": "社会保険料控除の対象には、健康保険・国民年金・厚生年金保険の保険料、国民健康保険の保険料または国民健康保険税、後期高齢者医療の保険料、介護保険料、雇用保険の労働保険料、国民年金基金の掛金が含まれる。",
+    "sourceIds": [
+     "nta-social-insurance-premium-deduction-1130"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "social-insurance-family",
+    "text": "生計を一にする配偶者やその他の親族の負担すべき社会保険料を支払った場合は、実際に支払った納税者が社会保険料控除を受けられる。",
+    "sourceIds": [
+     "nta-social-insurance-premium-deduction-1130"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "social-insurance-certificate",
+    "text": "国民年金の保険料および国民年金基金の掛金については、金額を証する書類もしくは電磁的記録印刷書面を、確定申告書または年末調整の保険料控除申告書に添付するか、提出の際に提示する必要がある。",
+    "sourceIds": [
+     "nta-social-insurance-premium-deduction-1130"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "spouse-deduction-guide",
+  "claims": [
+   {
+    "claimId": "spouse-deduction-amount",
+    "text": "配偶者控除の控除額は、本人の合計所得金額が900万円以下なら一般の控除対象配偶者で38万円・老人控除対象配偶者で48万円、900万円超950万円以下なら26万円・32万円、950万円超1,000万円以下なら13万円・16万円である。",
+    "sourceIds": [
+     "nta-spouse-deduction-1191"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "spouse-deduction-income-cap",
+    "text": "控除対象配偶者の年間の合計所得金額は62万円以下（令和8年分から。令和7年分は58万円以下）であることが要件で、給与のみの場合は給与収入136万円以下（令和7年分は123万円以下）が目安である。",
+    "sourceIds": [
+     "nta-spouse-deduction-1191"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "spouse-deduction-taxpayer-cap",
+    "text": "控除を受ける納税者本人の合計所得金額が1,000万円を超える場合は、配偶者控除は受けられない。",
+    "sourceIds": [
+     "nta-spouse-deduction-1191"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "spouse-special-deduction",
+    "text": "配偶者の合計所得金額が62万円超133万円以下（令和7年分は58万円超133万円以下）の場合は、配偶者特別控除（最高38万円）の適用を受けることができる。",
+    "sourceIds": [
+     "nta-spouse-deduction-1191"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "working-student-deduction-guide",
+  "claims": [
+   {
+    "claimId": "working-student-amount",
+    "text": "勤労学生控除の控除額は27万円で、納税者自身が勤労学生である場合に受けられる所得控除である。",
+    "sourceIds": [
+     "nta-working-student-deduction-1175"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "working-student-requirements",
+    "text": "勤労学生の要件は、給与所得などの勤労による所得があること、合計所得金額が85万円以下（令和8年分からは89万円以下）で勤労に基づく所得以外の所得が10万円以下であること、特定の学校の学生、生徒であることの3つである。",
+    "sourceIds": [
+     "nta-working-student-deduction-1175"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "working-student-schools",
+    "text": "勤労学生控除の対象となる特定の学校には、学校教育法に規定する大学、高等学校などのほか、一定の課程を履修させる専修学校・各種学校と、認定職業訓練を行う職業訓練法人が含まれる。",
+    "sourceIds": [
+     "nta-working-student-deduction-1175"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "working-student-procedure",
+    "text": "勤労学生控除の手続きは、給与所得者の場合は扶養控除等（異動）申告書に勤労学生控除に関する事項を記載して勤務先に提出し、確定申告を行う場合は確定申告書に記載して提出する。",
+    "sourceIds": [
+     "nta-working-student-deduction-1175"
+    ],
+    "lastCheckedAt": "2026-12-14",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]

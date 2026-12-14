@@ -509,7 +509,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-10-30",
       "reviewEvidence": "git:849060ea132b01b36fc068fcfc944ef01a61a7b6",
-      "contentSha256": "c8e7ad72336e3f27a52993fdf1a6483e741a0f1fe910c914e1023791d4c60425"
+      "contentSha256": "1cad7ca26e42e6563c95fb1acb55fba1b0ad04a74f5f733ac9938c37a115bd02"
     },
     {
       "slug": "construction-labor-unit-price-latest",
@@ -760,7 +760,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-10-30",
       "reviewEvidence": "git:849060ea132b01b36fc068fcfc944ef01a61a7b6",
-      "contentSha256": "0c2f793755486cdb5198aa71967addd1bf3ac1195bf5438882dd8953856bfa63"
+      "contentSha256": "41ee77bfd1804e128b9d372be16f29c5039202e6869c74831cde47419c691123"
     },
     {
       "slug": "income-tax-threshold-2026",
@@ -2022,6 +2022,45 @@
       "reviewedByHumanAt": "2026-12-13",
       "reviewEvidence": "git:1492e1f603a4f0213c140e98252473767689c0d7",
       "contentSha256": "0c80cbc6affcf9486c0ed42270db18487935b05c2d9358d2b876dfb97e5d8589"
+    },
+    {
+      "slug": "real-estate-price-index-august-2026",
+      "createdAt": "2026-12-14",
+      "status": "published",
+      "primarySourceId": "mlit-real-estate-price-index-2026-08",
+      "sourcePublishedAt": "2026-12-11",
+      "publishedAt": "2026-12-14",
+      "reviewedAt": "2026-12-14",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-14",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "6c7711703432d2eadc16cbda9366276ef136c30402f2a5d344415308e5e0af06"
+    },
+    {
+      "slug": "reform-renovation-survey-fy2026-q2",
+      "createdAt": "2026-12-14",
+      "status": "published",
+      "primarySourceId": "mlit-reform-renovation-survey-2026-q2",
+      "sourcePublishedAt": "2026-12-10",
+      "publishedAt": "2026-12-14",
+      "reviewedAt": "2026-12-14",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-14",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "458588d0a8a9905c3d7f419a85ddc1ed490eb1281444371ef7d0ab6243090550"
+    },
+    {
+      "slug": "long-term-care-insurance-september-2026",
+      "createdAt": "2026-12-14",
+      "status": "published",
+      "primarySourceId": "mhlw-long-term-care-insurance-report-2026-09",
+      "sourcePublishedAt": "2026-12-10",
+      "publishedAt": "2026-12-14",
+      "reviewedAt": "2026-12-14",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-14",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "a588f354450338748dfa508cbc48699156290fb0895b2237937dfb6e4ebd019b"
     }
   ]
 }
