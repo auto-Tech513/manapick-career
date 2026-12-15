@@ -402,6 +402,12 @@
       "url": "https://license.manapick.app/license/medical-technologist/",
       "status": 200,
       "state": "ok"
+    },
+    {
+      "itemId": "license:shihoshoshi",
+      "url": "https://license.manapick.app/license/shihoshoshi/",
+      "status": 200,
+      "state": "ok"
     }
   ]
 }

@@ -12758,4 +12758,285 @@
    }
   ]
  }
+,
+ {
+  "guideSlug": "shihoshoshi-exam-overview",
+  "claims": [
+   {
+    "claimId": "shihoshoshi-overview-format",
+    "text": "司法書士試験の筆記試験は午前の部と午後の部の2部制で、多肢択一式70問と記述式2問を合わせて350点満点であり、350点満点は令和6年度からの形で令和5年度までは280点満点だった。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-am-r8",
+     "moj-shihoshoshi-questions-pm-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-overview-two-stage",
+    "text": "司法書士試験は筆記試験の合格者だけが口述試験に進む二段構えで、令和8年度は筆記試験7月5日、結果発表10月1日、口述試験10月13日、最終合格発表11月5日の流れだった。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-overview-passline",
+    "text": "司法書士試験の合格点と基準点に固定値はなく回ごとに公表され、令和8年度の筆記試験合格点は350点中258.0点以上、基準点は午前の部84点、午後の部の多肢択一式75点、記述式70.0点だった。",
+    "sourceIds": [
+     "moj-shihoshoshi-results-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-overview-rate",
+    "text": "令和8年度司法書士試験の最終合格者は724人、受験者は14,960人で、合格率は法務省の公式発表ではなく724人÷14,960人の計算値で4.84パーセントである。出願者数は17,862人だった。",
+    "sourceIds": [
+     "moj-shihoshoshi-results-r8",
+     "moj-shihoshoshi-applicants-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-overview-eligibility",
+    "text": "司法書士試験には受験資格の制限がなく、法務省の案内では居住地や国籍にかかわらず誰でも受験できるとされている。",
+    "sourceIds": [
+     "moj-shihoshoshi-faq"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "shihoshoshi-application-cost",
+  "claims": [
+   {
+    "claimId": "shihoshoshi-cost-fee",
+    "text": "司法書士試験の受験手数料は8,000円で、収入印紙以外（現金・郵便切手・登記印紙・証紙等）では納付できず、受験申請書の所定欄に収入印紙を貼付して納める。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8",
+     "moj-shihoshoshi-faq"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-cost-schedule",
+    "text": "令和8年度司法書士試験は、受験申請書の交付が4月1日から5月18日、受付が5月7日から5月18日（郵送は5月18日の消印有効・書留郵便）で、筆記試験は7月5日に実施された。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-cost-photo",
+    "text": "司法書士試験の顔写真は令和8年度から縦4.5センチメートル×横3.5センチメートルのカラーで撮影後6か月以内のものに変更された。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-cost-materials-estimate",
+    "text": "司法書士試験の教材費の目安20,000円から50,000円は法務省の公式発表ではなく、資格情報のページに掲載された目安であり、公式に確定している受験費用は受験手数料8,000円である。",
+    "sourceIds": [
+     "license-shihoshoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "shihoshoshi-cost-registration",
+    "text": "司法書士として業務を行うには司法書士法に基づく司法書士名簿への登録が必要であり、簡易裁判所の訴訟代理等は法務大臣の認定を受けた認定司法書士に限られる。",
+    "sourceIds": [
+     "egov-shihoshoshi-act",
+     "moj-shihoshoshi-certified"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "shihoshoshi-study-plan",
+  "claims": [
+   {
+    "claimId": "shihoshoshi-plan-hours-estimate",
+    "text": "司法書士試験の勉強時間の目安とされる約3,000時間は法務省の公式発表ではなく、資格情報のページに掲載された目安であり、公式の必要時間は示されていない。",
+    "sourceIds": [
+     "license-shihoshoshi-data"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "shihoshoshi-plan-descriptive-weight",
+    "text": "司法書士試験の記述式は140点で350点満点の4割を占めるため、勉強計画の配分は午前の部、午後の部の多肢択一式、記述式の3つに分けて置く必要がある。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-pm-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-plan-r9-unpublished",
+    "text": "令和9年度の司法書士試験の日程は2026年12月時点で公表されておらず、受験申請書は例年4月上旬から交付され、受験案内書もその時期に法務省のページで公開される。",
+    "sourceIds": [
+     "moj-shihoshoshi-faq"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "shihoshoshi-plan-baseline",
+    "text": "令和8年度司法書士試験の基準点は午前の部84点、午後の部の多肢択一式75点、記述式70.0点、筆記試験合格点は350点中258.0点以上であり、進捗測定の物差しとして使える。",
+    "sourceIds": [
+     "moj-shihoshoshi-results-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-plan-civil-weight",
+    "text": "司法書士試験の午前の部35問のうち民法は第4問から第23問までの20問を占め、勉強計画の序盤の基盤として最も配分の大きい科目である。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-am-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "shihoshoshi-by-field",
+  "claims": [
+   {
+    "claimId": "shihoshoshi-field-am-allocation",
+    "text": "令和8年度司法書士試験の午前の部は多肢択一式35問・105点で、科目別の問数は憲法3問、民法20問、刑法3問、商法・会社法9問だった。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-am-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-field-pm-allocation",
+    "text": "令和8年度司法書士試験の午後の部の多肢択一式は35問・105点で、科目別の問数は民事訴訟法5問、民事保全法1問、民事執行法1問、司法書士法1問、供託法3問、不動産登記法16問、商業登記法8問だった。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-pm-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-field-descriptive",
+    "text": "令和8年度司法書士試験の記述式は第36問が不動産登記法、第37問が商業登記法の2問で140点満点であり、全体の4割を占める。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-pm-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-field-civil-am-only",
+    "text": "司法書士試験の民法は午前の部のみに出題され、午後の部は民事訴訟法から始まり民法の問題は含まれていない。",
+    "sourceIds": [
+     "moj-shihoshoshi-questions-am-r8",
+     "moj-shihoshoshi-questions-pm-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-field-baseline",
+    "text": "令和8年度司法書士試験では午後の部の多肢択一式75点、記述式70.0点が基準点として置かれ、一つでも満たなければ不合格になる。",
+    "sourceIds": [
+     "moj-shihoshoshi-results-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "shihoshoshi-final-phase",
+  "claims": [
+   {
+    "claimId": "shihoshoshi-final-day-schedule",
+    "text": "令和8年度司法書士試験の当日は、午前の部が着席9時・指定9時15分・試験9時30分から11時30分、午後の部が着席12時30分・指定12時45分・試験13時から16時の流れだった。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-final-entry-rule",
+    "text": "司法書士試験では司法書士法施行規則第6条第1項により、指定時刻までに試験室に入室しなければ受験できない。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-final-baseline",
+    "text": "令和8年度司法書士試験の基準点は午前の部84点、午後の部の多肢択一式75点、記述式70.0点で、いずれか一つでも満たなければ合計点にかかわらず不合格になる。",
+    "sourceIds": [
+     "moj-shihoshoshi-results-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-final-results-flow",
+    "text": "令和8年度司法書士試験は筆記試験の結果発表が10月1日、口述試験が10月13日、最終合格発表が11月5日で、口述試験の日時と場所は筆記試験の合格者へ別途通知される。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shihoshoshi-final-oral-subjects-unconfirmed",
+    "text": "司法書士試験の口述試験の出題科目は法務省の一次情報では確認できていないため、ガイド本文では科目を断定していない。",
+    "sourceIds": [
+     "moj-chiba-shihoshoshi-guide-r8"
+    ],
+    "lastCheckedAt": "2026-12-15",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ }
 ]
