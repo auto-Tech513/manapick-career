@@ -1437,6 +1437,9 @@ main {
     flex-wrap: nowrap;
     overflow-x: auto;
     padding-bottom: 0.4rem;
+    /* 横スクロールの続きがあることを右端フェードで示す（デザイン改善 2026-12-16） */
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
   }
   .category-tabs button {
     white-space: nowrap;
@@ -2067,7 +2070,7 @@ dd {
   .explorer-head { gap: 1rem; }
   .explorer-head h2 { font-size: clamp(1.75rem, 8vw, 2.2rem); }
   .search-box { min-height: 52px; }
-  .category-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -.9rem; padding: 0 .9rem .4rem; scrollbar-width: none; }
+  .category-tabs { flex-wrap: nowrap; overflow-x: auto; margin-inline: -.9rem; padding: 0 .9rem .4rem; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); }
   .category-tabs::-webkit-scrollbar { display: none; }
   .category-tabs button { flex: 0 0 auto; }
   .job-grid { gap: .8rem; }
