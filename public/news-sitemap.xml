@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/nta-corporate-tax-audit-fy2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15</news:publication_date>
+      <news:title>税務調査は件数が減って追徴は過去最高——法人税等の調査事績、1件当たり759万円にAI選定の影</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/boj-tankan-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15</news:publication_date>
+      <news:title>大企業製造業の景況感はプラス27、35年ぶりの高水準——日銀短観12月調査、先行きは全規模で悪化見通しという温度差</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/crime-whitepaper-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-15</news:publication_date>
+      <news:title>特殊詐欺は2万7,832件で過去最多、刑法犯は77万件超え——令和8年版犯罪白書、詐欺全体も前年比26.5％増</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/reform-renovation-survey-fy2026-q2/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-14</news:publication_date>
       <news:title>要介護認定は747.3万人、給付費は1兆234億円——介護保険の暫定月報は「いつの数字か」の混在に注意</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/employment-insurance-reform-report-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>「早く再就職した方が損」をなくす——再就職手当は80％基準へ、賃金日額は最終月を除く3か月で計算。雇用保険部会報告（素案）の全貌</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/online-shopping-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>ネットショッピング支出は1世帯26,182円で1.4％減、利用世帯は55.5％に低下——家計消費状況調査10月分</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/construction-orders-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-13</news:publication_date>
-      <news:title>建設工事の受注高11兆4,482億円、9.4％増で7か月連続プラス——下請は22.2％増、製造業の大型建築発注は前年の3.2倍に</news:title>
     </news:news>
   </url>
 </urlset>
