@@ -63,9 +63,10 @@
   .data-room-detail table.t th,
   .data-room-detail table.t td { padding: 11px 8px; }
 }
-@media (max-width: 374px) {
-  /* 374px以下では表示枠がさらに狭く（360pxで331px）、8px余白でも表351pxが20pxはみ出すため、
-     セル横余白を6pxまで詰めて枠内に収める。数値・表記・文字サイズは不変（デザイン改善 2026-12-16） */
+@media (max-width: 379px) {
+  /* 379px以下では表示枠がさらに狭く（375pxで346px・360pxで331px）、8px余白でも表351pxが
+     5〜20pxはみ出すため、セル横余白を6pxまで詰めて枠内に収める。
+     数値・表記・文字サイズは不変（デザイン改善 2026-12-16） */
   .data-room-detail table.t th,
   .data-room-detail table.t td { padding: 11px 6px; }
 }
