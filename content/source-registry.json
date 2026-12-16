@@ -9541,5 +9541,156 @@
   "updateFrequency": "yearly",
   "republication": "制度の独自要約と出典リンクのみ",
   "notes": "国税庁タックスアンサーNo.1129「特定一般用医薬品等購入費を支払ったとき（医療費控除の特例）」（令和8年4月1日現在法令等）を2026-12-15に開いて要件を確認した。"
+ },
+ {
+  "sourceId": "cao-machinery-orders-2026-10",
+  "provider": "内閣府経済社会総合研究所",
+  "url": "https://www.esri.cao.go.jp/jp/stat/juchu/2026/2610juchu.html",
+  "isPrimary": true,
+  "claims": [
+   "機械受注統計調査2026年10月実績で、船舶・電力を除く民需は1兆717億円、前月比0.5%増（2か月ぶり増加）。受注総額は4兆3,749億円で同8.2%増、官公需は5,164億円で同48.1%増",
+   "製造業は5,353億円で前月比2.2%減、非製造業（船舶・電力を除く）は5,454億円で同0.3%減。3か月移動平均は1.7%増、10〜12月見通し（船舶・電力を除く民需）は前期比4.3%増。基調判断は「持ち直しの動きがみられる」に据え置き"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "monthly",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "2026年12月16日公表。結果の概要と統計表（2610juchu-1.csv）で数値を確認した。"
+ },
+ {
+  "sourceId": "meti-tertiary-activity-2026-10",
+  "provider": "経済産業省",
+  "url": "https://www.meti.go.jp/statistics/tyo/sanzi/result-1.html",
+  "isPrimary": true,
+  "claims": [
+   "第3次産業活動指数2026年10月分の総合は106.8（季節調整済み）で前月比1.1%上昇し、3か月ぶりの上昇。原指数は106.4で前年同月比0.5%上昇。基調判断は「足踏みがみられる」に据え置き",
+   "広義対個人サービスは107.2で前月比0.8%上昇、広義対事業所サービスは106.3で同0.9%上昇。大分類10業種中8業種が上昇し、金融業，保険業は2.8%上昇、電気・ガス・熱供給・水道業は7.0%上昇、卸売業は2.3%上昇。不動産業は0.7%低下、事業者向け関連サービスは0.1%低下"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "30d",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "2026年12月16日公表。経済産業省の結果概要で数値を確認した。"
+ },
+ {
+  "sourceId": "mhlw-asbestos-benefits-fy2025-final",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_77981.html",
+  "isPrimary": true,
+  "claims": [
+   "令和7年度確定値で、労災保険給付（肺がん・中皮腫・良性石綿胸水・びまん性胸膜肥厚）の請求は1,785件（前年度比256件増、16.7%増）、決定は1,616件（同267件増、19.8%増）、うち支給決定は1,346件（同206件増、18.1%増）。石綿肺の支給決定は50件（同21件減、29.6%減）",
+   "特別遺族給付金は請求388件（前年度比11件増、2.9%増）、決定270件（同71件減、20.8%減）、うち支給決定133件（同105件減、44.1%減）。速報値は2026年6月17日に公表済みで、今回は確定値"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "統計の独自要約と出典リンクのみ",
+  "notes": "2026年12月16日公表。令和7年度の請求・決定状況の確定値。"
+ },
+ {
+  "sourceId": "soumu-resident-tax",
+  "provider": "総務省",
+  "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_06.html",
+  "isPrimary": true,
+  "claims": [
+   "個人住民税は前年（1月1日から12月31日）の所得をもとに算定され、その年の1月1日時点で住所がある自治体が課税する。所得割の税率は10%（道府県民税4%・市町村民税6%。政令指定都市では道府県民税2%・市民税8%）",
+   "均等割は年額4,000円（道府県民税1,000円・市町村民税3,000円）。住民税の基礎控除は最高43万円で、所得税の基礎控除より低く設定されている"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "総務省「個人住民税」の制度説明ページで税率・均等割・計算の流れを確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "soumu-forest-environment-tax",
+  "provider": "総務省",
+  "url": "https://www.soumu.go.jp/main_sosiki/jichi_zeisei/czaisei/czaisei_seido/150790_18.html",
+  "isPrimary": true,
+  "claims": [
+   "森林環境税は国税で、2024（令和6）年度から個人住民税の均等割と併せて年額1,000円が徴収される"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "総務省「森林環境税及び森林環境譲与税」のページで徴収開始年度と金額を確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "hamamatsu-resident-tax-special-collection",
+  "provider": "浜松市",
+  "url": "https://www.city.hamamatsu.shizuoka.jp/shiminze/zei/kyuyotokutyounotetuduki.html",
+  "isPrimary": true,
+  "claims": [
+   "給与からの特別徴収は6月分から翌年5月分までの毎月の給与から年税額を差し引く方法で、普通徴収の納期限は年4回ある",
+   "1月1日から4月30日までの間に退職した場合は5月分までの未徴収税額を原則として給与または退職手当等から一括徴収し、6月1日から12月31日までの間に退職した場合は本人の申出があれば一括徴収できる"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "浜松市「特別徴収に関する手続き」（2026年9月28日更新）で特別徴収の期間と退職時の扱いを確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "kamakura-resident-tax-retirement-faq",
+  "provider": "鎌倉市",
+  "url": "https://www.city.kamakura.kanagawa.jp/qa/zeikin/juuminzei/shiminzei01-650-020-001n.html",
+  "isPrimary": true,
+  "claims": [
+   "退職した日が6月から12月までの場合は未徴収税額を普通徴収（納付書払いまたは口座振替）とするか、本人の申出により一括徴収する。退職した日が1月から4月までの場合は本人の申出がなくても一括徴収する"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "鎌倉市の公式FAQ（2026年3月12日更新）で退職時期による未徴収税額の徴収方法を確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "cfa-child-rearing-support-levy",
+  "provider": "こども家庭庁",
+  "url": "https://www.cfa.go.jp/policies/kodomokosodateshienkinseido",
+  "isPrimary": true,
+  "claims": [
+   "子ども・子育て支援金は医療保険料とあわせて徴収され、被用者保険では令和8年4月保険料（5月に給与天引き）から拠出する。支援金額（月額）は標準報酬月額×支援金率で、令和8年度の一律の支援金率は0.23%",
+   "支援金額の半分は企業が負担するため、本人の月額は標準報酬月額に0.0023を乗じた金額の半分になる。国民健康保険は市町村の条例、後期高齢者医療制度は広域連合の条例に基づき決まり、いずれも令和8年4月分から拠出する"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "こども家庭庁「子ども・子育て支援金制度について」で支援金率・計算方法・開始時期を確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "kyoukaikenpo-long-term-care-rate",
+  "provider": "全国健康保険協会",
+  "url": "https://www.kyoukaikenpo.or.jp/about/business/insurance_rate/002/index.html",
+  "isPrimary": true,
+  "claims": [
+   "協会けんぽの介護保険料率は令和8年3月分から1.62%（令和7年3月分からは1.59%）で、介護保険料率は毎年度見直される",
+   "40歳から64歳までの介護保険第2号被保険者に該当する方の健康保険料率は、医療にかかる保険料率に介護保険料率を加えたものになる"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "協会けんぽ「協会けんぽの介護保険料率について」で料率の推移と見直しの仕組みを確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "nenkin-pension-deduction-faq",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/section/faq/jukyu/seido/kyotsu/tenbiki/20140421-03.html",
+  "isPrimary": true,
+  "claims": [
+   "介護保険料が年金から特別徴収されるのは、65歳以上の方のうち、老齢もしくは退職、障害または死亡を支給事由とする年金を受給している方であって、年間の受給額が18万円以上の方"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "日本年金機構のQ&A（2025年9月1日更新）で年金からの特別徴収の対象条件を確認した（2026年12月16日）。"
+ },
+ {
+  "sourceId": "nagoya-long-term-care-category2",
+  "provider": "名古屋市",
+  "url": "https://www.kaigo-wel.city.nagoya.jp/view/kaigo/seido/hokenryou/second.html",
+  "isPrimary": true,
+  "claims": [
+   "40歳から64歳までの第2号被保険者は、医療保険分の保険料に介護保険分の保険料をあわせて支払う。健康保険や共済組合への加入者は給与額に応じて決まり、半額は事業主が負担する",
+   "被扶養者の保険料は40歳から64歳の被保険者で分担して納付するため、被扶養者が個別に納める必要はない。国民健康保険加入者は世帯主が世帯員の分も合わせて納付する"
+  ],
+  "checkedAt": "2026-12-16",
+  "updateFrequency": "yearly",
+  "republication": "制度の独自要約と出典リンクのみ",
+  "notes": "名古屋市「第2号被保険者の保険料」で第2号被保険者の負担方法を確認した（2026年12月16日）。"
  }
 ]
