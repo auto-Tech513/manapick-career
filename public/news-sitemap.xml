@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/machinery-orders-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>機械受注10月、船舶・電力を除く民需は1兆717億円で2か月ぶり増加——前月比0.5％増、10〜12月見通しは前期比4.3％増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/asbestos-compensation-fy2025-final/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>石綿疾病の労災請求、令和7年度は1,785件に増えた——確定値で前年度比16.7％増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/tertiary-industry-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-16</news:publication_date>
+      <news:title>第3次産業活動指数、10月は106.8で3か月ぶり上昇——前月比1.1％増、10業種中8業種が上昇も基調判断は「足踏み」据え置き</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/nta-corporate-tax-audit-fy2025/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-15</news:publication_date>
       <news:title>特殊詐欺は2万7,832件で過去最多、刑法犯は77万件超え——令和8年版犯罪白書、詐欺全体も前年比26.5％増</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/reform-renovation-survey-fy2026-q2/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>リフォーム受注4兆8,842億円、7.4％増の裏で住宅は25.4％減——非住宅が21.1％増と市場を押し上げた第2四半期</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/real-estate-price-index-august-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>住宅価格は8月に1.9％下落、マンションだけは0.2％上昇——不動産価格指数、住宅地は4.1％減と内訳で明暗</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/long-term-care-insurance-september-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-14</news:publication_date>
-      <news:title>要介護認定は747.3万人、給付費は1兆234億円——介護保険の暫定月報は「いつの数字か」の混在に注意</news:title>
     </news:news>
   </url>
 </urlset>
