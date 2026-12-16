@@ -387,6 +387,12 @@ h1 mark,h1 span{background:none!important;color:var(--ink)!important;text-shadow
   .foot-net{padding-top:28px}
   .foot-note{margin-top:20px}
 }
+/* 幅360pxではヘッダー内訳（ロゴ178＋間隔8＋アクション120＋間隔8＋ボタン44＝372px）が受け側を超え、
+   メニューボタン右端が12pxはみ出していた（2026-12-16実測）。374px以下でのみ間隔と左右余白を詰めて
+   合計−16pxとし、ボタン右端を356pxに収める。ボタン44px・リンク構成は不変（デザイン改善 2026-12-16） */
+@media(max-width:374px){
+  .mp-header-inner{padding:0 10px;gap:4px}
+}
 
 /* ============================================================
    一覧ページ共通（T2）：パンくず／ページヘッダー／セクション見出し／乗り換え

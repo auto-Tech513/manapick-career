@@ -58,4 +58,15 @@
   /* 設計の SP では、基準線の説明（margin-left:-50%）が左端の「0」に重なっていた（参照モックの 390/375/360 で実測）。
      重ならないよう SP だけ負の余白を外し、0 と最大値の間に置く */
   .data-room-detail .ce-fig .axis span:nth-child(2) { margin-left: 0; }
+  /* 分野別表が表示枠361pxに対し391pxあり、最終列が30px分隠れていた（2026-12-16実測）。
+     SP のみセル横余白を 12px→8px に詰めて枠内に収める。数値・表記・文字サイズは不変（デザイン改善 2026-12-16） */
+  .data-room-detail table.t th,
+  .data-room-detail table.t td { padding: 11px 8px; }
+}
+@media (max-width: 379px) {
+  /* 379px以下では表示枠がさらに狭く（375pxで346px・360pxで331px）、8px余白でも表351pxが
+     5〜20pxはみ出すため、セル横余白を6pxまで詰めて枠内に収める。
+     数値・表記・文字サイズは不変（デザイン改善 2026-12-16） */
+  .data-room-detail table.t th,
+  .data-room-detail table.t td { padding: 11px 6px; }
 }

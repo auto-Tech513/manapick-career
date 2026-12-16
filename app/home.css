@@ -869,6 +869,9 @@
     padding-right: 16px;
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
+    /* 横スクロールの続きがあることを右端フェードで示す（デザイン改善 2026-12-16） */
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
   }
   .town-quick::-webkit-scrollbar {
     display: none;
@@ -945,6 +948,9 @@
     overflow-x: auto;
     scrollbar-width: none;
     max-width: 100%;
+    /* 横スクロールの続きがあることを右端フェードで示す（デザイン改善 2026-12-16） */
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent);
   }
   .filt::-webkit-scrollbar {
     display: none;
