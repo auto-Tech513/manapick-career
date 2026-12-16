@@ -13172,5 +13172,201 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "resident-tax-guide",
+  "claims": [
+   {
+    "claimId": "resident-tax-previous-year",
+    "text": "住民税は前年（1月1日から12月31日）の所得をもとに算定され、その年の1月1日時点で住所がある自治体が課税する。",
+    "sourceIds": [
+     "soumu-resident-tax"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-rate",
+    "text": "住民税の所得割の税率は10%で、内訳は道府県民税4%と市町村民税6%（政令指定都市では道府県民税2%と市民税8%）である。",
+    "sourceIds": [
+     "soumu-resident-tax"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-per-capita",
+    "text": "住民税の均等割は年額4,000円で、内訳は道府県民税1,000円と市町村民税3,000円である。",
+    "sourceIds": [
+     "soumu-resident-tax"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-basic-deduction",
+    "text": "住民税の基礎控除は最高43万円で、所得税の基礎控除より低く設定されている。",
+    "sourceIds": [
+     "soumu-resident-tax"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-forest-levy",
+    "text": "森林環境税は令和6年度から、個人住民税の均等割と併せて年額1,000円が徴収される。",
+    "sourceIds": [
+     "soumu-forest-environment-tax"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-special-collection-period",
+    "text": "給与所得者の住民税の特別徴収は、6月分から翌年5月分までの毎月の給与から年税額を差し引く方法である。",
+    "sourceIds": [
+     "hamamatsu-resident-tax-special-collection"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "resident-tax-retirement",
+    "text": "退職した日が1月から4月までの場合は未徴収税額を一括徴収し、6月から12月までの場合は普通徴収または本人の申出による一括徴収になる。",
+    "sourceIds": [
+     "kamakura-resident-tax-retirement-faq",
+     "hamamatsu-resident-tax-special-collection"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "child-rearing-support-levy-guide",
+  "claims": [
+   {
+    "claimId": "child-levy-start",
+    "text": "子ども・子育て支援金は令和8年4月分から、加入する医療保険の保険料とあわせて徴収される。",
+    "sourceIds": [
+     "cfa-child-rearing-support-levy"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-levy-rate",
+    "text": "被用者保険の支援金額（月額）は標準報酬月額×支援金率で、令和8年度の一律の支援金率は0.23%である。",
+    "sourceIds": [
+     "cfa-child-rearing-support-levy"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-levy-half",
+    "text": "支援金額の半分は企業が負担し、本人の月額は標準報酬月額に0.0023を乗じた金額の半分になる。",
+    "sourceIds": [
+     "cfa-child-rearing-support-levy"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-levy-employee-start",
+    "text": "被用者保険では令和8年4月保険料（5月に給与天引き）から支援金を拠出する。",
+    "sourceIds": [
+     "cfa-child-rearing-support-levy"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-levy-other-systems",
+    "text": "国民健康保険の支援金額は市町村の条例、後期高齢者医療制度の支援金額は広域連合の条例に基づき決まり、いずれも令和8年4月分から拠出する。",
+    "sourceIds": [
+     "cfa-child-rearing-support-levy"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "long-term-care-insurance-premium-guide",
+  "claims": [
+   {
+    "claimId": "ltc-categories",
+    "text": "介護保険の被保険者は、65歳以上の第1号被保険者と、40歳以上65歳未満の医療保険加入者である第2号被保険者に分かれる。",
+    "sourceIds": [
+     "nagoya-long-term-care-category2"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ltc-category2-collection",
+    "text": "第2号被保険者の介護保険料は医療保険分の保険料にあわせて支払い、健康保険では給与額に応じて決まり、半額は事業主が負担する。",
+    "sourceIds": [
+     "nagoya-long-term-care-category2"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ltc-kyoukai-rate",
+    "text": "協会けんぽの介護保険料率は令和8年3月分から1.62%で、令和7年3月分からは1.59%だった。",
+    "sourceIds": [
+     "kyoukaikenpo-long-term-care-rate"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ltc-rate-review",
+    "text": "介護保険料率は毎年度見直され、40歳から64歳までの第2号被保険者の健康保険料率は医療分に介護保険料率を加えたものになる。",
+    "sourceIds": [
+     "kyoukaikenpo-long-term-care-rate"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "ltc-pension-deduction",
+    "text": "65歳以上の介護保険料は、老齢・障害・遺族年金を受給し年間の受給額が18万円以上の人が年金から特別徴収される。",
+    "sourceIds": [
+     "nenkin-pension-deduction-faq"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ltc-dependent",
+    "text": "健康保険の被扶養者の介護保険料は、40歳から64歳の被保険者で分担して納付するため、被扶養者が個別に納める必要はない。",
+    "sourceIds": [
+     "nagoya-long-term-care-category2"
+    ],
+    "lastCheckedAt": "2026-12-16",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]
