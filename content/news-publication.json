@@ -786,7 +786,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-01",
       "reviewEvidence": "git:0228e7041daa345981d40b3b5fd699c94fd88d52",
-      "contentSha256": "28890d2885b4cd9f99b1b786b57fe268c114f8fd8f8c2b7c877f10728cb4fad2"
+      "contentSha256": "040c0d4ac38e37c7a16617a6d91f21f096432cfccd2296fe08b18c29f8e0f446"
     },
     {
       "slug": "job-openings-september-2026",
@@ -799,7 +799,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-01",
       "reviewEvidence": "git:d67195829658c03496aee086844013024375a338",
-      "contentSha256": "9af5837e321c55515632d43f85b11e29d24d708f81e3e743ab4f89346cdade5d"
+      "contentSha256": "9edf03713f3aeb044b9c5ccfcf9e89ee093d253dd246bb4ab9b27ab547830f30"
     },
     {
       "slug": "labor-economics-whitepaper-2026",
@@ -2139,6 +2139,45 @@
       "reviewedByHumanAt": "2026-12-16",
       "reviewEvidence": "git:7ce1b7bf6c1b4a6310e3260bfafc1e8af4c1d8b1",
       "contentSha256": "a5a2ea71f93b3e7b1078ff8a5698df8fc5910169c42d8c55efae183f6f7df47a"
+    },
+    {
+      "slug": "school-basic-survey-fy2026-final",
+      "createdAt": "2026-12-17",
+      "status": "published",
+      "primarySourceId": "mext-school-basic-survey-fy2026",
+      "sourcePublishedAt": "2026-12-16",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-17",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "736a8fcf8f79e1027d2d362370474de3214efa5974ef4edc14d4acac1a8838ee"
+    },
+    {
+      "slug": "trade-statistics-november-2026",
+      "createdAt": "2026-12-17",
+      "status": "published",
+      "primarySourceId": "mof-trade-statistics-2026-11",
+      "sourcePublishedAt": "2026-12-16",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-17",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "6d00c1756db0a7e5ee0aa14a3ad2f73d71faa222485d85514bbc3280f7afed85"
+    },
+    {
+      "slug": "regional-banks-results-september-2026",
+      "createdAt": "2026-12-17",
+      "status": "published",
+      "primarySourceId": "fsa-regional-banks-results-2026-09",
+      "sourcePublishedAt": "2026-12-15",
+      "publishedAt": "2026-12-17",
+      "reviewedAt": "2026-12-17",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-17",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "f1876227832c1ad4a6e76b567d5a902f43387727925ce4722c7257fc2282ea96"
     }
   ]
 }

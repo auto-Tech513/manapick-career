@@ -13368,5 +13368,140 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "child-allowance-guide",
+  "claims": [
+   {
+    "claimId": "ca-target",
+    "text": "児童手当は、高校生年代まで（18歳に達する日以後の最初の3月31日まで）の児童を養育している人に支給され、所得制限はない。",
+    "sourceIds": [
+     "cfa-child-allowance"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ca-amount",
+    "text": "児童手当の支給額は児童1人あたり月額で、3歳未満が15,000円、3歳以上高校生年代までが10,000円、第3子以降は年齢を問わず30,000円である。",
+    "sourceIds": [
+     "cfa-child-allowance"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ca-schedule",
+    "text": "児童手当は毎年2月・4月・6月・8月・10月・12月の偶数月に、それぞれの前月分までの2か月分が支給される。",
+    "sourceIds": [
+     "cfa-child-allowance"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "ca-application",
+    "text": "出生や転入のときは現住所の市区町村への認定請求が必要で、原則は申請した月の翌月分からの支給だが、異動日の翌日から15日以内に申請すれば申請月分から支給される。",
+    "sourceIds": [
+     "cfa-child-allowance"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "housing-security-benefit-guide",
+  "claims": [
+   {
+    "claimId": "hsb-target",
+    "text": "住居確保給付金は、離職・廃業後2年以内の主たる生計維持者、または本人の責任・都合によらず収入を得る機会が離職・廃業と同程度まで減少した人を対象に、家賃相当額を支給する制度である。",
+    "sourceIds": [
+     "mhlw-housing-security-benefit"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "hsb-requirements",
+    "text": "収入要件は申請月の世帯収入合計額が基準額と家賃額（上限あり）の合計以下であること、資産要件は世帯の預貯金合計額が基準額の6月分（100万円を超えない額）以下であることである。",
+    "sourceIds": [
+     "mhlw-housing-security-benefit"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "hsb-period",
+    "text": "住居確保給付金の支給期間は原則3か月で、延長は2回まで、最長9か月間であり、給付金は自治体から賃貸人や不動産仲介業者等へ直接支払われる。",
+    "sourceIds": [
+     "mhlw-housing-security-benefit"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "hsb-jobsearch",
+    "text": "受給中は求職活動が要件で、自立相談支援機関の面接を月4回以上、ハローワークでの職業相談を月2回以上、企業等への応募を週1回以上行うことが示されている。",
+    "sourceIds": [
+     "mhlw-housing-security-benefit"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "scholarship-and-study-support-guide",
+  "claims": [
+   {
+    "claimId": "sss-structure",
+    "text": "高等教育の修学支援新制度は、大学・短期大学・高等専門学校（4・5年）・専門学校の学生を対象に、授業料・入学金の減免と返還不要の給付型奨学金を組み合わせた制度で、支援には申請が必要である。",
+    "sourceIds": [
+     "mext-study-support-system"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "sss-categories",
+    "text": "支援区分は第1区分（年収目安約270万円まで）で上限額まで、第2区分（約300万円まで）で上限額の3分の2、第3区分（約380万円まで）で3分の1、第4区分（約600万円まで）で4分の1等が支援され、年収目安は世帯構成等により異なる。",
+    "sourceIds": [
+     "mext-study-support-system"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "sss-caps",
+    "text": "授業料等減免の上限額（年額）は、大学では国公立が入学金28万円・授業料54万円、私立が入学金26万円・授業料70万円である。",
+    "sourceIds": [
+     "mext-study-support-system"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "sss-large-family",
+    "text": "扶養する子供が3人以上の多子世帯に属する学生は、所得制限なく上限額までの授業料・入学金の減免を受けられる。",
+    "sourceIds": [
+     "mext-study-support-system"
+    ],
+    "lastCheckedAt": "2026-12-17",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
