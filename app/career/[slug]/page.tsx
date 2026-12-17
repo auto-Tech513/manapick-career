@@ -1,6 +1,6 @@
 import { WorkDepth, FitDepth, QualificationDepth, EmployerDepth } from '@/components/CareerDepth';
 import { ShareKit } from "@/components/ShareKit";
-import { careerDossierBySlug, careerEvidenceById, careerPublishedAtBySlug } from '@/lib/career-dossiers';
+import { careerDossierBySlug, careerEvidenceById, careerPublishedAtBySlug, careerUpdatedAtBySlug } from '@/lib/career-dossiers';
 import claimComparisons from "@/content/claim-verification.json";
 import networkMap from "@/content/network-map-shared.json";
 import { TransferCards, type TransferCard } from "@/components/TransferCards";
@@ -42,7 +42,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const job = publishedJobs.find((item) => item.slug === slug);
   const professional=profiles.items.find(item=>item.slug===slug);
   const dossierSummary=careerDossierBySlug.get(slug)?.summary;
-  if(professional){const title=`${professional.name}の仕事内容・資格・平均年収・日本企業の例`;const description=metaDescription(`${dossierSummary ?? professional.summary}仕事内容、向いている人、資格の位置づけ、日本企業の公式職種例を、出典とともに確認できます。`);const image=articleOgUrl('career',slug,`${professional.name}|${professional.researchedAt}|professional-v1`);return {title,description,alternates:{canonical:`/career/${slug}/`, types: { "application/rss+xml": "/feed.xml" }},openGraph:{title,description,url:absoluteUrl(`/career/${slug}/`),type:'article',locale:'ja_JP',modifiedTime:professional.researchedAt,images:[{url:image,width:1200,height:675,alt:title}]},twitter:{card:'summary_large_image',title,description,images:[image]}};}
+  if(professional){const title=`${professional.name}の仕事内容・資格・平均年収・日本企業の例`;const description=metaDescription(`${dossierSummary ?? professional.summary}仕事内容、向いている人、資格の位置づけ、日本企業の公式職種例を、出典とともに確認できます。`);const image=articleOgUrl('career',slug,`${professional.name}|${professional.researchedAt}|professional-v1`);return {title,description,alternates:{canonical:`/career/${slug}/`, types: { "application/rss+xml": "/feed.xml" }},openGraph:{title,description,url:absoluteUrl(`/career/${slug}/`),type:'article',locale:'ja_JP',modifiedTime:careerUpdatedAtBySlug.get(slug) ?? professional.researchedAt,images:[{url:image,width:1200,height:675,alt:title}]},twitter:{card:'summary_large_image',title,description,images:[image]}};}
   if (!job) return {};
   const title = `${job.name}の仕事内容・向いている人・資格・日本企業の例`;
   const description = dossierSummary ? metaDescription(`${dossierSummary}仕事内容、向いている人、資格の位置づけ、日本企業の公式職種例を、出典とともに確認できます。`) : `${job.name}は何をする仕事か。具体的な業務と成果物、作業から考える相性、資格の位置づけ、日本企業の公式職種例を、出典とともにcareer内で読めます。`;
@@ -58,7 +58,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       type: "article",
       siteName: "manapick career",
       locale: "ja_JP",
-      modifiedTime: careerDossierBySlug.get(slug)?.researchedAt ?? job.checkedAt,
+      modifiedTime: careerUpdatedAtBySlug.get(slug) ?? careerDossierBySlug.get(slug)?.researchedAt ?? job.checkedAt,
       images: [{ url: image, width: 1200, height: 675, alt: `${job.name}の仕事内容・違い・転職準備` }],
     },
     twitter: { card: "summary_large_image", title, description, images: [image] },
@@ -134,7 +134,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
         url,
         image: articleOgUrl("career", job.slug, `${job.name}|${job.checkedAt}|career-depth-v2`),
         ...(publishedAt ? { datePublished: publishedAt } : {}),
-        dateModified: dossier.researchedAt,
+        dateModified: careerUpdatedAtBySlug.get(slug) ?? dossier.researchedAt,
         inLanguage: "ja-JP",
         author: { "@type": "Organization", name: job.author, url: absoluteUrl("/operator/") },
         editor: { "@type": "Organization", name: job.editor, url: absoluteUrl("/operator/") },

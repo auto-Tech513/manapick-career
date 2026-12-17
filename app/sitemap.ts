@@ -7,6 +7,7 @@ import { employerCategories } from "@/lib/employers";
 import { guideTopics, topicForCategory } from "@/lib/guide-topics";
 import { absoluteUrl } from "@/lib/site";
 import profiles from '@/content/professional-careers.json';
+import { careerUpdatedAtBySlug } from "@/lib/career-dossiers";
 import { publishedDataArticles } from "@/lib/data-room";
 import { careerShopPolicy } from "@/content/shop-products";
 export const dynamic="force-static";
@@ -84,8 +85,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: absoluteUrl(`/occupation/${occupation.catalogId}/`),
       lastModified: new Date(publishedOccupationRecord(occupation.catalogId)?.reviewedByHumanAt ?? occupationCatalogSource.datasetUpdatedAt),
     })),
-    ...profiles.items.map(job=>({url:absoluteUrl(`/career/${job.slug}/`),lastModified:new Date(job.researchedAt)})),
-    ...publishedJobs.map((job) => ({ url: absoluteUrl(`/career/${job.slug}/`), lastModified: new Date(latest(job.checkedAt, ...profiles.items.map(item=>item.researchedAt))!) })),
+    ...profiles.items.map(job=>({url:absoluteUrl(`/career/${job.slug}/`),lastModified:new Date(careerUpdatedAtBySlug.get(job.slug) ?? job.researchedAt)})),
+    ...publishedJobs.map((job) => ({ url: absoluteUrl(`/career/${job.slug}/`), lastModified: new Date(careerUpdatedAtBySlug.get(job.slug) ?? latest(job.checkedAt, ...profiles.items.map(item=>item.researchedAt))!) })),
     ...guides.map((guide) => ({ url: absoluteUrl(`/guide/${guide.slug}/`), lastModified: new Date(guide.checkedAt) })),
     ...newsItems.map((x) => ({ url: absoluteUrl(`/news/${x.slug}/`), lastModified: new Date(newsModifiedAt(x)) })),
     // ニュースの分類ページ（A-1、2026-12-06）。lastModified はその分類の記事の最新 newsModifiedAt を使う。
