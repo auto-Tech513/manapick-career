@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { BookmarkPlus, BriefcaseBusiness, Copy, Mail, MessageCircle, MessagesSquare, Send, Share2, Sparkles } from "lucide-react";
+import { readPoints, recordShare, reportEarnings, writePoints } from "@/lib/points";
 
 type ShareKind = "news" | "guide" | "page";
 
@@ -30,10 +31,24 @@ export function ShareKit({ title, summary, url, kind }: { title: string; summary
   const linkedinHref = `https://www.linkedin.com/sharing/share-offsite/?${new URLSearchParams({ url: trackedUrl(url, "linkedin", kind) }).toString()}`;
   const mailHref = `mailto:?${new URLSearchParams({ subject: title, body: `${title}\n\n${compact(summary)}\n\n${trackedUrl(url, "email", kind)}` }).toString()}`;
 
+  // 共有ポイント（指示229）の接続：共有の操作を発火点として lib/points.ts の
+  // recordShare を呼ぶ。同じ記事への二重付与防止は lib 側の記録
+  // （sharedArticles）が担うため、ここでは記事ID（URLのパス）を渡すだけにする。
+  // 外部サービスへのリンクはクリック時点で付与し、遷移先で共有が完了したかは
+  // 追わない。コピーとスマホ共有は、成功したときだけ付与する。
+  const articleId = (() => { try { return new URL(url).pathname; } catch { return url; } })();
+  const grantShare = () => {
+    const result = recordShare(readPoints(), articleId);
+    if (result.earnings.length === 0) return;
+    writePoints(result.state);
+    reportEarnings(result.earnings, result.state.balance);
+  };
+
   const copy = async () => {
     try {
       await navigator.clipboard.writeText(copyText);
       setCopied(true);
+      grantShare();
       window.setTimeout(() => setCopied(false), 1800);
     } catch {
       setCopied(false);
@@ -42,20 +57,20 @@ export function ShareKit({ title, summary, url, kind }: { title: string; summary
 
   const nativeShare = async () => {
     if (!navigator.share) return copy();
-    try { await navigator.share({ title, text: compact(summary), url: trackedUrl(url, "native", kind) }); } catch { /* user cancellation */ }
+    try { await navigator.share({ title, text: compact(summary), url: trackedUrl(url, "native", kind) }); grantShare(); } catch { /* user cancellation */ }
   };
 
   return <section className="career-share-kit" aria-label="この記事を共有">
     <div className="career-share-copy"><span>SHARE</span><strong>この記事を共有する</strong><p>内容を変えず、計測用URLだけを付けます。</p></div>
     <div className="career-share-actions">
-      <a href={xHref} target="_blank" rel="noopener noreferrer" aria-label="Xで共有"><Send aria-hidden="true" /><span>X</span></a>
-      <a href={threadsHref} target="_blank" rel="noopener noreferrer" aria-label="Threadsで共有"><MessageCircle aria-hidden="true" /><span>Threads</span></a>
-      <a href={blueskyHref} target="_blank" rel="noopener noreferrer" aria-label="Blueskyで共有"><Sparkles aria-hidden="true" /><span>Bluesky</span></a>
-      <a href={lineHref} target="_blank" rel="noopener noreferrer" aria-label="LINEで共有"><MessagesSquare aria-hidden="true" /><span>LINE</span></a>
-      <a href={hatenaHref} target="_blank" rel="noopener noreferrer" aria-label="はてなブックマークへ保存"><BookmarkPlus aria-hidden="true" /><span>はてブ</span></a>
-      <a href={linkedinHref} target="_blank" rel="noopener noreferrer" aria-label="LinkedInで共有"><BriefcaseBusiness aria-hidden="true" /><span>LinkedIn</span></a>
+      <a href={xHref} target="_blank" rel="noopener noreferrer" aria-label="Xで共有" onClick={grantShare}><Send aria-hidden="true" /><span>X</span></a>
+      <a href={threadsHref} target="_blank" rel="noopener noreferrer" aria-label="Threadsで共有" onClick={grantShare}><MessageCircle aria-hidden="true" /><span>Threads</span></a>
+      <a href={blueskyHref} target="_blank" rel="noopener noreferrer" aria-label="Blueskyで共有" onClick={grantShare}><Sparkles aria-hidden="true" /><span>Bluesky</span></a>
+      <a href={lineHref} target="_blank" rel="noopener noreferrer" aria-label="LINEで共有" onClick={grantShare}><MessagesSquare aria-hidden="true" /><span>LINE</span></a>
+      <a href={hatenaHref} target="_blank" rel="noopener noreferrer" aria-label="はてなブックマークへ保存" onClick={grantShare}><BookmarkPlus aria-hidden="true" /><span>はてブ</span></a>
+      <a href={linkedinHref} target="_blank" rel="noopener noreferrer" aria-label="LinkedInで共有" onClick={grantShare}><BriefcaseBusiness aria-hidden="true" /><span>LinkedIn</span></a>
       {/* mailto: を静的な href に置くと Cloudflare のメール難読化で /cdn-cgi/l/email-protection に書き換わるため、押したときに開く */}
-      <button type="button" aria-label="メールで共有" onClick={() => { window.location.href = mailHref; }}><Mail aria-hidden="true" /><span>メール</span></button>
+      <button type="button" aria-label="メールで共有" onClick={() => { grantShare(); window.location.href = mailHref; }}><Mail aria-hidden="true" /><span>メール</span></button>
       <button type="button" onClick={copy}><Copy aria-hidden="true" /><span>{copied ? "コピー済み" : "コピー"}</span></button>
       <button className="career-share-native" type="button" onClick={nativeShare}><Share2 aria-hidden="true" /><span>スマホ共有</span></button>
     </div>
