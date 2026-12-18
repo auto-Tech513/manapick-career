@@ -11,6 +11,7 @@ import { guides } from "@/content/editorial";
 import { guideTopics, topicForCategory, type GuideTopicId } from "@/lib/guide-topics";
 import { absoluteUrl, pageOgUrl } from "@/lib/site";
 import { sentencesWithin } from "@/lib/meta-description";
+import "../../../employers/employers.css";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return guideTopics.map((topic) => ({ key: topic.id })); }
@@ -109,6 +110,7 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ key
   if (!topic) notFound();
   const list = topicGuides(topic.id);
   const latest = latestCheck(list);
+  const siblings = guideTopics.filter((item) => item.id !== topic.id).map((item) => ({ ...item, count: topicGuides(item.id).length }));
   const url = absoluteUrl(`/guide/topic/${topic.id}/`);
   const lead = `${topic.description}。このテーマでは、${list.slice(0, 3).map((guide) => guide.title).join("・")}など${list.length}本のガイドを公開しています。いずれも公式出典を確認し、確認日を表示しています（最新の確認日は${latest}）。各ガイドは、要点、本文、確認に使った出典の順で読めます。`;
   const graph = { "@context": "https://schema.org", "@graph": [
@@ -126,6 +128,10 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ key
     </header>
     <div className="article-grid">{list.map((guide) => <GuideTopicCard key={guide.slug} guide={guide} />)}</div>
     <PrOffers pathname={`/guide/topic/${topic.id}/`} />
+    <nav aria-label="他のテーマのガイド" className="employers-siblings">
+      <div className="sh"><div><p className="sh-k">TOPICS — テーマ</p><h2 className="phrase-breaks"><PhraseText text="他のテーマのガイド" /></h2></div></div>
+      <ul>{siblings.map((item) => <li key={item.id}><Link href={`/guide/topic/${item.id}/`}>{item.label}<small>{item.count}件</small></Link></li>)}</ul>
+    </nav>
     <AiDeepLinks path={`/guide/topic/${topic.id}/`} />
     <Link className="text-link" href="/guide/">すべてのガイドを見る</Link>
   </div></>;
