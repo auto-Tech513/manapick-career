@@ -10,6 +10,7 @@ import { AiDeepLinks } from "@/components/AiDeepLinks";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareKit } from "@/components/ShareKit";
 import { guideBySlug, guides } from "@/content/editorial";
+import { relatedGuidesFor } from "@/lib/related-selection";
 import { qualificationBundleForSlug } from "@/lib/qualification-bundles";
 import sourceRegistry from "@/content/source-registry.json";
 import { absoluteUrl, articleOgUrl, metaDescription } from "@/lib/site";
@@ -24,7 +25,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   const guide = guideBySlug(slug);
   if (!guide) notFound();
   const sources = sourceRegistry.filter((source) => guide.sourceIds.includes(source.sourceId));
-  const relatedGuides = guides.filter((g) => g.category === guide.category && g.slug !== slug).sort((a, b) => (a.checkedAt < b.checkedAt ? 1 : -1)).slice(0, 3);
+  const relatedGuides = relatedGuidesFor(slug);
   const relatedArticles = { heading: guide.category === "職業の違い" ? "ほかの職業の違いも比べる" : "同じテーマのガイドを読む", links: relatedGuides.map((g) => ({ href: `/guide/${g.slug}/`, title: g.title, meta: `${g.category}・読む・試す目安 約${g.readMinutes}分` })) };
   const url = absoluteUrl(`/guide/${slug}/`);
   const graph = { "@context": "https://schema.org", "@graph": [
