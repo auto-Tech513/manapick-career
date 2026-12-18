@@ -11,7 +11,7 @@ import prLinks from "@/content/pr-links.json";
  */
 export function prOfferAsides(pathname: string): ReactElement[] {
   const offers = prLinks.enabled ? prLinks.items.filter((offer) => offer.placements.includes(pathname)) : [];
-  return offers.map((offer) => <aside className="learning-offer" key={offer.offerId} aria-label={`${offer.provider}のPR情報`}><span>PR</span><div><h2 className="phrase-breaks"><PhraseText text={offer.label} /></h2><p>{offer.description}</p><small>{offer.disclosure}</small><p className="offer-caution">価格・無料体験・給付対象・申込条件は、リンク先の公式表示が最新です。</p></div><a href={offer.url} target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-network={offer.network.includes("Amazon") ? "amazon" : offer.network.includes("楽天") ? "rakuten" : "a8"} data-affiliate-program={offer.provider} data-affiliate-placement="article-pr-offer">詳細と費用を公式ページで確認 <ArrowUpRight aria-hidden="true" /></a></aside>);
+  return offers.map((offer) => <aside className="learning-offer" key={offer.offerId} aria-label={`${offer.provider}のPR情報`}><span>PR</span><div><h2 className="phrase-breaks"><PhraseText text={offer.label} /></h2><p>{offer.description}</p><small>{offer.disclosure}</small><p className="offer-caution">価格・無料体験・給付対象・申込条件は、リンク先の公式表示が最新です。</p></div><a href={offer.url} target="_blank" rel="sponsored nofollow noopener noreferrer" data-affiliate-network={offer.network.includes("Amazon") ? "amazon" : offer.network.includes("楽天") ? "rakuten" : "a8"} data-affiliate-program={offer.provider} data-affiliate-placement="article-pr-offer" data-affiliate-offer={offer.offerId}>詳細と費用を公式ページで確認 <ArrowUpRight aria-hidden="true" /></a></aside>);
 }
 
 export function PrOfferNotice({ pathname }: { pathname: string }) {
