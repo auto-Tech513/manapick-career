@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPageDates: Record<string, string> = {
     "/tools/net-income/": "2026-12-05",
     "/glossary/": "2026-12-06",
+    "/points/": "2026-12-19",
     "/faq/": "2026-12-05",
     "/about-method/": "2026-12-05",
     "/operator/": "2026-12-05",
@@ -48,7 +49,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /shop/ はページに表示している掲載内容の確認日（careerShopPolicy.checkedAt）を使う。
     "/shop/": careerShopPolicy.checkedAt,
   };
-  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/contact/", "/business/", "/all/"];
+  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/contact/", "/business/", "/all/"];
 
   return [
     ...fixed.map((path) => {

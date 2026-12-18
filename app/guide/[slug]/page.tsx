@@ -6,6 +6,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CalendarDays, Clock3 } from "@/components/LucideIcons";
 import { EditorialArticle } from "@/components/EditorialArticle";
+import StampMark from "@/components/StampMark";
 import { AiDeepLinks } from "@/components/AiDeepLinks";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareKit } from "@/components/ShareKit";
@@ -38,6 +39,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     <header className="phead"><p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-GUIDE · {guide.category}</p><h1 className="phrase-breaks"><PhraseText text={guide.title} /></h1><p className="phead-lead phrase-breaks"><PhraseChildren>{guide.summary}</PhraseChildren></p><div className="phead-meta"><span><Clock3 aria-hidden="true" />読む・試す目安 {guide.readMinutes}分</span><span><CalendarDays aria-hidden="true" />公開 {guide.publishedAt}</span><span>確認 {guide.checkedAt}</span></div></header>
     <figure className="article-cover"><img src={articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`)} alt={guide.title} width={1200} height={675} /></figure>
     <EditorialArticle {...guide} pathname={`/guide/${slug}/`} sources={sources} networkLinks={guide.networkLinks} relatedArticles={relatedArticles} bundleNav={qualificationBundleForSlug(slug)} guideFaq={guide.faq} estimateLabel="読む・試す目安"/>
+    {slug === "nisa-guide" ? <div style={{ display: "flex", justifyContent: "center" }}><StampMark stampId="s2" /></div> : null}
     <ShareKit title={guide.title} summary={guide.summary} url={url} kind="guide" />
     {/* メルマガはフッターに1つだけ置く（記事末と重複していた。独立監査 2026-11-18 M2） */}
     <AiDeepLinks path={`/guide/${slug}/`} />
