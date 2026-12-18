@@ -13503,5 +13503,140 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "chutaikyo-guide",
+  "claims": [
+   {
+    "claimId": "ck-premium",
+    "text": "中退共の掛金月額は従業員ごとに5,000円から30,000円の範囲で選択でき、掛金は全額事業主が負担する。短時間労働者については2,000円・3,000円・4,000円の特例掛金月額も選択できる。",
+    "sourceIds": [
+     "mhlw-chutaikyo-system"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ck-structure",
+    "text": "中退共の退職金は、掛金月額と納付月数に応じて定まる額に、運用利回りが予定運用利回りを上回った場合に財政状況により上積みされる付加退職金を合算した額である。",
+    "sourceIds": [
+     "mhlw-chutaikyo-system"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ck-short-period",
+    "text": "中退共では、掛金納付月数が12月未満の場合は退職金は支給されず、12月以上24月未満の場合は掛金相当額を下回る額、24月から42月の場合は掛金相当額、43月以上の場合は掛金相当額を上回る額になる。",
+    "sourceIds": [
+     "mhlw-chutaikyo-amount"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ck-amount-example",
+    "text": "基本退職金額表では、掛金月額10,000円の場合の基本退職金は、納付10年（120月）で1,265,600円、20年（240月）で2,666,600円であり、付加退職金は含まれていない。",
+    "sourceIds": [
+     "mhlw-chutaikyo-amount"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "keiei-safety-kyosai-guide",
+  "claims": [
+   {
+    "claimId": "ks-eligibility",
+    "text": "経営セーフティ共済に加入できるのは、1年以上継続して事業を行っている中小企業者であり、中小企業者に当たるかは業種ごとの資本金の額または常時使用する従業員数で判断する。",
+    "sourceIds": [
+     "smrj-tkyosai-pamphlet"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ks-premium",
+    "text": "経営セーフティ共済の掛金月額は5,000円から200,000円までの範囲で5,000円単位で自由に選択でき、掛金総額が800万円に達するまで積み立てることができる。",
+    "sourceIds": [
+     "smrj-tkyosai-pamphlet"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ks-loan",
+    "text": "取引先事業者が倒産して売掛金債権等が回収困難となった場合、回収困難となった売掛金債権等の額と納付した掛金総額の10倍に相当する額（最高8,000万円）のいずれか少ない額の範囲内で、無担保・無保証人・無利子で共済金の貸付けを受けられる。",
+    "sourceIds": [
+     "smrj-tkyosai-pamphlet"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "ks-tax",
+    "text": "経営セーフティ共済の掛金は、税法上、法人の場合は損金に算入でき、個人事業主の場合は事業所得の必要経費に算入できる。",
+    "sourceIds": [
+     "smrj-tkyosai-pamphlet"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "nisa-guide",
+  "claims": [
+   {
+    "claimId": "nisa-frames",
+    "text": "新しいNISAにはつみたて投資枠（年間投資枠120万円）と成長投資枠（年間投資枠240万円）があり、併用により年間最大360万円まで投資できる。",
+    "sourceIds": [
+     "fsa-nisa-know"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nisa-lifetime",
+    "text": "NISAの非課税保有限度額（総枠）は1,800万円で、うち成長投資枠は1,200万円が上限であり、非課税保有期間は無期限で制度は恒久化されている。",
+    "sourceIds": [
+     "fsa-nisa-know"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nisa-reuse",
+    "text": "NISA口座で保有する商品を売却した場合、翌年以降、売却した商品の簿価（取得金額）の分だけ非課税保有限度額が復活し、再利用することができる。",
+    "sourceIds": [
+     "fsa-nisa-know"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nisa-account",
+    "text": "NISA口座は日本国内に住んでいる18歳以上の人が1人につき1口座のみ開設でき、2027年1月からはつみたて投資枠の年齢要件が撤廃されて0歳から17歳の未成年者も開設できるようになる。",
+    "sourceIds": [
+     "fsa-nisa-know"
+    ],
+    "lastCheckedAt": "2026-12-18",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]

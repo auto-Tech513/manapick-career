@@ -2178,6 +2178,45 @@
       "reviewedByHumanAt": "2026-12-17",
       "reviewEvidence": "git:df2da87e4504af1f51444c1ff459db19bc0c1b66",
       "contentSha256": "f1876227832c1ad4a6e76b567d5a902f43387727925ce4722c7257fc2282ea96"
+    },
+    {
+      "slug": "boj-flow-of-funds-q3-2026",
+      "createdAt": "2026-12-18",
+      "status": "published",
+      "primarySourceId": "boj-flow-of-funds-2026-q3",
+      "sourcePublishedAt": "2026-12-17",
+      "publishedAt": "2026-12-18",
+      "reviewedAt": "2026-12-18",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-18",
+      "reviewEvidence": "git:d6e262641524cced561d1f444159b8d3b08eeb98",
+      "contentSha256": "e6b30b7e508abd823f39b5fa37594e4c51966287d76bf584e06b768d13a02e41"
+    },
+    {
+      "slug": "jftc-price-passthrough-fy2026",
+      "createdAt": "2026-12-18",
+      "status": "published",
+      "primarySourceId": "jftc-price-passthrough-fy2026",
+      "sourcePublishedAt": "2026-12-17",
+      "publishedAt": "2026-12-18",
+      "reviewedAt": "2026-12-18",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-18",
+      "reviewEvidence": "git:d6e262641524cced561d1f444159b8d3b08eeb98",
+      "contentSha256": "10bb39ada94f0ea30b64d54ddffaf80a5f9f8a524e4f54bf8c12d2d2bdeed9a8"
+    },
+    {
+      "slug": "asbestos-workplaces-fy2025",
+      "createdAt": "2026-12-18",
+      "status": "published",
+      "primarySourceId": "mhlw-asbestos-workplaces-fy2025",
+      "sourcePublishedAt": "2026-12-16",
+      "publishedAt": "2026-12-18",
+      "reviewedAt": "2026-12-18",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-18",
+      "reviewEvidence": "git:d6e262641524cced561d1f444159b8d3b08eeb98",
+      "contentSha256": "442d9aef037df004fd6b9be3651ffd36e72c24a9c21d22fba4b00b5461ccd232"
     }
   ]
 }
