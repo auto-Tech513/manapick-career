@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CalendarDays, Clock3 } from "@/components/LucideIcons";
 import { EditorialArticle } from "@/components/EditorialArticle";
+import StampMark from "@/components/StampMark";
 import { JsonLd } from "@/components/JsonLd";
 import { ShareKit } from "@/components/ShareKit";
 import { newsBySlug, newsItems, newsModifiedAt, newsNeedsRefresh } from "@/content/editorial";
@@ -46,6 +47,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
     <figure className="article-cover"><img src={articleOgUrl("news", slug, `${item.title}|${item.publishedAt}|${item.reviewedAt}|${item.checkedAt}`)} alt={item.title} width={1200} height={675} /></figure>
     {newsNeedsRefresh(item) ? <aside className="source-freshness-notice" data-news-archive="true" role="note"><h2 className="phrase-breaks"><PhraseText text="過去の公表資料に基づく記事です" /></h2><p>資料確認日の記録は{item.checkedAt}で、更新確認の期限を過ぎています。最新の発表は下記の公式出典に載っています。</p></aside> : null}
     <EditorialArticle {...item} pathname={`/news/${slug}/`} readMinutes={readMinutes} sources={sources} relatedArticles={relatedArticles}/>
+    {slug === "boj-flow-of-funds-q3-2026" ? <div style={{ display: "flex", justifyContent: "center" }}><StampMark stampId="s1" /></div> : null}
     <ShareKit title={item.title} summary={item.summary} url={url} kind="news" />
     {/* メルマガはフッターに1つだけ置く（記事末と重複していた。独立監査 2026-11-18 M2） */}
     <p className="article-method-note">この記事の数字の読み方と編集方針は<Link href="/about-method/">作成方法・編集方針</Link>にまとめています。</p>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PrOffers } from "@/components/PrOffers";
+import StampMark from "@/components/StampMark";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import Link from "next/link";
 import { NetIncomeSimulator } from "@/components/NetIncomeSimulator";
@@ -56,6 +57,9 @@ export default function NetIncomePage() {
           各職業ページの年収欄からは、その金額を入れた状態でこのシミュレーターを開けます。
         </p>
       </section>
+      <div style={{ display: "flex", justifyContent: "center" }}>
+        <StampMark stampId="s5" />
+      </div>
       <PrOffers pathname="/tools/net-income/" />
     </div>
   );
