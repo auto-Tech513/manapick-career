@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
 import { readPoints, reportEarnings, writePoints } from "@/lib/points";
 import {
@@ -26,6 +27,9 @@ import {
  * インライン指定のみで作る（色は career の金系に合わせた）。
  * 取得は自己申告の押印：タップで即時取得、確認ダイアログなし、対象ごとに1回。
  * 取得後は「取り消す」で戻せる（完了付与は取り消さない）。
+ * 印の下にはポイント画面（/points/）への導線を1行置く（PR #414 の申し送りに
+ * 対する評価チームの判断 2026-12-19。/points/ の被リンク0件の解消）。
+ * StampMark は設置5ページでだけ使われるため、導線はその5ページに各1つ出る。
  */
 export default function StampMark({ stampId }: { stampId: string }) {
   const def = CAREER_STAMPS.find((stamp) => stamp.id === stampId);
@@ -153,6 +157,18 @@ export default function StampMark({ stampId }: { stampId: string }) {
           {message}
         </p>
       ) : null}
+      <Link
+        href="/points/"
+        style={{
+          color: "var(--muted)",
+          fontSize: "0.78rem",
+          fontWeight: 800,
+          textDecoration: "underline",
+          padding: "2px 4px"
+        }}
+      >
+        スタンプとポイントの進捗を見る
+      </Link>
     </div>
   );
 }
