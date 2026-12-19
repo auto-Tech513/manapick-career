@@ -163,7 +163,7 @@ export default async function PremiumProductPage({ params }: Props) {
           決済が終わると<Link href="/premium/library/">購入者ページ</Link>に移り、そのまま読めます。別の端末では、購入時のメールのリンクか、購入者ページのログインから開けます。
         </p>
         <h3>販売事業者の表示</h3>
-        <p>特定商取引法に基づく表記は、販売開始時にこのサイトの案内に従ってご確認ください（表示の確認は C-12 の範囲）。</p>
+        <p>販売事業者・支払い方法・返品の扱いなどは、<Link href="/tokushoho/">特定商取引法に基づく表記</Link>のページに載せています。</p>
       </section>
     </InfoPage>
   );
