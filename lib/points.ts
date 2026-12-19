@@ -9,8 +9,9 @@ import { normalizeStamps, stampCount, type StampState } from "@/lib/stamps";
 //   名前空間で、書き出し形式はサイト共通（残高はサイトごとに分かれる）。
 // - 付与：閲覧 5pt/日（1日1回）、連続閲覧ボーナスは30日周期で繰り返す、
 //   共有 5pt/件（同じ記事は1回まで）＋その日の共有数の節目ボーナス。
-// - career はプレミアム交換が第2段のため、交換の受け口呼び出しは入れない
-//   （残高・履歴の形は共通形式のまま持ち、交換は第2段で接続する）。
+// - プレミアム交換の UI は components/PointsRedeemSection.tsx で接続済み。
+//   実発行は Worker 側の対応表（C-8）とクーポン（C-7）が前提で、前提が
+//   揃うまでは受け口がエラーを返し、差し引きは発行成功の後だけ行われる。
 
 export const POINTS_KEY = "manapick-points:v1";
 export const POINTS_EVENT = "manapick:points-change";
