@@ -51,6 +51,8 @@ test('R: deferred when a popup was already shown this session, grant still shows
 test('serialization priority: R > grant > M > F', () => {
   const mState = structuredClone(base);
   mState.pv = 3;
+  // M は基準を記録済みの状態が前提（基準が無い新規ユーザーには出ない）
+  mState.m = { lastDate: null, lastAt: 'x', bal: 5, stamps: 0 };
   assert.equal(decidePopup(mState, { ...ctx, balance: 500, hasGrant: true }).kind, 'reach500');
   assert.equal(decidePopup(mState, { ...ctx, balance: 10, hasGrant: true }).kind, 'grant');
   assert.equal(decidePopup(mState, { ...ctx, balance: 10 }).kind, 'motivate');
@@ -73,7 +75,12 @@ test('F: only from 3rd page view, never after shown or after points page seen', 
 test('M: needs record, a new JST day, and progress since last M', () => {
   const s = structuredClone(base);
   assert.equal(isMotivateEligible(s, { balance: 0, streakDays: 0, stampsTotal: 0, today: '2026-12-19' }), false);
-  assert.equal(isMotivateEligible(s, { balance: 5, streakDays: 1, stampsTotal: 0, today: '2026-12-19' }), true);
+  // 基準が無い状態では、前進があっても M の対象外（新規ユーザーの先行発火防止）
+  assert.equal(isMotivateEligible(s, { balance: 5, streakDays: 1, stampsTotal: 0, today: '2026-12-19' }), false);
+  // 基準を記録済みの状態（初回評価で lastAt を印として記録し、lastDate は表示日ではないので null）では、
+  // 基準からの前進で M の対象になる
+  const withBaseline = { ...structuredClone(base), m: { lastDate: null, lastAt: 'x', bal: 0, stamps: 0 } };
+  assert.equal(isMotivateEligible(withBaseline, { balance: 5, streakDays: 1, stampsTotal: 0, today: '2026-12-19' }), true);
   const shown = { ...structuredClone(base), m: { lastDate: '2026-12-19', lastAt: 'x', bal: 5, stamps: 0 } };
   assert.equal(isMotivateEligible(shown, { balance: 10, streakDays: 2, stampsTotal: 0, today: '2026-12-19' }), false);
   assert.equal(isMotivateEligible(shown, { balance: 5, streakDays: 2, stampsTotal: 0, today: '2026-12-20' }), false);
