@@ -144,6 +144,39 @@ export default function Home() {
           CareerBriefing（7つの入口）と DailyCareerLoop の間。配信されるまで高さを取らず、未配信なら畳む */}
       <div className="home-ad"><AdSlot slot="1438236565" fold placement="home-after-briefing" /></div>
       <DailyCareerLoop latestNews={publishedNews[0]} />
+
+      <section className="sec sec-tight" aria-labelledby="points-intro-title">
+        <div className="eh">
+          <div>
+            <span className="code">POINTS</span>
+            <h2 id="points-intro-title" className="phrase-breaks"><PhraseText text="ポイント・スタンプラリー" /></h2>
+          </div>
+          <p className="phrase-breaks"><PhraseText text="読むだけでポイントがたまります。ためたポイントと、6サイト共通スタンプラリーの進捗は、ポイント画面で確認できます。" /></p>
+        </div>
+        <div className="steps4">
+          <Link className="step4" href="/points/">
+            <em>VIEW</em>
+            <b>サイトを見ると1日1回 5pt</b>
+            <span>連続で見ると節目でボーナス（3日 +10pt／5日 +20pt／10日 +40pt／20日 +80pt／30日 +120pt、30日周期で繰り返し）</span>
+          </Link>
+          <Link className="step4" href="/points/">
+            <em>SHARE</em>
+            <b>記事を共有すると1件 5pt</b>
+            <span>同じ記事は1回まで。その日の共有が3件目・5件目・10件目でボーナス</span>
+          </Link>
+          <Link className="step4" href="/points/">
+            <em>STAMPS</em>
+            <b>スタンプ全30個で 100pt</b>
+            <span>6サイトに5個ずつ。全部集めると、最後のスタンプを取得したサイトの残高へ100pt（1回のみ）</span>
+          </Link>
+          <Link className="step4" href="/points/">
+            <em>CHECK</em>
+            <b>ポイントと進捗を見る</b>
+            <span>残高とスタンプの進捗はポイント画面で確認。ポイントは端末のブラウザに保存され、機種変更のときは書き出し・読み込みで引き継げます</span>
+          </Link>
+        </div>
+      </section>
+
       <div id="jobs" className="scroll-anchor" />
       <CareerExplorer jobs={publishedJobs.map(careerCard)} categories={categories.map(x => ({ ...x }))} />
 
