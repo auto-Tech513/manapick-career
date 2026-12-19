@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useCallback, useEffect, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
 import { PREMIUM_API_ORIGIN, parsePaidBody, type PaidBlock, type PremiumProduct } from "@/lib/premium-api";
 
@@ -311,7 +312,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
           {itemSlug ? (
             <section aria-labelledby="premium-item-heading">
               <p>
-                <a
+                <Link
                   href="/premium/library/"
                   onClick={(e) => {
                     e.preventDefault();
@@ -319,7 +320,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
                   }}
                 >
                   ← 購入者ページの一覧に戻る
-                </a>
+                </Link>
               </p>
               {item ? (
                 <>
@@ -355,7 +356,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
                           <ul>
                             {entries.map((entry) => (
                               <li key={entry.slug}>
-                                <a
+                                <Link
                                   href={`?item=${entry.slug}`}
                                   onClick={(e) => {
                                     e.preventDefault();
@@ -363,7 +364,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
                                   }}
                                 >
                                   {entry.title}
-                                </a>
+                                </Link>
                               </li>
                             ))}
                           </ul>
