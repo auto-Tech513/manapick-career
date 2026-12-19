@@ -36,8 +36,8 @@ export const premiumProducts = data.products as PremiumProductPage[];
 // (2) content/premium-products.json のその商品に "onSale": true を付ける。
 // Payment Link の metadata には product=<slug> と site=career を入れること（C-4 の準備書どおり）。
 export const PAYMENT_LINKS: Record<string, string> = {
-  // "career-shokumu-keirekisho-kit": "https://buy.stripe.com/...",
-  // "career-taishoku-nyusha-checklist": "https://buy.stripe.com/..."
+  "career-shokumu-keirekisho-kit": "https://buy.stripe.com/cNi28ke1Cdth2d20oQ8AE0o",
+  "career-taishoku-nyusha-checklist": "https://buy.stripe.com/5kQ28kbTuah5bNCfjK8AE0p"
 };
 
 export function paymentLink(slug: string) {
