@@ -29,14 +29,19 @@ export type StampSiteKey = (typeof STAMP_SITE_KEYS)[number];
 
 export type StampSiteInfo = { site: StampSiteKey; label: string; url: string };
 
-/** スタンプのセットを構成する6サイト（進捗表示のリンク先） */
+/**
+ * スタンプのセットを構成する6サイト（進捗表示のリンク先）。
+ * リンク先は各サイトのポイント画面（残高一覧の共有契約 §4 と同じ URL）。
+ * この定数は進捗表示（components/PointsPanel.tsx）でのみ使う。姉妹サイト紹介など
+ * 進捗表示以外の用途では使わないこと（使う場合は用途ごとに定数を分ける）。
+ */
 export const STAMP_SITES: StampSiteInfo[] = [
-  { site: "honke", label: "本家 Manapick", url: "https://manapick.app/" },
-  { site: "ai", label: "Manapick AI", url: "https://ai.manapick.app/" },
-  { site: "career", label: "Manapick Career", url: "https://career.manapick.app/" },
-  { site: "license", label: "Manapick License", url: "https://license.manapick.app/" },
-  { site: "company", label: "Manapick Company", url: "https://company.manapick.app/" },
-  { site: "politics", label: "Manapick Politics", url: "https://politics.manapick.app/" }
+  { site: "honke", label: "本家 Manapick", url: "https://manapick.app/my/" },
+  { site: "ai", label: "Manapick AI", url: "https://ai.manapick.app/points/" },
+  { site: "career", label: "Manapick Career", url: "https://career.manapick.app/points/" },
+  { site: "license", label: "Manapick License", url: "https://license.manapick.app/points/" },
+  { site: "company", label: "Manapick Company", url: "https://company.manapick.app/points/" },
+  { site: "politics", label: "Manapick Politics", url: "https://politics.manapick.app/points/" }
 ];
 
 export type StampDef = {

@@ -1,4 +1,5 @@
 import { trackEvent } from "@/lib/analytics";
+import { mirrorBalance, type BalanceSiteKey } from "@/lib/balances";
 import { normalizeStamps, stampCount, type StampState } from "@/lib/stamps";
 
 // ポイント制度（指示229、確定仕様 2026-12-18）の画面側クライアント。
@@ -147,6 +148,11 @@ export function writePoints(state: PointsState) {
   if (typeof window === "undefined") return;
   try {
     window.localStorage.setItem(POINTS_KEY, JSON.stringify(state));
+    // 6サイト残高一覧の共有クッキーへ、自サイト（career）の残高だけを書き写す
+    // （他サイトの値は保持される。lib/balances.ts の mirrorBalance が担保）。
+    // 保存の集約点はここだけなので、閲覧・連続・共有・節目・スタンプ完了・
+    // 読み込み置き換えの全経路が自動で対象になる。
+    mirrorBalance(POINTS_SITE as BalanceSiteKey, state.balance);
     window.dispatchEvent(new CustomEvent(POINTS_EVENT));
   } catch {
     // localStorage can be unavailable; keep the UI usable.
