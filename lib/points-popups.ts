@@ -148,6 +148,11 @@ export function isMotivateEligible(
 ): boolean {
   const hasRecord = ctx.balance >= 1 || ctx.streakDays >= 2 || ctx.stampsTotal > 0;
   if (!hasRecord) return false;
+  // M の基準（前回表示時点の残高・スタンプ数）がまだ無いユーザーには出さない。
+  // 基準が無いまま初期値（0）との差で「前進」と判定すると、新規ユーザーの2ページ目で
+  // M が先行発火してセッション上限を消費し、F の3ページ目表示を奪うため。
+  // 基準の記録は呼び出し側（PointsTracker）が初回の評価で行う。
+  if (state.m.lastAt === null && state.m.lastDate === null) return false;
   if (state.m.lastDate === ctx.today) return false;
   const progressed = ctx.balance > state.m.bal || ctx.stampsTotal > state.m.stamps;
   return progressed;

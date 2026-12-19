@@ -166,6 +166,20 @@ export default function PointsTracker() {
       let popups = readPopups();
       popups = { ...syncReachEpisode(popups, points.balance), pv: popups.pv + 1 };
       if (isPointsPage) popups = { ...popups, pointsSeen: true };
+
+      // M の基準（前回表示時点の残高・スタンプ数）がまだ無いユーザーについては、
+      // 最初の評価で現在の残高・スタンプ数を基準として記録するだけで、その場では出さない
+      // （lastAt を基準を記録した印とし、lastDate は表示した日ではないので null のまま）。
+      // 基準が無いまま初期値（0）との差で「前進」と判定すると、新規ユーザーの2ページ目で
+      // M が先行発火してセッション上限を消費し、F の3ページ目表示が奪われるため。
+      const stampsTotalForBaseline = stampCount(readStampState());
+      const hasPointsRecord = points.balance >= 1 || points.streakDays >= 2 || stampsTotalForBaseline > 0;
+      if (hasPointsRecord && popups.m.lastAt === null && popups.m.lastDate === null) {
+        popups = {
+          ...popups,
+          m: { lastDate: null, lastAt: new Date().toISOString(), bal: points.balance, stamps: stampsTotalForBaseline }
+        };
+      }
       writePopups(popups);
 
       if (isPointsPage) return;
