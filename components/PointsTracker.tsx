@@ -2,15 +2,28 @@
 
 import Link from "next/link";
 import { useEffect, useState, type CSSProperties } from "react";
-import { jstDateKey, readPoints, recordDailyVisit, reportEarnings, writePoints } from "@/lib/points";
+import { trackEvent } from "@/lib/analytics";
+import { jstDateKey, readPoints, recordDailyVisit, reportEarnings, STREAK_BONUSES, writePoints } from "@/lib/points";
+import {
+  daysToNextStreakBonus,
+  decidePopup,
+  motivateMilestoneLine,
+  readPopupSessionShown,
+  readPopups,
+  syncReachEpisode,
+  writePopupSessionShown,
+  writePopups,
+  type PopupType
+} from "@/lib/points-popups";
+import { readStampState, stampCount, STAMP_TOTAL } from "@/lib/stamps";
 
 /**
- * ポイントの閲覧分（5pt/日＋連続ボーナス）を全ページで記録する。
- * 1日1回だけ付くため、記録済みの日は何もしない。付与ルールは lib/points のまま。
- * 付与があったときだけ、内訳と残高つきの通知をページ上部に出す
- * （ai の付与トーストと同じ中身の揃え方：付与時のみ・内訳＋残高・6.5秒で
- * 自動消去・通知全体がポイント画面へのリンク・閉じるボタンなし。
- * 形は career の既存部品の流儀＝テーマ変数を使ったインライン指定で作る）。
+ * ポイントの閲覧分（5pt/日＋連続ボーナス）を全ページで記録し、浮き出しを
+ * 共通契約（指示229拡張・2026-12-19）の優先順位 R ＞ 付与通知 ＞ M ＞ F で
+ * 直列化して出す（1ページ最大1つ、ポップアップは1セッション最大1つ）。
+ * 表示の土台は入口追加の付与通知カード（上部・全体リンク・6.5秒）。
+ * ポップアップ（R/F/M）には閉じるボタンを付け、自動消去は R 15秒・F/M 10秒。
+ * 付与通知カード自体の形（閉じるボタンなし・6.5秒）は変えない。
  */
 
 type GrantNotice = {
@@ -20,10 +33,14 @@ type GrantNotice = {
   withStreakBonus: boolean;
 };
 
+type PopupNotice = {
+  type: PopupType;
+  heading: string;
+  lines: string[];
+};
+
 const noticeCardStyle: CSSProperties = {
   position: "fixed",
-  // レール（40px）＋スティッキーヘッダー（70px）の下に置き、ヘッダーの
-  // ボタン類と重ならない位置にする（スクロール後はヘッダー下に浮く形）。
   top: 118,
   right: 16,
   zIndex: 250,
@@ -44,6 +61,14 @@ const noticeMainStyle: CSSProperties = {
   lineHeight: 1.5
 };
 
+const noticeBodyStyle: CSSProperties = {
+  display: "block",
+  marginTop: 2,
+  fontWeight: 500,
+  fontSize: 13,
+  lineHeight: 1.6
+};
+
 const noticeLinkStyle: CSSProperties = {
   display: "block",
   marginTop: 2,
@@ -52,39 +77,220 @@ const noticeLinkStyle: CSSProperties = {
   color: "var(--primary)"
 };
 
-export default function PointsTracker() {
-  const [notice, setNotice] = useState<GrantNotice | null>(null);
+const popupCloseStyle: CSSProperties = {
+  position: "absolute",
+  top: 4,
+  right: 4,
+  width: 32,
+  height: 32,
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center",
+  border: "none",
+  borderRadius: "var(--radius-2)",
+  background: "transparent",
+  color: "#fff",
+  fontSize: 18,
+  lineHeight: 1,
+  cursor: "pointer"
+};
 
+const POPUP_TIMEOUT: Record<PopupType, number> = { reach500: 15000, intro: 10000, motivate: 10000 };
+const POPUP_DELAY: Record<PopupType, number> = { reach500: 0, intro: 1500, motivate: 2000 };
+
+function grantLine(grant: GrantNotice): string {
+  return grant.withStreakBonus
+    ? `ポイント +${grant.total}pt（連続${grant.streakDays}日ボーナス込み）｜残高 ${grant.balance}pt`
+    : `閲覧ポイント +${grant.total}pt｜残高 ${grant.balance}pt`;
+}
+
+/** 入口（フッター・ドロワー・トップ紹介節）の /points/ リンクかをクリック対象から判定する */
+function entryKindFor(target: HTMLElement): "footer" | "drawer" | "top_section" | null {
+  const anchor = target.closest("a");
+  if (!anchor) return null;
+  let pathname = "";
+  try {
+    pathname = new URL(anchor.href, window.location.href).pathname;
+  } catch {
+    return null;
+  }
+  if (pathname !== "/points/") return null;
+  if (anchor.closest("footer")) return "footer";
+  if (anchor.closest(".cm-drawer")) return "drawer";
+  if (anchor.closest('section[aria-labelledby="points-intro-title"]')) return "top_section";
+  return null;
+}
+
+export default function PointsTracker() {
+  const [grant, setGrant] = useState<GrantNotice | null>(null);
+  const [popup, setPopup] = useState<PopupNotice | null>(null);
+
+  // 入口クリック計測 points_entry_click（入口追加の3点のみ。同等の既存計測は無かったため追加）
   useEffect(() => {
-    const timer = window.setTimeout(() => {
-      const result = recordDailyVisit(readPoints(), jstDateKey());
-      if (result.earnings.length === 0) return;
-      writePoints(result.state);
-      reportEarnings(result.earnings, result.state.balance);
-      setNotice({
-        total: result.earnings.reduce((sum, earning) => sum + earning.points, 0),
-        balance: result.state.balance,
-        streakDays: result.state.streakDays,
-        withStreakBonus: result.earnings.some((earning) => earning.kind === "streak")
-      });
-    }, 0);
-    return () => window.clearTimeout(timer);
+    function onClick(event: MouseEvent) {
+      if (!(event.target instanceof HTMLElement)) return;
+      const entry = entryKindFor(event.target);
+      if (entry) trackEvent("points_entry_click", { site: "career", entry });
+    }
+    document.addEventListener("click", onClick);
+    return () => document.removeEventListener("click", onClick);
   }, []);
 
   useEffect(() => {
-    if (!notice) return;
-    const timer = window.setTimeout(() => setNotice(null), 6500);
-    return () => window.clearTimeout(timer);
-  }, [notice]);
+    const timers: number[] = [];
+    const later = (fn: () => void, ms: number) => {
+      timers.push(window.setTimeout(fn, ms));
+    };
 
-  if (!notice) return null;
+    later(() => {
+      const today = jstDateKey();
+      const isPointsPage = window.location.pathname === "/points/" || window.location.pathname === "/points";
+      const before = readPoints();
+      const result = recordDailyVisit(before, today);
+      let points = before;
+      let grantNotice: GrantNotice | null = null;
+      if (result.earnings.length > 0) {
+        writePoints(result.state);
+        reportEarnings(result.earnings, result.state.balance);
+        points = result.state;
+        grantNotice = {
+          total: result.earnings.reduce((sum, earning) => sum + earning.points, 0),
+          balance: result.state.balance,
+          streakDays: result.state.streakDays,
+          withStreakBonus: result.earnings.some((earning) => earning.kind === "streak")
+        };
+      } else {
+        points = readPoints();
+      }
+
+      let popups = readPopups();
+      popups = { ...syncReachEpisode(popups, points.balance), pv: popups.pv + 1 };
+      if (isPointsPage) popups = { ...popups, pointsSeen: true };
+      writePopups(popups);
+
+      if (isPointsPage) return;
+
+      const stampsTotal = stampCount(readStampState());
+      const sessionShown = readPopupSessionShown();
+      const decision = decidePopup(popups, {
+        balance: points.balance,
+        streakDays: points.streakDays,
+        stampsTotal,
+        today,
+        isPointsPage,
+        sessionShown,
+        hasGrant: grantNotice !== null
+      });
+
+      const showPopup = (notice: PopupNotice, delay: number) => {
+        later(() => {
+          const now = new Date().toISOString();
+          const current = readPopups();
+          let next = current;
+          if (notice.type === "reach500") {
+            next = { ...next, r: { inEpisode: true, shown: next.r.shown + 1, lastAt: now } };
+          } else if (notice.type === "intro") {
+            next = { ...next, f: { shown: true, at: now } };
+          } else {
+            next = {
+              ...next,
+              m: { lastDate: today, lastAt: now, bal: points.balance, stamps: stampsTotal }
+            };
+          }
+          writePopups(next);
+          writePopupSessionShown();
+          trackEvent("points_popup_show", { popup_type: notice.type, site: "career" });
+          setPopup(notice);
+        }, delay);
+      };
+
+      if (decision.kind === "reach500") {
+        const lines: string[] = [];
+        if (grantNotice && before.balance < 500) lines.push(grantLine(grantNotice));
+        lines.push("残高はサイトごとに分かれています。プレミアムとの交換は、交換対象の商品があるサイトで、サイトごとの残高（500pt）で行います。");
+        showPopup({ type: "reach500", heading: "このサイトで500pt到達", lines }, POPUP_DELAY.reach500);
+        return;
+      }
+      if (decision.kind === "deferred-reach500") {
+        if (grantNotice) setGrant(grantNotice);
+        return;
+      }
+      if (decision.kind === "grant") {
+        if (grantNotice) setGrant(grantNotice);
+        return;
+      }
+      if (decision.kind === "motivate") {
+        const lines = [`残高 ${points.balance}pt・連続${points.streakDays}日`];
+        const milestone = motivateMilestoneLine(STAMP_TOTAL - stampsTotal, daysToNextStreakBonus(STREAK_BONUSES, points.streakDays));
+        if (milestone) lines.push(milestone);
+        showPopup({ type: "motivate", heading: "ポイントの進捗", lines }, POPUP_DELAY.motivate);
+        return;
+      }
+      if (decision.kind === "intro") {
+        showPopup(
+          {
+            type: "intro",
+            heading: "ポイント・スタンプラリー",
+            lines: [
+              "読むだけでポイントがたまります。閲覧で1日5pt、共有で1件5pt、6サイトのスタンプを全部（30個）集めると100pt。500ptでプレミアムと交換できます。"
+            ]
+          },
+          POPUP_DELAY.intro
+        );
+      }
+    }, 0);
+    return () => timers.forEach((timer) => window.clearTimeout(timer));
+  }, []);
+
+  useEffect(() => {
+    if (!grant) return;
+    const timer = window.setTimeout(() => setGrant(null), 6500);
+    return () => window.clearTimeout(timer);
+  }, [grant]);
+
+  useEffect(() => {
+    if (!popup) return;
+    const timer = window.setTimeout(() => {
+      trackEvent("points_popup_close", { popup_type: popup.type, site: "career", method: "timeout" });
+      setPopup(null);
+    }, POPUP_TIMEOUT[popup.type]);
+    return () => window.clearTimeout(timer);
+  }, [popup]);
+
+  const closePopup = () => {
+    if (popup) {
+      trackEvent("points_popup_close", { popup_type: popup.type, site: "career", method: "button" });
+    }
+    setPopup(null);
+  };
+
+  if (popup) {
+    return (
+      <div style={{ ...noticeCardStyle, paddingRight: 40 }} role="status">
+        <button type="button" style={popupCloseStyle} aria-label="閉じる" onClick={closePopup}>
+          ×
+        </button>
+        <Link
+          href="/points/"
+          style={{ display: "block", color: "inherit", textDecoration: "none" }}
+          onClick={() => trackEvent("points_popup_click", { popup_type: popup.type, site: "career" })}
+        >
+          <span style={noticeMainStyle}>{popup.heading}</span>
+          {popup.lines.map((line) => (
+            <span key={line} style={noticeBodyStyle}>
+              {line}
+            </span>
+          ))}
+          <span style={noticeLinkStyle}>ポイントと進捗を見る →</span>
+        </Link>
+      </div>
+    );
+  }
+
+  if (!grant) return null;
   return (
     <Link href="/points/" style={noticeCardStyle} role="status">
-      <span style={noticeMainStyle}>
-        {notice.withStreakBonus
-          ? `ポイント +${notice.total}pt（連続${notice.streakDays}日ボーナス込み）｜残高 ${notice.balance}pt`
-          : `閲覧ポイント +${notice.total}pt｜残高 ${notice.balance}pt`}
-      </span>
+      <span style={noticeMainStyle}>{grantLine(grant)}</span>
       <span style={noticeLinkStyle}>ポイントと進捗を見る →</span>
     </Link>
   );
