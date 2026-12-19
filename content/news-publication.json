@@ -2217,6 +2217,45 @@
       "reviewedByHumanAt": "2026-12-18",
       "reviewEvidence": "git:d6e262641524cced561d1f444159b8d3b08eeb98",
       "contentSha256": "442d9aef037df004fd6b9be3651ffd36e72c24a9c21d22fba4b00b5461ccd232"
+    },
+    {
+      "slug": "boj-policy-rate-dec-2026",
+      "createdAt": "2026-12-19",
+      "status": "published",
+      "primarySourceId": "boj-mpm-2026-1218",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-19",
+      "reviewedAt": "2026-12-19",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-19",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "fd9ebddd900e75180b19eef46ffa035deafc31c8527f444f778891c916503125"
+    },
+    {
+      "slug": "consumer-prices-november-2026",
+      "createdAt": "2026-12-19",
+      "status": "published",
+      "primarySourceId": "stat-consumer-prices-2026-11",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-19",
+      "reviewedAt": "2026-12-19",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-19",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "7eb950e4f19310bd09b1d2db00eba998ff3d0be5e03a6b6f23354f289192a44d"
+    },
+    {
+      "slug": "disability-employment-2026",
+      "createdAt": "2026-12-19",
+      "status": "published",
+      "primarySourceId": "mhlw-disability-employment-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-19",
+      "reviewedAt": "2026-12-19",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-19",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ad043517dc8a86ed0281ed178466d5dc31a2cc7610e85a210c56da45c5a51d81"
     }
   ]
 }

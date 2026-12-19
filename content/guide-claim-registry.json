@@ -13638,5 +13638,110 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "multi-job-holder-employment-insurance-guide",
+  "claims": [
+   {
+    "claimId": "multi-job-requirements",
+    "text": "雇用保険マルチジョブホルダー制度は、複数の事業所に雇用される65歳以上の労働者が、2つの事業所（1つの事業所における1週間の所定労働時間が5時間以上20時間未満）の労働時間を合計して1週間の所定労働時間が20時間以上となり、2つの事業所のそれぞれの雇用見込みが31日以上である場合に利用できる。",
+    "sourceIds": [
+     "mhlw-multi-job-holder"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "multi-job-application",
+    "text": "マルチジョブホルダー制度では、本人からハローワークに申出を行うことで、申出を行った日から特例的に雇用保険の被保険者（マルチ高年齢被保険者）となることができる。",
+    "sourceIds": [
+     "mhlw-multi-job-holder"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "multi-job-standard-rule",
+    "text": "従来の雇用保険制度は、主たる事業所での労働条件が1週間の所定労働時間20時間以上かつ31日以上の雇用見込み等の適用要件を満たす場合に適用される。",
+    "sourceIds": [
+     "mhlw-multi-job-holder"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "job-search-support-expenses-guide",
+  "claims": [
+   {
+    "claimId": "support-wide-area",
+    "text": "広域求職活動費は、住居所管轄ハローワークから訪問先事業所管轄ハローワークまでの往復距離が鉄道等の距離で200キロメートル以上であることなどを要件に、交通費と宿泊料が支給される制度で、申請は広域求職活動を終了した日の翌日から10日以内に行う。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "support-short-training",
+    "text": "短期訓練受講費は、公的職業資格の取得を目標とする1か月未満の教育訓練などをハローワークの職業指導により受講・修了した場合に、教育訓練経費（入学料と受講料）の2割（上限10万円、下限なし）が支給される制度で、受講前の受講指導が必須である。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "support-childcare",
+    "text": "求職活動関係役務利用費は、面接等や教育訓練の受講のために子どもの保育等サービスを利用した場合に、本人が負担した費用の80パーセント（1日あたりの支給上限額6,400円）が支給される制度で、上限日数は面接等が15日、対象訓練の受講が60日である。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "reemployment-retention-allowance-guide",
+  "claims": [
+   {
+    "claimId": "retention-requirements",
+    "text": "就業促進定着手当は、再就職手当の支給を受けた人が、引き続きその再就職先に6か月以上雇用され、かつ再就職先で6か月間に支払われた賃金の1日分の額が離職前の賃金日額に比べて低下している場合に支給される。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "retention-calculation",
+    "text": "就業促進定着手当の支給額は、（離職前の賃金日額－再就職の日から6か月間に支払われた賃金額の1日分の額）×再就職の日から6か月間における賃金の支払いの基礎となった日数で計算され、上限額は基本手当日額×再就職手当を受ける前の支給残日数に相当する日数×20パーセントである。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "retention-daily-cap",
+    "text": "就業促進定着手当の計算に使う基本手当日額の上限は6,745円（60歳以上65歳未満は5,454円）であり、毎年8月1日以降に変更されることがある。",
+    "sourceIds": [
+     "hellowork-insurance-stepup"
+    ],
+    "lastCheckedAt": "2026-12-19",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]
