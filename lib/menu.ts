@@ -32,6 +32,7 @@ export const menuSections: MenuSection[] = [
       { href: "/research/", label: "キャリアデータ室", description: "一次資料の示すこと・示さないことを読む" },
       { href: "/glossary/", label: "キャリア用語集", description: "統計・賃金・雇用制度の用語346語" },
       { href: "/shop/", label: "manapi商店", description: "学び直し・面接・仕事準備の道具" },
+      { href: "/points/", label: "ポイント・スタンプラリー", description: "閲覧・共有でたまるポイントと6サイト共通スタンプの進捗" },
     ],
   },
   {
