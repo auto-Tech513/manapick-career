@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { usePointsState } from "@/lib/usePointsState";
+import PointsRedeemSection from "@/components/PointsRedeemSection";
 import {
   POINTS_EVENT,
   SHARE_MILESTONES,
@@ -207,8 +208,7 @@ export default function PointsPanel() {
         </dl>
         <p>
           ポイントはこの端末のブラウザに保存されます（アカウント登録は不要です）。残高はサイトごとに
-          分かれています。プレミアム商品との交換は第2段で導入する予定で、この画面では残高と
-          スタンプの進捗の確認、書き出し・読み込みができます。
+          分かれています。500ptたまると、下の「プレミアムと交換する」から対象商品と交換できます。
         </p>
       </section>
 
@@ -322,6 +322,8 @@ export default function PointsPanel() {
           })}
         </ul>
       </section>
+
+      <PointsRedeemSection />
 
       <section aria-labelledby="points-transfer-title">
         <h2 id="points-transfer-title">書き出し・読み込み</h2>
