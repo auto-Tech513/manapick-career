@@ -2,69 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://career.manapick.app/news/boj-flow-of-funds-q3-2026/</loc>
+    <loc>https://career.manapick.app/news/consumer-prices-november-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>manapick career</news:name>
         <news:language>ja</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>家計の金融資産2,522兆円、株式等は37.4パーセント増の493兆円——現金・預金は横ばいで比率が下がった資金循環統計</news:title>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>11月の物価は2.5パーセント上昇、電気代は10.2パーセント上昇——米は33.2パーセント下落、値動きの主役が割れた消費者物価指数</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://career.manapick.app/news/asbestos-workplaces-fy2025/</loc>
+    <loc>https://career.manapick.app/news/disability-employment-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>manapick career</news:name>
         <news:language>ja</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>石綿労災の認定事業場、令和7年度は1,330カ所を公表——建設業が891カ所、新規公表は1,046カ所</news:title>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>障害のある人の雇用は72万8,810人、実雇用率2.47パーセント——でも達成企業は47.3パーセント、法定雇用率は7月に2.7パーセントへ</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://career.manapick.app/news/jftc-price-passthrough-fy2026/</loc>
+    <loc>https://career.manapick.app/news/boj-policy-rate-dec-2026/</loc>
     <news:news>
       <news:publication>
         <news:name>manapick career</news:name>
         <news:language>ja</news:language>
       </news:publication>
-      <news:publication_date>2026-12-18</news:publication_date>
-      <news:title>労務費の価格転嫁、注意喚起は7,912名に——公取委の令和8年度調査、3年連続の42名は立入調査へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/school-basic-survey-fy2026-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>学校基本調査の確定値、大学進学率は58.8パーセントで過去最高——高校卒業者の就職者割合は13.8パーセントにとどまる</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/regional-banks-results-september-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>地域銀行の9月期決算、純利益は1兆2,116億円で前年同期比34パーセント増——不良債権比率は1.51パーセントに低下</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/trade-statistics-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-17</news:publication_date>
-      <news:title>貿易統計11月速報、輸出は10兆8,296億円で11.5パーセント増——輸入が27.5パーセント増え差引は1兆2,166億円の赤字</news:title>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>日銀が政策金利を1.5パーセント程度へ引き上げ——12月21日から適用、住宅ローンと預金はどう動く</news:title>
     </news:news>
   </url>
 </urlset>
