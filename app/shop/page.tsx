@@ -7,6 +7,7 @@ import { ArrowUpRight, BadgeCheck, Check, ExternalLink, ShoppingBag, Sparkles } 
 import { JsonLd } from "@/components/JsonLd";
 import { careerShopPicks, careerShopPolicy, careerShopProducts, careerShopScenes, type CareerShopProduct } from "@/content/shop-products";
 import { TransferCards } from "@/components/TransferCards";
+import ShopDigitalSection from "@/components/ShopDigitalSection";
 import { absoluteUrl, pageOgUrl } from "@/lib/site";
 import { PhraseText } from "@/components/PhraseTitle";
 import "./shop.css";
@@ -93,6 +94,7 @@ export default function ShopPage() {
       </div>
     </section>
 
+    <ShopDigitalSection />
     {careerShopScenes.map((scene) => {
       const items = careerShopProducts.filter((product) => product.scene === scene.key);
       if (!items.length) return null;

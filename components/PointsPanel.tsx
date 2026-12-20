@@ -3,15 +3,19 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, type CSSProperties } from "react";
 import { usePointsState } from "@/lib/usePointsState";
+import PointsRedeemSection from "@/components/PointsRedeemSection";
 import {
+  POINTS_EVENT,
   SHARE_MILESTONES,
   SHARE_POINTS,
   STREAK_BONUSES,
   VIEW_POINTS,
   buildExportText,
   parseImportText,
+  readPoints,
   type PointsImportSummary
 } from "@/lib/points";
+import { BALANCE_SITES, mirrorBalance, readBalances, type BalancesState } from "@/lib/balances";
 import {
   CAREER_STAMPS,
   STAMPS_PER_SITE,
@@ -65,6 +69,7 @@ function formatDateTime(iso: string) {
 export default function PointsPanel() {
   const points = usePointsState();
   const [stampState, setStampState] = useState<StampState | null>(null);
+  const [balancesState, setBalancesState] = useState<BalancesState | null>(null);
   const [exportCopied, setExportCopied] = useState(false);
   const [importText, setImportText] = useState("");
   const [importSummary, setImportSummary] = useState<PointsImportSummary | null>(null);
@@ -81,6 +86,24 @@ export default function PointsPanel() {
     return () => {
       window.clearTimeout(timer);
       window.removeEventListener(STAMP_EVENT, sync);
+    };
+  }, []);
+
+  // 残高一覧：表示時に自サイト（career）の残高を localStorage（正本）から
+  // 共有クッキーへ書き写し直し（クッキーが消えていた場合などの自己回復）、
+  // そのうえで他サイトの書き写しを読み取る。
+  useEffect(() => {
+    const timer = window.setTimeout(() => {
+      mirrorBalance("career", readPoints().balance);
+      setBalancesState(readBalances());
+    }, 0);
+    function sync() {
+      setBalancesState(readBalances());
+    }
+    window.addEventListener(POINTS_EVENT, sync);
+    return () => {
+      window.clearTimeout(timer);
+      window.removeEventListener(POINTS_EVENT, sync);
     };
   }, []);
 
@@ -153,6 +176,13 @@ export default function PointsPanel() {
 
   const balance = points.ready ? points.state.balance : 0;
   const streakDays = points.ready ? points.state.streakDays : 0;
+  // 合計は記録のあるサイト分だけの単純合計（自サイトは localStorage の正本、
+  // 他サイトは共有クッキーの書き写し。記録の無いサイトは含めない）。
+  const balancesTotal = BALANCE_SITES.reduce((total, info) => {
+    if (info.site === "career") return total + balance;
+    const recorded = balancesState?.b[info.site];
+    return recorded === undefined ? total : total + recorded;
+  }, 0);
   const stampsReady = stampState !== null;
   const currentStampState = stampState ?? readStampState();
 
@@ -178,8 +208,31 @@ export default function PointsPanel() {
         </dl>
         <p>
           ポイントはこの端末のブラウザに保存されます（アカウント登録は不要です）。残高はサイトごとに
-          分かれています。プレミアム商品との交換は第2段で導入する予定で、この画面では残高と
-          スタンプの進捗の確認、書き出し・読み込みができます。
+          分かれています。500ptたまると、下の「プレミアムと交換する」から対象商品と交換できます。
+        </p>
+      </section>
+
+      <section aria-labelledby="points-balances-title">
+        <h2 id="points-balances-title">6サイトの残高一覧</h2>
+        <ul>
+          {BALANCE_SITES.map((info) => {
+            const isOwn = info.site === "career";
+            const recorded = isOwn ? balance : balancesState?.b[info.site];
+            return (
+              <li key={info.site}>
+                <a href={info.url} target="_blank" rel="noopener noreferrer">
+                  {info.label}
+                </a>
+                {isOwn ? <>（このサイト）</> : null}：{recorded === undefined ? "—" : `${recorded} pt`}
+              </li>
+            );
+          })}
+        </ul>
+        <p>
+          <strong>合計 {balancesTotal} pt</strong>
+        </p>
+        <p>
+          残高はサイトごとに分かれています。合計は記録のあるサイト分を足した目安で、プレミアムとの交換はサイトごとの残高（500pt）で行います。
         </p>
       </section>
 
@@ -269,6 +322,8 @@ export default function PointsPanel() {
           })}
         </ul>
       </section>
+
+      <PointsRedeemSection />
 
       <section aria-labelledby="points-transfer-title">
         <h2 id="points-transfer-title">書き出し・読み込み</h2>

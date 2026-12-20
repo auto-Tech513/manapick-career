@@ -61,20 +61,38 @@ function computeRelatedGuides(): Map<string, Guide[]> {
   const guideBySlug = new Map(guides.map((guide) => [guide.slug, guide]));
   const result = new Map<string, Guide[]>();
   const ordered = [...guides].sort((a, b) => bySlugAsc(a.slug, b.slug));
+  const byGuideOrder = (a: Guide, b: Guide) => {
+    const diff = (counts.get(a.slug) ?? 0) - (counts.get(b.slug) ?? 0);
+    if (diff !== 0) return diff;
+    const priorityDiff = Number(guidePriority.has(b.slug)) - Number(guidePriority.has(a.slug));
+    if (priorityDiff !== 0) return priorityDiff;
+    if (a.checkedAt !== b.checkedAt) return a.checkedAt < b.checkedAt ? 1 : -1;
+    return bySlugAsc(a.slug, b.slug);
+  };
   for (const guide of ordered) {
     const candidates = guides
       .filter((candidate) => candidate.category === guide.category && candidate.slug !== guide.slug)
-      .sort((a, b) => {
-        const diff = (counts.get(a.slug) ?? 0) - (counts.get(b.slug) ?? 0);
-        if (diff !== 0) return diff;
-        const priorityDiff = Number(guidePriority.has(b.slug)) - Number(guidePriority.has(a.slug));
-        if (priorityDiff !== 0) return priorityDiff;
-        if (a.checkedAt !== b.checkedAt) return a.checkedAt < b.checkedAt ? 1 : -1;
-        return bySlugAsc(a.slug, b.slug);
-      });
+      .sort(byGuideOrder);
     const chosen = candidates.slice(0, 3);
     for (const item of chosen) counts.set(item.slug, (counts.get(item.slug) ?? 0) + 1);
     result.set(guide.slug, chosen.map((item) => guideBySlug.get(item.slug)!));
+  }
+  // 補充（指示235）：カテゴリ内の候補だけでは3件に届かないガイドは、他カテゴリの
+  // ガイドから同じ並び順で補い、全ガイドに関連枠が3件出るようにする。カテゴリ内で
+  // 3件そろったガイドの選定は上の第1パスと完全に同じで、変えない。補充で選ばれた
+  // ガイドも被リンク数を +1 し、補充同士の偏りをならす。
+  for (const guide of ordered) {
+    const chosen = result.get(guide.slug)!;
+    if (chosen.length >= 3) continue;
+    const chosenSlugs = new Set(chosen.map((item) => item.slug));
+    const fallback = guides
+      .filter((candidate) => candidate.slug !== guide.slug && !chosenSlugs.has(candidate.slug))
+      .sort(byGuideOrder);
+    for (const item of fallback.slice(0, 3 - chosen.length)) {
+      counts.set(item.slug, (counts.get(item.slug) ?? 0) + 1);
+      chosen.push(guideBySlug.get(item.slug)!);
+    }
+    result.set(guide.slug, chosen);
   }
   return result;
 }

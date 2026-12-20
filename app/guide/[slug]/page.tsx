@@ -27,7 +27,12 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
   if (!guide) notFound();
   const sources = sourceRegistry.filter((source) => guide.sourceIds.includes(source.sourceId));
   const relatedGuides = relatedGuidesFor(slug);
-  const relatedArticles = { heading: guide.category === "職業の違い" ? "ほかの職業の違いも比べる" : "同じテーマのガイドを読む", links: relatedGuides.map((g) => ({ href: `/guide/${g.slug}/`, title: g.title, meta: `${g.category}・読む・試す目安 約${g.readMinutes}分` })) };
+  // 関連ガイドは同じカテゴリを優先し、候補が足りない場合だけ他カテゴリから補う（lib/related-selection）。
+  // 他カテゴリが混ざった場合は「同じテーマ」とは言えないため、ニュース側と同じ考え方で見出しを汎用形にする。
+  const relatedHeading = relatedGuides.every((g) => g.category === guide.category)
+    ? guide.category === "職業の違い" ? "ほかの職業の違いも比べる" : "同じテーマのガイドを読む"
+    : "ほかのガイドを読む";
+  const relatedArticles = { heading: relatedHeading, links: relatedGuides.map((g) => ({ href: `/guide/${g.slug}/`, title: g.title, meta: `${g.category}・読む・試す目安 約${g.readMinutes}分` })) };
   const url = absoluteUrl(`/guide/${slug}/`);
   const graph = { "@context": "https://schema.org", "@graph": [
     { "@type": "Article", headline: guide.title, description: guide.summary, mainEntityOfPage: url, url, image: { "@type": "ImageObject", url: articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`), width: 1200, height: 675 }, datePublished: guide.publishedAt, dateModified: guide.checkedAt, inLanguage: "ja-JP", author: { "@type": "Organization", name: guide.author, url: absoluteUrl("/operator/") }, editor: { "@type": "Organization", name: guide.editor, url: absoluteUrl("/operator/") }, publisher: { "@id": absoluteUrl("/#organization") }, citation: sources.map((source) => source.url) },
