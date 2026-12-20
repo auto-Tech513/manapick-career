@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: { params: Promise<{ key: stri
   const topic = guideTopics.find((item) => item.id === key);
   if (!topic) return {};
   const list = topicGuides(topic.id);
-  const title = `${topic.label}のガイド`;
+  const title = topic.title;
   const description = sentencesWithin([
     `${topic.description}。`,
     `このテーマでは、${list.length}本のガイドを公開しています。`,
@@ -114,7 +114,7 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ key
   const url = absoluteUrl(`/guide/topic/${topic.id}/`);
   const lead = `${topic.description}。このテーマでは、${list.slice(0, 3).map((guide) => guide.title).join("・")}など${list.length}本のガイドを公開しています。いずれも公式出典を確認し、確認日を表示しています（最新の確認日は${latest}）。各ガイドは、要点、本文、確認に使った出典の順で読めます。`;
   const graph = { "@context": "https://schema.org", "@graph": [
-    { "@type": "CollectionPage", name: `${topic.label}のガイド`, description: topic.description, url, inLanguage: "ja-JP", mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((guide, index) => ({ "@type": "ListItem", position: index + 1, name: guide.title, url: absoluteUrl(`/guide/${guide.slug}/`) })) } },
+    { "@type": "CollectionPage", name: topic.title, description: topic.description, url, inLanguage: "ja-JP", mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((guide, index) => ({ "@type": "ListItem", position: index + 1, name: guide.title, url: absoluteUrl(`/guide/${guide.slug}/`) })) } },
     { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "トップ", item: absoluteUrl("/") }, { "@type": "ListItem", position: 2, name: "ガイド", item: absoluteUrl("/guide/") }, { "@type": "ListItem", position: 3, name: topic.label, item: url }] },
   ] };
 
@@ -122,7 +122,7 @@ export default async function GuideTopicPage({ params }: { params: Promise<{ key
     <nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><Link href="/guide/">ガイド</Link><span aria-hidden="true">／</span><span aria-current="page">{topic.label}</span></nav>
     <header className="phead">
       <p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-GUIDE · テーマ</p>
-      <h1>{topic.label}のガイド</h1>
+      <h1>{topic.title}</h1>
       <p className="phead-lead phrase-breaks"><PhraseChildren>{lead}</PhraseChildren></p>
       <div className="phead-meta"><span><b>このテーマのガイド</b>{list.length}件</span>{latest ? <span><b>最新の確認日</b>{latest}</span> : null}</div>
     </header>

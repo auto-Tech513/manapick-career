@@ -19,7 +19,7 @@ export const menuSections: MenuSection[] = [
     no: "02", key: "decide", title: "比べる・試す",
     items: [
       { href: "/compare/", label: "職業を比較", description: "最大3つを仕事内容・資格・AI活用で並べる" },
-      { href: "/route/", label: "キャリア候補の入口案内", description: "3問の入口案内と16タイプ働き方診断" },
+      { href: "/route/", label: "3問で候補を探す入口案内と16タイプ働き方診断", description: "3問の入口案内と16タイプ働き方診断" },
       { href: "/skills/", label: "仕事から見るスキル", description: "6群のスキルから、使う職業を探す" },
       { href: "/tools/net-income/", label: "手取りシミュレーター", description: "年収から手取りの目安を試算する" },
     ],
@@ -29,7 +29,7 @@ export const menuSections: MenuSection[] = [
     items: [
       { href: "/guide/", label: "職業ガイド", description: "職業の違いと仕事の読み方を公式出典で確認" },
       { href: "/news/", label: "キャリアニュース", description: "雇用・賃金・制度の一次資料を読み解く" },
-      { href: "/research/", label: "キャリアデータ室", description: "一次資料の示すこと・示さないことを読む" },
+      { href: "/research/", label: "その数字、元の資料ではどう書いてある？雇用・賃金の一次資料の読み方", description: "一次資料の示すこと・示さないことを読む" },
       { href: "/glossary/", label: "キャリア用語集", description: "統計・賃金・雇用制度の用語346語" },
       { href: "/shop/", label: "manapi商店", description: "学び直し・面接・仕事準備の道具" },
       { href: "/points/", label: "ポイント・スタンプラリー", description: "閲覧・共有でたまるポイントと6サイト共通スタンプの進捗" },

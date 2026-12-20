@@ -13,6 +13,7 @@ export type Claim = {
 export type CareerJob = {
   slug: string;
   name: string;
+  titleOverride?: string;
   category: string;
   status: PublicationStatus;
   conclusion: [string, string];
@@ -56,7 +57,7 @@ const claim = (id: string, text: string, sourceIds: string[], critical = false, 
 
 export const jobs: CareerJob[] = [
   {
-    slug: "it-consultant", name: "ITコンサルタント", category: "it-ai", status: "published",
+    slug: "it-consultant", name: "ITコンサルタント", category: "it-ai", status: "published", titleOverride: "ITコンサルタントって、結局何をする人？仕事内容・向いている人・資格｜課題整理から導入後の評価まで",
     conclusion: ["企業の経営・業務上の課題を整理し、情報技術を使った解決方針と実行計画を提案する仕事です。", "製品を勧める前に、現状、目的、制約、効果の測り方を関係者と合意する力が入口になります。"],
     work: ["経営層や現場へ聞き取りを行い、業務・システム・組織の課題と優先順位を整理します。", "解決策の比較、要件や導入計画の作成、ベンダーや開発チームとの調整、導入後の評価を支援します。"],
     possibilities: ["曖昧な相談を質問で具体化したい", "業務と技術の両方を調べて説明したい", "立場の違う人の条件を整理して合意点を探したい"],
@@ -91,7 +92,7 @@ export const jobs: CareerJob[] = [
     routeTags:["ものを作る","一人で集中","週3時間以上"],claims:[claim("software-flow","ソフトウェア開発には企画・設計・実装・更新が含まれます。",["mhlw-jobtag-software","ipa-dss"])]
   },
   {
-    slug:"data-analyst",name:"データアナリスト",category:"data",status:"published",
+    slug:"data-analyst",name:"データアナリスト", category:"data",status:"published", titleOverride: "データアナリストとデータサイエンティスト、何が違う？仕事内容・向いている人・資格と日本企業の例",
     conclusion:["数字を集計するだけでなく、判断したい問いに合わせてデータを整え、解釈を伝える仕事です。","表計算、SQL、可視化の順に、実際の問いを使って学ぶと入口を作れます。"],
     work:["依頼者と分析目的を決め、必要なデータの意味や欠損を確認します。","集計・可視化・検証を行い、限界も含めて意思決定者へ説明します。"],
     possibilities:["数字の違いの理由を考えたい","曖昧な依頼を問いに直すのが苦にならない","結論と限界を分けて説明したい"],
@@ -110,7 +111,7 @@ export const jobs: CareerJob[] = [
     possibilities:["人の行動理由を考えたい","文章と数字の両方を扱いたい","試した結果から次の案を作りたい"],cautions:["短期のクリックだけを追うと、顧客の信頼や長期成果を損なう場合があります。","広告表示、個人情報、Cookie、景品表示などのルールを確認します。"],tasks:["市場調査","顧客像の整理","コンテンツ企画","広告運用","アクセス解析","改善提案"],skills:["ライティング","アクセス解析","広告の基礎","SEOの基礎","表計算","法務・表示ルール"],learningSteps:["商品と顧客の仮説を言葉にする","小さな記事やLPを作る","計測項目を決める","結果から改善案を作る"],qualifications:[{label:"ITパスポート",networkId:"license:it-passport"}],ai:[{label:"ChatGPT",networkId:"ai:chatgpt",use:"企画案の比較と下書き"},{label:"Canva",networkId:"ai:canva",use:"制作案のたたき台"}],videos:[{label:"Webマーケロードマップ",networkId:"learning:marketing"}],learningTime:"施策を1回出すまでではなく、計測し、改善理由を説明できるまでを1サイクルとして考えます。",entrySkills:["顧客像の整理","計測の基礎","改善メモ"],learningLoad:"基礎から積む",sourceIds:["mhlw-jobtag-marketing"],checkedAt,author:"manapick career編集部",editor:"manapick編集責任者",editorNote:"特定媒体の最新アルゴリズムではなく、共通する仕事の流れを整理。",editorReviewed:true,routeTags:["届け方を考える","人と調整","週3時間以上"],claims:[claim("marketing-work","Webマーケティングには市場調査、広告出稿、訪問者ニーズの分析が含まれます。",["mhlw-jobtag-marketing"])]
   },
   {
-    slug:"social-media-manager",name:"SNS運用担当",category:"marketing",status:"published",
+    slug:"social-media-manager",name:"SNS運用担当", category:"marketing",status:"published", titleOverride: "SNS運用担当の仕事は\"投稿するだけ\"じゃない｜企画・制作・進行・振り返りの4つの作業",
     conclusion:["SNSで継続的に情報を届け、反応と事業目的を結びつける仕事です。","投稿制作だけでなく、企画、確認体制、コメント対応、振り返りまでを一連で考えます。"],work:["対象者と運用目的を決め、投稿計画と制作ルールを整えます。","公開前確認、コメント対応、反応の記録を行い、次の企画を調整します。"],possibilities:["短い表現を何度も磨ける","相手の反応を落ち着いて観察できる","決めた頻度で継続するのが得意"],cautions:["私用アカウントとの誤投稿、著作権・肖像権、炎上時の対応経路を事前に決めます。","フォロワー数だけで成果や職業価値を判断しません。"],tasks:["運用目的の設定","投稿カレンダー","文章・画像制作","公開前確認","コメント対応","数値振り返り"],skills:["短文ライティング","画像・短尺動画の基礎","コミュニティ対応","計測","著作権・表示ルール"],learningSteps:["架空案件ではなく自分のテーマで運用方針を作る","1か月分の投稿案を作る","確認チェックリストを作る","反応を分類して改善する"],qualifications:[],ai:[{label:"Canva",networkId:"ai:canva",use:"画像・短尺素材の制作補助"},{label:"ChatGPT",networkId:"ai:chatgpt",use:"投稿案の比較"}],videos:[{label:"Webマーケ・SNS運用ロードマップ",networkId:"learning:marketing"}],learningTime:"毎日投稿の量ではなく、目的・制作・確認・対応・振り返りの運用を一通り設計できるかで考えます。",entrySkills:["投稿企画","制作チェック","反応の分類"],learningLoad:"小さく試す",sourceIds:["mhlw-jobtag-marketing"],checkedAt,author:"manapick career編集部",editor:"manapick編集責任者",editorNote:"SNS専業の公的職業分類が限定的なため、Webマーケティングの共通工程から独自に整理。",editorReviewed:true,routeTags:["届け方を考える","短く作る","週3時間未満"],claims:[claim("sns-context","SNS運用はWebを利用した販売促進・顧客理解に隣接する業務です。",["mhlw-jobtag-marketing"])]
   },
   {
@@ -122,11 +123,11 @@ export const jobs: CareerJob[] = [
     conclusion:["見た目を整えるだけでなく、情報を理解しやすく、操作しやすいWeb画面を設計する仕事です。","デザインの基礎とHTML/CSSをつなぎ、実際に使える小さなページを作ることが入口になります。"],work:["目的、利用者、掲載情報を整理し、構成と画面案を作ります。","画像や文字組みを整え、実装担当と確認しながら端末ごとの表示を調整します。"],possibilities:["情報の優先順位を考えたい","文字や余白の細部を整えるのが好き","利用者の迷いを減らす工夫に関心がある"],cautions:["作品集では、担当範囲と制作意図を明確にします。","生成AIの画像や他サイトのデザインを、権利確認なしに流用しません。"],tasks:["要件整理","情報設計","ワイヤーフレーム","ビジュアル制作","レスポンシブ確認","実装連携"],skills:["レイアウト","色と文字","Figma等の制作ツール","HTML/CSS","アクセシビリティ","著作権"],learningSteps:["既存ページの情報構造を観察する","ワイヤーを作る","1ページをHTML/CSSで再現する","スマホとPCで使いやすさを確認する"],qualifications:[{label:"ウェブデザイン技能検定3級",networkId:"license:webdesign-3"}],ai:[{label:"Canva",networkId:"ai:canva",use:"素材案の作成補助"}],videos:[{label:"Office・資料作成ロードマップ",networkId:"learning:office"}],learningTime:"作品数より、目的・設計理由・担当範囲・検証結果を説明できる1件を最初の基準にします。",entrySkills:["情報の優先順位","余白と文字組み","HTML/CSS"],learningLoad:"基礎から積む",sourceIds:["mhlw-jobtag-webdesign"],checkedAt,author:"manapick career編集部",editor:"manapick編集責任者",editorNote:"入職資格が必須でないことと、採用されやすさは別であると区別。",editorReviewed:true,routeTags:["ものを作る","見た目を整える","週3時間以上"],claims:[claim("webdesign-work","WebデザイナーはWebサイトの企画・デザイン等を行い、デザインの基礎知識と技術が求められます。",["mhlw-jobtag-webdesign"])]
   },
   {
-    slug:"office-administration",name:"一般事務・営業事務",category:"office-accounting",status:"published",
+    slug:"office-administration",name:"一般事務・営業事務", category:"office-accounting",status:"published", titleOverride: "一般事務と営業事務はどう違う？仕事内容・資格・向いている人と日本企業の例",
     conclusion:["書類・データ・連絡を正確に扱い、組織や営業活動が滞らないよう支える仕事です。","表計算と文書作成だけでなく、締切、確認、相手への伝え方をセットで身につけます。"],work:["一般事務は文書、台帳、届出、電話・メールなど幅広い定型業務を扱います。","営業事務は見積・受発注・納品・顧客対応など、営業活動に近い情報を管理します。"],possibilities:["抜け漏れを減らす工夫が好き","複数の依頼の順番を整えられる","相手に合わせて確認事項を伝えたい"],cautions:["同じ職種名でも、担当範囲は企業や部署で大きく異なります。","自動化後も、例外処理と最終確認の責任が残ります。"],tasks:["文書作成","データ入力・集計","受発注管理","メール・電話対応","書類点検","期限管理"],skills:["Excel/スプレッドシート","文書作成","ビジネスメール","優先順位付け","ダブルチェック"],learningSteps:["表計算の基本関数を使う","見積・議事録など定型文書を作る","確認チェックリストを作る","自動化できる反復作業を見つける"],qualifications:[{label:"MOS",networkId:"license:mos"},{label:"ITパスポート",networkId:"license:it-passport"}],ai:[{label:"Microsoft Copilot",networkId:"ai:copilot",use:"文書・表計算の補助"},{label:"ChatGPT",networkId:"ai:chatgpt",use:"メール案の整理"}],videos:[{label:"Office・資料作成ロードマップ",networkId:"learning:office"}],learningTime:"ソフト操作の時間ではなく、依頼の受領から確認・提出まで正確に完了できる課題で考えます。",entrySkills:["表計算の基本","ビジネス文書","確認手順"],learningLoad:"小さく試す",sourceIds:["mhlw-jobtag-office"],checkedAt,author:"manapick career編集部",editor:"manapick編集責任者",editorNote:"一般事務と営業事務の共通点・差分を明示。",editorReviewed:true,routeTags:["人を支える","正確に進める","週3時間未満"],claims:[claim("office-work","一般事務は文書・数量・社内書類の管理、営業事務は見積・受発注・顧客対応などを扱います。",["mhlw-jobtag-office"])]
   },
   {
-    slug:"accounting",name:"経理",category:"office-accounting",status:"published",
+    slug:"accounting",name:"経理", category:"office-accounting",status:"published", titleOverride: "経理って、ただの計算係じゃない？仕事内容・資格・向いている人｜月次・年次の締めから税務・監査対応まで",
     conclusion:["取引を正しい区分で記録し、会社のお金の状態を確認できる形にする仕事です。","簿記の考え方と会計ソフト・表計算をつなぎ、証憑から月次集計までの流れを学びます。"],work:["請求書や領収書を確認し、入出金と取引を帳簿へ記録します。","残高を照合し、月次・年次の締め作業や、経営に必要な資料作成を支えます。"],possibilities:["数字の不一致を最後まで確かめたい","決められた期限と手順を守れる","取引の背景を確認して分類するのが苦にならない"],cautions:["税務判断や決算責任の範囲は、企業規模と役割により異なります。","制度や税率などの重要情報は、必ず最新の公式情報と専門家の指示を確認します。"],tasks:["証憑確認","仕訳","入出金管理","残高照合","月次締め","資料作成"],skills:["簿記","会計ソフト","表計算","正確性","期限管理","証跡管理"],learningSteps:["取引を仕訳に直す","現金・預金の残高を照合する","試算表のつながりを読む","会計ソフトの入力と修正履歴を確認する"],qualifications:[{label:"日商簿記3級",networkId:"license:boki-3"}],ai:[{label:"Microsoft Copilot",networkId:"ai:copilot",use:"集計式や説明文の補助"}],videos:[{label:"会計資格ロードマップ",networkId:"learning:qualification"}],learningTime:"資格の学習時間だけでなく、証憑・仕訳・照合・締めの関係を説明できるかで考えます。",entrySkills:["基本仕訳","残高照合","表計算"],learningLoad:"基礎から積む",sourceIds:["mhlw-jobtag-office"],checkedAt,author:"manapick career編集部",editor:"manapick編集責任者",editorNote:"税務助言ではなく、経理事務の仕事理解と学習入口に限定。",editorReviewed:true,routeTags:["数字を読む","正確に進める","週3時間以上"],claims:[claim("accounting-work","経理事務は入出金・帳簿・残高確認・決算資料作成を扱います。",["mhlw-jobtag-office"])]
   },
   {
