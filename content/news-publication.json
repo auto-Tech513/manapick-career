@@ -2256,6 +2256,45 @@
       "reviewedByHumanAt": "2026-12-19",
       "reviewEvidence": "git:530a4ecf47e7a6987a5b7a0f1ee9eb6c41852cff",
       "contentSha256": "ad043517dc8a86ed0281ed178466d5dc31a2cc7610e85a210c56da45c5a51d81"
+    },
+    {
+      "slug": "tax-reform-outline-fy2027",
+      "createdAt": "2026-12-20",
+      "status": "published",
+      "primarySourceId": "ldp-tax-reform-outline-fy2027",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-20",
+      "reviewedAt": "2026-12-20",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-20",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "b6082e953e1d4c5c48447a894e425f8afe76e3e9accebc55a48be7ed2601eb5d"
+    },
+    {
+      "slug": "working-conditions-survey-2026",
+      "createdAt": "2026-12-20",
+      "status": "published",
+      "primarySourceId": "mhlw-working-conditions-survey-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-20",
+      "reviewedAt": "2026-12-20",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-20",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "b47f44c6b3889cb73cea860318dd0c92c22e59d89e123b2297bcc9b3ce07fcf8"
+    },
+    {
+      "slug": "elderly-employment-report-2026",
+      "createdAt": "2026-12-20",
+      "status": "published",
+      "primarySourceId": "mhlw-elderly-employment-report-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-20",
+      "reviewedAt": "2026-12-20",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-20",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "8a7aef7b73b7a08e6f5a9c1488479b973eb2064b310686fe18ac71a4df614521"
     }
   ]
 }
