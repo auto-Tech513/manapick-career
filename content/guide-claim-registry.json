@@ -13743,5 +13743,131 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "regular-employment-preparation-allowance-guide",
+  "claims": [
+   {
+    "claimId": "preparation-allowance-eligibility",
+    "text": "常用就職支度手当は、基本手当の受給資格がある方（支給残日数が所定給付日数の3分の1未満である方に限る）、高年齢受給資格者、特例受給資格者又は日雇受給資格者のうち、障害のある方など就職が困難な方が安定した職業に就いた場合に支給される。",
+    "sourceIds": [
+     "hellowork-regular-employment-preparation-allowance"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "preparation-allowance-requirements",
+    "text": "常用就職支度手当の支給には、支給残日数が所定給付日数の3分の1未満であること、1年以上引き続いて雇用されることが雇入れの当初から確実と認められる職業に就いたこと、離職前の事業主に再び雇用されたものでないことなど8つの要件をすべて満たす必要がある。",
+    "sourceIds": [
+     "hellowork-hokkaido-preparation-allowance"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "preparation-allowance-amount",
+    "text": "常用就職支度手当の支給額は、所定給付日数が270日以上の場合は基本手当日額に90と40パーセントを乗じた額、270日未満の場合は支給残日数に応じて基本手当日額に90・支給残日数・45のいずれかと40パーセントを乗じた額である。",
+    "sourceIds": [
+     "hellowork-hokkaido-preparation-allowance",
+     "hellowork-regular-employment-preparation-allowance"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "preparation-allowance-deadline",
+    "text": "常用就職支度手当の支給申請は、就職日の翌日から1か月以内に、支給申請書に受給資格者証を添えてハローワークへ提出する。代理人（委任状が必要）または郵送による提出もできる。",
+    "sourceIds": [
+     "hellowork-hokkaido-preparation-allowance"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "training-allowances-guide",
+  "claims": [
+   {
+    "claimId": "training-allowance-types",
+    "text": "技能習得手当は、受給資格者が公共職業安定所長又は地方運輸局長の指示により公共職業訓練等を受講する場合に基本手当とは別に支給され、受講手当（日額500円、上限20,000円）と通所手当（月額最高42,500円）の2種類がある。",
+    "sourceIds": [
+     "hellowork-training-allowances"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "boarding-allowance-amount",
+    "text": "寄宿手当は、受給資格者が公共職業安定所長の指示した公共職業訓練等を受けるために家族と別居して寄宿する場合に支給され、月額は10,700円である。通所手当・寄宿手当とも支給対象にならない日がある月は日割により減額される。",
+    "sourceIds": [
+     "hellowork-training-allowances"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "training-allowance-procedure",
+    "text": "技能習得手当・寄宿手当の支給を受けるには、公共職業訓練等受講届と公共職業訓練等通所届に受給資格者証を添えて管轄公共職業安定所長に提出し、失業認定の日に公共職業訓練等受講証明書を提出する必要がある。",
+    "sourceIds": [
+     "hellowork-training-allowances"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "unpaid-unemployment-benefits-guide",
+  "claims": [
+   {
+    "claimId": "unpaid-benefit-claimants",
+    "text": "雇用保険法第10条の3により、失業等給付の支給を受けることができる者が死亡した場合、その者の配偶者（事実上婚姻関係と同様の事情にあった者を含む）、子、父母、孫、祖父母又は兄弟姉妹であって、死亡の当時その者と生計を同じくしていたものが、自己の名で未支給の失業等給付の支給を請求することができる。",
+    "sourceIds": [
+     "egov-employment-insurance-act"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unpaid-benefit-order",
+    "text": "未支給の失業等給付の支給を受けるべき者の順位は、配偶者、子、父母、孫、祖父母、兄弟姉妹の順序による。同順位者が2人以上あるときは、その1人のした請求は全員のためその全額につきしたものとみなされる。",
+    "sourceIds": [
+     "egov-employment-insurance-act"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unpaid-benefit-deadline",
+    "text": "未支給失業等給付請求書は、受給資格者等が死亡した日の翌日から起算して6か月以内に、原則として死亡した受給資格者等の死亡の当時の住所又は居所を管轄する公共職業安定所又は地方運輸局の長に提出する。電子申請による届出も可能である。",
+    "sourceIds": [
+     "hellowork-unpaid-benefit-claim-form"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "unpaid-benefit-documents",
+    "text": "未支給の失業等給付の請求には、受給資格者証等のほか、死亡の事実及び死亡の年月日を証明できる書類（死亡診断書等）、続柄を証明できる書類（戸籍謄本等）、生計を同じくしていたことを証明できる書類（住民票の謄本等）と、請求する給付の種類に応じた申請書等を添える。",
+    "sourceIds": [
+     "hellowork-unpaid-benefit-claim-form"
+    ],
+    "lastCheckedAt": "2026-12-20",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
  }
 ]
