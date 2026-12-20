@@ -13,10 +13,10 @@ import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 import { publishedDataArticles } from "@/lib/data-room";
 
 export const metadata: Metadata = {
-  title: "キャリアデータ室",
+  title: "その数字、元の資料ではどう書いてある？雇用・賃金の一次資料の読み方",
   description: "雇用、賃金、学び、AI・DXの一次資料を、示すこと・示さないこと・次に確認することへ分けて読むためのデータ案内です。資料ごとに、対象範囲と確認日もあわせて示します。資料はテーマごとに整理し、新しい一次資料を確認するたびに追加します。数字をそのまま引用せず、対象範囲と時点をそろえて読むための注意も示します。",
   alternates: { canonical: "/research/", types: { "application/rss+xml": "/feed.xml" } },
-  openGraph: { title: "キャリアデータ室 | manapick career", description: "労働市場の数字を、職業順位や転職成功率へ変換せずに読む。", url: absoluteUrl("/research/"), images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 675 }] },
+  openGraph: { title: "その数字、元の資料ではどう書いてある？雇用・賃金の一次資料の読み方 | manapick career", description: "労働市場の数字を、職業順位や転職成功率へ変換せずに読む。", url: absoluteUrl("/research/"), images: [{ url: absoluteUrl("/og.png"), width: 1200, height: 675 }] },
 };
 
 const selectedSlugs = researchSelectedNewsSlugs;
@@ -32,7 +32,7 @@ export default function ResearchPage() {
   const dataArticles = publishedDataArticles;
   const hasPublishedBriefings = picked.length + dataArticles.length > 0;
   const graph = { "@context": "https://schema.org", "@graph": [
-    { "@type": "CollectionPage", "@id": absoluteUrl("/research/#page"), url: absoluteUrl("/research/"), name: "キャリアデータ室", description: metadata.description, inLanguage: "ja-JP", isPartOf: { "@id": absoluteUrl("/#website") } },
+    { "@type": "CollectionPage", "@id": absoluteUrl("/research/#page"), url: absoluteUrl("/research/"), name: "その数字、元の資料ではどう書いてある？雇用・賃金の一次資料の読み方", description: metadata.description, inLanguage: "ja-JP", isPartOf: { "@id": absoluteUrl("/#website") } },
     ...(hasPublishedBriefings ? [{ "@type": "ItemList", itemListElement: [...picked.map((item) => ({ name: item.title, url: absoluteUrl(`/news/${item.slug}/`) })), ...dataArticles.map((article) => ({ name: article.title, url: absoluteUrl(`/data/${article.slug}/`) }))].map((entry, index) => ({ "@type": "ListItem", position: index + 1, ...entry })) }] : []),
   ] };
   return <><JsonLd data={graph} /><div className="page-shell research-page">

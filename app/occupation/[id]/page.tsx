@@ -97,9 +97,10 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const record = publishedOccupationRecord(id);
   if (!occupation || !record) return {};
   const statistic = occupationIncome(id);
-  const title = statistic
+  const titleOverride = (occupation as { titleOverride?: string }).titleOverride;
+  const title = titleOverride ?? (statistic
     ? `${occupation.name}の仕事内容・年収・なり方｜企業例と資格を公式出典で確認`
-    : `${occupation.name}の仕事内容・なり方・資格｜企業例と公式出典`;
+    : `${occupation.name}の仕事内容・なり方・資格｜企業例と公式出典`);
   const workText = occupation.work.replace(/\s+/g, " ").trim();
   const summaryText = occupation.summary.replace(/\s+/g, " ").trim();
   const entryText = occupation.entry.replace(/\s+/g, " ").trim();

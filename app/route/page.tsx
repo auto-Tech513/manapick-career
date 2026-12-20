@@ -15,7 +15,7 @@ import { siteOpenGraph } from "@/lib/site";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "キャリア候補の入口案内",
+  title: "3問で候補を探す入口案内と16タイプ働き方診断",
   description: "興味・取り組みたい作業・学習時間の3問から候補を提示する入口案内と、仕事場面での好みの12問から働き方の傾向と職業への入口を示す16タイプ働き方診断。どちらも適性や向き不向きの判定ではありません。回答は端末内にのみ保存され、外部へ送信されません。提示された候補は、職業ページで仕事内容と出典を確認してから判断できます。",
   alternates: { canonical: "/route/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: siteOpenGraph("/route/")
 };
@@ -28,7 +28,7 @@ export default function RoutePage() {
       <BreadcrumbJsonLd trail={[{ name: "トップ", path: "/" }, { name: "入口案内", path: "/route/" }]} /><nav className="crumb" aria-label="パンくずリスト"><Link href="/">トップ</Link><span aria-hidden="true">／</span><span aria-current="page">入口案内</span></nav>
       <header className="phead">
         <p className="phead-eyebrow"><span className="stn lg" aria-hidden="true">CA</span> CA-START · 入口案内</p>
-        <h1 className="phrase-breaks"><PhraseText text="キャリア候補の入口案内" /></h1>
+        <h1 className="phrase-breaks"><PhraseText text="3問で候補を探す入口案内と16タイプ働き方診断" /></h1>
         <p className="phead-lead phrase-breaks"><PhraseChildren>探し方は2つあります。いまの関心から入る3問の案内と、働き方の好みから入る12問の診断です。どちらも調べ始める候補を出すための入口で、適性や向き不向きの判定ではありません。</PhraseChildren></p>
       </header>
       <nav className="route-chooser" aria-label="入口の選び方">
