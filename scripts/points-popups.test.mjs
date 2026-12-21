@@ -2,12 +2,15 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import {
   EMPTY_POPUPS,
+  EMPTY_WELCOME,
   daysToNextStreakBonus,
   decidePopup,
   isIntroEligible,
   isMotivateEligible,
+  isWelcomeEligible,
   motivateMilestoneLine,
   normalizePopups,
+  normalizeWelcome,
   syncReachEpisode
 } from '../lib/points-popups.ts';
 
@@ -15,6 +18,8 @@ import {
 const BONUSES = { 3: 10, 5: 20, 10: 40, 20: 80, 30: 120 };
 
 const base = structuredClone(EMPTY_POPUPS);
+// 既存の R/付与/M/F のテストは、紹介ポップアップ（指示245）を見終わった
+// ユーザーを前提にする（welcomeShown: true）。紹介自体の判定は末尾の専用テストで扱う。
 const ctx = {
   balance: 0,
   streakDays: 0,
@@ -22,7 +27,8 @@ const ctx = {
   today: '2026-12-19',
   isPointsPage: false,
   sessionShown: false,
-  hasGrant: false
+  hasGrant: false,
+  welcomeShown: true
 };
 
 test('normalize: v!=1 / non-object returns initial, missing fields filled, unknown dropped', () => {
@@ -101,4 +107,38 @@ test('session limit: no F/M after a popup this session', () => {
   const s = structuredClone(base);
   s.pv = 3;
   assert.equal(decidePopup(s, { ...ctx, sessionShown: true }).kind, 'none');
+});
+
+test('welcome: normalize keeps only the v1 shape; invalid input means not shown', () => {
+  assert.deepEqual(normalizeWelcome(null), EMPTY_WELCOME);
+  assert.deepEqual(normalizeWelcome({ v: 2, shown: true }), EMPTY_WELCOME);
+  assert.deepEqual(normalizeWelcome({ v: 1, shown: true, at: 'x', extra: 1 }), { v: 1, shown: true, at: 'x' });
+  assert.equal(isWelcomeEligible(false), true);
+  assert.equal(isWelcomeEligible(true), false);
+});
+
+test('welcome: priority R > welcome > grant > M > F (directive 245)', () => {
+  const first = { ...ctx, welcomeShown: false };
+  // 初回訪問では付与があっても紹介が先に出る
+  assert.equal(decidePopup(base, { ...first, hasGrant: true }).kind, 'welcome');
+  assert.equal(decidePopup(base, first).kind, 'welcome');
+  // R は紹介より優先する
+  assert.equal(decidePopup(base, { ...first, balance: 500, hasGrant: true }).kind, 'reach500');
+  // ポイント画面では出さない（消費もしない）
+  assert.equal(decidePopup(base, { ...first, isPointsPage: true }).kind, 'none');
+  // 表示済みなら以後は従来の直列化に戻る
+  const fState = structuredClone(base);
+  fState.pv = 3;
+  assert.equal(decidePopup(fState, { ...ctx, balance: 0 }).kind, 'intro');
+});
+
+test('welcome: session limit defers it without consuming; F stays suppressed in that session', () => {
+  const first = { ...ctx, welcomeShown: false, sessionShown: true };
+  // そのセッションで既にポップアップを出していたら紹介は送られ、付与通知だけが出る
+  assert.equal(decidePopup(base, { ...first, hasGrant: true }).kind, 'grant');
+  // 付与が無ければ何も出ない（F も紹介が出た/出るセッションでは出さない）
+  const s = structuredClone(base);
+  s.pv = 3;
+  assert.equal(decidePopup(s, first).kind, 'none');
+  assert.equal(decidePopup(s, { ...ctx, welcomeShown: true, sessionShown: true }).kind, 'none');
 });
