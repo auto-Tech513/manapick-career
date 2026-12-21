@@ -13869,5 +13869,110 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "national-pension-widow-pension-guide",
+  "claims": [
+   {
+    "claimId": "widow-pension-eligibility",
+    "text": "寡婦年金は、死亡日の前日において第1号被保険者として保険料を納めた期間と保険料免除期間が10年以上ある夫が亡くなったときに、その夫と10年以上継続して婚姻関係にあり、死亡当時にその夫に生計を維持されていた妻へ支給される。",
+    "sourceIds": [
+     "nenkin-widow-pension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "widow-pension-period",
+    "text": "寡婦年金の支給期間は、妻が60歳から65歳になるまでの間に限られている。",
+    "sourceIds": [
+     "nenkin-widow-pension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "widow-pension-amount",
+    "text": "寡婦年金の年金額は、夫の第1号被保険者期間だけで計算した老齢基礎年金額の4分の3である。",
+    "sourceIds": [
+     "nenkin-widow-pension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "health-insurance-burial-benefit-guide",
+  "claims": [
+   {
+    "claimId": "burial-allowance-amount",
+    "text": "健康保険の埋葬料は、被保険者に生計を維持されていた方が申請すると50,000円が支給される。",
+    "sourceIds": [
+     "kyoukaikenpo-burial-charges"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "burial-expenses-scope",
+    "text": "埋葬費は、埋葬料を申請できる方がいない場合に埋葬を行った方へ、50,000円の範囲内で実際に埋葬に要した費用が支給される給付である。",
+    "sourceIds": [
+     "kyoukaikenpo-burial-charges"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "burial-family-amount",
+    "text": "被扶養者が亡くなったときは、被保険者が申請し、家族埋葬料として50,000円が支給される。",
+    "sourceIds": [
+     "kyoukaikenpo-burial-charges"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "childcare-leave-benefit-extension-guide",
+  "claims": [
+   {
+    "claimId": "childcare-benefit-base-period",
+    "text": "育児休業給付金は、原則として養育している子が1歳になった日の前日（1歳の誕生日の前々日）まで支給される。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-extension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "childcare-benefit-extension-max",
+    "text": "延長事由に該当すれば、育児休業給付金は子が1歳6か月に達する日前まで、さらに事由が続けば2歳に達する日前まで受給できる場合がある。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-extension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "childcare-extension-no-application",
+    "text": "市区町村に定員が満員と確認しただけで保育所等の利用申込みを行わなかった場合は、育児休業給付金の延長事由に該当しない。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-qa-extension"
+    ],
+    "lastCheckedAt": "2026-12-21",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
