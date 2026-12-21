@@ -5,7 +5,7 @@ import NetworkBrand from "./NetworkBrand";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { ArrowRight, ArrowUpRight, Menu, X } from "lucide-react";
 import config from "../content/network-site.json";
-import { currentMenuItem, menuSections } from "../lib/menu";
+import { currentMenuItem, menuSections, menuTopItems } from "../lib/menu";
 import { stations, stationHref } from "../lib/stations";
 import { MenuSearch } from "./MenuSearch";
 import { PhraseText } from "./PhraseTitle";
@@ -58,7 +58,6 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
   }, [open, close]);
 
   const mainNavHrefs = ["/all/", "/employers/", "/compare/", "/guide/", "/research/", "/shop/"];
-  const shopItem = menuSections.flatMap((section) => section.items).find((item) => item.href === "/shop/");
   const navItem = (href: string) => config.nav.find((item) => item.href === href);
   const isCurrent = (href: string) => here?.href === href;
   return <>
@@ -79,14 +78,14 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
           <button type="button" className="cm-close" onClick={() => close()} aria-label="メニューを閉じる"><X aria-hidden="true" /></button>
         </div>
         <div className="cm-body">
-          <p className="cm-here"><span className="stn" aria-hidden="true">CA</span><span><small>現在地</small><b>{here ? `${here.section.title} ／ ${here.label}` : "manapick career"}</b></span></p>
+          <p className="cm-here"><span className="stn" aria-hidden="true">CA</span><span><small>現在地</small><b>{here ? (here.section ? `${here.section.title} ／ ${here.label}` : here.label) : "manapick career"}</b></span></p>
           <MenuSearch onNavigate={() => close(false)} />
-          {shopItem ? (
-            <Link className="cm-shop" href={shopItem.href} prefetch={false} aria-current={isCurrent(shopItem.href) ? "page" : undefined} onClick={() => close(false)}>
-              <span className="cm-t"><b>{shopItem.label}</b><small className="phrase-breaks"><PhraseText text={shopItem.description} /></small></span>
+          {menuTopItems.map((item) => (
+            <Link key={item.href} className="cm-shop" href={item.href} prefetch={false} aria-current={isCurrent(item.href) ? "page" : undefined} onClick={() => close(false)}>
+              <span className="cm-t"><b>{item.label}</b><small className="phrase-breaks"><PhraseText text={item.description} /></small></span>
               <span className="cm-go" aria-hidden="true"><ArrowRight /></span>
             </Link>
-          ) : null}
+          ))}
           {menuSections.map((section) => (
             <section key={section.key} className={`cm-sec cm-sec--${section.key}`} aria-labelledby={`cm-sec-${section.key}`}>
               <h2 id={`cm-sec-${section.key}`}><span className="cm-no num">{section.no}</span>{section.title}</h2>
@@ -104,7 +103,7 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
             </section>
           ))}
           <section className="cm-net" aria-labelledby="cm-net-title">
-            <h2 id="cm-net-title"><span className="cm-no num">05</span>姉妹サイトへ乗り換える</h2>
+            <h2 id="cm-net-title"><span className="cm-no num">03</span>姉妹サイトへ乗り換える</h2>
             <p className="cm-net-lead phrase-breaks"><PhraseText text={`${stations.map((station) => station.role).join("・")}の${stations.length}サイトがつながっています。`} /></p>
             <ul>
               {stations.map((station) => (
