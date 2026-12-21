@@ -10,7 +10,7 @@ import { siteOpenGraph } from "@/lib/site";
 // 販売開始前（onSale でない商品）は索引対象にしない（ai の /premium/[product] と同じ扱い）。
 export const metadata: Metadata = {
   title: "プレミアム（有料コンテンツ）",
-  description: "manapick career の有料コンテンツのご案内です。購入者ページで読めるデジタル商品（各500円）を扱います。サイトの情報は今後も無料で公開します。",
+  description: "manapick career の有料コンテンツのご案内です。購入者ページで読めるデジタル商品（各100円）を扱います。サイトの情報は今後も無料で公開します。",
   alternates: { canonical: "/premium/" },
   robots: { index: false, follow: false },
   openGraph: siteOpenGraph("/premium/")
@@ -22,7 +22,7 @@ export default function PremiumPage() {
       eyebrow="PREMIUM"
       title="プレミアム"
       path="/premium/"
-      lead="サイトの情報は今までどおり全部無料です。有料で扱うのは、購入者ページで読めるデジタル商品（各500円）だけです。お金で買う以外に、毎日の閲覧や記事の共有でたまるポイント500ptでも交換できます。"
+      lead="サイトの情報は今までどおり全部無料です。有料で扱うのは、購入者ページで読めるデジタル商品（各100円）だけです。お金で買う以外に、毎日の閲覧や記事の共有でたまるポイント500ptでも交換できます。"
     >
       <section aria-labelledby="premium-products-title">
         <h2 id="premium-products-title">商品</h2>
