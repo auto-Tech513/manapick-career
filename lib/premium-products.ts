@@ -1,4 +1,4 @@
-// 指示233拡張・career のデジタル商品（各500円）の商品ページ（/premium/<slug>/）・
+// 指示233拡張・career のデジタル商品（各100円）の商品ページ（/premium/<slug>/）・
 // 購入者ページ・商店デジタル枠・ポイント交換UIで共通に使う商品情報。
 // 文は content/premium-products.json の1か所だけに置く（C の文案差し替えはこの JSON の該当エントリのみ）。
 // 有料本文はリポジトリに置かない（購入者配信の Worker の D1 にだけ置く。C-6 の範囲）。
@@ -36,8 +36,8 @@ export const premiumProducts = data.products as PremiumProductPage[];
 // (2) content/premium-products.json のその商品に "onSale": true を付ける。
 // Payment Link の metadata には product=<slug> と site=career を入れること（C-4 の準備書どおり）。
 export const PAYMENT_LINKS: Record<string, string> = {
-  "career-shokumu-keirekisho-kit": "https://buy.stripe.com/cNi28ke1Cdth2d20oQ8AE0o",
-  "career-taishoku-nyusha-checklist": "https://buy.stripe.com/5kQ28kbTuah5bNCfjK8AE0p"
+  "career-shokumu-keirekisho-kit": "https://buy.stripe.com/3cIdR29Lmbl9dVK4F68AE0x",
+  "career-taishoku-nyusha-checklist": "https://buy.stripe.com/fZuaEQ3mYfBp2d27Ri8AE0y"
 };
 
 export function paymentLink(slug: string) {

@@ -10,7 +10,7 @@ export type MenuSection = { no: string; key: string; title: string; items: MenuI
 
 export const menuTopItems: MenuItem[] = [
   { href: "/shop/", label: "manapi商店", description: "学び直し・面接・仕事準備の道具" },
-  { href: "/premium/", label: "プレミアム", description: "購入者ページで読めるデジタル商品（各500円）・ポイント500ptでも交換可" },
+  { href: "/premium/", label: "プレミアム", description: "購入者ページで読めるデジタル商品（各100円）・ポイント500ptでも交換可" },
 ];
 
 export const menuSections: MenuSection[] = [

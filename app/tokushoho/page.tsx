@@ -41,7 +41,7 @@ export default function Page() {
       <h2 className="phrase-breaks">
         <PhraseText text="販売価格" />
       </h2>
-      <p>各商品ページに表示します（例：職務経歴書 完成キット 500円）。表示価格はすべて消費税込みです。</p>
+      <p>各商品ページに表示します（例：職務経歴書 完成キット 100円）。表示価格はすべて消費税込みです。</p>
       <h2 className="phrase-breaks">
         <PhraseText text="商品代金以外の必要料金" />
       </h2>

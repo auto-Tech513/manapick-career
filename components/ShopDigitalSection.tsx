@@ -15,7 +15,7 @@ export default function ShopDigitalSection() {
       <div className="career-shop-scene-head">
         <h2 className="phrase-breaks">デジタル商品（manapick career の有料コンテンツ）</h2>
         <p>
-          こちらは物販ではなく、購入者ページで本文を読むデジタル商品です。発送はありません。価格は各500円（税込）で、manapickポイント500ptでも交換できます。販売と交換の開始は、各商品ページとポイント画面の案内に従います。
+          こちらは物販ではなく、購入者ページで本文を読むデジタル商品です。発送はありません。価格は各100円（税込）で、manapickポイント500ptでも交換できます。販売と交換の開始は、各商品ページとポイント画面の案内に従います。
         </p>
       </div>
       <div className="ce-pgrid">
