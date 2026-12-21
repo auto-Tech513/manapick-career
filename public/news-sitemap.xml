@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/influenza-week50-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>インフルエンザ定点当たり22.41人、学級閉鎖は2,297件——第50週は患者が微減でも休業施設が2,960に増えた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/care-training-reservation-data-leak-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>介護の講習を受けた992名分の氏名と連絡先が漏えい——予約システムへの不正アクセスを厚労省が公表</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/care-systems-unauthorized-access-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21</news:publication_date>
+      <news:title>介護の請求システムに不正アクセス、384のIDで確認——止まった8システム、請求と申請は当面メール等で</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/elderly-employment-report-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-20</news:publication_date>
       <news:title>令和9年度税制改正大綱が決定——家事支援・ベビーシッター費用の2割を所得税から控除、EVの自動車税は重量別に</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/consumer-prices-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>11月の物価は2.5パーセント上昇、電気代は10.2パーセント上昇——米は33.2パーセント下落、値動きの主役が割れた消費者物価指数</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/disability-employment-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>障害のある人の雇用は72万8,810人、実雇用率2.47パーセント——でも達成企業は47.3パーセント、法定雇用率は7月に2.7パーセントへ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/boj-policy-rate-dec-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19</news:publication_date>
-      <news:title>日銀が政策金利を1.5パーセント程度へ引き上げ——12月21日から適用、住宅ローンと預金はどう動く</news:title>
     </news:news>
   </url>
 </urlset>
