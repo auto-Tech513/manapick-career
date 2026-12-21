@@ -2,12 +2,16 @@
 // 状態はサイト別 localStorage の manapick-points-popups に契約 §6 の形で保存し、
 // 書き出し／読み込みデータには含めない（形式の版数は2のまま）。
 // セッション上限は sessionStorage の同名キー {"popupShown":true} で判定する。
+// 初回訪問者向け紹介ポップアップ（指示245・2026-12-21）は別種別 welcome として
+// 同じ直列化に加える。表示済みフラグは契約 §6 の形を変えないよう別キー
+// manapick-welcome-popup に持ち、部品・様式は career の既存ポップアップと共通。
 // 依存を持たない純粋モジュール（判定ロジックを node --test で直接検証できる形）。
 // 連続ボーナス表（lib/points の STREAK_BONUSES）とスタンプ総数（lib/stamps の
 // STAMP_TOTAL）は呼び出し側が渡す。
 export const POPUPS_KEY = "manapick-points-popups";
+export const WELCOME_KEY = "manapick-welcome-popup";
 
-export type PopupType = "reach500" | "intro" | "motivate";
+export type PopupType = "reach500" | "welcome" | "intro" | "motivate";
 
 export type PopupsState = {
   v: 1;
@@ -100,6 +104,43 @@ export function writePopupSessionShown() {
   }
 }
 
+export type WelcomeState = { v: 1; shown: boolean; at: string | null };
+
+export const EMPTY_WELCOME: WelcomeState = { v: 1, shown: false, at: null };
+
+/** 紹介ポップアップ（指示245）の表示済みフラグの正規化：v≠1・非JSONは未表示として扱う。 */
+export function normalizeWelcome(raw: unknown): WelcomeState {
+  if (!raw || typeof raw !== "object") return { ...EMPTY_WELCOME };
+  const value = raw as Partial<WelcomeState>;
+  if (value.v !== 1) return { ...EMPTY_WELCOME };
+  return { v: 1, shown: value.shown === true, at: asStringOrNull(value.at) };
+}
+
+export function readWelcomeShown(): boolean {
+  if (typeof window === "undefined") return false;
+  try {
+    const raw = window.localStorage.getItem(WELCOME_KEY);
+    return normalizeWelcome(raw ? JSON.parse(raw) : null).shown;
+  } catch {
+    return false;
+  }
+}
+
+export function writeWelcomeShown(at: string) {
+  if (typeof window === "undefined") return;
+  try {
+    const state: WelcomeState = { v: 1, shown: true, at };
+    window.localStorage.setItem(WELCOME_KEY, JSON.stringify(state));
+  } catch {
+    // localStorage can be unavailable; keep the UI usable.
+  }
+}
+
+/** 紹介ポップアップは初回訪問の1回限り。表示済みフラグが立っていなければ候補になる。 */
+export function isWelcomeEligible(welcomeShown: boolean): boolean {
+  return !welcomeShown;
+}
+
 /** 次の連続ボーナスまでの日数（30日周期）。節目ちょうどの日は次の節目までの日数を返す。 */
 export function daysToNextStreakBonus(bonuses: Record<number, number>, streakDays: number): number {
   const bonusDays = Object.keys(bonuses).map(Number).sort((a, b) => a - b);
@@ -135,6 +176,8 @@ export type PopupDecisionContext = {
   sessionShown: boolean;
   /** このページで付与（付与通知の候補）があるか */
   hasGrant: boolean;
+  /** 紹介ポップアップ（指示245）を既に表示したか（端末側フラグ） */
+  welcomeShown: boolean;
 };
 
 /** R の到達エピソードが未通知か（残高500以上で、そのエピソードの R をまだ出していない） */
@@ -164,6 +207,7 @@ export function isIntroEligible(state: PopupsState): boolean {
 
 export type PopupDecision =
   | { kind: "reach500" }
+  | { kind: "welcome" }
   | { kind: "grant" }
   | { kind: "motivate" }
   | { kind: "intro" }
@@ -171,8 +215,10 @@ export type PopupDecision =
   | { kind: "none" };
 
 /**
- * 優先順位 R ＞ 付与通知 ＞ M ＞ F と「1ページ最大1つ」「ポップアップは
- * 1セッション最大1つ（R は次ページ送り）」を適用した、このページで出す浮き出し。
+ * 優先順位 R ＞ 紹介（指示245）＞ 付与通知 ＞ M ＞ F と「1ページ最大1つ」
+ * 「ポップアップは1セッション最大1つ（R は次ページ送り）」を適用した、
+ * このページで出す浮き出し。紹介もポップアップとしてセッション上限の対象で、
+ * そのセッションで他のポップアップを出していたら消費せず次の機会へ送る。
  * pv の加算と pointsSeen の記録は呼び出し側が先に行い、state.pv に反映済みで渡す。
  */
 export function decidePopup(state: PopupsState, ctx: PopupDecisionContext): PopupDecision {
@@ -181,6 +227,7 @@ export function decidePopup(state: PopupsState, ctx: PopupDecisionContext): Popu
     // R は到達ページ優先。ただしそのセッションで既に F/M を出していたら次ページへ送る。
     return ctx.sessionShown ? { kind: "deferred-reach500" } : { kind: "reach500" };
   }
+  if (isWelcomeEligible(ctx.welcomeShown) && !ctx.sessionShown) return { kind: "welcome" };
   if (ctx.hasGrant) return { kind: "grant" };
   if (ctx.sessionShown) return { kind: "none" };
   if (isMotivateEligible(state, ctx)) return { kind: "motivate" };

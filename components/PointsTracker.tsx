@@ -10,19 +10,26 @@ import {
   motivateMilestoneLine,
   readPopupSessionShown,
   readPopups,
+  readWelcomeShown,
   syncReachEpisode,
   writePopupSessionShown,
   writePopups,
+  writeWelcomeShown,
   type PopupType
 } from "@/lib/points-popups";
 import { readStampState, stampCount, STAMP_TOTAL } from "@/lib/stamps";
 
 /**
  * ポイントの閲覧分（5pt/日＋連続ボーナス）を全ページで記録し、浮き出しを
- * 共通契約（指示229拡張・2026-12-19）の優先順位 R ＞ 付与通知 ＞ M ＞ F で
- * 直列化して出す（1ページ最大1つ、ポップアップは1セッション最大1つ）。
+ * 共通契約（指示229拡張・2026-12-19）の優先順位 R ＞ 付与通知 ＞ M ＞ F に、
+ * 初回訪問者向け紹介ポップアップ（指示245・2026-12-21）を R の次へ差し込んだ
+ * R ＞ 紹介 ＞ 付与通知 ＞ M ＞ F で直列化して出す
+ * （1ページ最大1つ、ポップアップは1セッション最大1つ）。
  * 表示の土台は入口追加の付与通知カード（上部・全体リンク・6.5秒）。
- * ポップアップ（R/F/M）には閉じるボタンを付け、自動消去は R 15秒・F/M 10秒。
+ * ポップアップ（R/紹介/F/M）には閉じるボタンを付け、自動消去は R 15秒・紹介/F/M 10秒。
+ * 紹介は career の既存ポップアップと同じカード部品・様式で出し、リンクだけを
+ * 3件の行き先別リンク行にする。表示済みフラグは lib/points-popups の
+ * manapick-welcome-popup に持ち、表示した時点で記録して以後は出さない。
  * 付与通知カード自体の形（閉じるボタンなし・6.5秒）は変えない。
  */
 
@@ -37,6 +44,8 @@ type PopupNotice = {
   type: PopupType;
   heading: string;
   lines: string[];
+  /** 紹介ポップアップ用：行き先別のリンク行（ある場合はカード全体リンクにしない） */
+  links?: { label: string; href: string }[];
 };
 
 const noticeCardStyle: CSSProperties = {
@@ -95,8 +104,8 @@ const popupCloseStyle: CSSProperties = {
   cursor: "pointer"
 };
 
-const POPUP_TIMEOUT: Record<PopupType, number> = { reach500: 15000, intro: 10000, motivate: 10000 };
-const POPUP_DELAY: Record<PopupType, number> = { reach500: 0, intro: 1500, motivate: 2000 };
+const POPUP_TIMEOUT: Record<PopupType, number> = { reach500: 15000, welcome: 10000, intro: 10000, motivate: 10000 };
+const POPUP_DELAY: Record<PopupType, number> = { reach500: 0, welcome: 1500, intro: 1500, motivate: 2000 };
 
 function grantLine(grant: GrantNotice): string {
   return grant.withStreakBonus
@@ -193,25 +202,31 @@ export default function PointsTracker() {
         today,
         isPointsPage,
         sessionShown,
-        hasGrant: grantNotice !== null
+        hasGrant: grantNotice !== null,
+        welcomeShown: readWelcomeShown()
       });
 
       const showPopup = (notice: PopupNotice, delay: number) => {
         later(() => {
           const now = new Date().toISOString();
-          const current = readPopups();
-          let next = current;
-          if (notice.type === "reach500") {
-            next = { ...next, r: { inEpisode: true, shown: next.r.shown + 1, lastAt: now } };
-          } else if (notice.type === "intro") {
-            next = { ...next, f: { shown: true, at: now } };
+          if (notice.type === "welcome") {
+            // 紹介は表示した時点で表示済みフラグを記録し、以後は出さない（指示245）。
+            writeWelcomeShown(now);
           } else {
-            next = {
-              ...next,
-              m: { lastDate: today, lastAt: now, bal: points.balance, stamps: stampsTotal }
-            };
+            const current = readPopups();
+            let next = current;
+            if (notice.type === "reach500") {
+              next = { ...next, r: { inEpisode: true, shown: next.r.shown + 1, lastAt: now } };
+            } else if (notice.type === "intro") {
+              next = { ...next, f: { shown: true, at: now } };
+            } else {
+              next = {
+                ...next,
+                m: { lastDate: today, lastAt: now, bal: points.balance, stamps: stampsTotal }
+              };
+            }
+            writePopups(next);
           }
-          writePopups(next);
           writePopupSessionShown();
           trackEvent("points_popup_show", { popup_type: notice.type, site: "career" });
           setPopup(notice);
@@ -223,6 +238,24 @@ export default function PointsTracker() {
         if (grantNotice && before.balance < 500) lines.push(grantLine(grantNotice));
         lines.push("残高はサイトごとに分かれています。プレミアムとの交換は、交換対象の商品があるサイトで、サイトごとの残高（500pt）で行います。");
         showPopup({ type: "reach500", heading: "このサイトで500pt到達", lines }, POPUP_DELAY.reach500);
+        return;
+      }
+      if (decision.kind === "welcome") {
+        showPopup(
+          {
+            type: "welcome",
+            heading: "manapick career へようこそ",
+            lines: [
+              "仕事と資格の『調べ物』と『きっかけ探し』のサイトです。職業ごとの年収やなり方、雇用保険・年金といった手続きのガイド、用語集を、初めての人にも分かる言葉でまとめています。"
+            ],
+            links: [
+              { label: "職業を探す", href: "/career/" },
+              { label: "ガイドを読む", href: "/guide/" },
+              { label: "用語を調べる", href: "/glossary/" }
+            ]
+          },
+          POPUP_DELAY.welcome
+        );
         return;
       }
       if (decision.kind === "deferred-reach500") {
@@ -284,19 +317,42 @@ export default function PointsTracker() {
         <button type="button" style={popupCloseStyle} aria-label="閉じる" onClick={closePopup}>
           ×
         </button>
-        <Link
-          href="/points/"
-          style={{ display: "block", color: "inherit", textDecoration: "none" }}
-          onClick={() => trackEvent("points_popup_click", { popup_type: popup.type, site: "career" })}
-        >
-          <span style={noticeMainStyle}>{popup.heading}</span>
-          {popup.lines.map((line) => (
-            <span key={line} style={noticeBodyStyle}>
-              {line}
-            </span>
-          ))}
-          <span style={noticeLinkStyle}>ポイントと進捗を見る →</span>
-        </Link>
+        {popup.links ? (
+          <>
+            <span style={noticeMainStyle}>{popup.heading}</span>
+            {popup.lines.map((line) => (
+              <span key={line} style={noticeBodyStyle}>
+                {line}
+              </span>
+            ))}
+            {popup.links.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                style={noticeLinkStyle}
+                onClick={() =>
+                  trackEvent("points_popup_click", { popup_type: popup.type, site: "career", link: link.href })
+                }
+              >
+                {link.label} →
+              </Link>
+            ))}
+          </>
+        ) : (
+          <Link
+            href="/points/"
+            style={{ display: "block", color: "inherit", textDecoration: "none" }}
+            onClick={() => trackEvent("points_popup_click", { popup_type: popup.type, site: "career" })}
+          >
+            <span style={noticeMainStyle}>{popup.heading}</span>
+            {popup.lines.map((line) => (
+              <span key={line} style={noticeBodyStyle}>
+                {line}
+              </span>
+            ))}
+            <span style={noticeLinkStyle}>ポイントと進捗を見る →</span>
+          </Link>
+        )}
       </div>
     );
   }
