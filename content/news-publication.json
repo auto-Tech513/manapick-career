@@ -2295,6 +2295,45 @@
       "reviewedByHumanAt": "2026-12-20",
       "reviewEvidence": "git:1d73134c10c6ac8c62c9c988979c23b32ed363a4",
       "contentSha256": "8a7aef7b73b7a08e6f5a9c1488479b973eb2064b310686fe18ac71a4df614521"
+    },
+    {
+      "slug": "care-systems-unauthorized-access-2026",
+      "createdAt": "2026-12-21",
+      "status": "published",
+      "primarySourceId": "mhlw-care-systems-unauthorized-access-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-21",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-21",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ba2f2b301e39a589d56697585ff0b48f976dd85786e57cbba60c28c2fb1c625e"
+    },
+    {
+      "slug": "influenza-week50-2026",
+      "createdAt": "2026-12-21",
+      "status": "published",
+      "primarySourceId": "mhlw-influenza-week50-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-21",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-21",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "5eb7e27dd62405bb2f444c774cea73059395283a185d5fcf958f6ce02bc84219"
+    },
+    {
+      "slug": "care-training-reservation-data-leak-2026",
+      "createdAt": "2026-12-21",
+      "status": "published",
+      "primarySourceId": "mhlw-care-training-data-leak-2026",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-21",
+      "reviewedAt": "2026-12-21",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-21",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "c6895e01bfae3511326c08f2c44df702fe94ee5961706737efc59054e826982b"
     }
   ]
 }
