@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/energy-supply-demand-fy2025-preliminary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>CO2排出量8.8億トン、1990年度以降最少——企業は減り家庭は増えた</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/construction-general-statistics-october-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>建設工事の出来高5兆8,037億円、前年同月比5.6％増——10月は民間も公共も増え、民間の工場・オフィス建築は7.5％増</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/land-price-look-report-q3-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22</news:publication_date>
+      <news:title>主要都市の地価、全44地区で11四半期連続上昇——住宅地は18四半期連続、3％超の上昇は品川駅港南口だけに</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/influenza-week50-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-21</news:publication_date>
       <news:title>介護の請求システムに不正アクセス、384のIDで確認——止まった8システム、請求と申請は当面メール等で</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/elderly-employment-report-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>70歳までの就業確保措置は36.7パーセント——令和8年高年齢者雇用状況、65歳までの措置は99.9パーセント</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/working-conditions-survey-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>年休取得率68.5パーセントで過去最高——令和8年就労条件総合調査、完全週休2日制は75.8パーセントに</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/tax-reform-outline-fy2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20</news:publication_date>
-      <news:title>令和9年度税制改正大綱が決定——家事支援・ベビーシッター費用の2割を所得税から控除、EVの自動車税は重量別に</news:title>
     </news:news>
   </url>
 </urlset>
