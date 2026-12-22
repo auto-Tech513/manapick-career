@@ -2334,6 +2334,45 @@
       "reviewedByHumanAt": "2026-12-21",
       "reviewEvidence": "git:c4742458380f0c3c9e329e30b80b5232b34afd37",
       "contentSha256": "c6895e01bfae3511326c08f2c44df702fe94ee5961706737efc59054e826982b"
+    },
+    {
+      "slug": "construction-general-statistics-october-2026",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "mlit-construction-general-2026-10",
+      "sourcePublishedAt": "2026-12-17",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "4a86b5477ee15050d14231432ec28c0b47c80dd9c552db876ca0a7d5d7e4a378"
+    },
+    {
+      "slug": "energy-supply-demand-fy2025-preliminary",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "meti-energy-supply-demand-fy2025-prelim",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "44e7f5321c8ad88eb23e2d5c8594f523dc228c9748d5f68096bb7fc86ed2dee8"
+    },
+    {
+      "slug": "land-price-look-report-q3-2026",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "mlit-land-price-look-2026-q2q3",
+      "sourcePublishedAt": "2026-12-15",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "dc918a9a53f7b05b6e360baf98a624e3243cb1aa4888e09852739e69c1b4fbcc"
     }
   ]
 }

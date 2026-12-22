@@ -13974,5 +13974,110 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "national-pension-back-payment-guide",
+  "claims": [
+   {
+    "claimId": "tsuino-period-limit",
+    "text": "追納できるのは、追納が承認された月の前10年以内の免除・納付猶予・学生納付特例の期間に限られ、老齢基礎年金を受け取ることができる方は追納できない。",
+    "sourceIds": [
+     "nenkin-tsuino-2026"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "tsuino-effect-amount",
+    "text": "1年間分追納すると、全額免除の期間であれば老後の年金が年間で約1万円、納付猶予・学生納付特例の期間であれば年間で約2万円増える。",
+    "sourceIds": [
+     "nenkin-tsuino-2026"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "tsuino-surcharge",
+    "text": "免除等の承認を受けた期間の翌年度から起算して3年度目以降に追納する場合は、当時の保険料額に経過期間に応じた加算額が上乗せされる。",
+    "sourceIds": [
+     "nenkin-tsuino-2026"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "high-cost-care-combined-benefit-guide",
+  "claims": [
+   {
+    "claimId": "care-combined-mechanism",
+    "text": "高額介護合算療養費は、毎年8月から1年間にかかった医療保険と介護保険の自己負担額を世帯で合計し、基準額を超えた場合にその超えた金額が支給される制度である。",
+    "sourceIds": [
+     "kyoukaikenpo-high-cost-care-combined"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-combined-conditions",
+    "text": "医療保険・介護保険の自己負担額のいずれかが0円の場合は支給されず、基準額を超えた金額が501円以上の場合に限る。",
+    "sourceIds": [
+     "kyoukaikenpo-high-cost-care-combined"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-combined-limits-under70",
+    "text": "協会けんぽの基準額は70歳未満では区分ア212万円、区分イ141万円、区分ウ67万円、区分エ60万円、区分オ34万円である。",
+    "sourceIds": [
+     "kyoukaikenpo-high-cost-care-combined"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "seasonal-worker-special-lump-sum-guide",
+  "claims": [
+   {
+    "claimId": "tokurei-eligibility",
+    "text": "特例一時金の受給には、離職の日以前1年間に賃金が支払われた日数が11日以上ある月が通算6か月以上あることと、失業の状態にあることが必要である。",
+    "sourceIds": [
+     "mhlw-tokurei-ichijikin-qa"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "tokurei-amount-40days",
+    "text": "特例一時金の支給額は基本手当日額の30日分が原則で、当分の間は暫定措置で40日分である。",
+    "sourceIds": [
+     "mhlw-tokurei-ichijikin-qa"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "tokurei-deadline-6months",
+    "text": "特例一時金の受給期限日は離職の日の翌日から起算して6か月を経過する日で、受給期間の延長制度は適用されない。",
+    "sourceIds": [
+     "mhlw-tokurei-ichijikin-qa"
+    ],
+    "lastCheckedAt": "2026-12-22",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
