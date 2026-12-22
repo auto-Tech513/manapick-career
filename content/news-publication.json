@@ -825,7 +825,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-06",
       "reviewEvidence": "git:fc7ed59c7473d9f717bd396ddf4e64acbf8825c2",
-      "contentSha256": "74a086409eacf45f3ffe2e99238bfd93c18e5e4a2516bae8909e22634dbf423a"
+      "contentSha256": "c7ed35cee489e8112e30d85aed1c3c389701767751155e21fbadc058e7ae004d"
     },
     {
       "slug": "monthly-earnings-june-2026",
@@ -1423,7 +1423,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-26",
       "reviewEvidence": "git:a832dbe1900cfc9efab85cf50f731c8bd972d64a",
-      "contentSha256": "4a2a1a5fac1fc3ff8ed6d05882dbee1f909a4d4351d606b2638757388e765fa9"
+      "contentSha256": "6c30d2d39c6c33024c8b4b610e835f1a3f5218cbb59e9bd0858498db434a7b55"
     },
     {
       "slug": "tokyo-consumer-prices-november-2026",
@@ -2334,6 +2334,45 @@
       "reviewedByHumanAt": "2026-12-21",
       "reviewEvidence": "git:c4742458380f0c3c9e329e30b80b5232b34afd37",
       "contentSha256": "c6895e01bfae3511326c08f2c44df702fe94ee5961706737efc59054e826982b"
+    },
+    {
+      "slug": "construction-general-statistics-october-2026",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "mlit-construction-general-2026-10",
+      "sourcePublishedAt": "2026-12-17",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:bdcaaa8e74c7809d7d98156281f2466a1d0fc41b",
+      "contentSha256": "4a86b5477ee15050d14231432ec28c0b47c80dd9c552db876ca0a7d5d7e4a378"
+    },
+    {
+      "slug": "energy-supply-demand-fy2025-preliminary",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "meti-energy-supply-demand-fy2025-prelim",
+      "sourcePublishedAt": "2026-12-18",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:bdcaaa8e74c7809d7d98156281f2466a1d0fc41b",
+      "contentSha256": "44e7f5321c8ad88eb23e2d5c8594f523dc228c9748d5f68096bb7fc86ed2dee8"
+    },
+    {
+      "slug": "land-price-look-report-q3-2026",
+      "createdAt": "2026-12-22",
+      "status": "published",
+      "primarySourceId": "mlit-land-price-look-2026-q2q3",
+      "sourcePublishedAt": "2026-12-15",
+      "publishedAt": "2026-12-22",
+      "reviewedAt": "2026-12-22",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-22",
+      "reviewEvidence": "git:bdcaaa8e74c7809d7d98156281f2466a1d0fc41b",
+      "contentSha256": "dc918a9a53f7b05b6e360baf98a624e3243cb1aa4888e09852739e69c1b4fbcc"
     }
   ]
 }
