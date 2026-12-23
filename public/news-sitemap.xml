@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/monthly-economic-report-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>景気判断は据え置き、でも変わったのは3つ——12月月例で企業物価が「緩やかに上昇」へ</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/related-population-two-region-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>住んでいない地域と関わる人が2,151万人、二地域居住は200万人——副業で関わる人も壁は「休暇」だった</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/labor-economics-trends-november-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23</news:publication_date>
+      <news:title>正社員が足りないまま3回連続＋47——人手不足への対応、6割超の事業所がもう動いていた</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/energy-supply-demand-fy2025-preliminary/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-22</news:publication_date>
       <news:title>主要都市の地価、全44地区で11四半期連続上昇——住宅地は18四半期連続、3％超の上昇は品川駅港南口だけに</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/influenza-week50-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>インフルエンザ定点当たり22.41人、学級閉鎖は2,297件——第50週は患者が微減でも休業施設が2,960に増えた</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/care-training-reservation-data-leak-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>介護の講習を受けた992名分の氏名と連絡先が漏えい——予約システムへの不正アクセスを厚労省が公表</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/care-systems-unauthorized-access-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-21</news:publication_date>
-      <news:title>介護の請求システムに不正アクセス、384のIDで確認——止まった8システム、請求と申請は当面メール等で</news:title>
     </news:news>
   </url>
 </urlset>
