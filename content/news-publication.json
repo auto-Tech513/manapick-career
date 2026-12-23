@@ -444,7 +444,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:4774193668d105c2f4929bd1de54c10faddd1b0f",
-      "contentSha256": "6781f8898470deaa244fcea42a17b2cf65f28922dd5b26cc83ac6b08e4a7bdb9"
+      "contentSha256": "d2d0b07d399c817bb64acf0c8eb7b40b74a25d28e420ce14024afa5143b092cd"
     },
     {
       "slug": "labor-force-august-2026",
@@ -838,7 +838,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:4774193668d105c2f4929bd1de54c10faddd1b0f",
-      "contentSha256": "ab01e630503cbda336b13cb101d9d24f8eff44a1a6a46cba3278a0d13ef0dcb3"
+      "contentSha256": "f0bcb0346eb1c294159fb871a9c379834c98d5bae4fe344ecd52b0ac4e2c5e86"
     },
     {
       "slug": "monthly-earnings-july-2026",
@@ -851,7 +851,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:4774193668d105c2f4929bd1de54c10faddd1b0f",
-      "contentSha256": "724060d89476ac18e3cef1acae33cf41b1a9dc128ca314dcc3df89accb2c6bfc"
+      "contentSha256": "da0c50d88b86d49ca7b2336b0a04c0dce1a273be70061bb2a094d2fde2e9484b"
     },
     {
       "slug": "labor-force-july-2026",
@@ -864,7 +864,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:ab42d8f756190b2e39af3f3ddaf373ff2a49cd3e",
-      "contentSha256": "f68ce8af443f076ae44211143ea8ae6b565916cca14372bad769b5addf2e2c21"
+      "contentSha256": "7d8b660bce47b24ba3d997436d7b19c242f94d3e2a6e63ff7d3b90496ae045f4"
     },
     {
       "slug": "job-openings-june-2026",
@@ -877,7 +877,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:ab42d8f756190b2e39af3f3ddaf373ff2a49cd3e",
-      "contentSha256": "976491da38e494c84d798cd821993c32862f34d83c18373d9d496422d2967a4e"
+      "contentSha256": "53e6457e3119d6647fa2516df50a9c307cbc262f0f4133342e651cef75a33af9"
     },
     {
       "slug": "job-openings-july-2026",
@@ -890,7 +890,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:ab42d8f756190b2e39af3f3ddaf373ff2a49cd3e",
-      "contentSha256": "d3f706e81ebe1f9ab88eb5d9b4137bfa66509122707a8ef8a2d466e838947392"
+      "contentSha256": "d4f3d15b64c5c5a4a5f21bb41d5a296a452a75240890ae627c2508330c4e0d91"
     },
     {
       "slug": "welfare-whitepaper-2026",
@@ -994,7 +994,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:a89c98838570fdc8d170b6aec954ba3f09f8c43f",
-      "contentSha256": "271f6301dfec357d39c524549ab2d5387ad157ee016ad8dcfbaecf3a7feede80"
+      "contentSha256": "e1bf5511ef310c44a0402a31634146fd98be957477fd71de9a6b8768b996306a"
     },
     {
       "slug": "manufacturing-workforce-survey-2026",
@@ -1007,7 +1007,7 @@
       "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
       "reviewedByHumanAt": "2026-11-07",
       "reviewEvidence": "git:5a64fe00a4f646ef1c903875cf1a013cadc41d00",
-      "contentSha256": "fe58c13e2bc0285be678545b777b15bafa3fc7f32a134afd87d7329b9b53ac24"
+      "contentSha256": "ac56fdcf072f7eee24fec84339ccf9cc9eca471996259da3cc998d00f1bb8313"
     },
     {
       "slug": "household-spending-september-2026",
@@ -2373,6 +2373,45 @@
       "reviewedByHumanAt": "2026-12-22",
       "reviewEvidence": "git:bdcaaa8e74c7809d7d98156281f2466a1d0fc41b",
       "contentSha256": "dc918a9a53f7b05b6e360baf98a624e3243cb1aa4888e09852739e69c1b4fbcc"
+    },
+    {
+      "slug": "labor-economics-trends-november-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "mhlw-labor-economics-trends-2026-11",
+      "sourcePublishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:95600cfd8dcc56ccf2275adf2ff1a48fec2be1a2",
+      "contentSha256": "cbd394078039c908722314d8820bba04c7867791dd33b724c6913ff2e38a4541"
+    },
+    {
+      "slug": "related-population-two-region-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "mlit-related-population-2026",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:95600cfd8dcc56ccf2275adf2ff1a48fec2be1a2",
+      "contentSha256": "c6f6f74fa4b84e4246458453c8f8f1cd4c190edd367e1227e20551d94f900c5b"
+    },
+    {
+      "slug": "monthly-economic-report-december-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "cao-monthly-economic-report-2026-12",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:95600cfd8dcc56ccf2275adf2ff1a48fec2be1a2",
+      "contentSha256": "fb010ccbb96eb98b8d918143748d9d3568ebe9e19d88e0a73f653442d62a12aa"
     }
   ]
 }

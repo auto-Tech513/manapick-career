@@ -14079,5 +14079,110 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "freelance-transaction-law-guide",
+  "claims": [
+   {
+    "claimId": "freelance-definition",
+    "text": "特定受託事業者は、個人であって従業員を使用しないものと、法人であって一の代表者以外に他の役員がなく、かつ、従業員を使用しないものが該当する。",
+    "sourceIds": [
+     "jftc-freelance-law-qa"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "freelance-disclosure",
+    "text": "業務委託事業者は業務委託をしたとき、取引条件を書面又は電磁的方法により直ちに明示しなければならない。",
+    "sourceIds": [
+     "jftc-freelance-law-qa"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "freelance-payment-60days",
+    "text": "特定業務委託事業者は、給付を受領した日から起算して60日以内のできる限り短い期間内で報酬の支払期日を定め、その期日までに支払わなければならない。",
+    "sourceIds": [
+     "jftc-freelance-law-qa"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "probation-period-guide",
+  "claims": [
+   {
+    "claimId": "probation-notice-14days",
+    "text": "労働基準法第21条により試の使用期間中の者には解雇予告の規定は適用しないが、14日を超えて引き続き使用されるに至った場合には第20条が適用される。",
+    "sourceIds": [
+     "egov-roudou-kijun-hou-probation"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "probation-notice-30days",
+    "text": "労働基準法第20条により、使用者が労働者を解雇しようとする場合には少なくとも30日前に予告をするか、30日分以上の平均賃金を支払わなければならない。",
+    "sourceIds": [
+     "egov-roudou-kijun-hou-probation"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "dismissal-abuse-invalid",
+    "text": "労働契約法第16条により、客観的に合理的な理由を欠き社会通念上相当であると認められない解雇は、権利の濫用として無効となる。",
+    "sourceIds": [
+     "egov-roudou-kijun-hou-probation"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "dispatched-worker-period-limit-guide",
+  "claims": [
+   {
+    "claimId": "dispatch-limit-3years",
+    "text": "同一の派遣先事業所に派遣できる期間は原則3年が限度であり、同一の派遣労働者を同一組織単位に対して派遣できるのは3年が限度である。",
+    "sourceIds": [
+     "mhlw-miyagi-dispatch-period-limit"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "dispatch-stability-measures",
+    "text": "雇用安定措置は、派遣先への直接雇用の依頼、新たな派遣先の提供、派遣元事業主による無期雇用、その他雇用の安定を図るために必要な措置である。",
+    "sourceIds": [
+     "mhlw-miyagi-dispatch-period-limit"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "dispatch-stability-duty",
+    "text": "雇用安定措置は、同一の組織単位への派遣が継続して1年以上である場合は努力義務、3年に達する見込みの場合は義務であり、本人の希望聴取が必要である。",
+    "sourceIds": [
+     "mhlw-miyagi-dispatch-period-limit"
+    ],
+    "lastCheckedAt": "2026-12-23",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
