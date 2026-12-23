@@ -2373,6 +2373,45 @@
       "reviewedByHumanAt": "2026-12-22",
       "reviewEvidence": "git:bdcaaa8e74c7809d7d98156281f2466a1d0fc41b",
       "contentSha256": "dc918a9a53f7b05b6e360baf98a624e3243cb1aa4888e09852739e69c1b4fbcc"
+    },
+    {
+      "slug": "labor-economics-trends-november-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "mhlw-labor-economics-trends-2026-11",
+      "sourcePublishedAt": "2026-12-22",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "cbd394078039c908722314d8820bba04c7867791dd33b724c6913ff2e38a4541"
+    },
+    {
+      "slug": "related-population-two-region-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "mlit-related-population-2026",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "c6f6f74fa4b84e4246458453c8f8f1cd4c190edd367e1227e20551d94f900c5b"
+    },
+    {
+      "slug": "monthly-economic-report-december-2026",
+      "createdAt": "2026-12-23",
+      "status": "published",
+      "primarySourceId": "cao-monthly-economic-report-2026-12",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2026-12-23",
+      "reviewedAt": "2026-12-23",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-23",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "fb010ccbb96eb98b8d918143748d9d3568ebe9e19d88e0a73f653442d62a12aa"
     }
   ]
 }
