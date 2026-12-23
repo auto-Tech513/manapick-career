@@ -81,7 +81,7 @@ function GuideTopicCard({ guide }: { guide: Guide }) {
     <Link className="article-card" href={`/guide/${guide.slug}/`}>
       <span className="article-card-media">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/card/guide/${guide.slug}.png`} alt="" loading="lazy" width={800} height={420} />
+        <img src={`/card/guide/${guide.slug}.png`} alt={guide.title} loading="lazy" width={800} height={420} />
       </span>
       <span className="article-card-body">
         <span className="article-card-tag">{guide.category}</span>

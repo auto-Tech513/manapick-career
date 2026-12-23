@@ -20,7 +20,7 @@ function NewsCard({ item, lead = false }: { item: NewsCardItem; lead?: boolean }
     <Link className={lead ? "article-card article-card-lead" : "article-card"} href={`/news/${item.slug}/`}>
       <span className="article-card-media">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={item.image} alt="" loading="lazy" width={800} height={420} />
+        <img src={item.image} alt={item.title} loading="lazy" width={800} height={420} />
       </span>
       <span className="article-card-body">
         {/* 「注目解説」の札は画像の上に重ねると、画像内の分類の札に重なっていた（独立監査2 2026-11-19 M2）→ 本文側の分類の札の隣に置く */}
