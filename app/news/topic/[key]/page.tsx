@@ -114,7 +114,7 @@ export default async function NewsTopicPage({ params }: { params: Promise<{ key:
         <Link key={item.slug} className="article-card" href={`/news/${item.slug}/`}>
           <span className="article-card-media">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={`/card/news/${item.slug}.webp`} alt="" loading="lazy" width={800} height={420} />
+            <img src={`/card/news/${item.slug}.webp`} alt={item.title} loading="lazy" width={800} height={420} />
           </span>
           <span className="article-card-body">
             <span className="article-card-tag">{topic}</span>
