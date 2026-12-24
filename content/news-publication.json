@@ -2412,6 +2412,45 @@
       "reviewedByHumanAt": "2026-12-23",
       "reviewEvidence": "git:95600cfd8dcc56ccf2275adf2ff1a48fec2be1a2",
       "contentSha256": "fb010ccbb96eb98b8d918143748d9d3568ebe9e19d88e0a73f653442d62a12aa"
+    },
+    {
+      "slug": "monthly-earnings-october-2026-final",
+      "createdAt": "2026-12-24",
+      "status": "published",
+      "primarySourceId": "mhlw-monthly-earnings-oct-2026-final",
+      "sourcePublishedAt": "2026-12-23",
+      "publishedAt": "2026-12-24",
+      "reviewedAt": "2026-12-24",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-24",
+      "reviewEvidence": "git:de2373edae0fe57f325fcd2fba8e9118f131275b",
+      "contentSha256": "4bd2f828718d29070407c01ed3ff159886d1fbdccdcc342d35e4ec46946c5c1e"
+    },
+    {
+      "slug": "workers-compensation-rate-revision-2027",
+      "createdAt": "2026-12-24",
+      "status": "published",
+      "primarySourceId": "mhlw-rousai-rate-revision-2027",
+      "sourcePublishedAt": "2026-12-23",
+      "publishedAt": "2026-12-24",
+      "reviewedAt": "2026-12-24",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-24",
+      "reviewEvidence": "git:de2373edae0fe57f325fcd2fba8e9118f131275b",
+      "contentSha256": "c6bf6ef98bed1081338d5d3ada2a71d8a868b13b49411b14bfc2dde858a02067"
+    },
+    {
+      "slug": "social-welfare-facilities-survey-2025",
+      "createdAt": "2026-12-24",
+      "status": "published",
+      "primarySourceId": "mhlw-welfare-facilities-survey-2025",
+      "sourcePublishedAt": "2026-12-23",
+      "publishedAt": "2026-12-24",
+      "reviewedAt": "2026-12-24",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-24",
+      "reviewEvidence": "git:de2373edae0fe57f325fcd2fba8e9118f131275b",
+      "contentSha256": "064e3a54214d8ae5f96c8c270f9a0fc598acd313cfd7504bd58b3846c28e9ae8"
     }
   ]
 }
