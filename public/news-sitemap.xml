@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/monthly-earnings-october-2026-final/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>速報より少し下がって、それでもプラス——現金給与31万293円・実質賃金0.7％増、10月分『確報』で固まった給与の読み方</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/social-welfare-facilities-survey-2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>保育所は減り、有料老人ホームは増えた——施設78,408か所、保育士37万9,520人・介護職員15万1,879人という『福祉の現場』の人数</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/workers-compensation-rate-revision-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24</news:publication_date>
+      <news:title>労災保険料が平均で下がる——労災保険率4.4から4.0へ（1000分の）、54業種中28業種が引下げ、2027年4月から</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/monthly-economic-report-december-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-23</news:publication_date>
       <news:title>正社員が足りないまま3回連続＋47——人手不足への対応、6割超の事業所がもう動いていた</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/energy-supply-demand-fy2025-preliminary/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>CO2排出量8.8億トン、1990年度以降最少——企業は減り家庭は増えた</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/construction-general-statistics-october-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>建設工事の出来高5兆8,037億円、前年同月比5.6％増——10月は民間も公共も増え、民間の工場・オフィス建築は7.5％増</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/land-price-look-report-q3-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22</news:publication_date>
-      <news:title>主要都市の地価、全44地区で11四半期連続上昇——住宅地は18四半期連続、3％超の上昇は品川駅港南口だけに</news:title>
     </news:news>
   </url>
 </urlset>
