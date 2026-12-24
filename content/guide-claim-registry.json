@@ -14184,5 +14184,150 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "maternity-leave-premium-exemption-guide",
+  "claims": [
+   {
+    "claimId": "maternity-exemption-both-sides",
+    "text": "産前産後休業期間中は、健康保険・厚生年金保険の保険料が被保険者と事業主の双方とも免除され、産休中の給与が有給か無給かは問われない。",
+    "sourceIds": [
+     "nenkin-maternity-premium-exemption"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "maternity-exemption-period",
+    "text": "免除期間は産休開始月から産休終了日の翌日の属する月の前月まで（終了日が月末の場合は終了月まで）で、免除期間は年金額の計算で保険料を納めた期間として扱われる。",
+    "sourceIds": [
+     "nenkin-maternity-premium-exemption"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "maternity-exemption-deadline",
+    "text": "産前産後休業取得者申出書の提出期限は、産休期間中または産休終了日から起算して1か月以内である。",
+    "sourceIds": [
+     "nenkin-maternity-premium-exemption"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "maternity-exemption-priority",
+    "text": "育児休業期間中の保険料免除と産前産後休業期間中の免除が重なる場合は、産前産後休業期間中の免除が優先される。",
+    "sourceIds": [
+     "nenkin-maternity-premium-exemption"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "workers-compensation-medical-treatment-benefit-guide",
+  "claims": [
+   {
+    "claimId": "rousai-medical-two-types",
+    "text": "療養（補償）等給付には、指定医療機関等で無料で治療を受けられる療養の給付と、指定以外の医療機関等で支払った費用を後から請求する療養の費用の支給の2種類がある。",
+    "sourceIds": [
+     "mhlw-rousai-medical-benefit"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "rousai-medical-forms",
+    "text": "指定医療機関等での治療は業務災害が様式第5号・通勤災害が様式第16号の3、費用の請求は業務災害が様式第7号・通勤災害が様式第16号の5を用いる。",
+    "sourceIds": [
+     "mhlw-rousai-medical-benefit"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "rousai-medical-chiyu",
+    "text": "治ゆとは症状が安定し医学上一般に認められた医療行為を行っても医療効果が期待できない状態になったことを含み、給付は治ゆするまで行われる。",
+    "sourceIds": [
+     "mhlw-rousai-medical-benefit"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "rousai-medical-limitation",
+    "text": "療養の費用の支給の請求権は、費用を支出した日の翌日から2年で時効により消滅する。",
+    "sourceIds": [
+     "mhlw-rousai-medical-benefit"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "long-term-care-certification-application-guide",
+  "claims": [
+   {
+    "claimId": "kaigo-cert-apply",
+    "text": "介護サービスを利用するには要介護（要支援）認定が必要で、申請は市区町村の窓口で行う。",
+    "sourceIds": [
+     "mhlw-kaigo-certification-guide"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cert-30days",
+    "text": "認定結果は原則として申請から30日以内に市区町村から通知され、要介護度は要介護1〜5または要支援1・2のいずれかとなる。",
+    "sourceIds": [
+     "mhlw-kaigo-certification-guide"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cert-burden",
+    "text": "サービス利用時の利用者負担は費用の1割から3割である。",
+    "sourceIds": [
+     "mhlw-kaigo-certification-guide"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cert-limits",
+    "text": "在宅サービスの区分支給限度基準額（月額）は要支援1が5,032単位、要介護1が16,765単位、要介護5が36,217単位などと定められている。",
+    "sourceIds": [
+     "mhlw-kaigo-certification-guide"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kaigo-cert-second-insured",
+    "text": "第2号被保険者は、要介護（要支援）状態が特定疾病によって生じた場合に限り認定される。",
+    "sourceIds": [
+     "mhlw-kaigo-certification-guide"
+    ],
+    "lastCheckedAt": "2026-12-24",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
