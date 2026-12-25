@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/zaikei-system-review-recommendation-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>財形は『55歳まで』が『65歳まで』に広がる——加入年齢の引上げを労政審が建議、非課税枠も引上げへ（金額はこれから決まる）</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/labor-union-basic-survey-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>組合員993万5千人なのに組織率は15.9％へ低下——増えたのはパートの組合員という、令和8年労働組合基礎調査の分かれ道</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/employment-trends-first-half-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25</news:publication_date>
+      <news:title>入る人が辞める人を41万人上回った——入職率8.5％・離職率7.7％、転職で賃金が増えた人は40.4％という2026年上半期の『働く人の動き』</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/monthly-earnings-october-2026-final/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-24</news:publication_date>
       <news:title>労災保険料が平均で下がる——労災保険率4.4から4.0へ（1000分の）、54業種中28業種が引下げ、2027年4月から</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/monthly-economic-report-december-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>景気判断は据え置き、でも変わったのは3つ——12月月例で企業物価が「緩やかに上昇」へ</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/related-population-two-region-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>住んでいない地域と関わる人が2,151万人、二地域居住は200万人——副業で関わる人も壁は「休暇」だった</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/labor-economics-trends-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23</news:publication_date>
-      <news:title>正社員が足りないまま3回連続＋47——人手不足への対応、6割超の事業所がもう動いていた</news:title>
     </news:news>
   </url>
 </urlset>

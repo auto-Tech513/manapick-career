@@ -2451,6 +2451,45 @@
       "reviewedByHumanAt": "2026-12-24",
       "reviewEvidence": "git:de2373edae0fe57f325fcd2fba8e9118f131275b",
       "contentSha256": "064e3a54214d8ae5f96c8c270f9a0fc598acd313cfd7504bd58b3846c28e9ae8"
+    },
+    {
+      "slug": "employment-trends-first-half-2026",
+      "createdAt": "2026-12-25",
+      "status": "published",
+      "primarySourceId": "mhlw-employment-trends-2026h1",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
+      "reviewedAt": "2026-12-25",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-25",
+      "reviewEvidence": "git:3790771ebb5ae3e828c1a62f35544696c4f722c1",
+      "contentSha256": "3cbde91a1e48673f382944b5e1dfbf61cb97ab12e710a5acd8a496b5e80e5b44"
+    },
+    {
+      "slug": "labor-union-basic-survey-2026",
+      "createdAt": "2026-12-25",
+      "status": "published",
+      "primarySourceId": "mhlw-labor-union-survey-2026",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2026-12-25",
+      "reviewedAt": "2026-12-25",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-25",
+      "reviewEvidence": "git:3790771ebb5ae3e828c1a62f35544696c4f722c1",
+      "contentSha256": "d2ee0a8481219ee32f22014e92a58ee56d4ade3b37257fa0f8d4be2ce0e9922a"
+    },
+    {
+      "slug": "zaikei-system-review-recommendation-2026",
+      "createdAt": "2026-12-25",
+      "status": "published",
+      "primarySourceId": "mhlw-zaikei-review-recommendation-2026",
+      "sourcePublishedAt": "2026-12-22",
+      "publishedAt": "2026-12-25",
+      "reviewedAt": "2026-12-25",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-25",
+      "reviewEvidence": "git:3790771ebb5ae3e828c1a62f35544696c4f722c1",
+      "contentSha256": "e9fae9016afd69d75b96f2a644fe9c760473266911e39fa28f7a3a6501830d6a"
     }
   ]
 }
