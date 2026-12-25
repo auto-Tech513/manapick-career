@@ -14329,5 +14329,170 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "zaikei-savings-guide",
+  "claims": [
+   {
+    "claimId": "zaikei-payroll-deduction",
+    "text": "財形貯蓄は、勤労者が財形貯蓄取扱機関と契約を締結し、事業主が賃金から天引き預金する方法により貯蓄を行う制度で、勤務先が財形制度を実施していることが前提である。",
+    "sourceIds": [
+     "mhlw-zaikei-system-outline"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "zaikei-three-types",
+    "text": "一般財形貯蓄は年齢要件がなく3年以上の定期払込みが要件で利子等は課税され、財形年金貯蓄と財形住宅貯蓄は55歳未満が対象で5年以上の払込みが要件である。",
+    "sourceIds": [
+     "mhlw-zaikei-system-outline"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "zaikei-one-contract",
+    "text": "財形年金貯蓄と財形住宅貯蓄は、一人それぞれ1契約とされている。",
+    "sourceIds": [
+     "mhlw-zaikei-system-outline"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "zaikei-tax-free-limit",
+    "text": "財形年金貯蓄と財形住宅貯蓄は、両制度合わせて元本550万円（生命保険等の財形年金貯蓄は385万円が上限）まで利子等が非課税となる。",
+    "sourceIds": [
+     "mhlw-zaikei-system-outline"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "zaikei-pause",
+    "text": "財形年金貯蓄・財形住宅貯蓄の積立は、原則2年間まで手続きにより非課税での中断が可能で、育児休業を理由とする場合は子が3歳に達するまでの間は非課税での中断が可能である。",
+    "sourceIds": [
+     "mhlw-zaikei-system-outline"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "late-stage-elderly-medical-care-guide",
+  "claims": [
+   {
+    "claimId": "kouki-burden-ratio",
+    "text": "医療費の自己負担は、75歳以上の者は1割（現役並み所得者は3割、現役並み所得者以外の一定所得以上の者は2割）である。",
+    "sourceIds": [
+     "mhlw-elderly-medical-system"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kouki-premium-structure",
+    "text": "後期高齢者医療の保険料は、後期高齢者医療広域連合が条例で決定し個人単位で賦課され、均等割と所得割で構成され、保険料率は2年ごとに改定される。",
+    "sourceIds": [
+     "mhlw-elderly-medical-system"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kouki-premium-rates-2026",
+    "text": "令和8・9年度の医療分の全国平均は、均等割額（年額）56,083円、所得割率10.17％、1人当たり平均保険料額は月額7,989円（年額95,875円）となる見込みである。",
+    "sourceIds": [
+     "mhlw-late-stage-premium-rates-2026-2027"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kouki-reduction",
+    "text": "世帯の所得が一定以下の場合には、均等割の7割／5割／2割が軽減され、元被扶養者については75歳到達後2年間に限り均等割が5割軽減され所得割は賦課されない。",
+    "sourceIds": [
+     "mhlw-elderly-medical-system"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kouki-children-portion",
+    "text": "令和8年度の子ども分は、全国平均で1人当たり月額194円（年額2,333円）、均等割額（年額）1,351円、所得割率0.25％となる見込みである。",
+    "sourceIds": [
+     "mhlw-late-stage-premium-rates-2026-2027"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "national-pension-voluntary-enrollment-guide",
+  "claims": [
+   {
+    "claimId": "voluntary-conditions",
+    "text": "任意加入の条件は、国内に住所を有する60歳以上65歳未満、老齢基礎年金の繰上げ支給を受けていない、納付月数が480月未満、厚生年金保険・共済組合等に加入していない、の全てを満たすことである。",
+    "sourceIds": [
+     "nenkin-voluntary-enrollment"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "voluntary-no-retroactive",
+    "text": "任意加入は申出のあった月からの加入となり、遡って加入することはできない。60歳の誕生日の前日から手続きをすることができる。",
+    "sourceIds": [
+     "nenkin-voluntary-enrollment"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "voluntary-premium-amount",
+    "text": "国民年金保険料は1か月あたり17,920円（令和8年度）で、1か月分を納めると老齢基礎年金は年額1,765円増える目安である（令和8年度の場合）。",
+    "sourceIds": [
+     "nenkin-voluntary-coverage-guide"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "voluntary-payment-method",
+    "text": "任意加入の保険料の納付方法は、外国に居住する日本人を除き口座振替が原則で、申込み窓口は市区役所・町村役場の国民年金担当窓口または年金事務所である。",
+    "sourceIds": [
+     "nenkin-voluntary-enrollment"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "voluntary-qualification-period",
+    "text": "老齢年金は、保険料を納めた期間や保険料が免除された期間等が10年（120月）以上の場合に受け取ることができる。",
+    "sourceIds": [
+     "nenkin-voluntary-coverage-guide"
+    ],
+    "lastCheckedAt": "2026-12-25",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
