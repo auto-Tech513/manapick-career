@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/caregiver-count-2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>介護職員は215.2万人に増えた、それでも認定者は734万人——厚労省が公表した令和7年の介護職員数</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/disability-abuse-response-2025/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>障害者施設の虐待判断は1,475件、通報の最多は施設の職員から——令和7年度の対応状況</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/influenza-week51-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-27</news:publication_date>
+      <news:title>定点当たり19.81へ2週連続で減少、それでも46都道府県が注意報レベル——インフルエンザ第51週</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/wage-structure-2026-preliminary/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-26</news:publication_date>
       <news:title>失業率は2.5％へ0.1ポイント上昇、でも就業者は前年より16万人増——正規が37か月ぶりに減った令和8年11月の労働力調査</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/zaikei-system-review-recommendation-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>財形は『55歳まで』が『65歳まで』に広がる——加入年齢の引上げを労政審が建議、非課税枠も引上げへ（金額はこれから決まる）</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/labor-union-basic-survey-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>組合員993万5千人なのに組織率は15.9％へ低下——増えたのはパートの組合員という、令和8年労働組合基礎調査の分かれ道</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/employment-trends-first-half-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25</news:publication_date>
-      <news:title>入る人が辞める人を41万人上回った——入職率8.5％・離職率7.7％、転職で賃金が増えた人は40.4％という2026年上半期の『働く人の動き』</news:title>
     </news:news>
   </url>
 </urlset>

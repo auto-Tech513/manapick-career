@@ -2529,6 +2529,45 @@
       "reviewedByHumanAt": "2026-12-26",
       "reviewEvidence": "git:16fb22ad38e5a4093b5225b8b32c154f182a9567",
       "contentSha256": "7ee4f188bfb99f6199664d7a1db373ceb68a6eb454fdcc63ae47dd5bc7ce0cda"
+    },
+    {
+      "slug": "caregiver-count-2025",
+      "createdAt": "2026-12-27",
+      "status": "published",
+      "primarySourceId": "mhlw-caregiver-count-2025",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-27",
+      "reviewedAt": "2026-12-27",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-27",
+      "reviewEvidence": "git:b5818aeff8fc840413e52ac82a484e83cf6e2c64",
+      "contentSha256": "c7322ae372781ed1b5b7135407e3f74345667bc39f6893f0c9fb09057ad7bc97"
+    },
+    {
+      "slug": "influenza-week51-2026",
+      "createdAt": "2026-12-27",
+      "status": "published",
+      "primarySourceId": "mhlw-influenza-week51-2026",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-27",
+      "reviewedAt": "2026-12-27",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-27",
+      "reviewEvidence": "git:b5818aeff8fc840413e52ac82a484e83cf6e2c64",
+      "contentSha256": "13c05e2853f408859a55b95c47e728950b457e12acf03e73d295a1c9745ae396"
+    },
+    {
+      "slug": "disability-abuse-response-2025",
+      "createdAt": "2026-12-27",
+      "status": "published",
+      "primarySourceId": "mhlw-disability-abuse-2025",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2026-12-27",
+      "reviewedAt": "2026-12-27",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-27",
+      "reviewEvidence": "git:b5818aeff8fc840413e52ac82a484e83cf6e2c64",
+      "contentSha256": "30b194b461375fb5e5b5a9f2fd2fda1540a4f3d68a889ebea0da6538418a5797"
     }
   ]
 }
