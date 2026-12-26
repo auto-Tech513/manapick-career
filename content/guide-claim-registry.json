@@ -14661,5 +14661,142 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "employment-insurance-card-reissue-guide",
+  "claims": [
+   {
+    "claimId": "card-reissue-basis",
+    "text": "雇用保険被保険者証を滅失し、又は損傷したときは、雇用保険被保険者証再交付申請書（様式第8号）に本人であることを証明できる書類を添えて公共職業安定所長に提出し、再交付を受けなければならない（雇用保険法施行規則第10条第3項）。",
+    "sourceIds": [
+     "mhlw-employment-insurance-card-form8"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "card-reissue-form-notes",
+    "text": "再交付申請書では、損傷の場合は損傷した被保険者証を添え、氏名等は滅失・損傷した証に記載されていたものと同一のものを記入し、在職中は現在の事業所、離職後は最後に雇用されていた事業所の名称と所在地を記入する。",
+    "sourceIds": [
+     "mhlw-employment-insurance-card-form8"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "card-reissue-electronic",
+    "text": "雇用保険被保険者証の再交付手続きは電子申請による届出も可能であり、詳しくは公共職業安定所へ問い合わせるよう様式の注意書きで案内されている。",
+    "sourceIds": [
+     "mhlw-employment-insurance-card-form8"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "childbirth-lump-sum-guide",
+  "claims": [
+   {
+    "claimId": "childbirth-amount",
+    "text": "協会けんぽの出産育児一時金は、2023年4月1日以降の出産で、産科医療補償制度加入機関における在胎週数22週以降の出産は1児につき50万円、22週に達しなかった出産と未加入機関での出産は1児につき48.8万円であり、多胎児は胎児数分が支給される。",
+    "sourceIds": [
+     "kyokaikenpo-childbirth-lump-sum"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-direct-payment",
+    "text": "直接支払制度は出産育児一時金を協会けんぽから医療機関等へ直接支払う制度で、退院までに医療機関等で利用に合意する文書へ同意する必要があり、費用が一時金を下回った場合は差額が支給され、超えた場合は超えた額を医療機関等へ支払う。",
+    "sourceIds": [
+     "kyokaikenpo-childbirth-lump-sum"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-proxy-receipt",
+    "text": "受取代理制度は医療機関等が本人に代わって出産育児一時金を受け取る制度で、出産予定日まで2か月以内の人が申請でき、利用できるのは厚生労働省へ届出を行った一部の医療機関等に限られる。",
+    "sourceIds": [
+     "kyokaikenpo-childbirth-lump-sum"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "childbirth-after-leaving",
+    "text": "被保険者資格を喪失した場合でも、資格喪失日の前日までに被保険者期間が継続して1年以上あり、資格喪失後6か月以内に出産したときは出産育児一時金の支給を受けられるが、同じ出産への支給は1回のみで重複支給はできない。",
+    "sourceIds": [
+     "kyokaikenpo-childbirth-lump-sum"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "child-rearing-allowance-guide",
+  "claims": [
+   {
+    "claimId": "child-rearing-amounts-r8",
+    "text": "児童扶養手当の月額は令和8年4月分から、児童1人で全部支給48,050円、一部支給48,040円から11,340円、2人目以降の加算は1人につき全部支給11,350円、一部支給11,340円から5,680円である。",
+    "sourceIds": [
+     "cfa-child-rearing-allowance",
+     "kamakura-child-rearing-allowance"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-rearing-income-limits",
+    "text": "児童扶養手当の所得制限限度額は収入ベースで、2人世帯では全部支給190万円、一部支給385万円であり、前年の所得に基づき算定される。",
+    "sourceIds": [
+     "cfa-child-rearing-allowance"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-rearing-income-table",
+    "text": "所得制限限度額表では、扶養親族等の数が1人の場合、請求者の所得は全部支給107万円未満・一部支給246万円未満、配偶者・扶養義務者・孤児等の養育者は274万円未満と示されている。",
+    "sourceIds": [
+     "kamakura-child-rearing-allowance"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-rearing-payment-months",
+    "text": "児童扶養手当の支給期月は1月、3月、5月、7月、9月、11月の年6回であり、実施主体は都道府県・市・福祉事務所設置町村である。",
+    "sourceIds": [
+     "cfa-child-rearing-allowance"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "child-rearing-eligibility",
+    "text": "児童扶養手当の支給対象は、18歳に達する日以後の最初の3月31日までの間にある児童（障害児の場合は20歳未満）を監護する母等であり、受給には住んでいる市区町村への認定請求が必要である。",
+    "sourceIds": [
+     "cfa-child-rearing-allowance",
+     "kamakura-child-rearing-allowance"
+    ],
+    "lastCheckedAt": "2026-12-27",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
