@@ -14494,5 +14494,172 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "workers-compensation-survivors-benefit-guide",
+  "claims": [
+   {
+    "claimId": "survivors-types",
+    "text": "遺族（補償）等給付には遺族（補償）等年金と遺族（補償）等一時金があり、年金を受けることができる遺族がいるときは年金が支給され、いないときなどは給付基礎日額の1,000日分の一時金が支給される。",
+    "sourceIds": [
+     "mhlw-rousai-survivors-prepayment",
+     "mhlw-rousai-survivors-fukui"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "survivors-amount",
+    "text": "遺族（補償）年金の額は遺族の数に応じて、1人は給付基礎日額の153日分（55歳以上の妻または一定の障害の状態にある妻は175日分）、2人は201日分、3人は223日分、4人以上は245日分である。",
+    "sourceIds": [
+     "mhlw-rousai-survivors-benefit"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "survivors-eligibility",
+    "text": "遺族（補償）年金の受給資格者は、労働者の死亡当時その収入によって生計を維持していた配偶者・子・父母・孫・祖父母・兄弟姉妹で、妻以外の遺族には年齢または障害の要件があり、年金は最先順位者に支給される。",
+    "sourceIds": [
+     "mhlw-rousai-survivors-benefit"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "survivors-advance",
+    "text": "遺族（補償）年金を受給することとなった遺族は1回に限り前払一時金を受けることができ、給付基礎日額の200日分、400日分、600日分、800日分、1000日分から希望する額を選択できる。",
+    "sourceIds": [
+     "mhlw-rousai-survivors-prepayment"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "survivors-special",
+    "text": "遺族特別支給金は遺族の数にかかわらず一律300万円が支給され、請求は被災労働者の所属事業場の所在地を管轄する労働基準監督署長へ請求書を提出して行う。",
+    "sourceIds": [
+     "mhlw-rousai-survivors-fukui"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "care-leave-days-guide",
+  "claims": [
+   {
+    "claimId": "care-leave-days",
+    "text": "介護休暇は、要介護状態にある対象家族の介護その他の世話を行う労働者が、1年度に5労働日まで（対象家族が2人以上の場合は10労働日）、1日または時間単位で取得できる。",
+    "sourceIds": [
+     "mhlw-care-leave-ryouritsu",
+     "mhlw-care-leave-shimane"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-leave-scope",
+    "text": "介護休暇の「その他の世話」には、対象家族の通院等の付添いと、対象家族が介護サービスの提供を受けるために必要な手続きの代行が含まれる。",
+    "sourceIds": [
+     "mhlw-care-leave-shimane"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-leave-family",
+    "text": "介護休暇の対象家族は、配偶者・父母・子・祖父母・兄弟姉妹・孫・配偶者の父母であり、日々雇用される労働者は対象にならない。",
+    "sourceIds": [
+     "mhlw-care-leave-ryouritsu"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-leave-apply",
+    "text": "介護休暇の申出は、対象家族の氏名と続柄、取得する年月日を明らかにして行い、当日に電話で申し出ることもでき、申出・利用を理由とする不利益な取扱いは禁止されている。",
+    "sourceIds": [
+     "mhlw-care-leave-ryouritsu"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "care-leave-vs-leave",
+    "text": "介護休業は介護の体制を構築するための休業で対象家族1人につき通算93日・3回まで取得でき、介護休暇は日常的な介護のニーズにスポット的に対応するための休暇であり、両者は別の制度である。",
+    "sourceIds": [
+     "mhlw-care-leave-shimane"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "pension-number-notice-reissue-guide",
+  "claims": [
+   {
+    "claimId": "pension-number-online",
+    "text": "基礎年金番号は、マイナポータルにマイナンバーカードでログインし「年金」ボタンをクリックする方法と、ねんきんネットへログインしトップページで確認する方法で、オンラインで即時に確認できる。",
+    "sourceIds": [
+     "nenkin-number-confirmation"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "pension-number-papers",
+    "text": "基礎年金番号は、基礎年金番号通知書、青色の年金手帳、国民年金保険料の納付書・領収書、年金証書、各種通知書等でも確認でき、メールや電話では教えてもらえない。",
+    "sourceIds": [
+     "nenkin-number-confirmation"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "pension-number-reissue-form",
+    "text": "基礎年金番号通知書や年金手帳を紛失またはき損したときは、基礎年金番号通知書再交付申請書を提出して基礎年金番号通知書の再交付を申請でき、提出方法は電子申請、郵送、窓口持参である。",
+    "sourceIds": [
+     "nenkin-number-notice-reissue"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "pension-number-reissue-where",
+    "text": "再交付の提出先は加入状況によって異なり、第1号・任意加入は事務センター・年金事務所・住所地の市区町村役場、厚生年金は勤務先経由または直接事務センター・管轄の年金事務所、第3号は配偶者の勤務先所在地を管轄する事務センター・年金事務所である。",
+    "sourceIds": [
+     "nenkin-number-notice-reissue"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "pension-number-delivery",
+    "text": "再交付した基礎年金番号通知書は原則として日本年金機構で管理している住所あてに送付され、本人確認書類を年金事務所の窓口に持参した場合に限り窓口での交付が可能である。",
+    "sourceIds": [
+     "nenkin-number-notice-reissue"
+    ],
+    "lastCheckedAt": "2026-12-26",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]

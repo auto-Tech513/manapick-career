@@ -2490,6 +2490,45 @@
       "reviewedByHumanAt": "2026-12-25",
       "reviewEvidence": "git:3790771ebb5ae3e828c1a62f35544696c4f722c1",
       "contentSha256": "e9fae9016afd69d75b96f2a644fe9c760473266911e39fa28f7a3a6501830d6a"
+    },
+    {
+      "slug": "wage-structure-2026-preliminary",
+      "createdAt": "2026-12-26",
+      "status": "published",
+      "primarySourceId": "mhlw-wage-structure-2026-preliminary",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-26",
+      "reviewedAt": "2026-12-26",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-26",
+      "reviewEvidence": "git:16fb22ad38e5a4093b5225b8b32c154f182a9567",
+      "contentSha256": "728b1f7d049f920e0f64e76a04d5ccd16b695c09d5aef896479c757bdcf2ae1e"
+    },
+    {
+      "slug": "job-openings-november-2026",
+      "createdAt": "2026-12-26",
+      "status": "published",
+      "primarySourceId": "mhlw-job-openings-2026-11",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-26",
+      "reviewedAt": "2026-12-26",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-26",
+      "reviewEvidence": "git:16fb22ad38e5a4093b5225b8b32c154f182a9567",
+      "contentSha256": "5f38c68245c48203009763b3c038b08c40ab75d965949ae4882ba02405e4505f"
+    },
+    {
+      "slug": "labor-force-november-2026",
+      "createdAt": "2026-12-26",
+      "status": "published",
+      "primarySourceId": "stat-labor-force-2026-11",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-26",
+      "reviewedAt": "2026-12-26",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-26",
+      "reviewEvidence": "git:16fb22ad38e5a4093b5225b8b32c154f182a9567",
+      "contentSha256": "7ee4f188bfb99f6199664d7a1db373ceb68a6eb454fdcc63ae47dd5bc7ce0cda"
     }
   ]
 }

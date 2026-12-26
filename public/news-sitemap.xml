@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/wage-structure-2026-preliminary/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>一般労働者の賃金は月34万8,500円で過去最高——速報で2.3％増、高卒は3.4％増と大卒の伸びを上回った令和8年賃金構造</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/job-openings-november-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>求人倍率は1.20倍へ小幅上昇、正社員は1.02倍——製造業の新規求人が13.2％増えた令和8年11月の一般職業紹介状況</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/labor-force-november-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26</news:publication_date>
+      <news:title>失業率は2.5％へ0.1ポイント上昇、でも就業者は前年より16万人増——正規が37か月ぶりに減った令和8年11月の労働力調査</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/zaikei-system-review-recommendation-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-25</news:publication_date>
       <news:title>入る人が辞める人を41万人上回った——入職率8.5％・離職率7.7％、転職で賃金が増えた人は40.4％という2026年上半期の『働く人の動き』</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/monthly-earnings-october-2026-final/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>速報より少し下がって、それでもプラス——現金給与31万293円・実質賃金0.7％増、10月分『確報』で固まった給与の読み方</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/social-welfare-facilities-survey-2025/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>保育所は減り、有料老人ホームは増えた——施設78,408か所、保育士37万9,520人・介護職員15万1,879人という『福祉の現場』の人数</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/workers-compensation-rate-revision-2027/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24</news:publication_date>
-      <news:title>労災保険料が平均で下がる——労災保険率4.4から4.0へ（1000分の）、54業種中28業種が引下げ、2027年4月から</news:title>
     </news:news>
   </url>
 </urlset>
