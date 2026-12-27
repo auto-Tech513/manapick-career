@@ -14870,7 +14870,7 @@
    },
    {
     "claimId": "leave-wage-3y",
-    "text": "年休を取得した日の賃金請求権と付加金の消滅時効は当分の間3年であり、労働基準法115条は賃金請求権の時効を5年と定めている。",
+    "text": "年休を取得した日の賃金請求権と付加金の消滅時効は当分の間3年であり（附則143条は、退職手当の請求権は5年、賃金（退職手当を除く）の請求権は3年とする）、労働基準法115条の本則は賃金請求権の時効を5年と定めている。",
     "sourceIds": [
      "mhlw-check-roudou-yukyu-time-limit",
      "egov-labor-standards-act-paid-leave"
@@ -14939,15 +14939,25 @@
    },
    {
     "claimId": "benefit-period-waiting",
-    "text": "基本手当の受給期間は原則として離職の翌日から1年間で、待期は求職申込み後の失業状態の7日間、正当な理由のない自己都合離職の給付制限は離職日が2025年4月1日以降なら原則1か月（過去5年間に2回以上正当な理由なく自己都合離職して受給資格決定を受けた場合などは3か月）である。",
+    "text": "基本手当の受給期間は原則として離職の翌日から1年間で、待期は離職票の提出と求職の申込みを行った日（受給資格決定日）から通算7日間、正当な理由のない自己都合離職の給付制限は離職日が2025年4月1日以降なら原則1か月（過去5年間に2回以上正当な理由なく自己都合離職して受給資格決定を受けた場合や重責解雇の場合は3か月）で、令和7年4月以降に受講を始めた教育訓練等を受けている場合などは給付制限が解除される。",
     "sourceIds": [
-     "hellowork-insurance-procedure-20261228",
      "hellowork-insurance-faq",
-     "hellowork-insurance-basic-benefit"
+     "hellowork-insurance-basic-benefit",
+     "hellowork-training-no-restriction-20261228"
     ],
     "lastCheckedAt": "2026-12-28",
     "freshnessDays": 90,
     "critical": false
+   },
+   {
+    "claimId": "benefit-work-day-treatment",
+    "text": "基本手当の受給中に仕事をした日は支給対象とならなかったり収入額により減額されたりする場合があり、週の所定労働時間20時間以上・31日以上の雇用見込みなど就職にあたる期間は基本手当を受給できず、就職状態かどうかはハローワークが判断する。",
+    "sourceIds": [
+     "mhlw-employment-insurance-qa-20261228"
+    ],
+    "lastCheckedAt": "2026-12-28",
+    "freshnessDays": 90,
+    "critical": true
    }
   ]
  }
