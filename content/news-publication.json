@@ -2568,6 +2568,45 @@
       "reviewedByHumanAt": "2026-12-27",
       "reviewEvidence": "git:b5818aeff8fc840413e52ac82a484e83cf6e2c64",
       "contentSha256": "30b194b461375fb5e5b5a9f2fd2fda1540a4f3d68a889ebea0da6538418a5797"
+    },
+    {
+      "slug": "career-consultant-training-review-2026",
+      "createdAt": "2026-12-28",
+      "status": "published",
+      "primarySourceId": "mhlw-career-consultant-training-review-2026",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
+      "reviewedAt": "2026-12-28",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-28",
+      "reviewEvidence": "git:beb85a0c2a0805455dbf3920248b946783de135e",
+      "contentSha256": "80bbc42260cd5f4de38af4991dc6107c98f326c35c013e617128a419bdcec8b9"
+    },
+    {
+      "slug": "public-assistance-car-ownership-2026",
+      "createdAt": "2026-12-28",
+      "status": "published",
+      "primarySourceId": "mhlw-public-assistance-car-ownership-2026",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2026-12-28",
+      "reviewedAt": "2026-12-28",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-28",
+      "reviewEvidence": "git:beb85a0c2a0805455dbf3920248b946783de135e",
+      "contentSha256": "44f18d90e8da87e9c79e379df41fe0d0bc7702f9cad3ca8d143a81d9b008631a"
+    },
+    {
+      "slug": "construction-workforce-budget-fy2027",
+      "createdAt": "2026-12-28",
+      "status": "published",
+      "primarySourceId": "mhlw-mlit-construction-workforce-budget-fy2027",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-28",
+      "reviewedAt": "2026-12-28",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-28",
+      "reviewEvidence": "git:beb85a0c2a0805455dbf3920248b946783de135e",
+      "contentSha256": "8efae16de5b565f1cef30b2224ba2ee43f2a35972cb5c40ca58a878af87405d0"
     }
   ]
 }

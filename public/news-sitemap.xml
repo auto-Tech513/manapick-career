@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/career-consultant-training-review-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>キャリコン講習の見直し報告書を公表——AI活用など能力要件の追加を提言、更新講習は伴走支援等の技能科目を必須とする案</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/construction-workforce-budget-fy2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>建設技能者は60歳以上が約4分の1——厚労省・国交省の令和9年度予算案、人材確保の助成金は75億円</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/public-assistance-car-ownership-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28</news:publication_date>
+      <news:title>生活保護の車保有、ひとり親の通勤・送迎兼用が条件つきで明確に——処分保留中の使用は原則不可</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/caregiver-count-2025/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-27</news:publication_date>
       <news:title>定点当たり19.81へ2週連続で減少、それでも46都道府県が注意報レベル——インフルエンザ第51週</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/wage-structure-2026-preliminary/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>一般労働者の賃金は月34万8,500円で過去最高——速報で2.3％増、高卒は3.4％増と大卒の伸びを上回った令和8年賃金構造</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/job-openings-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>求人倍率は1.20倍へ小幅上昇、正社員は1.02倍——製造業の新規求人が13.2％増えた令和8年11月の一般職業紹介状況</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/labor-force-november-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26</news:publication_date>
-      <news:title>失業率は2.5％へ0.1ポイント上昇、でも就業者は前年より16万人増——正規が37か月ぶりに減った令和8年11月の労働力調査</news:title>
     </news:news>
   </url>
 </urlset>
