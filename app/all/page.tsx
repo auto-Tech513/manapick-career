@@ -1,4 +1,5 @@
 import "./all.css";
+import "../employers/employers.css";
 import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import type { Metadata } from "next";
@@ -42,6 +43,11 @@ export default function AllPage() {
     <section id="income-scope" className="income-method-panel"><h2 className="phrase-breaks"><PhraseText text="556職業の年収：何を比較している？" /></h2><p>544職業は公式対応表から2025年の賃金統計へ対応付けています。12職業は対応分類がなく「対応する年収統計なし」と表示します。職業ごとの個別集計とは限らず、同じ分類に属する仕事には同じ値が表示されます。</p><h3 id="income-method" className="income-method-anchor">計算方法と出典</h3><p>平均年収換算＝6月の「きまって支給する現金給与額」×12＋「年間賞与その他特別給与額」。一覧の金額は小数第1位の万円へ四捨五入しています。</p>{incomeMetadata.limitations.map(text=><p key={text}>{text}</p>)}<p>{incomeMetadata.annualMedian.reason}</p><ul>{incomeMetadata.sources.map(source=><li key={source.id}><a href={source.url} target="_blank" rel={externalRel(source.url)}>{source.title}</a></li>)}</ul></section>
     <AdSlot slot="1438236565" fold guard placement="all-before-reviewed" />
     <section className="reviewed-jobs" aria-labelledby="reviewed-title"><div className="sh"><div><p className="sh-k">DOSSIERS — 職業解説</p><h2 id="reviewed-title" className="phrase-breaks"><PhraseText text="公開中の職業解説" /></h2><p>年収順・将来性順では並べません。仕事内容、必要スキル、入口、注意点を比較できます。</p></div></div><div className="job-grid">{publishedJobs.map((job) => <JobCard key={job.slug} job={job} />)}</div></section>
+    {/* 分野別ページへの入口（2026-12-28）。部品は分野別ページの「他の分野の職業一覧」と同じ */}
+    <nav aria-label="分野別の職業一覧" className="employers-siblings">
+      <div className="sh"><div><p className="sh-k">FIELDS — 分野</p><h2 className="phrase-breaks"><PhraseText text="分野別の職業一覧" /></h2></div></div>
+      <ul>{occupationCatalogCategories.map((item) => <li key={item.key}><Link href={`/fields/${item.key}/`}>{item.label}<small>個別ページ{publishedOccupationCatalog.filter((o) => o.categoryKey === item.key).length}職業</small></Link></li>)}</ul>
+    </nav>
     <PrOffers pathname="/all/" />
   </div></>;
 }
