@@ -9,6 +9,7 @@ import { AdSlot } from "@/components/AdSlot";
 import { guides } from "@/content/editorial";
 import { absoluteUrl, articleOgUrl } from "@/lib/site";
 import "../article.css";
+import "../employers/employers.css";
 
 const title = "迷いを、確認できる手順に変える職業ガイド";
 const description = `職業の違い、職業情報の読み方、学ぶ順番、AIと仕事の考え方を、公式出典と確認日付きで整理した${guides.length}本のガイド一覧です。知りたいことのテーマから絞り込んで探せます。各ガイドは、要点、本文、確認に使った出典の順で読めます。職業の違いで迷う場合は、比較のガイドから入り、気になる職業の個別ページへ進めます。`;
@@ -77,6 +78,11 @@ export default function GuideIndex() {
     <GuideExplorer items={items} topics={topics} />
     {/* rev-1204：一覧の後（カード格子の外）に追加の候補。間隔・最初の画面・リンクの近さを満たすときだけ残す（lib/ad-guard.ts） */}
     <AdSlot slot="1438236565" fold guard placement="guide-index-after-list" />
+    {/* テーマ別ページへの入口（2026-12-28）。部品はテーマ別ページの「他のテーマ」と同じ */}
+    <nav aria-label="テーマ別のガイド" className="employers-siblings">
+      <div className="sh"><div><p className="sh-k">TOPICS — テーマ</p><h2 className="phrase-breaks"><PhraseText text="テーマ別のガイド" /></h2></div></div>
+      <ul>{topicsWithGuides.map((topic) => <li key={topic.id}><Link href={`/guide/topic/${topic.id}/`}>{topic.label}<small>{topic.guides.length}件</small></Link></li>)}</ul>
+    </nav>
     <PrOffers pathname="/guide/" />
   </div></>;
 }

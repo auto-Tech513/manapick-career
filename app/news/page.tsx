@@ -8,8 +8,9 @@ import { NewsExplorer, type NewsCardItem } from "@/components/NewsExplorer";
 import { AdSlot } from "@/components/AdSlot";
 import { newsModifiedAt, newsNeedsRefresh, publishedNews } from "@/content/editorial";
 import { absoluteUrl, articleOgUrl } from "@/lib/site";
-import { newsTopic, orderedNewsTopics } from "@/lib/news-topics";
+import { NEWS_TOPICS, NEWS_TOPIC_KEYS, newsTopic, orderedNewsTopics } from "@/lib/news-topics";
 import "../article.css";
+import "../employers/employers.css";
 import { PhraseText } from "@/components/PhraseTitle";
 
 const newsTitle = "働く人のための、キャリアニュース";
@@ -63,6 +64,11 @@ export default function NewsIndex() {
     <NewsExplorer items={publishedNews.map((item): NewsCardItem => ({ slug: item.slug, title: item.title, kind: newsTopic(item), summary: item.summary, sourcePublishedAt: item.sourcePublishedAt, publishedAt: item.publishedAt, needsRefresh: newsNeedsRefresh(item), image: `/card/news/${item.slug}.webp` }))} kinds={kinds} />
     {/* rev-1204：一覧の後（カード格子の外）に追加の候補。間隔・最初の画面・リンクの近さを満たすときだけ残す（lib/ad-guard.ts） */}
     <AdSlot slot="1438236565" fold guard placement="news-index-after-list" />
+    {/* 分類ページへの入口。絞り込みボタンだけだと、分類ページにどこからもリンクが無かった（2026-12-28）。部品は分類ページの「他の分類」と同じ */}
+    <nav aria-label="分類別のニュース" className="employers-siblings">
+      <div className="sh"><div><p className="sh-k">TOPICS — 分類</p><h2 className="phrase-breaks"><PhraseText text="分類別のニュース" /></h2></div></div>
+      <ul>{NEWS_TOPICS.map((topic) => <li key={topic}><Link href={`/news/topic/${NEWS_TOPIC_KEYS[topic]}/`}>{topic}<small>{publishedNews.filter((news) => newsTopic(news) === topic).length}件</small></Link></li>)}</ul>
+    </nav>
     <PrOffers pathname="/news/" />
   </div></>;
 }

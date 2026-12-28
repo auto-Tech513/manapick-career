@@ -99,7 +99,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const statistic = occupationIncome(id);
   const titleOverride = (occupation as { titleOverride?: string }).titleOverride;
   const title = titleOverride ?? (statistic
-    ? `${occupation.name}の仕事内容・年収・なり方｜企業例と資格を公式出典で確認`
+    // 年収は対応分類の平均の換算なので「目安」とする（説明文と本文に分類名を明記している）
+    ? `${occupation.name}の仕事内容と年収（目安${manYen(statistic.annualizedMeanYen)}）・なり方・資格`
     : `${occupation.name}の仕事内容・なり方・資格｜企業例と公式出典`);
   const workText = occupation.work.replace(/\s+/g, " ").trim();
   const summaryText = occupation.summary.replace(/\s+/g, " ").trim();
