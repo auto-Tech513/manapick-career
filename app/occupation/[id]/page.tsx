@@ -246,6 +246,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
           datePublished: record.publishedAt,
           dateModified: record.checkedAt,
           author: { "@type": "Organization", name: record.author },
+          publisher: { "@type": "Organization", name: "manapick career", url: "https://career.manapick.app/" },
           image: [occupationOgUrl(id, `${occupation.name}|${record.publishedAt}`)],
           mainEntityOfPage: pageUrl,
         }}
