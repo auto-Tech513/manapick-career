@@ -94,6 +94,7 @@ export default function NetworkFooter() {
           <Link href="/disclaimer/">免責事項</Link>
           <Link href="/tokushoho/">特定商取引法に基づく表記</Link>
           <Link href="/contact/">お問い合わせ</Link>
+          <a href="https://www.google.com/preferences/favorites?q=career.manapick.app" target="_blank" rel="noopener noreferrer">Googleでお気に入りに追加</a>
           <Link href="/business/">法人向け窓口</Link>
           <span>© manapick career</span>
         </div>
