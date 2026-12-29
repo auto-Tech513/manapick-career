@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
@@ -70,5 +71,6 @@ export default function NewsIndex() {
       <ul>{NEWS_TOPICS.map((topic) => <li key={topic}><Link href={`/news/topic/${NEWS_TOPIC_KEYS[topic]}/`}>{topic}<small>{publishedNews.filter((news) => newsTopic(news) === topic).length}件</small></Link></li>)}</ul>
     </nav>
     <PrOffers pathname="/news/" />
+    <PopularPages limit={12} prefix="/news/" />
   </div></>;
 }

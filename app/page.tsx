@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import "./home.css";
 import { PrOffers } from "@/components/PrOffers";
 import { careerCard } from "@/lib/career-card";
@@ -231,6 +232,9 @@ export default function Home() {
         />
       </section>
       <PrOffers pathname="/" />
+      <section className="sec sec-tight">
+        <PopularPages limit={24} />
+      </section>
     </>
   );
 }
