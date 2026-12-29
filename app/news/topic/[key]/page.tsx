@@ -122,7 +122,7 @@ export default async function NewsTopicPage({ params }: { params: Promise<{ key:
             <h3 className="phrase-breaks"><PhraseText text={item.title} /></h3>
             <p>{item.summary}</p>
             <span className="article-card-meta">
-              <span className="article-card-dates"><CalendarDays aria-hidden="true" />資料公表 {item.sourcePublishedAt}</span>
+              <span className="article-card-dates"><CalendarDays aria-hidden="true" />掲載 {item.publishedAt}{item.sourcePublishedAt && item.sourcePublishedAt !== item.publishedAt ? `（${Number(item.sourcePublishedAt.slice(5, 7))}/${Number(item.sourcePublishedAt.slice(8, 10))}公表）` : ""}</span>
               <span className="article-card-more">全文を読む <ArrowRight aria-hidden="true" /></span>
             </span>
           </span>
