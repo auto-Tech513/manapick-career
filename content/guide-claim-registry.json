@@ -196,7 +196,7 @@
     "sourceIds": [
      "sssc-care-worker"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-12-29",
     "freshnessDays": 60,
     "critical": true
    }
@@ -475,10 +475,9 @@
     "claimId": "qualification-requirements-vary",
     "text": "資格要件は制度・職業・実施団体により異なり、公式ルートの確認が必要である。",
     "sourceIds": [
-     "sssc-care-worker",
-     "mhlw-jobtag-registered-sales"
+     "sssc-care-worker"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-12-29",
     "freshnessDays": 60,
     "critical": true
    },
@@ -14967,6 +14966,117 @@
     ],
     "lastCheckedAt": "2026-12-28",
     "freshnessDays": 90,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "business-suspension-allowance-guide",
+  "claims": [
+   {
+    "claimId": "kyugyo-teate-basic",
+    "text": "使用者の責に帰すべき事由による休業の場合、使用者は休業期間中、平均賃金の100分の60以上の休業手当を支払わなければならず、注文が少ないことや資材不足、機械の故障も、経営者として不可抗力を主張し得ない一切の場合として含まれる。",
+    "sourceIds": [
+     "check-roudou-qa-kyugyo-teate-20261229",
+     "egov-labor-standards-act-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kyugyo-teate-average-wage",
+    "text": "平均賃金は原則として算定事由の発生した日以前3か月間に支払われた賃金の総額を総日数で割った金額で、臨時の賃金や3か月を超える期間ごとの賃金は算入されず、時給・日給や出来高払制の場合は労働日数で割った金額の100分の60を下回らない最低保障がある。",
+    "sourceIds": [
+     "check-roudou-qa-kyugyo-teate-20261229",
+     "egov-labor-standards-act-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "kyugyo-teate-force-majeure",
+    "text": "不可抗力による休業は、原因が事業の外部から生じた事故であり、通常の経営者として最大の注意を尽くしても避けられない事故であるという2つの要件を満たす場合に限られ、災害で施設が直接被害を受けた場合と取引先の被害による場合で整理が異なる。",
+    "sourceIds": [
+     "mhlw-labor-standards-qa-force-majeure-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 90,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "employment-certificate-request-guide",
+  "claims": [
+   {
+    "claimId": "certificate-items",
+    "text": "労働者が請求したとき、使用者は使用期間、業務の種類、その事業での地位、賃金、退職の事由（解雇の場合はその理由を含む）について退職時の証明書を遅滞なく交付する義務があり、労働者が請求しない事項は記載してはならない。",
+    "sourceIds": [
+     "check-roudou-qa-taishoku-shomei-20261229",
+     "egov-labor-standards-act-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "certificate-not-risyokuhyo",
+    "text": "離職票は公共職業安定所に提出する書類で退職時の証明書に代えることはできず、離職票を受け取った場合も別に請求でき、請求の回数に制限はなく請求権の時効は退職時から2年である。",
+    "sourceIds": [
+     "check-roudou-qa-taishoku-shomei-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "dismissal-reason-certificate",
+    "text": "解雇の予告を受けた労働者は予告の日から退職の日までに解雇の理由を記載した証明書を請求でき、予告期間が過ぎても交付義務は変わらず、解雇予告後に解雇以外の事由で退職した場合は退職の日以後の交付は不要である。",
+    "sourceIds": [
+     "check-roudou-qa-kaiko-riyu-shomei-20261229",
+     "egov-labor-standards-act-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "paid-leave-buyout-guide",
+  "claims": [
+   {
+    "claimId": "buyout-reservation-illegal",
+    "text": "金銭を支給しても年次有給休暇を与えたことにはならず、買上げの予約をして請求できる日数を減らしたり、請求された日数を与えないことは労基法39条の違反であり、法を上回る日数の年休にはこの限りではない。",
+    "sourceIds": [
+     "mhlw-startup-roudou-yukyu-q1-20261229",
+     "kagoshima-roudoukyoku-yukyu-kaiage-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "buyout-exceptions-prefecture",
+    "text": "福井県・広島県の労働相談Q&Aは、退職時に残った未消化の年休や時効で消滅した年休に結果として手当を払うことは労基法39条違反にならないとする一方、年休の取得を抑制しかねず好ましくないとも述べている。",
+    "sourceIds": [
+     "fukui-labor-qa-yukyu-taishoku-20261229",
+     "hiroshima-labor-qa-yukyu-kaiage-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "buyout-time-bar",
+    "text": "年次有給休暇の消滅時効は2年のままで、労基法上、前年度の年休権のみが繰越される。",
+    "sourceIds": [
+     "check-roudou-qa-yukyu-jiko-20261229"
+    ],
+    "lastCheckedAt": "2026-12-29",
+    "freshnessDays": 365,
     "critical": true
    }
   ]
