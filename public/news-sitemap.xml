@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/skills-development-subcommittee-report-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>スキル情報を『見える化』して研修につなぐ——労政審が建議、実習併用職業訓練の認定を中高年にも広げる方向</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/care-disability-fee-revision-fy2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>介護報酬は2年度平均＋3.71％、障害福祉は＋3.01％——月1.1万円のベースアップを支援する令和9年度改定が決まる</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/mhlw-tax-reform-fy2027-overview/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>国保税の限度額は116万円に、財形の非課税枠は650万円に——令和9年度の厚労省関係税制改正（法改正前）</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/career-consultant-training-review-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,39 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-28</news:publication_date>
       <news:title>生活保護の車保有、ひとり親の通勤・送迎兼用が条件つきで明確に——処分保留中の使用は原則不可</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/caregiver-count-2025/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>介護職員は215.2万人に増えた、それでも認定者は734万人——厚労省が公表した令和7年の介護職員数</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/disability-abuse-response-2025/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>障害者施設の虐待判断は1,475件、通報の最多は施設の職員から——令和7年度の対応状況</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/influenza-week51-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27</news:publication_date>
-      <news:title>定点当たり19.81へ2週連続で減少、それでも46都道府県が注意報レベル——インフルエンザ第51週</news:title>
     </news:news>
   </url>
 </urlset>
