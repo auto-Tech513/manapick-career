@@ -1,0 +1,186 @@
+{
+ "note": "検索（Bing・Google）とAIの引用の実測から選んだページ。~/llm-work/ops/bin/popular.py が週1回作り直す。手で直さない。",
+ "updatedAt": "2026-12-29",
+ "items": [
+  {
+   "path": "/news/employment-whitepaper-2026/",
+   "label": "就職白書2026。学生1,326人・企業1,196社の声から見える採用の相互理解"
+  },
+  {
+   "path": "/occupation/160/",
+   "label": "臨床検査技師の仕事内容と年収（目安482.0万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/214/",
+   "label": "アナウンサーの仕事内容と年収（目安583.3万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/330/",
+   "label": "グラフィックデザイナーの仕事内容と年収（目安539.6万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/225/",
+   "label": "トリマーの仕事内容と年収（目安402.7万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/114/",
+   "label": "理容師の仕事内容と年収（目安388.5万円）・なり方・資格"
+  },
+  {
+   "path": "/news/new-graduate-turnover-2026/",
+   "label": "新規学卒者の離職状況 令和5年3月卒｜3年以内離職率は大学卒31.2%、高校卒36.9%"
+  },
+  {
+   "path": "/news/manufacturing-midcareer-hiring-2026/",
+   "label": "人材不足のものづくり企業、69.0%が中途採用を強化。その現場を読む"
+  },
+  {
+   "path": "/occupation/190/",
+   "label": "電車運転士の仕事内容と年収（目安719.2万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/319/",
+   "label": "データサイエンティストの仕事内容と年収（目安611.9万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/309/",
+   "label": "プログラマーの仕事内容と年収（目安578.5万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/106/",
+   "label": "バーテンダーの仕事内容と年収（目安379.1万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/203/",
+   "label": "客室乗務員の仕事内容と年収（目安572.5万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/338/",
+   "label": "イラストレーターの仕事内容と年収（目安492.2万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/192/",
+   "label": "空港グランドスタッフの仕事内容と年収（目安579.7万円）・なり方・資格"
+  },
+  {
+   "path": "/career/video-editor/",
+   "label": "動画編集者の仕事内容・向いている人・資格・日本企業の例"
+  },
+  {
+   "path": "/guide/police-officer-vs-self-defense-force/",
+   "label": "警察官と自衛官の違い｜国内の治安を守るか、国を防衛するか"
+  },
+  {
+   "path": "/career/social-media-manager/",
+   "label": "SNS運用担当の仕事は\"投稿するだけ\"じゃない｜企画・制作・進行・振り返りの4つの作業"
+  },
+  {
+   "path": "/career/accounting/",
+   "label": "経理って、ただの計算係じゃない？仕事内容・資格・向いている人"
+  },
+  {
+   "path": "/career/it-consultant/",
+   "label": "ITコンサルタントって、結局何をする人？仕事内容・向いている人・資格"
+  },
+  {
+   "path": "/career/office-administration/",
+   "label": "一般事務と営業事務はどう違う？仕事内容・資格・向いている人と日本企業の例"
+  },
+  {
+   "path": "/guide/riyoshi-vs-biyoshi/",
+   "label": "理容師と美容師は何が違う？顔そりができるのはどっち？"
+  },
+  {
+   "path": "/career/web-marketer/",
+   "label": "Webマーケターの仕事内容・向いている人・資格・日本企業の例"
+  },
+  {
+   "path": "/news/ipa-dx-trends-2026/",
+   "label": "DX動向2026（IPA）｜DXに取り組む企業は8割近く、成果ありは6割"
+  },
+  {
+   "path": "/guide/paramedic-vs-firefighter/",
+   "label": "救急救命士と消防士の違い｜救急車の中で処置する資格か、消防に採用される身分か"
+  },
+  {
+   "path": "/career/data-analyst/",
+   "label": "データアナリストとデータサイエンティスト、何が違う？"
+  },
+  {
+   "path": "/employers/",
+   "label": "企業・法人・公的機関の例がある職業一覧"
+  },
+  {
+   "path": "/career/lawyer/",
+   "label": "弁護士の仕事内容・資格・日本企業の例｜訴訟だけでなく契約と予防も扱う"
+  },
+  {
+   "path": "/career/childcare-worker/",
+   "label": "保育士の仕事内容・資格・平均年収427.6万円の読み方と日本企業の例"
+  },
+  {
+   "path": "/career/nurse/",
+   "label": "看護師の仕事内容・資格・平均年収524.7万円の内訳と日本企業の例"
+  },
+  {
+   "path": "/career/software-engineer/",
+   "label": "ソフトウェアエンジニアの仕事内容・向いている人・資格・日本企業の例"
+  },
+  {
+   "path": "/career/certified-care-worker/",
+   "label": "介護福祉士の仕事内容・向いている人・資格・日本企業の例"
+  },
+  {
+   "path": "/guide/qualifications-for-career-change/",
+   "label": "転職の資格勉強は、求人票の『必須』と『尚可』を読んでから始める"
+  },
+  {
+   "path": "/occupation/167/",
+   "label": "作業療法士（OT）の仕事内容と年収（目安443.6万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/222/",
+   "label": "水族館飼育員の仕事内容と年収（目安360.8万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/138/",
+   "label": "地方公務員（行政事務）の仕事内容と年収（目安528.7万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/105/",
+   "label": "ソムリエの仕事内容と年収（目安371.0万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/403/",
+   "label": "一般事務の仕事内容と年収（目安541.4万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/262/",
+   "label": "自動車組立の仕事内容と年収（目安591.7万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/162/",
+   "label": "診療放射線技師の仕事内容と年収（目安556.5万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/550/",
+   "label": "税関職員の仕事内容と年収（目安335.3万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/176/",
+   "label": "幼稚園教員の仕事内容と年収（目安442.6万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/316/",
+   "label": "ヘルプデスク（IT）の仕事内容と年収（目安609.8万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/187/",
+   "label": "パイロットの仕事内容と年収（目安1,631.8万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/206/",
+   "label": "新聞記者の仕事内容と年収（目安673.2万円）・なり方・資格"
+  }
+ ]
+}

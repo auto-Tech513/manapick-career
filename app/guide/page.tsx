@@ -1,3 +1,4 @@
+import { PopularPages } from "@/components/PopularPages";
 import type { Metadata } from "next";
 import { PrOffers } from "@/components/PrOffers";
 import { PhraseChildren } from "@/components/PhraseChildren";
@@ -84,5 +85,6 @@ export default function GuideIndex() {
       <ul>{topicsWithGuides.map((topic) => <li key={topic.id}><Link href={`/guide/topic/${topic.id}/`}>{topic.label}<small>{topic.guides.length}件</small></Link></li>)}</ul>
     </nav>
     <PrOffers pathname="/guide/" />
+    <PopularPages limit={12} prefix="/guide/" />
   </div></>;
 }
