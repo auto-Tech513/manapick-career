@@ -1,3 +1,5 @@
+// 検索結果に出す題名（調査名・制度名が先頭）。画面の見出しは記事の title のまま（2026-12-29）
+import searchTitles from "@/content/news-search-titles.json";
 import { PhraseText } from "@/components/PhraseTitle";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import type { Metadata } from "next";
@@ -19,7 +21,7 @@ import "@/components/article-cover.css";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return buildNewsStaticParams(newsItems); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const { slug } = await params; const item = newsBySlug(slug); if (!item) return {}; const modifiedAt = newsModifiedAt(item); const description = metaDescription(`${item.summary}${item.answer}${item.sections[0]?.paragraphs[0] ?? ""}${item.sections[1]?.paragraphs[0] ?? ""}${item.sections[2]?.paragraphs[0] ?? ""}`); const image = articleOgUrl("news", slug, `${item.title}|${item.publishedAt}|${item.reviewedAt}|${item.checkedAt}`); return { title: item.title, description: description, alternates: { canonical: `/news/${slug}/`, types: { "application/rss+xml": "/feed.xml" } }, openGraph: { title: item.title, description: description, type: "article", url: absoluteUrl(`/news/${slug}/`), publishedTime: item.publishedAt, modifiedTime: modifiedAt, images: [{ url: image, width: 1200, height: 675, alt: item.title }] }, twitter: { card: "summary_large_image", title: item.title, description: description, images: [image] } }; }
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const { slug } = await params; const item = newsBySlug(slug); if (!item) return {}; const modifiedAt = newsModifiedAt(item); const description = metaDescription(`${item.summary}${item.answer}${item.sections[0]?.paragraphs[0] ?? ""}${item.sections[1]?.paragraphs[0] ?? ""}${item.sections[2]?.paragraphs[0] ?? ""}`); const image = articleOgUrl("news", slug, `${item.title}|${item.publishedAt}|${item.reviewedAt}|${item.checkedAt}`); return { title: (searchTitles as Record<string, string>)[slug] ?? item.title, description: description, alternates: { canonical: `/news/${slug}/`, types: { "application/rss+xml": "/feed.xml" } }, openGraph: { title: item.title, description: description, type: "article", url: absoluteUrl(`/news/${slug}/`), publishedTime: item.publishedAt, modifiedTime: modifiedAt, images: [{ url: image, width: 1200, height: 675, alt: item.title }] }, twitter: { card: "summary_large_image", title: item.title, description: description, images: [image] } }; }
 
 export default async function NewsPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
