@@ -2607,6 +2607,45 @@
       "reviewedByHumanAt": "2026-12-28",
       "reviewEvidence": "git:beb85a0c2a0805455dbf3920248b946783de135e",
       "contentSha256": "8efae16de5b565f1cef30b2224ba2ee43f2a35972cb5c40ca58a878af87405d0"
+    },
+    {
+      "slug": "care-disability-fee-revision-fy2027",
+      "createdAt": "2026-12-29",
+      "status": "published",
+      "primarySourceId": "mhlw-care-disability-fee-revision-20261224",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2026-12-29",
+      "reviewedAt": "2026-12-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "b399466def6a179344d0bacc1227882269fafbdcefe242fa39fd458c56ece9a7"
+    },
+    {
+      "slug": "skills-development-subcommittee-report-2026",
+      "createdAt": "2026-12-29",
+      "status": "published",
+      "primarySourceId": "mhlw-skills-development-subcommittee-report-20261221",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2026-12-29",
+      "reviewedAt": "2026-12-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "702dd849eb5cf37c5924c7ce68ba645dc04ee83e3a07c5be8506f1399ae26f50"
+    },
+    {
+      "slug": "mhlw-tax-reform-fy2027-overview",
+      "createdAt": "2026-12-29",
+      "status": "published",
+      "primarySourceId": "mhlw-tax-reform-fy2027-overview-20261225",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-29",
+      "reviewedAt": "2026-12-29",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-29",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "5476f7e3448cafa37409ae9cf3ee2889a9247da97b842c68f0064b5ebeab57f4"
     }
   ]
 }
