@@ -196,7 +196,7 @@
     "sourceIds": [
      "sssc-care-worker"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-12-29",
     "freshnessDays": 60,
     "critical": true
    }
@@ -475,10 +475,9 @@
     "claimId": "qualification-requirements-vary",
     "text": "資格要件は制度・職業・実施団体により異なり、公式ルートの確認が必要である。",
     "sourceIds": [
-     "sssc-care-worker",
-     "mhlw-jobtag-registered-sales"
+     "sssc-care-worker"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2026-12-29",
     "freshnessDays": 60,
     "critical": true
    },
