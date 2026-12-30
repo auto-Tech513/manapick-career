@@ -1,114 +1,134 @@
 {
- "note": "検索（Bing・Google）とAIの引用の実測から選んだページ。~/llm-work/ops/bin/popular.py が週1回作り直す。手で直さない。",
- "updatedAt": "2026-12-29",
+ "note": "検索（Bing・Google）とAIの引用の実測から選んだページ。~/llm-work/ops/bin/popular.py が毎日作り直す。手で直さない。",
+ "updatedAt": "2026-12-30",
  "items": [
   {
    "path": "/news/employment-whitepaper-2026/",
    "label": "就職白書2026。学生1,326人・企業1,196社の声から見える採用の相互理解"
   },
   {
-   "path": "/occupation/160/",
-   "label": "臨床検査技師の仕事内容と年収（目安482.0万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/214/",
-   "label": "アナウンサーの仕事内容と年収（目安583.3万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/330/",
-   "label": "グラフィックデザイナーの仕事内容と年収（目安539.6万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/225/",
-   "label": "トリマーの仕事内容と年収（目安402.7万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/114/",
-   "label": "理容師の仕事内容と年収（目安388.5万円）・なり方・資格"
-  },
-  {
-   "path": "/news/new-graduate-turnover-2026/",
-   "label": "新規学卒者の離職状況 令和5年3月卒｜3年以内離職率は大学卒31.2%、高校卒36.9%"
-  },
-  {
-   "path": "/news/manufacturing-midcareer-hiring-2026/",
-   "label": "人材不足のものづくり企業、69.0%が中途採用を強化。その現場を読む"
+   "path": "/occupation/338/",
+   "label": "イラストレーターの仕事内容と年収（目安492.2万円）・なり方・資格"
   },
   {
    "path": "/occupation/190/",
    "label": "電車運転士の仕事内容と年収（目安719.2万円）・なり方・資格"
   },
   {
-   "path": "/occupation/319/",
-   "label": "データサイエンティストの仕事内容と年収（目安611.9万円）・なり方・資格"
+   "path": "/occupation/214/",
+   "label": "アナウンサーの仕事内容と年収（目安583.3万円）・なり方・資格"
   },
   {
    "path": "/occupation/309/",
    "label": "プログラマーの仕事内容と年収（目安578.5万円）・なり方・資格"
   },
   {
-   "path": "/occupation/106/",
-   "label": "バーテンダーの仕事内容と年収（目安379.1万円）・なり方・資格"
+   "path": "/occupation/319/",
+   "label": "データサイエンティストの仕事内容と年収（目安611.9万円）・なり方・資格"
   },
   {
-   "path": "/occupation/203/",
-   "label": "客室乗務員の仕事内容と年収（目安572.5万円）・なり方・資格"
+   "path": "/occupation/160/",
+   "label": "臨床検査技師の仕事内容と年収（目安482.0万円）・なり方・資格"
   },
   {
-   "path": "/occupation/338/",
-   "label": "イラストレーターの仕事内容と年収（目安492.2万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/192/",
-   "label": "空港グランドスタッフの仕事内容と年収（目安579.7万円）・なり方・資格"
-  },
-  {
-   "path": "/career/video-editor/",
-   "label": "動画編集者の仕事内容・向いている人・資格・日本企業の例"
-  },
-  {
-   "path": "/guide/police-officer-vs-self-defense-force/",
-   "label": "警察官と自衛官の違い｜国内の治安を守るか、国を防衛するか"
-  },
-  {
-   "path": "/career/social-media-manager/",
-   "label": "SNS運用担当の仕事は\"投稿するだけ\"じゃない｜企画・制作・進行・振り返りの4つの作業"
+   "path": "/news/new-graduate-turnover-2026/",
+   "label": "新規学卒者の離職状況 令和5年3月卒｜3年以内離職率は大学卒31.2%、高校卒36.9%"
   },
   {
    "path": "/career/accounting/",
    "label": "経理って、ただの計算係じゃない？仕事内容・資格・向いている人"
   },
   {
-   "path": "/career/it-consultant/",
-   "label": "ITコンサルタントって、結局何をする人？仕事内容・向いている人・資格"
+   "path": "/occupation/225/",
+   "label": "トリマーの仕事内容と年収（目安402.7万円）・なり方・資格"
+  },
+  {
+   "path": "/guide/post-birth-leave-support-benefit-guide/",
+   "label": "出生後休業支援給付金は賃金の13％上乗せ。両親とも14日以上の育休が条件になる"
+  },
+  {
+   "path": "/guide/childcare-short-time-benefit-guide/",
+   "label": "育休明けの時短勤務、減った給料の10％が戻ってくる"
+  },
+  {
+   "path": "/guide/year-end-adjustment-guide/",
+   "label": "年末調整で損しないために"
+  },
+  {
+   "path": "/guide/minimum-wage-monthly-pay-check/",
+   "label": "月給20万円でも最低賃金割れ？時給に直す計算式と、入れてはいけない手当"
+  },
+  {
+   "path": "/news/minimum-wage-2026/",
+   "label": "地域別最低賃金 2026年度｜全国加重平均1,177円、最高は東京1,280円"
+  },
+  {
+   "path": "/guide/paid-leave-days-guide/",
+   "label": "有給休暇は半年で10日・最大20日。パートの日数と『年5日』義務の落とし穴"
+  },
+  {
+   "path": "/news/working-conditions-survey-2025/",
+   "label": "就労条件総合調査 令和7年｜年次有給休暇の取得率66.9%、年間休日総数112.4日"
+  },
+  {
+   "path": "/guide/paid-leave-buyout-guide/",
+   "label": "余った有給、会社に買い取ってもらえる？"
+  },
+  {
+   "path": "/guide/paid-leave-expiry-carryover-guide/",
+   "label": "その有給、2年で消えます！"
+  },
+  {
+   "path": "/guide/job-training-choice/",
+   "label": "職業訓練の選び方：公共職業訓練と求職者支援訓練、給付金の違い"
+  },
+  {
+   "path": "/fields/management/",
+   "label": "管理の職業一覧"
+  },
+  {
+   "path": "/guide/sales-admin-vs-office-clerk/",
+   "label": "営業事務と一般事務の違い｜営業の右腕になる事務か、定型業務の事務か"
+  },
+  {
+   "path": "/occupation/330/",
+   "label": "グラフィックデザイナーの仕事内容と年収（目安539.6万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/138/",
+   "label": "地方公務員（行政事務）の仕事内容と年収（目安528.7万円）・なり方・資格"
   },
   {
    "path": "/career/office-administration/",
    "label": "一般事務と営業事務はどう違う？仕事内容・資格・向いている人と日本企業の例"
   },
   {
-   "path": "/guide/riyoshi-vs-biyoshi/",
-   "label": "理容師と美容師は何が違う？顔そりができるのはどっち？"
+   "path": "/occupation/114/",
+   "label": "理容師の仕事内容と年収（目安388.5万円）・なり方・資格"
   },
   {
-   "path": "/career/web-marketer/",
-   "label": "Webマーケターの仕事内容・向いている人・資格・日本企業の例"
+   "path": "/occupation/167/",
+   "label": "作業療法士（OT）の仕事内容と年収（目安443.6万円）・なり方・資格"
   },
   {
-   "path": "/news/ipa-dx-trends-2026/",
-   "label": "DX動向2026（IPA）｜DXに取り組む企業は8割近く、成果ありは6割"
+   "path": "/employers/",
+   "label": "企業・法人・公的機関の例がある職業一覧"
   },
   {
-   "path": "/guide/paramedic-vs-firefighter/",
-   "label": "救急救命士と消防士の違い｜救急車の中で処置する資格か、消防に採用される身分か"
+   "path": "/news/manufacturing-midcareer-hiring-2026/",
+   "label": "人材不足のものづくり企業、69.0%が中途採用を強化。その現場を読む"
+  },
+  {
+   "path": "/career/social-media-manager/",
+   "label": "SNS運用担当の仕事は\"投稿するだけ\"じゃない｜企画・制作・進行・振り返りの4つの作業"
   },
   {
    "path": "/career/data-analyst/",
    "label": "データアナリストとデータサイエンティスト、何が違う？"
   },
   {
-   "path": "/employers/",
-   "label": "企業・法人・公的機関の例がある職業一覧"
+   "path": "/occupation/106/",
+   "label": "バーテンダーの仕事内容と年収（目安379.1万円）・なり方・資格"
   },
   {
    "path": "/career/lawyer/",
@@ -119,6 +139,14 @@
    "label": "保育士の仕事内容・資格・平均年収427.6万円の読み方と日本企業の例"
   },
   {
+   "path": "/career/video-editor/",
+   "label": "動画編集者の仕事内容・向いている人・資格・日本企業の例"
+  },
+  {
+   "path": "/career/it-consultant/",
+   "label": "ITコンサルタントって、結局何をする人？仕事内容・向いている人・資格"
+  },
+  {
    "path": "/career/nurse/",
    "label": "看護師の仕事内容・資格・平均年収524.7万円の内訳と日本企業の例"
   },
@@ -127,24 +155,32 @@
    "label": "ソフトウェアエンジニアの仕事内容・向いている人・資格・日本企業の例"
   },
   {
+   "path": "/guide/police-officer-vs-self-defense-force/",
+   "label": "警察官と自衛官の違い｜国内の治安を守るか、国を防衛するか"
+  },
+  {
    "path": "/career/certified-care-worker/",
    "label": "介護福祉士の仕事内容・向いている人・資格・日本企業の例"
   },
   {
-   "path": "/guide/qualifications-for-career-change/",
-   "label": "転職の資格勉強は、求人票の『必須』と『尚可』を読んでから始める"
+   "path": "/occupation/203/",
+   "label": "客室乗務員の仕事内容と年収（目安572.5万円）・なり方・資格"
   },
   {
-   "path": "/occupation/167/",
-   "label": "作業療法士（OT）の仕事内容と年収（目安443.6万円）・なり方・資格"
+   "path": "/occupation/192/",
+   "label": "空港グランドスタッフの仕事内容と年収（目安579.7万円）・なり方・資格"
+  },
+  {
+   "path": "/occupation/187/",
+   "label": "パイロットの仕事内容と年収（目安1,631.8万円）・なり方・資格"
   },
   {
    "path": "/occupation/222/",
    "label": "水族館飼育員の仕事内容と年収（目安360.8万円）・なり方・資格"
   },
   {
-   "path": "/occupation/138/",
-   "label": "地方公務員（行政事務）の仕事内容と年収（目安528.7万円）・なり方・資格"
+   "path": "/occupation/206/",
+   "label": "新聞記者の仕事内容と年収（目安673.2万円）・なり方・資格"
   },
   {
    "path": "/occupation/105/",
@@ -157,30 +193,6 @@
   {
    "path": "/occupation/262/",
    "label": "自動車組立の仕事内容と年収（目安591.7万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/162/",
-   "label": "診療放射線技師の仕事内容と年収（目安556.5万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/550/",
-   "label": "税関職員の仕事内容と年収（目安335.3万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/176/",
-   "label": "幼稚園教員の仕事内容と年収（目安442.6万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/316/",
-   "label": "ヘルプデスク（IT）の仕事内容と年収（目安609.8万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/187/",
-   "label": "パイロットの仕事内容と年収（目安1,631.8万円）・なり方・資格"
-  },
-  {
-   "path": "/occupation/206/",
-   "label": "新聞記者の仕事内容と年収（目安673.2万円）・なり方・資格"
   }
  ]
 }
