@@ -229,20 +229,28 @@ export const articleFigures: Record<string, ArticleFigures> = {
     ]
   },
   "employment-whitepaper-2026": {
-    "title": "就職白書2026の調査規模",
-    "note": "学生と企業の回答を基にした新卒採用の分析です。",
+    "title": "就職白書2026の主な数字（2026年卒）",
+    "note": "出典：就職みらい研究所「就職白書2026」。学生1,326人と企業1,196社の回答です。",
     "items": [
       {
-        "label": "学生調査の回答",
-        "display": "1,326人"
+        "label": "採用予定数を充足できた企業",
+        "display": "44.2％"
       },
       {
-        "label": "企業調査の回答",
-        "display": "1,196社"
+        "label": "2月までに内定出しを始める企業",
+        "display": "41.4％"
       },
       {
-        "label": "企業調査の対象",
-        "display": "4,695社"
+        "label": "内定を得た学生",
+        "display": "91.6％"
+      },
+      {
+        "label": "もらった内定の平均",
+        "display": "2.85社"
+      },
+      {
+        "label": "就職活動の期間の平均",
+        "display": "9.13カ月"
       }
     ]
   },

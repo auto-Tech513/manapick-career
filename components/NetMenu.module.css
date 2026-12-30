@@ -1,0 +1,78 @@
+/* ハンバーガーメニューの中身（6サイト共通の並び。色・角丸だけサイトごと） */
+.menu {
+  --a: #1f3a8a; --as: #e8ecf7; --ink: #15171c; --sub: #5b6170; --line: #d9d6cc; --card: #fff; --bd: 1px solid var(--ink); --r: 12px;
+  position: relative; z-index: 0; isolation: isolate;
+  display: flex; flex-direction: column; gap: 14px; color: var(--ink); text-align: left; letter-spacing: 0;
+}
+.site_mp { --a: #1f3a8a; }
+.site_ai { --a: #b71c1c; --as: #ffe5e2; --bd: 2px solid var(--ink); }
+.site_li { --a: #15803d; --as: #dcfce7; --line: #cfd8cf; --r: 6px; }
+.site_ca { --a: #17203a; --as: #ffd700; --ink: #17203a; --bd: 2px solid var(--ink); --r: 14px; }
+.site_co { --a: #be185d; --as: #fce7f0; --ink: #1e2338; }
+.site_po { --a: #6d28d9; --as: #efe8fc; --line: #dcd9e4; --r: 14px; }
+
+.menu ul { list-style: none; margin: 0; padding: 0; }
+.menu li { margin: 0; padding: 0; border: 0; }
+.search { position: relative; z-index: 3; }
+.ic { width: 22px; height: 22px; flex: none; }
+
+/* よく使う6つ：押せると一目で分かる大きなボタン */
+.menu .tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.menu .tile {
+  display: flex; align-items: center; gap: 10px; min-height: 58px; padding: 8px 10px; box-sizing: border-box;
+  border: var(--bd); border-radius: var(--r); background: var(--card); color: var(--ink);
+  font-size: 15px; font-weight: 700; line-height: 1.35; text-decoration: none;
+}
+.menu .tile .ic { box-sizing: content-box; width: 20px; height: 20px; padding: 8px; border-radius: calc(var(--r) - 3px); background: var(--as); color: var(--a); }
+.menu .tile span, .menu .mini span { min-width: 0; word-break: keep-all; overflow-wrap: anywhere; }
+
+/* 商店・プレミアム・ポイント：色つきの1段 */
+.menu .shop { display: grid; gap: 1px; border-radius: var(--r); overflow: hidden; background: rgba(255, 255, 255, .28); }
+.menu .n1 { grid-template-columns: 1fr; }
+.menu .n2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.menu .n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.menu .mini {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-height: 62px; padding: 8px 4px; box-sizing: border-box;
+  background: var(--a); color: #fff; font-size: 13px; font-weight: 700; line-height: 1.3; text-align: center; text-decoration: none;
+}
+.site_ca .mini { color: #ffd700; }
+
+/* 折りたたみ */
+.menu .groups { border-top: 1px solid var(--line); }
+.menu .group { margin: 0; padding: 0; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; box-shadow: none; }
+.menu .group summary {
+  display: flex; align-items: center; gap: 12px; min-height: 50px; padding: 4px; box-sizing: border-box; cursor: pointer; list-style: none;
+  font-size: 15px; font-weight: 700; line-height: 1.4; color: var(--ink);
+}
+.menu .group summary::-webkit-details-marker { display: none; }
+.menu .group summary::before, .menu .group summary::after { content: none; }
+.menu .group summary > .ic { width: 20px; height: 20px; color: var(--a); }
+.menu .group summary > span { flex: 1; min-width: 0; }
+.chev { width: 20px; height: 20px; flex: none; color: var(--sub); transition: transform .18s ease; }
+.group[open] .chev { transform: rotate(180deg); }
+.menu .list { padding: 0 0 10px 28px; }
+.menu .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; padding: 2px 0 12px; }
+.menu .row {
+  display: flex; align-items: center; gap: 10px; min-height: 46px; padding: 6px 8px; box-sizing: border-box; border: 0; border-radius: 8px; background: none;
+  color: var(--ink); font-size: 14px; line-height: 1.4; text-decoration: none;
+}
+.menu .grid .row { border: 1px solid var(--line); background: var(--card); border-radius: min(var(--r), 10px); }
+.tx { flex: 1; min-width: 0; }
+.menu .tx b { display: block; margin: 0; font: inherit; font-weight: 700; color: inherit; word-break: keep-all; overflow-wrap: anywhere; }
+.menu .tx small { display: block; margin-top: 1px; font-size: 12px; font-weight: 500; line-height: 1.45; color: var(--sub); }
+.ct { flex: none; font-size: 12px; font-weight: 600; color: var(--sub); }
+.dot { flex: none; width: 12px; height: 12px; border-radius: 50%; }
+.mark { flex: none; display: grid; place-items: center; min-width: 22px; min-height: 22px; font-size: 12px; font-weight: 700; color: var(--a); }
+.menu .now { flex: none; margin: 0; padding: 1px 8px; border: 0; border-radius: 99px; background: var(--a); color: #fff; font-size: 11px; font-style: normal; font-weight: 700; line-height: 1.7; }
+.menu .row.on { background: var(--as); }
+.menu .tile.on { box-shadow: inset 0 0 0 2px var(--a); }
+.foot { font-size: 12px; line-height: 1.7; color: var(--sub); }
+.foot p { margin: 0; }
+
+.menu a:focus-visible, .menu summary:focus-visible { outline: 3px solid var(--a); outline-offset: 2px; }
+@media (hover: hover) {
+  .menu .tile:hover, .menu .grid .row:hover, .menu .row:hover { background: var(--as); }
+  .menu .mini:hover { filter: brightness(1.12); }
+}
+@media (max-width: 359px) { .menu .tile { padding: 8px 6px; gap: 6px; font-size: 14px; } .menu .tile .ic { padding: 6px; } }
+@media (prefers-reduced-motion: reduce) { .chev { transition: none; } }

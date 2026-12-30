@@ -1,14 +1,84 @@
 /**
- * サイトメニューの区分と項目。説明は各ページの見出し・説明文の言い回しに合わせる。
+ * サイトメニューの項目。並びは6サイト共通の部品（components/NetMenu）：よく使う6つ → 商店など → 折りたたみ。
  * match は「現在地」を判定するパスの先頭（省略時は href）。
- * menuTopItems はドロワー最上部の強調カード（cm-shop）に出す固定2件（指示244）。
- * 区分は「きっかけを見つける」「調べ物をする」の2つ（指示244）。フッターと重複する
- * 会社情報系のページはメニューに置かず、フッター最下段のリンクからたどる。
  */
-export type MenuItem = { href: string; label: string; description: string; match?: string[] };
-export type MenuSection = { no: string; key: string; title: string; items: MenuItem[] };
+export type MenuItem = { href: string; label: string; note?: string; match?: string[] };
+export type MenuTile = MenuItem & { icon: string };
+export type MenuGroup = { key: string; title: string; icon: string; grid?: boolean; items: MenuItem[] };
 
-export const menuTopItems: MenuItem[] = [
+export const menuMain: MenuTile[] = [
+  { icon: "news", href: "/news/", label: "ニュース" },
+  { icon: "guide", href: "/guide/", label: "ガイド" },
+  { icon: "list", href: "/all/", label: "職業一覧", match: ["/all/", "/occupation/", "/career/"] },
+  { icon: "rank", href: "/ranking/", label: "ランキング" },
+  { icon: "compare", href: "/compare/", label: "職業を比べる" },
+  { icon: "word", href: "/glossary/", label: "用語集" },
+];
+
+export const menuShop: MenuTile[] = [
+  { icon: "shop", href: "/shop/", label: "manapi商店" },
+  { icon: "premium", href: "/premium/", label: "プレミアム" },
+  { icon: "point", href: "/points/", label: "ポイント" },
+];
+
+export const menuGroups: MenuGroup[] = [
+  {
+    key: "category", title: "カテゴリーから探す", icon: "category", grid: true,
+    items: [
+      { href: "/category/it-ai/", label: "IT・AI" },
+      { href: "/category/data/", label: "データ" },
+      { href: "/category/creative/", label: "クリエイティブ" },
+      { href: "/category/marketing/", label: "マーケ" },
+      { href: "/category/office-accounting/", label: "事務・会計" },
+      { href: "/category/people-license/", label: "対人・資格" },
+    ],
+  },
+  {
+    key: "find", title: "自分に合う仕事を探す", icon: "find",
+    items: [
+      { href: "/route/", label: "働き方診断・入口案内", note: "3問で候補を探す・16タイプ診断" },
+      { href: "/skills/", label: "スキルから探す" },
+      { href: "/employers/", label: "企業の例から探す" },
+    ],
+  },
+  {
+    key: "money", title: "手取り・お金を調べる", icon: "money",
+    items: [
+      { href: "/tools/net-income/", label: "手取りシミュレーター", note: "年収から手取りの目安を試算" },
+      { href: "/research/", label: "賃金・雇用の資料の読み方" },
+    ],
+  },
+  {
+    key: "info", title: "よくある質問・サイト情報", icon: "info", grid: true,
+    items: [
+      { href: "/faq/", label: "よくある質問" },
+      { href: "/contact/", label: "お問い合わせ" },
+      { href: "/about-method/", label: "作成方法" },
+      { href: "/operator/", label: "運営者" },
+    ],
+  },
+];
+
+const allItems: MenuItem[] = [...menuMain, ...menuShop, ...menuGroups.flatMap((group) => group.items)];
+
+/** パスから現在地の項目を返す（最長一致）。 */
+export function currentMenuItem(pathname: string) {
+  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  let best: MenuItem | undefined;
+  let bestLength = -1;
+  for (const item of allItems) {
+    for (const prefix of item.match ?? [item.href]) {
+      if (path.startsWith(prefix) && prefix.length > bestLength) { best = item; bestLength = prefix.length; }
+    }
+  }
+  return best;
+}
+
+/** フッターと検索索引で使う一覧（メニューの見た目とは別。区分と説明つき） */
+export type FooterItem = { href: string; label: string; description: string; match?: string[] };
+export type MenuSection = { no: string; key: string; title: string; items: FooterItem[] };
+
+export const menuTopItems: FooterItem[] = [
   { href: "/shop/", label: "manapi商店", description: "学び直し・面接・仕事準備の道具" },
   { href: "/premium/", label: "プレミアム", description: "購入者ページで読めるデジタル商品（各100円）・ポイント500ptでも交換可" },
 ];
@@ -38,22 +108,3 @@ export const menuSections: MenuSection[] = [
     ],
   },
 ];
-
-const allItems: { href: string; label: string; description: string; match?: string[]; section?: MenuSection }[] = [
-  ...menuTopItems.map((item) => ({ ...item })),
-  ...menuSections.flatMap((section) => section.items.map((item) => ({ ...item, section }))),
-];
-
-/** パスから現在地の項目を返す（最長一致）。 */
-export function currentMenuItem(pathname: string) {
-  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
-  let best: (typeof allItems)[number] | undefined;
-  let bestLength = -1;
-  for (const item of allItems) {
-    for (const prefix of item.match ?? [item.href]) {
-      const hit = prefix === "/" ? path === "/" : path.startsWith(prefix);
-      if (hit && prefix.length > bestLength) { best = item; bestLength = prefix.length; }
-    }
-  }
-  return best;
-}
