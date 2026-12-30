@@ -150,7 +150,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-11-29",
+    "lastCheckedAt": "2026-12-30",
     "freshnessDays": 30,
     "critical": true
    }
@@ -15078,6 +15078,153 @@
     "lastCheckedAt": "2026-12-29",
     "freshnessDays": 365,
     "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "minimum-wage-2026-ranking-guide",
+  "claims": [
+   {
+    "claimId": "minwage-all-47-values",
+    "text": "2026年度（令和8年度）の地域別最低賃金は、厚生労働省の全国一覧で47都道府県が1,085円（宮崎）から1,280円（東京）で、神奈川1,279円、大阪1,231円、埼玉1,196円、千葉・愛知1,195円と続く。全国加重平均は1,177円（改定前1,121円）。",
+    "sourceIds": [
+     "mhlw-minimum-wage-all-pref-pdf-20261230",
+     "mhlw-minimum-wage-2026"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "minwage-aichi-gifu",
+    "text": "愛知県は1,195円（改定前1,140円、引上げ額55円、引上げ率4.8％、令和8年10月1日発効）、岐阜県は1,121円（改定前1,065円、56円、5.3％、10月1日発効）、三重県は1,143円、静岡県は1,154円（10月15日発効）で、一覧は都道府県ごとの金額である。",
+    "sourceIds": [
+     "mhlw-minimum-wage-all-pref-pdf-20261230",
+     "mhlw-minimum-wage-list-page-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "minwage-effective-dates",
+    "text": "発効日は令和8年10月1日から12月2日まで都道府県ごとに異なり、京都は11月16日、岩手・熊本は12月1日、沖縄は12月2日で、京都の改定前は1,122円、改定後は1,180円である。",
+    "sourceIds": [
+     "mhlw-minimum-wage-all-pref-pdf-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "minwage-monthly-conversion",
+    "text": "月給制の最低賃金の確認は、月給（最低賃金の対象に入らない賃金を除く）を1か月平均所定労働時間で割った時間額を最低賃金額と比べて行う。",
+    "sourceIds": [
+     "mhlw-minimum-wage-check-method"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "year-end-adjustment-refund-2026-guide",
+  "claims": [
+   {
+    "claimId": "nencho-refund-timing",
+    "text": "年末調整は本年最後に給与の支払をする時に行い（通常12月）、過納額は年末調整を行った月分（通常は12月分）として納付する源泉徴収税額から差し引いて還付し、還付しきれないときはその後に納付する税額から順次差し引く。",
+    "sourceIds": [
+     "nta-nencho-2026-what-is-20261230",
+     "nta-nencho-2026-settlement-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nencho-2026-reform",
+    "text": "令和8年度税制改正で基礎控除が引き上げられ（令和8年分は合計所得金額489万円以下で104万円）、給与所得控除の最低保障額が65万円から74万円に引き上げられ、令和8年11月までの源泉徴収に変更はなく、12月の年末調整で精算する。",
+    "sourceIds": [
+     "nta-nencho-2026-changes-20261230",
+     "nta-nencho-2026-tables-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nencho-estimate-method",
+    "text": "令和7年分と令和8年分の基礎控除額の表・算出所得税額の速算表（税率と区分は同じ）と、年調年税額に102.1％を乗じて100円未満を切り捨てる計算で、独身・給与のみ・社会保険料15％の条件の年収別の所得税の差を計算した。",
+    "sourceIds": [
+     "nta-nencho-2026-tables-20261230",
+     "nta-nencho-2025-tables-20261230",
+     "nta-nencho-2026-calc-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "nencho-shortage-and-targets",
+    "text": "不足額は年末調整月から徴収し、手取りが平均月額の70％未満になる場合は承認を受けて翌年1月と2月に繰り延べられる。年の途中の退職者は原則対象外で、パート等で本年中の給与総額が136万円以下などは退職時に年末調整を行い、主たる給与が2,000万円を超える人は対象外。",
+    "sourceIds": [
+     "nta-nencho-2026-what-is-20261230",
+     "nta-nencho-2026-settlement-20261230",
+     "nta-nencho-2026-calc-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "job-search-activity-record-guide",
+  "claims": [
+   {
+    "claimId": "katsudo-count",
+    "text": "求職活動実績は認定対象期間に原則2回以上（最初の認定日は1回、給付制限3か月後の最初の認定日は3回以上）必要で、不足するとその認定日の対象期間の基本手当が受給できなくなる。",
+    "sourceIds": [
+     "hellowork-procedure-katsudo-20261230",
+     "kanagawa-hellowork-katsudo-r8-8-20261230",
+     "kanagawa-hellowork-katsudo-kaisu-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "katsudo-what-counts",
+    "text": "求人への応募、ハローワークの職業相談・セミナー、許可・届出のある紹介会社等の相談、個別相談ができる企業説明会、再就職に関連する資格試験の受験は実績になり、求人検索機のみ、求人情報の閲覧・登録のみ、知人への紹介依頼のみは実績にならない。",
+    "sourceIds": [
+     "hellowork-procedure-katsudo-20261230",
+     "kanagawa-hellowork-katsudo-r8-8-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "katsudo-fraud-penalty",
+    "text": "実際には行っていない求職活動を失業認定申告書に実績として記すのは不正受給で、以後の支給停止、不正受給額の返還、不正の行為により受けた額の2倍以下の納付（いわゆる3倍返し）が命じられ、不履行には財産差押え等の強制処分がある。",
+    "sourceIds": [
+     "hellowork-dishonesty-20261230",
+     "osaka-roudoukyoku-fusei-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "katsudo-pay-timing",
+    "text": "失業の認定を行った日から通常5営業日で基本手当が振り込まれ、休祝日又は年末年始（12月29日〜1月3日）を含む場合は遅れる場合がある。",
+    "sourceIds": [
+     "hellowork-procedure-katsudo-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": false
    }
   ]
  }
