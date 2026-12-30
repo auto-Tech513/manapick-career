@@ -169,6 +169,10 @@
 .dossier-article .detail-content > section {
   padding: 0 0 8px;
 }
+/* 枠線のある共有ボックスは、上の余白0に負けて文字とボタンが枠にくっついていた */
+.dossier-article .detail-content > section.career-share-kit {
+  padding: 16px;
+}
 .dossier-article .detail-content h2 {
   display: flex;
   align-items: baseline;
