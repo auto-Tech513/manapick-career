@@ -15227,5 +15227,110 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "resume-fair-hiring-interview-guide",
+  "claims": [
+   {
+    "claimId": "form-differences",
+    "text": "厚生労働省履歴書様式例は、JIS規格の様式例と比べて、性別欄を『男・女』の選択ではなく任意記載欄（未記載も可）とし、『通勤時間』『扶養家族数（配偶者を除く）』『配偶者』『配偶者の扶養義務』の各欄を設けない。",
+    "sourceIds": [
+     "mhlw-rirekisho-leaflet-20261230",
+     "mhlw-rirekisho-roudou-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "form-position",
+    "text": "様式例は公正な採用選考を確保するために示すもので法的拘束力はなく、使用は個別の企業が判断できる。その他の求職者には厚生労働省履歴書様式例を用いるようにと案内されている。",
+    "sourceIds": [
+     "mhlw-rirekisho-roudou-20261230",
+     "mhlw-fair-hiring-basics-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "do-not-grasp",
+    "text": "本籍・出生地、家族、住宅状況、生活環境・家庭環境、宗教、支持政党、人生観・生活信条、尊敬する人物、思想、労働組合・社会運動、購読新聞・雑誌・愛読書などは、適性・能力に関係なく就職差別につながるおそれがあるとして、事業主が把握しないよう求められている。",
+    "sourceIds": [
+     "mhlw-fair-hiring-basics-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "allowed-questions",
+    "text": "超過勤務・休日出勤、緊急対応、配置先、転勤に関する対応可否や、パートの扶養の範囲内での勤務の要否は、面接者全員に尋ね、必要な場合はあらかじめ求人票等に関係情報を記載する形で確認する質問例が示されている。",
+    "sourceIds": [
+     "mhlw-rirekisho-leaflet-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": false
+   },
+   {
+    "claimId": "documents",
+    "text": "戸籍謄（抄）本や本籍が記載された住民票（写し）を提出させることは本籍・出生地の把握にあたり、現住所の略図等の提出は生活環境の把握や身元調査につながる可能性がある。",
+    "sourceIds": [
+     "mhlw-fair-hiring-basics-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 365,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "job-agent-fee-free-for-job-seekers-guide",
+  "claims": [
+   {
+    "claimId": "no-fee-from-seekers",
+    "text": "有料職業紹介事業者は、職業安定法32条の3第2項により、原則として求職者から手数料を徴収してはならない。ただし厚生労働省令で定めるときは、同条1項各号に掲げる場合に限り徴収できる。",
+    "sourceIds": [
+     "egov-shokuan-act-fee-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fee-exception",
+    "text": "例外は、芸能家・モデルの職業に紹介した求職者と、科学技術者・経営管理者・熟練技能者の職業に紹介した求職者（賃金の額が厚生労働大臣の定める額を超える者に限る）で、就職後6か月以内に支払われた賃金の11％（免税事業者は10.3％）以下の手数料に限る。",
+    "sourceIds": [
+     "egov-shokuan-rules-fee-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "info-disclosure",
+    "text": "有料職業紹介事業者は、紹介による就職者数、無期雇用で就職した人のうち離職した人数、手数料に関する事項などの情報の提供義務があり、人材サービス総合サイトに手数料表や返戻金制度の有無などが掲載される。",
+    "sourceIds": [
+     "egov-shokuan-act-fee-20261230",
+     "mhlw-shokai-leaflet-20261230",
+     "jinzai-site-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "bans",
+    "text": "職業安定法指針で、無期雇用で就職した人への就職日から2年間の転職勧奨と、社会通念上相当と認められる程度を超える金銭等（お祝い金など）による求職申込みの勧奨が禁止され、2025年1月1日以降の許可・更新に許可条件として追加される。",
+    "sourceIds": [
+     "mhlw-shokai-leaflet-20261230",
+     "mhlw-shokai-license-condition-20261230"
+    ],
+    "lastCheckedAt": "2026-12-30",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]

@@ -2646,6 +2646,45 @@
       "reviewedByHumanAt": "2026-12-29",
       "reviewEvidence": "git:b160b300682af13a65004e42bcaa726ca331e4ca",
       "contentSha256": "31cf60c053c65428839224e945b0e9dceaaf6028f18a8cfe6d279a7170fb165f"
+    },
+    {
+      "slug": "national-pension-payment-rate-october-2026",
+      "createdAt": "2026-12-30",
+      "status": "published",
+      "primarySourceId": "mhlw-pension-payment-rate-2026-10",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
+      "reviewedAt": "2026-12-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-30",
+      "reviewEvidence": "git:27bb5354bb333b5420012e53b017045420771a1e",
+      "contentSha256": "e9db52ba5f5212b0ce154125e97ad31b9d0e945417a407ebb6d5aef168922529"
+    },
+    {
+      "slug": "care-service-facilities-survey-2025",
+      "createdAt": "2026-12-30",
+      "status": "published",
+      "primarySourceId": "mhlw-care-service-survey-2025",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-30",
+      "reviewedAt": "2026-12-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-30",
+      "reviewEvidence": "git:27bb5354bb333b5420012e53b017045420771a1e",
+      "contentSha256": "5d8d742e0af3998e145239f309e3a5bda71e5f219902d4cf478cbd871a398aa6"
+    },
+    {
+      "slug": "social-security-awareness-survey-2024",
+      "createdAt": "2026-12-30",
+      "status": "published",
+      "primarySourceId": "mhlw-social-security-awareness-survey-2024",
+      "sourcePublishedAt": "2026-12-22",
+      "publishedAt": "2026-12-30",
+      "reviewedAt": "2026-12-30",
+      "reviewedBy": "manapick運営者（GitHub: auto-Tech513）",
+      "reviewedByHumanAt": "2026-12-30",
+      "reviewEvidence": "git:27bb5354bb333b5420012e53b017045420771a1e",
+      "contentSha256": "f9cd58d59adf67c5d822349b865cea2452d644535f26897216626974b55c3d19"
     }
   ]
 }
