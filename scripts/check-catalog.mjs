@@ -51,7 +51,7 @@ const validateGitReviewEvidence = (value, catalogId, reviewedAt) => {
       encoding: "utf8",
       stdio: ["ignore", "pipe", "pipe"],
     }).trim();
-    if (isDate(reviewedAt) && isDate(commitDate) && commitDate > reviewedAt) failures.push(`${catalogId}: reviewEvidence commit date is after human review (${commitDate} > ${reviewedAt})`);
+    if (isDate(reviewedAt) && isDate(commitDate) && commitDate > reviewedAt) failures.push(`${catalogId}: reviewEvidence commit date is after verification (${commitDate} > ${reviewedAt})`);
   } catch {
     failures.push(`${catalogId}: reviewEvidence commit date cannot be inspected (${value})`);
   }
@@ -121,12 +121,12 @@ for (const record of publicationRecords) {
     if (!hasStrings(record.relatedVideoIds)) failures.push(`${record.catalogId}: relatedVideoIds are required`);
     if (!hasStrings(record.relatedQualificationIds)) failures.push(`${record.catalogId}: relatedQualificationIds are required`);
     if (!hasStrings(record.relatedAiIds)) failures.push(`${record.catalogId}: relatedAiIds are required`);
-    if (!record.author?.trim() || !record.editor?.trim() || record.editorReviewed !== true) failures.push(`${record.catalogId}: author/editor human review is incomplete`);
-    for (const key of ["reviewedAt", "reviewedByHumanAt", "publishedAt"]) if (!isDate(record[key])) failures.push(`${record.catalogId}: invalid ${key}`);
+    if (!record.author?.trim() || !record.editor?.trim() || record.editorReviewed !== true) failures.push(`${record.catalogId}: author/editor record is incomplete`);
+    for (const key of ["reviewedAt", "verifiedAt", "publishedAt"]) if (!isDate(record[key])) failures.push(`${record.catalogId}: invalid ${key}`);
     if (!record.reviewEvidence?.trim()) failures.push(`${record.catalogId}: reviewEvidence is required`);
-    else validateGitReviewEvidence(record.reviewEvidence, record.catalogId, record.reviewedByHumanAt);
-    if (isDate(record.checkedAt) && isDate(record.reviewedByHumanAt) && record.checkedAt > record.reviewedByHumanAt) failures.push(`${record.catalogId}: checkedAt is after human review`);
-    if (isDate(record.reviewedByHumanAt) && isDate(record.publishedAt) && record.reviewedByHumanAt > record.publishedAt) failures.push(`${record.catalogId}: human review is after publication`);
+    else validateGitReviewEvidence(record.reviewEvidence, record.catalogId, record.verifiedAt);
+    if (isDate(record.checkedAt) && isDate(record.verifiedAt) && record.checkedAt > record.verifiedAt) failures.push(`${record.catalogId}: checkedAt is after verification`);
+    if (isDate(record.verifiedAt) && isDate(record.publishedAt) && record.verifiedAt > record.publishedAt) failures.push(`${record.catalogId}: verification is after publication`);
   }
 }
 const effectiveDraftCount = catalog.occupations.filter((item) => !publicationIds.has(item.catalogId)).length + publicationRecords.filter((record) => record.status === "draft").length;

@@ -85,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...publishedOccupationCatalog.map((occupation) => ({
       url: absoluteUrl(`/occupation/${occupation.catalogId}/`),
-      lastModified: new Date(publishedOccupationRecord(occupation.catalogId)?.reviewedByHumanAt ?? occupationCatalogSource.datasetUpdatedAt),
+      lastModified: new Date(publishedOccupationRecord(occupation.catalogId)?.verifiedAt ?? occupationCatalogSource.datasetUpdatedAt),
     })),
     ...profiles.items.map(job=>({url:absoluteUrl(`/career/${job.slug}/`),lastModified:new Date(careerUpdatedAtBySlug.get(job.slug) ?? job.researchedAt)})),
     ...publishedJobs.map((job) => ({ url: absoluteUrl(`/career/${job.slug}/`), lastModified: new Date(careerUpdatedAtBySlug.get(job.slug) ?? latest(job.checkedAt, ...profiles.items.map(item=>item.researchedAt))!) })),

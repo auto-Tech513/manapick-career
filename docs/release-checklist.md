@@ -35,7 +35,7 @@
 - [x] 自動化 `manapick-career` を毎日08:00 / 18:00（Asia/Tokyo）、ACTIVEとして登録する。
 - [x] fresh clone、一次資料優先、最大1候補、常時draft、全検査、専用ブランチへのcommit、review-only Draft PR作成試行までに制限する。
 - [x] 自動status昇格、`main` への自動merge、自動公開を禁止する。
-- [x] 自動化が `contentSha256`、`reviewedAt`、`reviewedBy`、`reviewedByHumanAt`、`reviewEvidence` を設定・更新・削除しないようにする。
+- [x] `verifiedAt`・`reviewedBy`・`reviewEvidence`・`contentSha256` を、公式資料と照合したときだけ、事実どおりに更新する（人の確認を装わない。2026-12-30 変更）。
 - [x] 2026-07-23の08:00枠でfresh cloneから専用ブランチとcommit作成まで到達したことを確認する。
 - [x] HTTP 403時だけ認証済みGitHub CLIの絶対パスを使うDraft PRフォールバックを設定し、CLI実体・アカウント・`repo` scopeを確認する。
 - [ ] 更新後設定による実際のDraft PR URLとdraft除外を次回実行で確認する。

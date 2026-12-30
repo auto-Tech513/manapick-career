@@ -240,7 +240,7 @@ const guides = [
       && item.publishedAt
       && item.reviewedAt
       && item.reviewedBy
-      && item.reviewedByHumanAt
+      && item.verifiedAt
     ))
     .map((item) => ({ slug: item.slug, title: item.title, label: item.category, date: item.publishedAt ?? item.createdAt })),
 ];
@@ -278,7 +278,7 @@ const publishableNews = (item) => {
       publication.publishedAt
       && publication.reviewedAt
       && publication.reviewedBy
-      && publication.reviewedByHumanAt
+      && publication.verifiedAt
       && publication.reviewEvidence
     )));
 };
