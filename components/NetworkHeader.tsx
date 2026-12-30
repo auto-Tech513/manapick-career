@@ -3,17 +3,15 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import NetworkBrand from "./NetworkBrand";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowRight, ArrowUpRight, Menu, X } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import config from "../content/network-site.json";
-import { currentMenuItem, menuSections, menuTopItems } from "../lib/menu";
+import { currentMenuItem, menuGroups, menuMain, menuShop } from "../lib/menu";
 import { stations, stationHref } from "../lib/stations";
 import { MenuSearch } from "./MenuSearch";
-import { PhraseText } from "./PhraseTitle";
+import NetMenu from "./NetMenu";
 
 /**
- * career のヘッダーとサイトメニュー。メニューは career のデザイン言語
- * （クリーム地・黄色・濃紺の太い線・角丸）で、番号付きの区分、各項目の短い説明、
- * 現在地、検索（候補つき）、姉妹サイトへの乗り換えをまとめる。
+ * career のヘッダーとサイトメニュー。メニューの並びは6サイト共通の部品（NetMenu）、項目は lib/menu.ts。
  */
 export default function NetworkHeader({ children }: { children?: ReactNode }) {
   const pathname = usePathname() ?? "/";
@@ -42,7 +40,7 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") close();
       if (event.key === "Tab" && panel.current) {
-        const focusable = [...panel.current.querySelectorAll<HTMLElement>("a[href],button,input")].filter((el) => !el.hasAttribute("disabled"));
+        const focusable = [...panel.current.querySelectorAll<HTMLElement>("a[href],button,input,summary")].filter((el) => !el.hasAttribute("disabled") && el.getClientRects().length > 0);
         const first = focusable[0]; const last = focusable[focusable.length - 1];
         if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last?.focus(); }
         else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first?.focus(); }
@@ -74,49 +72,26 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
       <div className="cm-scrim" aria-hidden="true" onClick={() => close()} />
       <aside ref={panel} id="site-menu" className="cm-drawer google-anno-skip" role="dialog" aria-modal="true" aria-labelledby="cm-title" tabIndex={-1}>
         <div className="cm-top">
-          <p id="cm-title"><span className="code">MENU</span><b>メニュー</b></p>
+          <p id="cm-title"><b>メニュー</b></p>
           <button type="button" className="cm-close" onClick={() => close()} aria-label="メニューを閉じる"><X aria-hidden="true" /></button>
         </div>
         <div className="cm-body">
-          <p className="cm-here"><span className="stn" aria-hidden="true">CA</span><span><small>現在地</small><b>{here ? (here.section ? `${here.section.title} ／ ${here.label}` : here.label) : "manapick career"}</b></span></p>
-          <MenuSearch onNavigate={() => close(false)} />
-          {menuTopItems.map((item) => (
-            <Link key={item.href} className="cm-shop" href={item.href} prefetch={false} aria-current={isCurrent(item.href) ? "page" : undefined} onClick={() => close(false)}>
-              <span className="cm-t"><b>{item.label}</b><small className="phrase-breaks"><PhraseText text={item.description} /></small></span>
-              <span className="cm-go" aria-hidden="true"><ArrowRight /></span>
-            </Link>
-          ))}
-          {menuSections.map((section) => (
-            <section key={section.key} className={`cm-sec cm-sec--${section.key}`} aria-labelledby={`cm-sec-${section.key}`}>
-              <h2 id={`cm-sec-${section.key}`}><span className="cm-no num">{section.no}</span>{section.title}</h2>
-              <ul>
-                {section.items.map((item) => {
-                  const current = isCurrent(item.href);
-                  return <li key={item.href}>
-                    <Link href={item.href} prefetch={false} aria-current={current ? "page" : undefined} onClick={() => close(false)}>
-                      <span className="cm-t"><b>{item.label}</b><small className="phrase-breaks"><PhraseText text={item.description} /></small></span>
-                      {current ? <em className="cm-cur">現在地</em> : <span className="cm-go" aria-hidden="true"><ArrowRight /></span>}
-                    </Link>
-                  </li>;
-                })}
-              </ul>
-            </section>
-          ))}
-          <section className="cm-net" aria-labelledby="cm-net-title">
-            <h2 id="cm-net-title"><span className="cm-no num">03</span>姉妹サイトへ乗り換える</h2>
-            <p className="cm-net-lead phrase-breaks"><PhraseText text={`${stations.map((station) => station.role).join("・")}の${stations.length}サイトがつながっています。`} /></p>
-            <ul>
-              {stations.map((station) => (
-                <li key={station.id}>
-                  <a href={stationHref(station, "menu")} aria-current={station.current ? "page" : undefined} onClick={() => close(false)}>
-                    <i aria-hidden="true" style={{ "--c": station.color } as React.CSSProperties} />
-                    <span className="cm-t"><b>{station.name}</b><small className="phrase-breaks"><PhraseText text={`${station.role} — ${station.description}`} /></small></span>
-                    {station.current ? <em className="cm-cur">現在地</em> : <span className="cm-go" aria-hidden="true"><ArrowUpRight /></span>}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </section>
+          <NetMenu
+            site="ca"
+            onNavigate={() => close(false)}
+            search={<MenuSearch onNavigate={() => close(false)} />}
+            main={menuMain.map((item) => ({ ...item, current: isCurrent(item.href) }))}
+            shop={menuShop.map((item) => ({ ...item, current: isCurrent(item.href) }))}
+            groups={[
+              ...menuGroups.map((group) => ({ ...group, items: group.items.map((item) => ({ ...item, current: isCurrent(item.href) })) })),
+              {
+                key: "network",
+                title: "姉妹サイト",
+                icon: "network",
+                items: stations.map((station) => ({ href: stationHref(station, "menu"), label: station.name, note: station.description, dot: station.color, external: true, current: station.current }))
+              }
+            ]}
+          />
         </div>
       </aside>
     </> : null}
