@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/social-security-awareness-survey-2024/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30</news:publication_date>
+      <news:title>「定年まで雇用」を望む男性が46.4％から34.6％に急減！ 代わりに伸びたのは残業の少なさと有給の取りやすさ</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/national-pension-payment-rate-october-2026/</loc>
     <news:news>
       <news:publication>
@@ -9,7 +20,7 @@
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>国民年金保険料、令和5年10月分の最終納付率は85.6％——同じ10月分の1年経過納付率は82.2％→83.1％→84.0％と3年続けて上がった</news:title>
+      <news:title>1位は新潟91.6％、最下位は沖縄77.7％！ 国民年金の納付率は3年連続アップでも地域差13.9ポイント</news:title>
     </news:news>
   </url>
   <url>
@@ -20,29 +31,7 @@
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>訪問看護ステーションは7.9％増の19,468か所、訪問介護はほぼ横ばい——令和7年介護サービス施設・事業所調査</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/social-security-awareness-survey-2024/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30</news:publication_date>
-      <news:title>理想の働き方、男性の「定年まで雇用」は46.4％から34.6％へ——「残業が少ない」「有給が取りやすい」が上昇した社会保障に関する意識調査</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://career.manapick.app/news/skills-development-subcommittee-report-2026/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>manapick career</news:name>
-        <news:language>ja</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>スキル情報を『見える化』して研修につなぐ——労政審が建議、実習併用職業訓練の認定を中高年にも広げる方向</news:title>
+      <news:title>たった1年で1,426か所も増えた！ 訪問看護ステーションが7.9％増の19,468か所、訪問介護はほぼ横ばい</news:title>
     </news:news>
   </url>
   <url>
@@ -53,7 +42,7 @@
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>介護報酬は2年度平均＋3.71％、障害福祉は＋3.01％——月1.1万円のベースアップを支援する令和9年度改定が決まる</news:title>
+      <news:title>月1.1万円のベースアップを後押し！ 介護報酬は2年度平均＋3.71％、障害福祉は＋3.01％の令和9年度改定が決着</news:title>
     </news:news>
   </url>
   <url>
@@ -64,7 +53,18 @@
         <news:language>ja</news:language>
       </news:publication>
       <news:publication_date>2026-12-29</news:publication_date>
-      <news:title>国保税の限度額は基礎69万円・支援金等27万円に、財形の非課税枠は650万円に——令和9年度の厚労省関係税制改正</news:title>
+      <news:title>財形の非課税枠が100万円も広がる！ 550万→650万円へ、国保税の限度額は基礎69万円に上がる令和9年度改正</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/skills-development-subcommittee-report-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29</news:publication_date>
+      <news:title>中高年も「働きながら訓練」の対象へ!? 労政審が建議、スキルの“見える化”で学び直しが変わる</news:title>
     </news:news>
   </url>
 </urlset>
