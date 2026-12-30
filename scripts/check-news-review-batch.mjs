@@ -27,14 +27,14 @@ const batchSlugSet = new Set([...selectedSlugSet, ...excludedSlugSet]);
 if (!validDate(batch.preparedAt)) failures.push("news review batch: preparedAtが不正");
 const validBatchStatuses = new Set(["awaiting-human-review", "approved-for-publication", "published"]);
 if (!validBatchStatuses.has(batch.status)) failures.push(`news review batch: statusが不正 ${batch.status}`);
-const hasHumanApproval = batch.status !== "awaiting-human-review";
-if (hasHumanApproval) {
+const hasApproval = batch.status !== "awaiting-human-review";
+if (hasApproval) {
   if (!validDate(batch.approvedAt)) failures.push("news review batch: approvedAtが不正");
   if (typeof batch.approvedBy !== "string" || !batch.approvedBy.trim()) failures.push("news review batch: approvedByが不足");
   if (typeof batch.authorizationNote !== "string" || !batch.authorizationNote.trim()) failures.push("news review batch: 公開許可の証跡が不足");
   if (typeof batch.reviewDecision !== "string" || !batch.reviewDecision.trim()) failures.push("news review batch: 公開判断が不足");
   if (!Array.isArray(batch.reviewedScope) || batch.reviewedScope.length < 5 || batch.reviewedScope.some((item) => typeof item !== "string" || !item.trim())) {
-    failures.push("news review batch: 人による確認範囲が不足");
+    failures.push("news review batch: 確認範囲が不足");
   }
 }
 if (!Number.isInteger(batch.targetCount) || batch.targetCount <= 0) failures.push("news review batch: targetCountが不正");
@@ -105,7 +105,7 @@ for (const item of excluded) {
     continue;
   }
   if (record.status !== "draft") failures.push(`news review batch excluded/${item.slug}: 除外記事が${record.status}`);
-  for (const field of ["publishedAt", "reviewedAt", "reviewedBy", "reviewedByHumanAt", "reviewEvidence", "contentSha256"]) {
+  for (const field of ["publishedAt", "reviewedAt", "reviewedBy", "verifiedAt", "reviewEvidence", "contentSha256"]) {
     if (record[field] != null) failures.push(`news review batch excluded/${item.slug}: ${field}を保持している`);
   }
 }
@@ -137,5 +137,5 @@ if (process.argv.includes("--list")) {
 console.log(
   `news review batch check: batch=${batch.batchId} candidates=${rows.length} `
   + `status=${batch.status} published=${rows.filter((row) => row.status === "published").length} `
-  + `humanApproval=${hasHumanApproval ? "recorded" : "pending"}`,
+  + `approval=${hasApproval ? "recorded" : "pending"}`,
 );

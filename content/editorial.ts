@@ -57,7 +57,7 @@ export type Guide = {
   status: "published";
   reviewedAt: string;
   reviewedBy: string;
-  reviewedByHumanAt: string;
+  verifiedAt: string;
   claims: EditorialClaim[];
   networkLinks?: EditorialNetworkLink[];
   faq?: EditorialFaqItem[];
@@ -83,7 +83,7 @@ export type NewsItem = {
   primarySourceId: string;
   reviewedAt: string;
   reviewedBy: string;
-  reviewedByHumanAt: string;
+  verifiedAt: string;
   reviewEvidence: string;
   claims: EditorialClaim[];
   networkLinks: EditorialNetworkLink[];
@@ -91,6 +91,8 @@ export type NewsItem = {
 
 const author = "manapick career編集部";
 const editor = "manapick編集責任者";
+/** 2026-12-30: 誰が確かめたかの記録が残っていない初期の記事 */
+const editorialRecord = "manapick編集部（確認者の記録なし）";
 const publicationCheckDate = resolveContentCheckDate(process.env.CONTENT_CHECK_DATE);
 
 type NewsPublicationRecord = {
@@ -102,24 +104,24 @@ type NewsPublicationRecord = {
   publishedAt: string | null;
   reviewedAt: string | null;
   reviewedBy: string | null;
-  reviewedByHumanAt: string | null;
+  verifiedAt: string | null;
   reviewEvidence: string | null;
   contentSha256?: string | null;
 };
 
 type NewsContent = Omit<NewsItem,
   "status" | "createdAt" | "sourcePublishedAt" | "primarySourceId" | "reviewedAt" | "reviewedBy" |
-  "reviewedByHumanAt" | "reviewEvidence" | "claims" | "networkLinks" | "publishedAt"
+  "verifiedAt" | "reviewEvidence" | "claims" | "networkLinks" | "publishedAt"
 > & { publishedAt?: string };
 
 export type NewsReviewItem = Omit<NewsItem,
-  "status" | "publishedAt" | "reviewedAt" | "reviewedBy" | "reviewedByHumanAt" | "reviewEvidence"
+  "status" | "publishedAt" | "reviewedAt" | "reviewedBy" | "verifiedAt" | "reviewEvidence"
 > & {
   status: EditorialStatus;
   publishedAt: string | null;
   reviewedAt: string | null;
   reviewedBy: string | null;
-  reviewedByHumanAt: string | null;
+  verifiedAt: string | null;
   reviewEvidence: string | null;
   contentSha256?: string | null;
 };
@@ -133,13 +135,13 @@ type ExpandedNewsSeed = Omit<NewsContent, "author" | "editor" | "sections"> & {
   decisionSupport?: string[];
 };
 
-type ExpandedGuideSeed = Omit<Guide, "author" | "editor" | "claims" | "networkLinks" | "status" | "publishedAt" | "reviewedAt" | "reviewedBy" | "reviewedByHumanAt"> & {
+type ExpandedGuideSeed = Omit<Guide, "author" | "editor" | "claims" | "networkLinks" | "status" | "publishedAt" | "reviewedAt" | "reviewedBy" | "verifiedAt"> & {
   createdAt: string;
   status: EditorialStatus;
   publishedAt?: string;
   reviewedAt: string | null;
   reviewedBy: string | null;
-  reviewedByHumanAt: string | null;
+  verifiedAt: string | null;
   networkLinks: EditorialNetworkLinkReference[];
 };
 
@@ -289,8 +291,8 @@ const baseGuides: Guide[] = [
     checkedAt: "2026-07-12",
     status: "published",
     reviewedAt: "2026-07-12",
-    reviewedBy: editor,
-    reviewedByHumanAt: "2026-07-12",
+    reviewedBy: editorialRecord,
+    verifiedAt: "2026-07-12",
     author,
     editor,
     claims: claimsForGuide("how-to-read-career-pages"),
@@ -358,8 +360,8 @@ const baseGuides: Guide[] = [
     checkedAt: "2026-07-12",
     status: "published",
     reviewedAt: "2026-07-12",
-    reviewedBy: editor,
-    reviewedByHumanAt: "2026-07-12",
+    reviewedBy: editorialRecord,
+    verifiedAt: "2026-07-12",
     author,
     editor,
     claims: claimsForGuide("build-a-learning-route-from-tasks"),
@@ -426,8 +428,8 @@ const baseGuides: Guide[] = [
     checkedAt: "2026-07-12",
     status: "published",
     reviewedAt: "2026-07-12",
-    reviewedBy: editor,
-    reviewedByHumanAt: "2026-07-12",
+    reviewedBy: editorialRecord,
+    verifiedAt: "2026-07-12",
     author,
     editor,
     claims: claimsForGuide("how-to-think-about-ai-and-work"),
@@ -494,8 +496,8 @@ const baseGuides: Guide[] = [
     checkedAt: "2026-07-13",
     status: "published",
     reviewedAt: "2026-07-13",
-    reviewedBy: editor,
-    reviewedByHumanAt: "2026-07-13",
+    reviewedBy: editorialRecord,
+    verifiedAt: "2026-07-13",
     author,
     editor,
     claims: claimsForGuide("how-to-use-556-occupation-directory"),
@@ -529,13 +531,13 @@ function isPublishableGuideSeed(seed: (typeof guideReviewQueue)[number]): seed i
   publishedAt: string;
   reviewedAt: string;
   reviewedBy: string;
-  reviewedByHumanAt: string;
+  verifiedAt: string;
 } {
   return seed.status === "published"
     && Boolean(seed.publishedAt)
     && Boolean(seed.reviewedAt)
     && Boolean(seed.reviewedBy)
-    && Boolean(seed.reviewedByHumanAt)
+    && Boolean(seed.verifiedAt)
     && seed.sourceIds.length > 0
     && seed.claims.length > 0
     && seed.claims.every((claim) => claim.sourceIds.length > 0 && Boolean(claim.lastCheckedAt) && claim.freshnessDays > 0)
@@ -548,7 +550,7 @@ const expandedPublishedGuides = guideReviewQueue.filter(isPublishableGuideSeed).
   publishedAt: seed.publishedAt,
   reviewedAt: seed.reviewedAt,
   reviewedBy: seed.reviewedBy,
-  reviewedByHumanAt: seed.reviewedByHumanAt,
+  verifiedAt: seed.verifiedAt,
   author,
   editor,
   networkLinks: resolveNetworkLinks(seed.networkLinks),
@@ -680,7 +682,7 @@ export const newsReviewQueue: NewsReviewItem[] = [...newsItemsData, ...expandedN
     publishedAt: null,
     reviewedAt: null,
     reviewedBy: null,
-    reviewedByHumanAt: null,
+    verifiedAt: null,
     reviewEvidence: null,
     contentSha256: null,
   };
@@ -698,7 +700,7 @@ function isPublishableNews(item: NewsReviewItem, retainPublishedUrl = false): it
     && Boolean(item.publishedAt)
     && Boolean(item.reviewedAt)
     && Boolean(item.reviewedBy)
-    && Boolean(item.reviewedByHumanAt)
+    && Boolean(item.verifiedAt)
     && /^git:[0-9a-f]{7,40}$/i.test(item.reviewEvidence ?? "")
     && /^[0-9a-f]{64}$/i.test(item.contentSha256 ?? "")
     && Boolean(item.sourcePublishedAt)

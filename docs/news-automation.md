@@ -1,5 +1,9 @@
 # キャリアニュース朝夕監査
 
+> **2026-12-30 の変更（オーナー承認）**
+> 「人が確認した日」（旧 `reviewedByHumanAt`）は、実際には自動便が埋めていたため廃止し、`verifiedAt`（公式資料と照合した日）に改めた。過去の記録も直した。AIが書いたことを確かめられたものは「AIが公式資料と照合」、確かめられないものは「確認者の記録なし」とした。
+> 公開の条件は「AIによる公式資料との照合・全検査の合格・別の担当の検査」とし、人の確認は公開の必須条件にしない。下の「人が確認するまで draft」「自動公開はしない」という記述は、この変更より前の運用の記録である。
+
 ## 登録内容
 
 - 自動化ID: `manapick-career`
@@ -17,12 +21,12 @@
 3. `content/news-expanded.json` の共通定型文を除く記事固有本文を、各記事1,000字以上にする。
 4. 対象範囲、数字の読み方、断定できないこと、次の確認行動を明記する。
 5. 重要主張を `content/source-registry.json` の `sourceId` へ結び付ける。
-6. 公表日と、人が一次資料を確認した `checkedAt` を混同しない。
+6. 公表日と、一次資料と照合した日 `checkedAt` を混同しない。
 7. 文脈がある場合だけ、manapick、manapick AI、manapick license の独自ページへ通常リンクする。
 8. 候補ごとに `content/news-publication.json` のレコードを追加し、`status: "draft"`、`publishedAt: null`、人によるレビュー証跡なしで開始する。
 9. 日本語OG画像は、OFL-1.1の BIZ UDPGothic TTF（Regular / Bold）をResvgの `fontFiles` へ直接渡し、`loadSystemFonts: false` で環境依存フォールバックを禁止して生成する。package version、TTFのSHA-256、使用文字のcmap収録、日本語禁則、1200×630pxを検査し、代表画像は原寸で確認する。旧Noto・versionless公開ディレクトリは削除し、draftの確認用画像が必要な場合は一時出力先を使い、`public/og` へ置かない。
-10. `reviewEvidence` は `git:<commit>` の形式だけでなく、そのcommitが現在のGit履歴に実在し、人による確認日より後でないことを公開前検査で確認する。浅いcloneで証跡commitを取得できない環境は公開検査を成功扱いにしない。
-11. `contentSha256` は人が確認した本文・出典・連携実装を固定する承認値とする。自動化はこの値と `reviewedAt`、`reviewedBy`、`reviewedByHumanAt`、`reviewEvidence` を設定・更新・削除しない。
+10. `reviewEvidence` は `git:<commit>` の形式だけでなく、そのcommitが現在のGit履歴に実在し、照合日より後でないことを公開前検査で確認する。浅いcloneで証跡commitを取得できない環境は公開検査を成功扱いにしない。
+11. `contentSha256` は、照合した時点の本文・出典・連携実装の指紋とする。本文を変えたら、もう一度公式資料と照合してから更新する。`verifiedAt` は照合した日、`reviewedBy` は照合した者を事実どおりに書く（AIが照合したら「manapick編集部（AIが公式資料と照合）」）。人が確認していないのに、人が確認したと書かない。
 12. `npm ci` でロックファイルどおりに依存関係を再構築してから、`lint`、`content:check`、`editorial:check`、`source:check`、`similarity:check`、`build`、`links:check` の全検査に合格させる。
 
 品質条件を満たす一次情報がない実行では、件数を埋めるための記事を作らず0本で終了する。

@@ -101,7 +101,7 @@ function validateGitReviewEvidence(value, label, reviewedAt) {
       stdio: ["ignore", "pipe", "pipe"],
     }).trim();
     if (validDate(reviewedAt) && validDate(commitDate) && commitDate > reviewedAt) {
-      failures.push(`${label}: reviewEvidenceのcommit日が人による確認日より後 (${commitDate} > ${reviewedAt})`);
+      failures.push(`${label}: reviewEvidenceのcommit日が照合日より後 (${commitDate} > ${reviewedAt})`);
     }
   } catch {
     failures.push(`${label}: reviewEvidenceのcommit日を確認できない (${value})`);
@@ -168,8 +168,8 @@ function baseGuideFromSource(item) {
     publishedAt: field(item, "publishedAt"),
     checkedAt: field(item, "checkedAt"),
     reviewedAt: field(item, "reviewedAt"),
-    reviewedBy: /reviewedBy:\s*editor/.test(item) ? "manapick編集責任者" : field(item, "reviewedBy"),
-    reviewedByHumanAt: field(item, "reviewedByHumanAt"),
+    reviewedBy: /reviewedBy:\s*editorialRecord/.test(item) ? "manapick編集部（確認者の記録なし）" : field(item, "reviewedBy"),
+    verifiedAt: field(item, "verifiedAt"),
     answer: field(item, "answer"),
     keyPoints: listField(item, "keyPoints"),
     sourceIds: listField(item, "sourceIds"),
@@ -452,7 +452,7 @@ function validateGuide(guide) {
   for (const sourceId of guide.sourceIds ?? []) if (!sourceIds.has(sourceId)) failures.push(`guides/${guide.slug}: 未登録sourceId ${sourceId}`);
   if (!["draft", "reviewed", "published"].includes(guide.status)) failures.push(`guides/${guide.slug}: status不正 ${guide.status}`);
   if (guide.status === "published") {
-    for (const key of ["publishedAt", "reviewedAt", "reviewedBy", "reviewedByHumanAt"]) {
+    for (const key of ["publishedAt", "reviewedAt", "reviewedBy", "verifiedAt"]) {
       if (!guide[key]) failures.push(`guides/${guide.slug}: published条件 ${key} なし`);
     }
   } else if (guide.publishedAt) {
@@ -555,7 +555,7 @@ for (const requiredCode of ["new Resvg", "fontFiles:", "loadSystemFonts: false",
 }
 if (!ogGenerator.includes("layoutOgTitle")) failures.push("OG生成処理が日本語禁則レイアウトを使っていない");
 if (!ogGenerator.includes("check-editorial.mjs") || !ogGenerator.includes("--before-og")) failures.push("公開OG生成前に本文と同じfail-closed編集検査を実行していない");
-for (const reviewField of ["item.status === \"published\"", "item.publishedAt", "item.reviewedAt", "item.reviewedBy", "item.reviewedByHumanAt"]) {
+for (const reviewField of ["item.status === \"published\"", "item.publishedAt", "item.reviewedAt", "item.reviewedBy", "item.verifiedAt"]) {
   if (!ogGenerator.includes(reviewField)) failures.push(`OG公開条件不足: ${reviewField}`);
 }
 // サイト共通の OG 画像 public/og.png は手作りの画像（1e493af で6駅の型にそろえたもの）。
@@ -637,6 +637,7 @@ if (new Set(allNews.map((item) => item.slug)).size !== allNews.length) failures.
 if (publicationBySlug.size !== publicationRecords.length) failures.push("news-publicationのslug重複");
 for (const item of allNews) if (!publicationBySlug.has(item.slug)) failures.push(`news/${item.slug}: 公開ステータスレコードなし`);
 for (const record of publicationRecords) {
+  if ("reviewedByHumanAt" in record) failures.push(`news-publication/${record.slug}: reviewedByHumanAt は使わない。照合した日は verifiedAt に、照合した者は reviewedBy に事実どおり書く`);
   const item = newsBySlug.get(record.slug);
   if (!item) {
     failures.push(`news-publication/${record.slug}: 本文のない孤立レコード`);
@@ -650,16 +651,16 @@ for (const record of publicationRecords) {
   if (validDate(record.sourcePublishedAt) && validDate(item.checkedAt) && record.sourcePublishedAt > item.checkedAt) failures.push(`news-publication/${record.slug}: 一次資料公表日が確認日より後`);
   if (record.status === "published") {
     if (!validDate(record.sourcePublishedAt)) failures.push(`news-publication/${record.slug}: published条件 sourcePublishedAt なし`);
-    for (const fieldName of ["publishedAt", "reviewedAt", "reviewedBy", "reviewedByHumanAt", "reviewEvidence"]) {
+    for (const fieldName of ["publishedAt", "reviewedAt", "reviewedBy", "verifiedAt", "reviewEvidence"]) {
       if (!record[fieldName]) failures.push(`news-publication/${record.slug}: published条件 ${fieldName} なし`);
     }
-    for (const fieldName of ["publishedAt", "reviewedAt", "reviewedByHumanAt"]) {
+    for (const fieldName of ["publishedAt", "reviewedAt", "verifiedAt"]) {
       if (record[fieldName] && !validDate(record[fieldName])) failures.push(`news-publication/${record.slug}: ${fieldName}が不正`);
     }
     if (validDate(record.createdAt) && validDate(record.publishedAt) && record.createdAt > record.publishedAt) failures.push(`news-publication/${record.slug}: 作成日がサイト公開日より後`);
     if (validDate(record.reviewedAt) && validDate(record.publishedAt) && record.reviewedAt > record.publishedAt) failures.push(`news-publication/${record.slug}: 編集確認日がサイト公開日より後`);
-    if (validDate(record.reviewedByHumanAt) && validDate(record.publishedAt) && record.reviewedByHumanAt > record.publishedAt) failures.push(`news-publication/${record.slug}: 人による確認日がサイト公開日より後`);
-    if (record.reviewEvidence) validateGitReviewEvidence(record.reviewEvidence, `news-publication/${record.slug}`, record.reviewedByHumanAt);
+    if (validDate(record.verifiedAt) && validDate(record.publishedAt) && record.verifiedAt > record.publishedAt) failures.push(`news-publication/${record.slug}: 照合日がサイト公開日より後`);
+    if (record.reviewEvidence) validateGitReviewEvidence(record.reviewEvidence, `news-publication/${record.slug}`, record.verifiedAt);
     const critical = item.kind === "賃金・労働時間" || item.kind === "雇用統計";
     const freshnessDays = critical ? 45 : 120;
     if (!validDate(item.checkedAt)) {
@@ -675,11 +676,11 @@ for (const record of publicationRecords) {
     if (!/^[0-9a-f]{64}$/i.test(String(record.contentSha256 ?? ""))) {
       failures.push(`news-publication/${record.slug}: published条件 contentSha256 なし（現在値 ${actualDigest}）`);
     } else if (record.contentSha256 !== actualDigest) {
-      failures.push(`news-publication/${record.slug}: 人手確認後に本文・出典・連携実装が変更（記録 ${record.contentSha256} / 現在 ${actualDigest}）`);
+      failures.push(`news-publication/${record.slug}: 照合のあとに本文・出典・連携実装が変更（記録 ${record.contentSha256} / 現在 ${actualDigest}）`);
     }
   } else {
     if (record.publishedAt !== null) failures.push(`news-publication/${record.slug}: ${record.status}にpublishedAtがある`);
-    if (record.status === "draft" && [record.reviewedAt, record.reviewedBy, record.reviewedByHumanAt, record.reviewEvidence].some((value) => value !== null)) failures.push(`news-publication/${record.slug}: draftにレビュー証跡がある`);
+    if (record.status === "draft" && [record.reviewedAt, record.reviewedBy, record.verifiedAt, record.reviewEvidence].some((value) => value !== null)) failures.push(`news-publication/${record.slug}: draftにレビュー証跡がある`);
     if (record.contentSha256 != null) failures.push(`news-publication/${record.slug}: ${record.status}にcontentSha256がある`);
   }
 }

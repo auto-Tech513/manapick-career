@@ -28,7 +28,7 @@ export type OccupationPublicationRecord = {
   editor: string | null;
   editorReviewed: boolean;
   reviewedAt: string | null;
-  reviewedByHumanAt: string | null;
+  verifiedAt: string | null;
   publishedAt: string | null;
   reviewEvidence: string | null;
 };
@@ -68,7 +68,7 @@ function isCompletePublishedOccupation(record: OccupationPublicationRecord | und
     record.editor &&
     record.editorReviewed === true &&
     record.reviewedAt &&
-    record.reviewedByHumanAt &&
+    record.verifiedAt &&
     record.publishedAt &&
     /^git:[0-9a-f]{7,40}$/i.test(record.reviewEvidence ?? "")
   );
