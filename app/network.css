@@ -818,7 +818,9 @@ main section[id],main .occ-sec[id]{scroll-margin-top:84px}
 .newsletter-form-note .nw{white-space:nowrap}
 @media(max-width:640px){
   .foot .route-legal{display:grid;grid-template-columns:repeat(3,max-content);justify-content:start;column-gap:22px;row-gap:0}
-  .foot .route-legal span{grid-column:1/-1}
+  /* 長い「Googleでお気に入りに追加」が列の幅を押し広げ、スマホで全ページが横に約40pxはみ出していた（2026-12-30 修正） */
+  .foot .route-legal a[href*="google.com/preferences"]{grid-column:1/-1;order:1}
+  .foot .route-legal span{grid-column:1/-1;order:2}
 }
 /* M5 パンくず：見た目 24px＋上下 10px の広げで当たり判定が 43〜44px ちょうどだった → 上下 11px（46px）、幅の短い「トップ」も左右 5px 広げる */
 .crumb a::after{inset:-11px -5px}
