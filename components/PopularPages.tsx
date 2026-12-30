@@ -4,7 +4,7 @@ import styles from "./PopularPages.module.css";
 
 /**
  * 検索（Google・Bing）とAIの引用で実際に見られているページへの入口。
- * 元データは運用側が週1回、実測から作り直す（content/popular-pages.json）。
+ * 元データは運用側が毎日、実測から作り直す（content/popular-pages.json）。
  * prefix を渡すと、その種類のページを先に並べる（一覧ページ用）。
  */
 export function PopularPages({ limit, prefix, className }: { limit: number; prefix?: string; className?: string }) {
@@ -14,7 +14,7 @@ export function PopularPages({ limit, prefix, className }: { limit: number; pref
   if (items.length < 4) return null;
   return (
     <nav className={className ? `${styles.wrap} ${className}` : styles.wrap} aria-labelledby="popular-pages-title">
-      <h2 className={styles.title} id="popular-pages-title">検索でよく見られているページ</h2>
+      <h2 className={styles.title} id="popular-pages-title">よく検索されるテーマ</h2>
       <ul className={styles.list}>
         {items.slice(0, limit).map((item) => (
           <li key={item.path}>
