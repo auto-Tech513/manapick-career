@@ -191,7 +191,9 @@ export default function PointsTracker() {
       }
       writePopups(popups);
 
-      if (isPointsPage) return;
+      // 検索やSNSから記事に直接来た人の本文を隠さないため、初回の案内はトップページだけで出す（2026-12-30）
+      const isTop = window.location.pathname === "/";
+      if (isPointsPage || (popups.pv <= 1 && !isTop)) return;
 
       const stampsTotal = stampCount(readStampState());
       const sessionShown = readPopupSessionShown();
@@ -203,7 +205,7 @@ export default function PointsTracker() {
         isPointsPage,
         sessionShown,
         hasGrant: grantNotice !== null,
-        welcomeShown: readWelcomeShown()
+        welcomeShown: readWelcomeShown() || !isTop
       });
 
       const showPopup = (notice: PopupNotice, delay: number) => {

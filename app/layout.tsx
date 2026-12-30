@@ -16,6 +16,10 @@ import "./network.css";
 
 const description = SITE_DESCRIPTION;
 
+// Google Fonts の CSS（約200KB）が最初の描画を止めないよう、script で後から足す（本家と同じ方式。2026-12-30 実測で最初の表示が約2秒早まり、画面のずれは同じ）。書体・太さ・display=swap は変えない
+const googleFontsHref = "https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@500;700;900&display=swap";
+const loadGoogleFonts = `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href=${JSON.stringify(googleFontsHref)};document.head.appendChild(l);})();`;
+
 export const metadata: Metadata={
   metadataBase:new URL(SITE_URL), title:{default:`${SITE_NAME} | ${TAGLINE}`,template:`%s | ${SITE_NAME}`},description,
   alternates:{canonical:"/",types:{"application/rss+xml":"/feed.xml"}},
@@ -49,6 +53,6 @@ const graph={"@context":"https://schema.org","@graph":[
   ]}
 ]};
 
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="ja"><head><script id="ga4-queue" dangerouslySetInnerHTML={{__html:analyticsBootstrap(measurementId)}} /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />{/* perf-1205 fonttrim: Cormorant Garamond is not used by any page (only the unused .it class). fetchPriority="auto" is the browser default; React copies it onto its automatic preload of this stylesheet, so Cloudflare Pages no longer turns that preload into a Link header (it copied the raw "&amp;" into the URL). */}<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&family=Zen+Old+Mincho:wght@500;700;900&display=swap" rel="stylesheet" fetchPriority="auto" /></head><body>
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="ja"><head><script id="ga4-queue" dangerouslySetInnerHTML={{__html:analyticsBootstrap(measurementId)}} /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />{/* perf-1205 fonttrim: Cormorant Garamond is not used by any page (only the unused .it class). fetchPriority="auto" is the browser default; React copies it onto its automatic preload of this stylesheet, so Cloudflare Pages no longer turns that preload into a Link header (it copied the raw "&amp;" into the URL). */}<script dangerouslySetInnerHTML={{ __html: loadGoogleFonts }} /><noscript dangerouslySetInnerHTML={{ __html: `<link rel="stylesheet" href="${googleFontsHref.replace(/&/g, "&amp;")}"/>` }} /></head><body>
   <JsonLd data={graph}/><Analytics/>{/* AdSense 自動広告は通常のページすべてで読み込む（オーナー決定 2026-11-18 22:32。他の manapick と同じ）。404 では読み込まない（components/AdFreeScreen.tsx、オーナー決定 2026-11-26）。手動の広告枠はここでは置かない */}<AdSenseScript/><a className="skip-link" href="#main">本文へ移動</a><NetworkRail/><SiteHeader/><main id="main">{children}</main><BottomNav/>
 <NetworkAnalytics /><AffiliateClickTracker /><PointsTracker /><NetworkFooter /></body></html>}
