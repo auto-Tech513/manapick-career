@@ -1,3 +1,4 @@
+import BridgeLinks from "../../../components/BridgeLinks";
 import { WorkDepth, FitDepth, QualificationDepth, EmployerDepth } from '@/components/CareerDepth';
 import { ShareKit } from "@/components/ShareKit";
 import { careerDossierBySlug, careerEvidenceById, careerPublishedAtBySlug, careerUpdatedAtBySlug } from '@/lib/career-dossiers';
@@ -247,6 +248,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
           </section>
 
           <PrOffers pathname={`/career/${job.slug}/`} />
+          <BridgeLinks path={`/career/${job.slug}/`} />
           <ShareKit title={`${job.name}の仕事内容・向いている人・資格・日本企業の例`} summary={dossier.summary} url={absoluteUrl(`/career/${job.slug}/`)} kind="page" />
 
           <section id="news">

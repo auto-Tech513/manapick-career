@@ -1,4 +1,5 @@
 // 検索結果に出す題名（調査名・制度名が先頭）。画面の見出しは記事の title のまま（2026-12-29）
+import BridgeLinks from "../../../components/BridgeLinks";
 import searchTitles from "@/content/news-search-titles.json";
 import { PhraseText } from "@/components/PhraseTitle";
 import { PhraseChildren } from "@/components/PhraseChildren";
@@ -50,6 +51,7 @@ export default async function NewsPage({ params }: { params: Promise<{ slug: str
     {newsNeedsRefresh(item) ? <aside className="source-freshness-notice" data-news-archive="true" role="note"><h2 className="phrase-breaks"><PhraseText text="過去の公表資料に基づく記事です" /></h2><p>資料確認日の記録は{item.checkedAt}で、更新確認の期限を過ぎています。最新の発表は下記の公式出典に載っています。</p></aside> : null}
     <EditorialArticle {...item} pathname={`/news/${slug}/`} readMinutes={readMinutes} sources={sources} relatedArticles={relatedArticles}/>
     {slug === "boj-flow-of-funds-q3-2026" ? <div style={{ display: "flex", justifyContent: "center" }}><StampMark stampId="s1" /></div> : null}
+    <BridgeLinks path={`/news/${item.slug}/`} />
     <ShareKit title={item.title} summary={item.summary} url={url} kind="news" />
     {/* メルマガはフッターに1つだけ置く（記事末と重複していた。独立監査 2026-11-18 M2） */}
     <p className="article-method-note">この記事の数字の読み方と編集方針は<Link href="/about-method/">作成方法・編集方針</Link>にまとめています。</p>

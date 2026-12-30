@@ -1,3 +1,4 @@
+import BridgeLinks from "../../../components/BridgeLinks";
 import { PhraseText } from "@/components/PhraseTitle";
 import { PhraseChildren } from "@/components/PhraseChildren";
 import "../../article.css";
@@ -46,6 +47,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
     <figure className="article-cover"><img src={articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`)} alt={guide.title} width={1200} height={675} /></figure>
     <EditorialArticle {...guide} pathname={`/guide/${slug}/`} sources={sources} networkLinks={guide.networkLinks} relatedArticles={relatedArticles} bundleNav={qualificationBundleForSlug(slug)} guideFaq={guide.faq} estimateLabel="読む・試す目安"/>
     {slug === "nisa-guide" ? <div style={{ display: "flex", justifyContent: "center" }}><StampMark stampId="s2" /></div> : null}
+    <BridgeLinks path={`/guide/${slug}/`} />
     <ShareKit title={guide.title} summary={guide.summary} url={url} kind="guide" />
     {/* メルマガはフッターに1つだけ置く（記事末と重複していた。独立監査 2026-11-18 M2） */}
     <AiDeepLinks path={`/guide/${slug}/`} />
