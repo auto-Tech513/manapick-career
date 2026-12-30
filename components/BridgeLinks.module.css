@@ -1,0 +1,9 @@
+/* 記事の終わりの「同じ題材のページ」 */
+.wrap { box-sizing: border-box; width: 100%; margin-block: 28px; }
+.title { margin: 0 0 8px; padding: 0; border: 0; font-size: 1.125rem; font-weight: 700; line-height: 1.5; }
+.list { display: grid; grid-template-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; border-bottom: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+.list li { margin: 0; padding: 0; border-top: 1px solid color-mix(in srgb, currentColor 16%, transparent); }
+.list li::before { content: none; }
+.list a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 8px 0; color: inherit; font-size: 0.9375rem; line-height: 1.6; text-decoration: none; overflow-wrap: anywhere; }
+.list a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.list small { flex: none; font-size: 0.75rem; opacity: 0.72; }
