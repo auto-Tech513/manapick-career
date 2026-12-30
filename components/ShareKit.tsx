@@ -61,8 +61,9 @@ export function ShareKit({ title, summary, url, kind }: { title: string; summary
   };
 
   return <section className="career-share-kit" aria-label="この記事を共有">
-    <div className="career-share-copy"><span>SHARE</span><strong>この記事を共有する</strong><p>内容を変えず、計測用URLだけを付けます。</p></div>
+    <div className="career-share-copy"><span>SHARE</span><strong>この記事を共有する</strong><p>「共有する」を押すと、入っているアプリを選んで送れます。</p></div>
     <div className="career-share-actions">
+      <button className="career-share-native" type="button" aria-label="アプリを選んで共有" onClick={nativeShare}><Share2 aria-hidden="true" /><span>共有する</span></button>
       <a href={xHref} target="_blank" rel="noopener noreferrer" aria-label="Xで共有" onClick={grantShare}><Send aria-hidden="true" /><span>X</span></a>
       <a href={threadsHref} target="_blank" rel="noopener noreferrer" aria-label="Threadsで共有" onClick={grantShare}><MessageCircle aria-hidden="true" /><span>Threads</span></a>
       <a href={blueskyHref} target="_blank" rel="noopener noreferrer" aria-label="Blueskyで共有" onClick={grantShare}><Sparkles aria-hidden="true" /><span>Bluesky</span></a>
@@ -72,7 +73,6 @@ export function ShareKit({ title, summary, url, kind }: { title: string; summary
       {/* mailto: を静的な href に置くと Cloudflare のメール難読化で /cdn-cgi/l/email-protection に書き換わるため、押したときに開く */}
       <button type="button" aria-label="メールで共有" onClick={() => { grantShare(); window.location.href = mailHref; }}><Mail aria-hidden="true" /><span>メール</span></button>
       <button type="button" onClick={copy}><Copy aria-hidden="true" /><span>{copied ? "コピー済み" : "コピー"}</span></button>
-      <button className="career-share-native" type="button" onClick={nativeShare}><Share2 aria-hidden="true" /><span>スマホ共有</span></button>
     </div>
   </section>;
 }
