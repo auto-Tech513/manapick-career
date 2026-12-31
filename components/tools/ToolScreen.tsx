@@ -11,7 +11,7 @@ import { TOOLS } from "@/lib/tools/text";
 const SITE = { origin: "https://career.manapick.app", name: "manapick career", index: "お金と手続きの計算" };
 const LOOK = { accent: "#FFD400", on: "#172033", tint: "#FFF8DC" };
 const TODAY = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
-const EXTRA = [{ href: "/tools/net-income/", name: "手取りシミュレーター", short: "年収から、手取りの目安を出す" }, { href: "/route/", name: "仕事の入口案内", short: "質問に答えて、合う仕事を絞る" }, { href: "/compare/", name: "職業くらべ", short: "仕事内容・資格・年収を並べる" }];
+const EXTRA = [{ href: "/calendar/", name: "就活カレンダー", short: "28卒・29卒は、いつから何をする？" }, { href: "/tools/net-income/", name: "手取りシミュレーター", short: "年収から、手取りの目安を出す" }, { href: "/route/", name: "仕事の入口案内", short: "質問に答えて、合う仕事を絞る" }, { href: "/compare/", name: "職業くらべ", short: "仕事内容・資格・年収を並べる" }];
 const find = (slug: string) => TOOLS.find((t) => t.slug === slug)!;
 const meta = (title: string, description: string, path: string): Metadata => ({ title: { absolute: `${title}｜${SITE.name}` }, description, alternates: { canonical: `${SITE.origin}${path}` }, openGraph: { title, description, url: `${SITE.origin}${path}`, siteName: SITE.name, locale: "ja_JP", type: "website", images: ["https://career.manapick.app/og.png"] }, twitter: { card: "summary_large_image", title, description, images: ["https://career.manapick.app/og.png"] } });
 export const toolMeta = (slug: string): Metadata => { const t = find(slug); return meta(t.title, `${t.lead}${t.gains.map(([a, b]) => `${a}：${b}`).join("、")}。登録なし・無料で使えます。`, `/tools/${slug}/`); };
