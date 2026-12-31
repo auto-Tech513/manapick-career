@@ -1,4 +1,5 @@
 import { stations, stationHref } from "../lib/stations";
+import NetSearchButton from "./NetSearchButton";
 
 /**
  * Network rail: the shared top strip of the manapick network
@@ -28,6 +29,7 @@ export function NetworkRail() {
           </a>
         ))}
       </nav>
+      <NetSearchButton />
     </div>
   );
 }

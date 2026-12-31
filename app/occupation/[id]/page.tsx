@@ -9,7 +9,7 @@ import { ArrowUpRight } from "@/components/LucideIcons";
 import { JsonLd } from "@/components/JsonLd";
 import { AdSlot } from "@/components/AdSlot";
 import { AdSenseScript } from "@/components/AdSenseScript";
-import { IsoBuilding } from "@/components/IsoBuilding";
+import { JobArt, artColor } from "@/components/JobArt";
 import { TransferCards, type TransferCard } from "@/components/TransferCards";
 import { PrOffers } from "@/components/PrOffers";
 import {
@@ -318,8 +318,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
               <a href="#employers">企業例</a>
             </div>
           </div>
-          <div className="occ-ill" aria-hidden="true">
-            <IsoBuilding categoryKey={occupation.categoryKey} />
+          <div className="occ-ill occ-ill--art" style={{ background: artColor(undefined, occupation.name) }} aria-hidden="true">
+            <JobArt name={occupation.name} />
           </div>
         </header>
         <div className="occ-lay">

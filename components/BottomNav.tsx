@@ -8,7 +8,7 @@ import { stations, stationHref } from "../lib/stations";
 
 const links = [
   { href: "/", label: "ホーム", icon: House },
-  { href: "/all/", label: "職業", icon: Search },
+  { href: "/all/", label: "検索", icon: Search },
   { href: "/ranking/", label: "人気", icon: Star },
 ];
 
@@ -42,6 +42,7 @@ export function BottomNav() {
             <Link
               key={item.href}
               href={item.href}
+              data-net-search={item.label === "検索" ? "" : undefined}
               className={active ? "on" : undefined}
               aria-current={active ? "page" : undefined}
             >

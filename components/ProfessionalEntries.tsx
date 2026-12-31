@@ -1,6 +1,8 @@
 import Link from "next/link";
 import "./professional-entries.css";
+import income from "@/content/occupation-income.json";
 import profiles from "@/content/professional-careers.json";
+import { JobArt, artColor } from "@/components/JobArt";
 import { PhraseText } from "@/components/PhraseTitle";
 
 /** Occupation-page ids for the four profiled occupations (仕事内容/資格/年収 anchors). */
@@ -11,52 +13,19 @@ const occupationIdBySlug: Record<string, string> = {
   "childcare-worker": "130",
 };
 
-function BuildingIcon({ slug }: { slug: string }) {
-  const stroke = "#172033";
-  if (slug === "lawyer") {
-    return (
-      <svg width="130" height="120" viewBox="0 0 130 120" aria-hidden="true">
-        <polygon points="65,14 112,40 65,62 18,40" fill="#172033" />
-        <polygon points="22,46 65,68 65,108 22,86" fill="#fff" stroke={stroke} strokeWidth="2.5" />
-        <polygon points="65,68 108,46 108,86 65,108" fill="#E8E1C9" stroke={stroke} strokeWidth="2.5" />
-        <circle cx="86" cy="76" r="8" fill="#FFD700" stroke={stroke} strokeWidth="2" />
-      </svg>
-    );
-  }
-  if (slug === "nurse") {
-    return (
-      <svg width="130" height="120" viewBox="0 0 130 120" aria-hidden="true">
-        <polygon points="65,24 118,50 65,76 12,50" fill="#fff" stroke={stroke} strokeWidth="2.5" />
-        <polygon points="12,50 65,76 65,108 12,82" fill="#fff" stroke={stroke} strokeWidth="2.5" />
-        <polygon points="65,76 118,50 118,82 65,108" fill="#E8E1C9" stroke={stroke} strokeWidth="2.5" />
-        <path d="M58 44h14M65 37v14" stroke="#D93025" strokeWidth="5" />
-      </svg>
-    );
-  }
-  if (slug === "childcare-worker") {
-    return (
-      <svg width="130" height="120" viewBox="0 0 130 120" aria-hidden="true">
-        <polygon points="65,30 112,54 65,78 18,54" fill="#9AD0B0" stroke={stroke} strokeWidth="2.5" />
-        <polygon points="18,54 65,78 65,104 18,80" fill="#fff" stroke={stroke} strokeWidth="2.5" />
-        <polygon points="65,78 112,54 112,80 65,104" fill="#E8E1C9" stroke={stroke} strokeWidth="2.5" />
-        <path d="M40 14l26 16-26 0z" fill="#FFD700" stroke={stroke} strokeWidth="2" />
-        <path d="M40 14v42" stroke={stroke} strokeWidth="2.5" />
-      </svg>
-    );
-  }
-  return (
-    <svg width="130" height="120" viewBox="0 0 130 120" aria-hidden="true">
-      <polygon points="65,20 115,45 65,70 15,45" fill="#FFD700" stroke={stroke} strokeWidth="2.5" />
-      <polygon points="15,45 65,70 65,108 15,83" fill="#fff" stroke={stroke} strokeWidth="2.5" />
-      <polygon points="65,70 115,45 115,83 65,108" fill="#E8E1C9" stroke={stroke} strokeWidth="2.5" />
-      <path d="M28 60v18M40 66v18M52 72v18M78 72v18M90 66v18M102 60v18" stroke={stroke} strokeWidth="2" />
-    </svg>
-  );
-}
+/** 平均年収の目安（厚生労働省の賃金統計を、公式の対応表で職業に結んだ値。職業ページと同じもとの数字）。
+ *  統計の分類が職業名と違うときは、どの分類の平均かを必ず名前で書く */
+const statByCode = new Map(income.statistics.map((row) => [row.classificationCode, row]));
+const codeByRecord = new Map(income.occupations.map((row) => [row.recordNumber, (row as { classificationCode?: string }).classificationCode]));
+const incomeOf = (record: string, name: string) => {
+  const row = statByCode.get(codeByRecord.get(String(record)) ?? "");
+  if (!row) return null;
+  return { text: `${(row.annualizedMeanYen / 10000).toFixed(1).replace(/\.0$/, "")}万円`, label: row.classificationName === name ? "平均年収" : `「${row.classificationName}」の平均年収` };
+};
 
 /**
  * 「身近な仕事を、具体的に知る」 — occupation cards in the adopted
- * design: a pale-yellow field with the occupation's isometric building,
+ * design: a tinted field with a drawing of the tool or scene of the job (JobArt),
  * the name in Mincho, a one-line summary from the profile data, and the
  * 仕事内容 / 資格 / 年収 shortcuts into the occupation page.
  */
@@ -75,14 +44,15 @@ export function ProfessionalEntries() {
           const occupationId = occupationIdBySlug[item.slug];
           return (
             <article className="job" key={item.slug}>
-              <div className="job-top">
+              <div className="job-top" style={{ background: artColor(item.slug) }}>
                 <span className="job-tag">{item.categoryLabel}</span>
-                <BuildingIcon slug={item.slug} />
+                <JobArt slug={item.slug} />
               </div>
               <div className="job-bd">
                 <h3>
-                  <Link href={`/career/${item.slug}/`}>{item.name}</Link>
+                  <Link href={`/career/${item.slug}/`}>{item.name.split(/(?=ソーシャル)/).map((part) => <span className="job-nm" key={part}>{part}</span>)}</Link>
                 </h3>
+                {(() => { const pay = incomeOf(item.recordNumber, item.name); return pay ? <div className="job-inc"><span>{pay.label.replace("平均年収", "")}<i>平均年収</i></span><b>{pay.text}</b></div> : null; })()}
                 <p>{item.summary.slice(0, item.summary.indexOf("。") + 1)}</p>
                 {occupationId ? (
                   <div className="job-lk">
