@@ -76,3 +76,8 @@
 }
 @media (max-width: 359px) { .menu .tile { padding: 8px 6px; gap: 6px; font-size: 14px; } .menu .tile .ic { padding: 6px; } }
 @media (prefers-reduced-motion: reduce) { .chev { transition: none; } }
+
+/* メニューから7サイト横断検索を開く（2026-12-31） */
+.all.all { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; min-height: 48px; margin: 10px 0 0; padding: 0 16px; border: 0; border-radius: 12px; background: #121218; color: #fff; font: inherit; font-size: 16px; font-weight: 700; cursor: pointer; }
+.all .ic { color: #ffd800; }
+.all:focus-visible { outline: 3px solid #ffd800; outline-offset: 2px; }

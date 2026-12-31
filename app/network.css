@@ -890,3 +890,11 @@ main section[id],main .occ-sec[id]{scroll-margin-top:84px}
 @media (max-width:700px){
   .mp-header-inner>a{flex-shrink:1;min-width:0;overflow-x:clip}
 }
+
+/* 職業カード・職業ページの絵（components/JobArt.tsx。2026-12-31） */
+.job-card.job-card { overflow: hidden; padding: 18px; }
+.job-card-art { display: grid; place-items: center; margin: -18px -18px 14px; height: 132px; border-bottom: 1.5px solid #e3dcc6; }
+.job-card-art svg { width: 156px; height: 117px; }
+.occ-ill.occ-ill--art { display: grid; place-items: center; border: 2px solid var(--ink); border-radius: 22px; padding: 14px; }
+.occ-ill--art svg { width: min(100%, 280px); height: auto; }
+@media (max-width: 640px) { .occ-ill--art svg { width: 168px; } }

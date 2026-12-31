@@ -60,8 +60,8 @@
   position: absolute;
   left: 50%;
   top: 50%;
-  transform: translate(-50%, -46%);
-  width: 130px;
+  transform: translate(-50%, -40%);
+  width: 160px;
   height: 120px;
 }
 .job-tag {
@@ -116,9 +116,10 @@
 
 
 .job-bd h3 a {
-  display: inline-flex;
-  align-items: center;
+  display: inline-block;
+  padding: 4px 0;
   min-height: 44px;
+  line-height: 1.5;
 }
 .job-lk a {
   display: flex;
@@ -145,11 +146,21 @@
     border-radius: 16px;
   }
   .job-top {
-    height: 110px;
+    height: 136px;
   }
   .job-top > svg {
-    width: 96px;
-    height: 96px;
+    top: auto;
+    bottom: 6px;
+    transform: translateX(-50%);
+    width: 122px;
+    height: 92px;
+  }
+  .job-tag {
+    left: 9px;
+    top: 9px;
+  }
+  .job-bd {
+    padding: 10px 13px 14px;
   }
   .job-bd h3 {
     font-size: 19px;
@@ -170,3 +181,13 @@
     border-top: 0;
   }
 }
+
+/* 平均年収の目安（カードの名前の下） */
+.job-inc { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 8px; margin: 0 0 6px; color: #4a5468; font-size: 13px; line-height: 1.6; }
+.job-inc b { color: var(--ink); font-size: 17px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.job { transition: transform .16s ease-out; }
+@media (hover: hover) { .job:hover { transform: translateY(-3px); } .job:hover .job-top > svg { animation: job-nudge .5s ease-out; } }
+@keyframes job-nudge { 40% { margin-top: -6px; } }
+@media (prefers-reduced-motion: reduce) { .job, .job:hover { transform: none; transition: none; } .job:hover .job-top > svg { animation: none; } }
+.job-nm { display: inline-block; }
+.job-inc i { display: inline-block; font-style: normal; }

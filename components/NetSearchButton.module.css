@@ -1,0 +1,9 @@
+/* 一番上の帯の検索（6サイト共通。正本は ops/kit/netsearch） */
+.open.open.open { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 30px; margin: 0 0 0 auto; padding: 0 12px; border: 0; border-radius: 15px; background: #fff; color: #121218; font: inherit; font-size: 13px; font-weight: 700; line-height: 1; letter-spacing: 0; white-space: nowrap; cursor: pointer; pointer-events: auto; align-self: center; position: sticky; right: 10px; z-index: 2; box-shadow: -12px 0 10px -4px #121218; }
+.open svg { width: 15px; height: 15px; flex: none; }
+.open kbd { padding: 3px 6px; border-radius: 4px; background: #e8e8ee; font: inherit; font-size: 12px; }
+.open:hover { background: #ffe27a; }
+.open:focus-visible { outline: 3px solid #ffd800; outline-offset: 2px; }
+.short { display: none; }
+@media (max-width: 1240px) { .long { display: none; } .short { display: inline; } }
+@media (max-width: 760px) { .open.open.open { height: 28px; padding: 0 11px; } .open kbd { display: none; } }

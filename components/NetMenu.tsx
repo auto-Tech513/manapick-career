@@ -122,6 +122,7 @@ export default function NetMenu({
   return (
     <div className={`${s.menu} ${s[`site_${site}`]}`}>
       <div className={s.search}>{search}</div>
+      <button type="button" className={s.all} data-net-search=""><NmIcon name="network" />7サイトをまとめて検索</button>
       <ul className={s.tiles} aria-label="よく使うページ">{main.map((it) => tile(it, false))}</ul>
       {shop.length ? <ul className={`${s.shop} ${s[`n${shop.length}`]}`} aria-label="商店・プレミアム・ポイント">{shop.map((it) => tile(it, true))}</ul> : null}
       <div className={s.groups}>
