@@ -96,3 +96,57 @@ export function FieldPay({ label, items }: { label: string; items: { catalogId: 
     </section>
   );
 }
+/** 556職業のページ用。年収の節に置く（位置・中身・年齢・同じ分野の仕事とのくらべ） */
+export function OccupationPay({ catalogId, name, fieldLabel, peers }: { catalogId: string; name: string; fieldLabel: string; peers: { catalogId: string; name: string }[] }) {
+  const code = incomeOccupationByCatalogId.get(catalogId)?.classificationCode, s = code ? incomeStatisticByCode.get(code) : undefined;
+  if (!s) return null;
+  // 同じ統計の分類は1つにまとめ、この職業の金額に近い順に選ぶ
+  const seen = new Set([s.classificationCode]), rows = peers.flatMap((p) => { const c = incomeOccupationByCatalogId.get(p.catalogId)?.classificationCode, v = c ? incomeStatisticByCode.get(c) : undefined; if (!v || seen.has(v.classificationCode)) return []; seen.add(v.classificationCode); return [{ ...p, s: v }]; })
+    .sort((a, b) => Math.abs(a.s.annualizedMeanYen - s.annualizedMeanYen) - Math.abs(b.s.annualizedMeanYen - s.annualizedMeanYen)).slice(0, 5);
+  const list = [...rows, { catalogId, name, s }].sort((a, b) => b.s.annualizedMeanYen - a.s.annualizedMeanYen), max = Math.max(...list.map((x) => x.s.annualizedMeanYen));
+  return (
+    <div className={css.occ}>
+      <div className={css.grid}>
+        <Position s={s} /><Inside s={s} /><Age s={s} />
+        {rows.length >= 2 ? (
+          <figure className={css.card}>
+            <figcaption>{fieldLabel}の、ほかの仕事とくらべると？</figcaption>
+            <ol className={css.bars}>{list.map((x) => <li key={x.catalogId} data-me={x.catalogId === catalogId ? "" : undefined}><span>{x.catalogId === catalogId ? <strong>{name}</strong> : <Link href={`/occupation/${x.catalogId}/`}>{x.name}</Link>}</span><b>{man(x.s.annualizedMeanYen)}</b><i style={{ width: `${(x.s.annualizedMeanYen / max) * 100}%` }} /></li>)}</ol>
+            <p>名前を押すと、その仕事のページが開きます。</p>
+          </figure>
+        ) : null}
+      </div>
+      <p className={css.hint}>横に動かすと、年収の中身・年齢別・ほかの仕事とのくらべが見られます。</p>
+    </div>
+  );
+}
+/** 職業ページの最初に置く「ひと目でわかる」。数字は掲載データだけ */
+export function OccupationGlance({ catalogId, tools, qualifications }: { catalogId: string; tools: string[]; qualifications: string[] }) {
+  const code = incomeOccupationByCatalogId.get(catalogId)?.classificationCode, s = code ? incomeStatisticByCode.get(code) : undefined;
+  const rank = s ? sorted.filter((x) => x.annualizedMeanYen > s.annualizedMeanYen).length + 1 : 0;
+  const cards = [
+    s ? { k: "年収の目安", v: man(s.annualizedMeanYen), d: `${sorted.length}職種の中で、高いほうから${rank}番目`, href: "#income" } : null,
+    s ? { k: "平均年齢", v: `${s.meanAge}歳`, d: "同じ統計の分類の平均", href: "#income" } : null,
+    { k: "関連する資格", v: qualifications.length ? qualifications.slice(0, 2).join("、") : "特に示されていない", d: qualifications.length > 2 ? `ほか${qualifications.length - 2}つ` : qualifications.length ? "要るかどうかは「就くには」で確認" : "学歴・資格の要否は「就くには」で確認", href: qualifications.length ? "#qualifications" : "#entry" },
+    tools.length ? { k: "よく使う道具", v: tools.slice(0, 3).map((t) => t.replace(/[（(][^（()）]*[）)]/g, "").trim() || t).join("、"), d: tools.length > 3 ? `ほか${tools.length - 3}つ` : "", href: "#tools" } : null,
+  ].filter((x) => x !== null);
+  return (
+    <section className={css.glance} aria-label="ひと目でわかる">
+      <h2>ひと目でわかる</h2>
+      <ul>{cards.map((c) => <li key={c.k}><a href={c.href}><span>{c.k}</span><b data-long={[...c.v].length > 7 ? "" : undefined}>{c.v}</b>{c.d ? <small>{c.d}</small> : null}</a></li>)}</ul>
+    </section>
+  );
+}
+/** 「◇よく使う道具…」の行を、名前の一覧に分ける（かっこの中の読点では分けない） */
+export function splitTools(line: string): string[] {
+  const out: string[] = []; let depth = 0, cur = "";
+  for (const ch of line.replace(/[。\s]+$/u, "")) {
+    if ("（(「『".includes(ch)) depth++; else if ("）)」』".includes(ch)) depth = Math.max(0, depth - 1);
+    if (ch === "、" && depth === 0) { if (cur.trim()) out.push(cur.trim()); cur = ""; } else cur += ch;
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+}
+export function ToolChips({ tools }: { tools: string[] }) {
+  return <ul className={css.tools}>{tools.map((t) => <li key={t}>{t}</li>)}</ul>;
+}

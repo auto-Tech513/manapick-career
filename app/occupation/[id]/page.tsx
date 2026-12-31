@@ -37,6 +37,7 @@ import { absoluteUrl, metaDescription, occupationOgUrl } from "@/lib/site";
 import { PhraseText } from "@/components/PhraseTitle";
 import { phraseSegments } from "@/lib/phrase";
 import { externalRel } from "@/lib/network-links";
+import { OccupationGlance, OccupationPay, ToolChips, splitTools } from "@/components/PayMap";
 
 export const dynamicParams = false;
 
@@ -205,6 +206,9 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
     { id: "faq", label: "よくある確認" },
     { id: "sources", label: "出典" },
   ];
+  // 「◇よく使う道具…」の見出しと次の行は、読みやすいように名前の一覧で見せる（文字はそのまま全部出す）
+  const workParts = paragraphs(occupation.work), toolAt = workParts.findIndex((part) => /^◇[\s\u3000]*よく使う道具/.test(part));
+  const tools = toolAt >= 0 && workParts[toolAt + 1] ? splitTools(workParts[toolAt + 1]) : [];
   const num = (sectionId: string) => String(tocSections.findIndex((s) => s.id === sectionId) + 1).padStart(2, "0");
   const firstVideo = networkIds.find((itemId) => itemId.startsWith("learning:"));
   const firstAi = networkIds.find((itemId) => itemId.startsWith("ai:"));
@@ -333,11 +337,10 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
             ))}
           </nav>
           <div className="occ-prose">
+            <OccupationGlance catalogId={id} tools={tools} qualifications={occupation.qualifications} />
             <section className="occ-sec" id="work">
               <h2><i>{num("work")}</i>仕事内容</h2>
-              {paragraphs(occupation.work).map((part, index) => (
-                <p key={index}>{part}</p>
-              ))}
+              {workParts.map((part, index) => (tools.length && index === toolAt ? <h3 key={index} id="tools">{part.replace(/^◇[\s\u3000]*/, "")}</h3> : tools.length && index === toolAt + 1 ? <ToolChips key={index} tools={tools} /> : <p key={index}>{part}</p>))}
               {politicsFor("work").map((entry) => (
                 <p className="occ-action" key={entry.itemId}>
                   {entry.lead}：
@@ -364,6 +367,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
                       {occupation.name}だけの値ではありません。税・社会保険料控除前。対象範囲と出典は下に表示。
                     </p>
                   </div>
+                  <OccupationPay catalogId={id} name={occupation.name} fieldLabel={category?.label ?? "同じ分野"} peers={related.map((item) => ({ catalogId: item.catalogId, name: item.name }))} />
                   <table className="occ-table">
                     <tbody>
                       <tr>
@@ -401,7 +405,8 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
                   </details>
                   {(ageBandsByCode.get(statistic.classificationCode) ?? []).length >= 3 ? (
                     <div className="occ-agebands">
-                      <h3 className="phrase-breaks"><PhraseText text={`年代別の平均年収換算（対応分類「${statistic.classificationName}」）`} /></h3>
+                      <details className="occ-method">
+                      <summary>年代別の平均年収換算を、表で見る（対応分類「{statistic.classificationName}」）</summary>
                       <table className="occ-table">
                         <thead>
                           <tr>
@@ -420,6 +425,7 @@ export default async function OccupationPage({ params }: { params: Promise<{ id:
                           ))}
                         </tbody>
                       </table>
+                      </details>
                       <p className="occ-note">
                         {ageIncomeNote}出典は同じ調査の第5表（年齢階級別）です。労働者数が少ない階級は、少数の人の値に左右されます。
                       </p>
