@@ -1,3 +1,4 @@
+import { PayMap } from "@/components/PayMap";
 import BridgeLinks from "../../../components/BridgeLinks";
 import { WorkDepth, FitDepth, QualificationDepth, EmployerDepth } from '@/components/CareerDepth';
 import { ShareKit } from "@/components/ShareKit";
@@ -195,6 +196,7 @@ export default async function CareerPage({ params }: { params: Promise<{ slug: s
           {/* rev-1204：節の切れ目に追加の候補（間隔・最初の画面・リンクの近さを満たすときだけ残す。lib/ad-guard.ts） */}
           <AdSlot unit="career" slot="1438236565" fold guard placement="career-after-work" />
           <CareerIncome slug={slug} />
+          <PayMap slug={slug} name={job.name} />
           <FitDepth dossier={dossier} />
           <AdSlot unit="career" placement="career-after-section-3" />
           <QualificationDepth dossier={dossier} />
