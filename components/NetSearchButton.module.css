@@ -5,5 +5,5 @@
 .open:hover { background: #ffe27a; }
 .open:focus-visible { outline: 3px solid #ffd800; outline-offset: 2px; }
 .short { display: none; }
-@media (max-width: 1240px) { .long { display: none; } .short { display: inline; } }
+@media (max-width: 1340px) { .long { display: none; } .short { display: inline; } }
 @media (max-width: 760px) { .open.open.open { height: 28px; padding: 0 11px; } .open kbd { display: none; } }

@@ -24,6 +24,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 固定ページには、そのページ自体が最後に変わった日（リポジトリ履歴の実測）を付ける。
   const staticPageDates: Record<string, string> = {
     "/tools/net-income/": "2026-12-05",
+    "/tools/": "2026-12-31",
+    "/tools/unemployment/": "2026-12-31",
+    "/tools/overtime/": "2026-12-31",
+    "/tools/paid-leave/": "2026-12-31",
+    "/tools/minimum-wage/": "2026-12-31",
+    "/tools/school-years/": "2026-12-31",
+    "/tools/resignation/": "2026-12-31",
     "/glossary/": "2026-12-06",
     "/points/": "2026-12-19",
     "/faq/": "2026-12-05",
@@ -50,7 +57,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /shop/ はページに表示している掲載内容の確認日（careerShopPolicy.checkedAt）を使う。
     "/shop/": careerShopPolicy.checkedAt,
   };
-  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
+  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/tools/", "/tools/unemployment/", "/tools/overtime/", "/tools/paid-leave/", "/tools/minimum-wage/", "/tools/school-years/", "/tools/resignation/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
 
   return [
     ...fixed.map((path) => {
