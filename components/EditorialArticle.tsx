@@ -6,6 +6,8 @@ import { Fragment } from "react";
 import { AdSenseScript } from "@/components/AdSenseScript";
 import { AdSlot } from "@/components/AdSlot";
 import ArticleTerms from "@/components/ArticleTerms";
+import ZukaiFigure, { ReadableP, SmartListView, strongNumbers } from "@/components/Zukai";
+import { zukaiFor } from "@/lib/zukai";
 import { ArticleChart } from "@/components/ArticleChart";
 import { articleChartForPathname } from "@/content/article-charts";
 import ArticleFigures from "@/components/ArticleFigures";
@@ -77,6 +79,7 @@ export function EditorialArticle({
   const figures = !chart ? articleFiguresForPathname(pathname) : undefined;
   const items = !chart && !figures ? articleItemsForPathname(pathname) : undefined;
   const showSteps = !chart && !figures && !items && pathname.startsWith("/guide/");
+  const zukai = zukaiFor(pathname);
   const relatedJobs = publishedJobs.filter((job) => relatedCareerSlugs.includes(job.slug));
   const relatedOccupations = relatedPublishedOccupationsForCareers(relatedCareerSlugs).slice(0, 6);
   const offerAsides = prOfferAsides(pathname);
@@ -90,6 +93,7 @@ export function EditorialArticle({
         {offerAsides.length > 0 && <p className="article-pr-notice"><strong>PRを含みます</strong> 記事の結論・掲載順・比較結果は、広告と切り分けて編集しています。</p>}
         <section className="article-answer" aria-labelledby="article-answer-title"><span>先に結論</span><h2 id="article-answer-title" className="phrase-breaks"><PhraseText text="この記事の答え" /></h2><p>{conclusionText(answer)}</p></section>
         <section className="article-key-points"><h2 className="phrase-breaks"><PhraseText text="この記事の要点" /></h2><ul>{keyPoints.map((point) => <li key={point}><CheckCircle2 aria-hidden="true" />{point}</li>)}</ul></section>
+        {zukai.filter((entry) => entry.at === -1).map((entry) => <ZukaiFigure key={entry.z.title} z={entry.z} />)}
         {chart && <ArticleChart chart={chart} />}
         {figures && <ArticleFigures data={figures} />}
         {items && <ArticleItems data={items} />}
@@ -97,7 +101,7 @@ export function EditorialArticle({
         {/* 手動広告枠：既存は第2節の後。オーナー判断 2026-11-19 14:38 で、5節以上の記事は本文の最後の節の後にも1枠（本家の汎用ユニット、
             配信されるまで高さ 0・未配信なら畳む）。2枠の間には3つ以上の節が入り、全165記事で間隔は画面1枚分より広い
             （PC 1280 で最小 1,039px、SP 390 で最小 1,245px。第4節の後では PC 691px・SP 741px と画面1枚に2つ入る記事があった） */}
-        {sections.map((section, index) => <Fragment key={section.id}>{index === 0 && <AdSlot placement={`${pathname}before-section-1`} />}<section id={section.id} className="article-section"><span className="article-section-number">SECTION {String(index + 1).padStart(2, "0")}</span><h2 className="phrase-breaks"><PhraseText text={section.heading} /></h2>{section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}{section.points && <ul>{section.points.map((point) => <li key={point}><CheckCircle2 aria-hidden="true" />{point}</li>)}</ul>}</section>{index === 1 && <AdSlot placement={`${pathname}after-section-2`} />}{index === 1 && offerAsides.slice(0, 1)}{index === sections.length - 1 && sections.length >= 5 && <AdSlot slot="1438236565" fold placement={`${pathname}after-last-section`} />}{index >= 2 && index < sections.length - 1 && <AdSlot slot="1438236565" fold guard placement={`${pathname}after-section-${index + 1}`} />}</Fragment>)}
+        {sections.map((section, index) => <Fragment key={section.id}>{index === 0 && <AdSlot placement={`${pathname}before-section-1`} />}<section id={section.id} className="article-section"><span className="article-section-number">SECTION {String(index + 1).padStart(2, "0")}</span><h2 className="phrase-breaks"><PhraseText text={section.heading} /></h2>{zukai.filter((entry) => entry.at === index).map((entry) => <ZukaiFigure key={entry.z.title} z={entry.z} />)}{section.paragraphs.map((paragraph) => <ReadableP key={paragraph} text={paragraph} r={strongNumbers} />)}{section.points && <SmartListView items={section.points} r={strongNumbers} fallback={<ul>{section.points.map((point) => <li key={point}><CheckCircle2 aria-hidden="true" />{point}</li>)}</ul>} />}</section>{index === 1 && <AdSlot placement={`${pathname}after-section-2`} />}{index === 1 && offerAsides.slice(0, 1)}{index === sections.length - 1 && sections.length >= 5 && <AdSlot slot="1438236565" fold placement={`${pathname}after-last-section`} />}{index >= 2 && index < sections.length - 1 && <AdSlot slot="1438236565" fold guard placement={`${pathname}after-section-${index + 1}`} />}</Fragment>)}
         {sections.length < 2 ? offerAsides : offerAsides.slice(1)}
         {/* FAQ表示部はガイド専用。ニュース種データにも faq 配列を持つ記事があるため、汎用の faq ではなく
             ガイドページだけが渡す guideFaq で出し分ける（ニュース記事には表示しない） */}

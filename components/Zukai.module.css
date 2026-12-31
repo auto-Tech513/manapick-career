@@ -1,0 +1,91 @@
+/* 記事の図解（6サイト共通。正本は Mac の ~/llm-work/ops/kit/zukai）。色はこの1行だけサイトごとに違う */
+.fig.fig.fig, .auto.auto.auto { --a: #16213a; --on: #ffd800; --soft: #fff6cf; --ink: #16213a; --sub: #4b5366; --line: #d9d6cb; --card: #fff; box-sizing: border-box; color: var(--ink); word-break: auto-phrase; overflow-wrap: anywhere; line-break: strict; }
+.fig.fig.fig { width: 100%; margin: 24px 0 28px; padding: 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.fig.fig.fig > figcaption { margin: 0 0 16px; padding: 0; color: var(--ink); font-size: 1.0625rem; font-weight: 800; line-height: 1.5; text-align: left; font-family: inherit; }
+.auto.auto.auto { margin: 18px 0 24px; padding: 0; border: 0; }
+.fig [role="list"], .auto [role="list"] { list-style: none !important; margin: 0 !important; padding: 0 !important; }
+.fig [role="listitem"], .auto [role="listitem"] { margin: 0; padding: 0; font-size: 1rem; line-height: 1.65; background: none; border: 0; }
+.fig [role="listitem"]::before, .fig [role="listitem"]::after, .auto [role="listitem"]::before, .auto [role="listitem"]::after { content: none !important; }
+.note { margin: 12px 0 0; color: var(--sub); font-size: .875rem; line-height: 1.6; }
+
+/* 数字カード */
+.fig div.nums { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px; }
+.fig div.nums > [role="listitem"] { display: grid; grid-template-columns: 44px minmax(0, 1fr); gap: 14px; align-items: center; padding: 14px; border-radius: 10px; background: var(--soft); }
+.icon { width: 44px; height: 44px; color: var(--a); flex: none; }
+.pieBg { fill: #fff; stroke: var(--a); stroke-width: 1.5; }
+.pie { stroke: var(--a); }
+.numText { display: grid; gap: 1px; min-width: 0; }
+.numText strong { font-size: 1.5rem; line-height: 1.25; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; }
+.numText > span { font-size: .9375rem; line-height: 1.5; }
+.numText small { font-size: .875rem; line-height: 1.5; color: var(--sub); }
+
+/* 棒グラフ・目標との距離 */
+.fig div.bars, .auto div.bars { display: grid; gap: 16px; }
+.auto div.bars { padding: 18px !important; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+.barHead { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; }
+.barHead > span { min-width: 0; font-size: .9375rem; line-height: 1.5; }
+.barHead strong { flex: none; font-size: 1.125rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.track { position: relative; display: block; height: 16px; margin-top: 6px; border-radius: 8px; background: var(--soft); }
+.track i { display: block; height: 100%; border-radius: 8px; background: var(--a); }
+.track em { position: absolute; top: -5px; bottom: -5px; width: 3px; border-radius: 2px; background: var(--ink); transform: translateX(-50%); }
+.bars small { display: block; margin-top: 5px; color: var(--sub); font-size: .875rem; line-height: 1.55; }
+
+/* 流れ（駅と線路） */
+.flow.flow.flow { display: grid; }
+.flow.flow.flow > [role="listitem"] { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 14px; padding-bottom: 20px; }
+.flow.flow.flow > [role="listitem"]:last-child { padding-bottom: 0; }
+.flow.flow.flow > [role="listitem"]:not(:last-child)::after { content: "" !important; position: absolute; left: 17px; top: 38px; bottom: 0; width: 4px; background: var(--a); opacity: .35; }
+.flow b { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: var(--a); color: var(--on); font-size: 1.0625rem; font-weight: 800; }
+.flow [role="listitem"] > span { display: grid; gap: 2px; padding-top: 5px; min-width: 0; }
+.flow strong { font-size: 1.0625rem; line-height: 1.55; font-weight: 700; }
+.flow [role="listitem"] > span > span:not(.step) { color: var(--sub); font-size: .9375rem; line-height: 1.65; }
+
+/* 年表 */
+.fig div.line, .auto div.line { display: grid; }
+.line > [role="listitem"] { position: relative; display: grid; gap: 2px; padding: 0 0 18px 30px !important; }
+.line > [role="listitem"]:last-child { padding-bottom: 0 !important; }
+.fig div.line > [role="listitem"]::before, .auto div.line > [role="listitem"]::before { content: "" !important; position: absolute; left: 0; top: 4px; width: 17px; height: 17px; box-sizing: border-box; border: 4px solid var(--a); border-radius: 50%; background: #fff; z-index: 1; }
+.fig div.line > [role="listitem"]:not(:last-child)::after, .auto div.line > [role="listitem"]:not(:last-child)::after { content: "" !important; position: absolute; left: 7px; top: 18px; bottom: -4px; width: 3px; background: var(--a); opacity: .35; }
+.line b { font-size: 1rem; line-height: 1.6; font-weight: 800; }
+.line [role="listitem"] > span { font-size: 1rem; line-height: 1.7; }
+
+/* くらべる・○× */
+.vs, .yesno { display: grid; gap: 12px; }
+@media (min-width: 640px) { .vs, .yesno { grid-template-columns: repeat(2, minmax(0, 1fr)); } .vs[data-n="3"] { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.vs > div, .yesno > div { border: 2px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.vs .head, .yesno .head { display: flex; align-items: center; gap: 10px; margin: 0 !important; padding: 10px 14px; font-size: 1.0625rem; font-weight: 800; line-height: 1.5; background: var(--soft); color: var(--ink); }
+.vs > div:nth-child(2) > .head { background: var(--a); color: var(--on); }
+.vs > div:nth-child(2) { border-color: var(--a); }
+.vs [role="list"], .yesno [role="list"] { display: grid; gap: 8px; padding: 14px !important; }
+.vs [role="listitem"], .yesno [role="listitem"] { position: relative; padding-left: 18px !important; font-size: .9688rem !important; }
+.fig .vs [role="listitem"]::before, .fig .yesno [role="listitem"]::before, .auto .yesno [role="listitem"]::before { content: "" !important; position: absolute; left: 2px; top: .68em; width: 7px; height: 7px; border-radius: 50%; background: var(--a); }
+.yesno i { font-style: normal; font-size: 1.375rem; line-height: 1; font-weight: 800; }
+.yes { border-color: #1c7c4a !important; } .yes > .head { background: #e3f4ea !important; color: #0f5630 !important; }
+.no { border-color: #b3372b !important; } .no > .head { background: #fbe9e6 !important; color: #8d251b !important; }
+.fig .yes [role="listitem"]::before, .auto .yes [role="listitem"]::before { background: #1c7c4a !important; } .fig .no [role="listitem"]::before, .auto .no [role="listitem"]::before { background: #b3372b !important; }
+
+/* 場合分け */
+.fig div.branch { display: grid; gap: 10px; }
+.fig div.branch > [role="listitem"] { display: grid; grid-template-columns: minmax(0, 1fr); border-radius: 10px; overflow: hidden; border: 1px solid var(--line); }
+.branch [role="listitem"] > span { padding: 10px 14px; background: var(--soft); font-size: .9688rem; }
+.branch [role="listitem"] > strong { padding: 10px 14px; font-size: 1rem; font-weight: 700; background: #fff; }
+.branch [role="listitem"] > i { display: none; }
+@media (min-width: 640px) { .fig div.branch > [role="listitem"] { grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr); align-items: stretch; } .branch [role="listitem"] > i { display: block; background: linear-gradient(to top right, var(--soft) 49.5%, transparent 50%) bottom/100% 50% no-repeat, linear-gradient(to bottom right, var(--soft) 49.5%, transparent 50%) top/100% 50% no-repeat; transform: none; } .branch [role="listitem"] > strong { display: flex; align-items: center; } .branch [role="listitem"] > span { display: flex; align-items: center; } }
+
+/* 見出しつきカード（箇条書きの「言葉：説明」） */
+.auto.cards { display: grid; gap: 10px; }
+.cards > div { display: grid; gap: 4px; margin: 0; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); }
+.cards dt { margin: 0; font-size: 1rem; font-weight: 800; line-height: 1.55; color: var(--ink); }
+.cards dd { margin: 0; font-size: .9688rem; line-height: 1.75; }
+@media (min-width: 760px) { .cards > div { grid-template-columns: minmax(130px, 30%) minmax(0, 1fr); gap: 18px; } }
+@media (max-width: 480px) { .fig.fig.fig { padding: 16px; } .numText strong { font-size: 1.375rem; } }
+
+/* 文の中の数字 */
+.num { font-weight: 700; font-style: normal; }
+
+/* 箇条書き（印つき） */
+.points { display: grid; gap: 10px; }
+.points > div { display: grid; grid-template-columns: 20px minmax(0, 1fr); gap: 12px; align-items: start; padding: 13px 15px !important; border-radius: 10px; background: var(--soft) !important; }
+.points svg { width: 20px; height: 20px; margin-top: .22em; fill: var(--a); }
+.points path { fill: none; stroke: var(--on); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.step { font-size: 1rem; line-height: 1.7; }
