@@ -15545,5 +15545,80 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "hitori-shigoto-24-guide",
+  "claims": [
+   {
+    "claimId": "rules",
+    "text": "副業をする人は、勤め先のルールを確認し、就業規則などで決められた方法で会社に届け出る。",
+    "sourceIds": [
+     "mhlw-fukugyo-kaisetsu-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "contract",
+    "text": "事業者がフリーランスに業務を委託したときは、内容・報酬額・支払期日などを書面やメールですぐに明示する義務がある。従業員を使用する発注事業者には、受領日から60日以内の支払期日を決めて払う義務がある。消費者からの依頼は対象外。",
+    "sourceIds": [
+     "jftc-freelance-2026-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "tax",
+    "text": "給与を1か所から受けている人は、給与所得と退職所得以外の所得が20万円を超えると確定申告が必要。",
+    "sourceIds": [
+     "nta-taxanswer-1900-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "resident",
+    "text": "給与以外の所得が20万円以下で確定申告をしない場合でも、住民税の申告は必要。",
+    "sourceIds": [
+     "nagoya-juminzei-20man-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "kobutsu",
+    "text": "他人の委託を受けて中古品を売買する営業には、公安委員会の許可が必要。",
+    "sourceIds": [
+     "kanagawa-police-kobutsu-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "waste",
+    "text": "家庭の廃棄物を回収するには市区町村の一般廃棄物処理業の許可や委託が必要で、古物商の許可では回収できない。",
+    "sourceIds": [
+     "env-fuyohin-kyoka-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "wage",
+    "text": "2026年度の地域別最低賃金の全国加重平均は1,177円。",
+    "sourceIds": [
+     "mhlw-saichin-r8-ichiran-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]

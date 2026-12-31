@@ -7756,7 +7756,7 @@
   "checkedAt": "2026-12-09",
   "updateFrequency": "365d",
   "republication": "独自要約と出典リンクのみ",
-  "notes": "宅建試験の概要ページ。指定試験機関である同機構が、試験の基準と内容、試験の方法、受験資格、試験日、受験手数料、受験手続の流れを案内する。2026-12-09にcareer側で直接開いて確認した（HTTP 200）。宅建士ガイド5件の制作時（PR #376）は同ページを直接開けず、制度数値をlicense-takken-dataに分けて登録していたため、本出典の登録で一次情報側へ付け替えた。目安値（勉強時間・教材費）の根拠は引き続きlicense-takken-dataとする。"
+  "notes": "宅建試験の概要ページ。指定試験機関である同機構が、試験の基準と内容、試験の方法、受験資格、試験日、受験手数料、受験手続の流れを案内する。2026-12-09に公式ページを開いて確認した。勉強時間と教材費の目安は、manapick licenseの宅建士のデータにもとづく。"
  },
  {
   "sourceId": "ipa-fe-youkou",
@@ -11936,5 +11936,98 @@
   ],
   "updateFrequency": "365d",
   "notes": "日本年金機構の年金用語集「報酬比例部分」で計算式を確認した。"
+ },
+ {
+  "sourceId": "mhlw-fukugyo-kaisetsu-20261231",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/11200000/000996750.pdf",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "副業・兼業をする人は、まず勤め先のルールを確認し、就業規則などで決められた方法で会社に届け出る"
+  ],
+  "updateFrequency": "180d",
+  "notes": "「副業・兼業の促進に関するガイドライン わかりやすい解説」で、始める前の確認と届け出の説明を確認した。"
+ },
+ {
+  "sourceId": "jftc-freelance-2026-20261231",
+  "provider": "公正取引委員会",
+  "url": "https://www.jftc.go.jp/freelancelaw_2026/",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "フリーランスに業務を委託した事業者は、仕事の内容・報酬の額・支払期日などを、書面かメールなどですぐに明示しなければならない",
+   "従業員を使用する発注事業者は、受け取った日から60日以内のできるだけ短い期間で支払期日を決め、その日までに払わなければならない",
+   "消費者からの依頼は、この法律の対象外"
+  ],
+  "updateFrequency": "180d",
+  "notes": "フリーランス法の特設サイトで、取引条件の明示、60日以内の支払い、消費者からの依頼の扱いを確認した。"
+ },
+ {
+  "sourceId": "nta-taxanswer-1900-20261231",
+  "provider": "国税庁",
+  "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1900.htm",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "給与を1か所から受けている人は、給与所得と退職所得以外の所得の合計が20万円を超えると確定申告が必要"
+  ],
+  "updateFrequency": "180d",
+  "notes": "タックスアンサーNo.1900「給与所得者で確定申告が必要な人」を確認した。"
+ },
+ {
+  "sourceId": "nagoya-juminzei-20man-20261231",
+  "provider": "名古屋市",
+  "url": "https://www.city.nagoya.jp/kurashi/zeikin/1035069/1012012/1012022/1033974/1012026.html",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "給与以外の所得が20万円以下で所得税の確定申告をしない場合でも、市民税・県民税の申告は必要"
+  ],
+  "updateFrequency": "180d",
+  "notes": "市民税・県民税の申告に関するQ&Aで、20万円以下でも住民税の申告が必要という説明を確認した。"
+ },
+ {
+  "sourceId": "kanagawa-police-kobutsu-20261231",
+  "provider": "神奈川県警察",
+  "url": "https://www.police.pref.kanagawa.jp/tetsuzuki/eigyokankei/kobutsu/mesd0019.html",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "古物を自分で、または他人の委託を受けて売買する営業には、公安委員会の許可が必要"
+  ],
+  "updateFrequency": "180d",
+  "notes": "古物営業の案内ページで、他人の委託を受けて売買する営業も許可の対象であることを確認した。"
+ },
+ {
+  "sourceId": "env-fuyohin-kyoka-20261231",
+  "provider": "環境省",
+  "url": "https://www.env.go.jp/recycle/kaden/tv-recycle/qa.html",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "家庭の廃棄物を回収するには、市区町村の一般廃棄物処理業の許可や委託が必要で、古物商の許可では回収できない"
+  ],
+  "updateFrequency": "180d",
+  "notes": "無許可の回収業者についてのQ&Aで、家庭のごみの回収に必要な許可を確認した。"
+ },
+ {
+  "sourceId": "mhlw-saichin-r8-ichiran-20261231",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/11200000/001753404.pdf",
+  "isPrimary": true,
+  "checkedAt": "2026-12-31",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "令和8年度の地域別最低賃金の全国加重平均は1,177円"
+  ],
+  "updateFrequency": "180d",
+  "notes": "令和8年度地域別最低賃金の全国一覧で、全国加重平均1,177円を確認した。"
  }
 ]
