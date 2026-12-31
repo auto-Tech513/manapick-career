@@ -85,7 +85,7 @@ export function NetIncomeSimulator() {
   const [grossText, setGrossText] = useState("450");
   const [ageBand, setAgeBand] = useState<"under40" | "40to64" | "65plus">("under40");
   const [dependents, setDependents] = useState(0);
-  const [healthText, setHealthText] = useState("10");
+  const [healthText, setHealthText] = useState("9.9");
   const [nursingText, setNursingText] = useState("1.62");
   const [unemploymentText, setUnemploymentText] = useState("0.5");
   const grossMan = parseNum(grossText);
@@ -106,9 +106,12 @@ export function NetIncomeSimulator() {
 
   const result = useMemo(() => {
     const gross = Math.max(0, Math.round(grossMan * 10000));
-    const health = (gross * healthRate) / 100 / 2;
-    const nursing = ageBand === "40to64" ? (gross * nursingRate) / 100 / 2 : 0;
-    const pension = (gross * 18.3) / 100 / 2;
+    // 保険料がかかる給料には上限がある（標準報酬月額：健康保険・介護保険 139万円、厚生年金 65万円）。賞与も12か月にならして当てはめる
+    const healthBase = Math.min(gross, 1_390_000 * 12), pensionBase = Math.min(gross, 650_000 * 12);
+    // 健康保険には子ども・子育て支援金（令和8年度 0.23%）を足す
+    const health = (healthBase * (healthRate + 0.23)) / 100 / 2;
+    const nursing = ageBand === "40to64" ? (healthBase * nursingRate) / 100 / 2 : 0;
+    const pension = (pensionBase * 18.3) / 100 / 2;
     const unemployment = (gross * unemploymentRate) / 100;
     const socialInsurance = health + nursing + pension + unemployment;
 
@@ -168,7 +171,7 @@ export function NetIncomeSimulator() {
         <details className="sim-rates">
           <summary>保険料率の前提を変更する</summary>
           <label>
-            健康保険料率（全体・%）※初期値は協会けんぽ全国平均水準の目安
+            健康保険料率（全体・%）※初期値は令和8年度の協会けんぽの全国平均
             <input type="text" value={healthText} onChange={(e) => setHealthText(sanitizeNumeric(e.target.value, true))} onBlur={() => setHealthText((t) => normalizeOnBlur(t, 15))} inputMode="decimal" autoComplete="off" aria-label="健康保険料率（%）" />
           </label>
           <label>
@@ -179,7 +182,7 @@ export function NetIncomeSimulator() {
             雇用保険料率（本人負担・%）※初期値は令和8年度・一般の事業の労働者負担率（5/1,000）
             <input type="text" value={unemploymentText} onChange={(e) => setUnemploymentText(sanitizeNumeric(e.target.value, true))} onBlur={() => setUnemploymentText((t) => normalizeOnBlur(t, 3))} inputMode="decimal" autoComplete="off" aria-label="雇用保険料率（%）" />
           </label>
-          <p>厚生年金保険料率は18.3%（本人負担は半分）で固定しています。健康保険料は本人負担が半分として計算します。</p>
+          <p>厚生年金保険料率は18.3%（本人負担は半分）で固定しています。健康保険料は本人負担が半分として計算し、子ども・子育て支援金0.23%（令和8年度）を足しています。</p>
         </details>
       </form>
 
