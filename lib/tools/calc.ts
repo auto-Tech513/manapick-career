@@ -120,5 +120,30 @@ const schoolYear: Calc = {
       warn: b.m === 4 && b.d === 1 ? "4月1日生まれは、ひとつ上の学年です（年齢は、誕生日の前の日が終わるときに1つ増えるため）。" : undefined };
   }
 };
-export const CALC: Record<string, Calc> = { unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
+/* ---------- ひとり仕事の時給 ---------- */
+const WAGE_AVG = 1177; // 令和8年度 地域別最低賃金の全国加重平均
+export function soloHourly(price: number, count: number, fee: number, cost: number, each: number, other: number) {
+  const sales = price * count, cut = (sales * fee) / 100, left = sales - cut - cost, work = each * count, hours = work + other;
+  return { sales, cut, left, work, hours, real: hours ? left / hours : 0, looks: work ? sales / work : 0 };
+}
+const soloWork: Calc = {
+  fields: [
+    { id: "price", label: "1件の値段", kind: "num", unit: "円", def: "5000", min: 100, max: 1000000, step: 500, chips: [["3000", "3,000"], ["5000", "5,000"], ["10000", "1万"], ["30000", "3万"]] },
+    { id: "count", label: "1か月の件数", kind: "num", unit: "件", def: "8", min: 1, max: 300, chips: [["2", "2"], ["4", "4"], ["8", "8"], ["20", "20"]] },
+    { id: "each", label: "1件の作業時間", kind: "num", unit: "時間", def: "2", min: 0.1, max: 200, step: 0.5, chips: [["1", "1"], ["2", "2"], ["4", "4"], ["8", "8"]] },
+    { id: "other", label: "打ち合わせ・連絡・直し・移動（1か月の合計）", kind: "num", unit: "時間", def: "8", min: 0, max: 300, step: 0.5, help: "忘れやすい時間です。お客さん探しの時間も入れます" },
+    { id: "fee", label: "仲介サイトなどの手数料", kind: "num", unit: "%", def: "10", min: 0, max: 60, step: 0.5, chips: [["0", "なし"], ["10", "10"], ["20", "20"]], help: "使っているサービスの料金表で確かめて入れます" },
+    { id: "cost", label: "1か月の費用（ソフト・材料・交通費など）", kind: "num", unit: "円", def: "3000", min: 0, max: 1000000, step: 500 }
+  ],
+  compute(v) {
+    const cost = n(v.cost), r = soloHourly(n(v.price), n(v.count), n(v.fee), cost, n(v.each), n(v.other)), year = r.left * 12;
+    const need = Math.ceil((WAGE_AVG * r.hours + cost) / (1 - n(v.fee) / 100) / Math.max(1, n(v.count)) / 100) * 100;
+    if (r.left <= 0) return { label: "本当の時給", main: "赤字です", sub: `売上 ${yen(r.sales)} より、手数料と費用の合計 ${yen(r.cut + cost)} のほうが多くなっています。`, rows: [["残るお金（1か月）", yen(r.left)]], warn: "値段を上げるか、費用を減らせないかを見直してください。" };
+    return { label: "本当の時給（目安）", main: yen(r.real), sub: `残るお金 ${yen(r.left)} ÷ 使った時間 ${+r.hours.toFixed(1)}時間`, barsTitle: "時給をくらべる",
+      bars: [{ label: "作業の時間だけで割ると", value: r.looks, text: yen(r.looks), tone: 4 }, { label: "全部の時間とお金を入れると", value: r.real, text: yen(r.real), tone: 1 }, { label: "最低賃金の全国平均", value: WAGE_AVG, text: yen(WAGE_AVG), tone: 3 }],
+      rows: [["売上（1か月）", yen(r.sales)], ["手数料", `−${yen(r.cut)}`], ["費用", `−${yen(cost)}`], ["残るお金（1か月）", yen(r.left)], ["使った時間（1か月）", `${+r.hours.toFixed(1)}時間`], ["このペースで1年続くと残るお金", man(year)], ...(r.real < WAGE_AVG ? [["最低賃金の平均と同じになる値段", `1件 約${yen(need)}`] as [string, string]] : [])],
+      warn: year > 200000 ? "会社員の場合、給与以外の所得が年20万円を超えると、所得税の確定申告が必要です。このペースで1年続くと、超える見込みです。" : "会社員で、給与以外の所得が年20万円以下のため所得税の確定申告をしない場合も、住民税の申告は必要です。" };
+  }
+};
+export const CALC: Record<string, Calc> = { "solo-work": soloWork, unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
 export type { Vals };

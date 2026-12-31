@@ -51,6 +51,7 @@ export const menuGroups: MenuGroup[] = [
       { href: "/tools/minimum-wage/", label: "最低賃金チェック", note: "月給や日給を時給に直して、都道府県の最低賃金と比べる" },
       { href: "/tools/school-years/", label: "入学・卒業年の計算", note: "生まれた日から、入学と卒業の年月を西暦と和暦で出す" },
       { href: "/tools/resignation/", label: "退職届・退職願の作成", note: "名前と日付を入れるだけで、印刷できる形になる" },
+      { href: "/tools/solo-work/", label: "ひとり仕事の時給", note: "1件の値段から、本当の時給を出す" },
       { href: "/research/", label: "賃金・雇用の資料の読み方" },
     ],
   },

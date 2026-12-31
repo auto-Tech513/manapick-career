@@ -213,5 +213,15 @@
 "手取りはいくら残る？",
 "年収を入れると、引かれる額と手取りが出ます",
 "/tools/net-income/"
+],
+"/guide/hitori-shigoto-24-guide/": [
+"その値段、時給にするといくら？",
+"1件の値段と時間を入れると、本当の時給が出ます",
+"/tools/solo-work/"
+],
+"/guide/side-job-checks-guide/": [
+"その値段、時給にするといくら？",
+"1件の値段と時間を入れると、本当の時給が出ます",
+"/tools/solo-work/"
 ]
 }
