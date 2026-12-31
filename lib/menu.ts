@@ -45,6 +45,12 @@ export const menuGroups: MenuGroup[] = [
     key: "money", title: "手取り・お金を調べる", icon: "money",
     items: [
       { href: "/tools/net-income/", label: "手取りシミュレーター", note: "年収から手取りの目安を試算" },
+      { href: "/tools/unemployment/", label: "失業保険の計算", note: "月給と年齢を入れると、1日の額・日数・合計が出る" },
+      { href: "/tools/overtime/", label: "残業代の計算", note: "月給と残業時間から、もらえるはずの額が出る" },
+      { href: "/tools/paid-leave/", label: "有給休暇の日数", note: "入社日から、次にもらえる日と期限が分かる" },
+      { href: "/tools/minimum-wage/", label: "最低賃金チェック", note: "月給や日給を時給に直して、都道府県の最低賃金と比べる" },
+      { href: "/tools/school-years/", label: "入学・卒業年の計算", note: "生まれた日から、入学と卒業の年月を西暦と和暦で出す" },
+      { href: "/tools/resignation/", label: "退職届・退職願の作成", note: "名前と日付を入れるだけで、印刷できる形になる" },
       { href: "/research/", label: "賃金・雇用の資料の読み方" },
     ],
   },
