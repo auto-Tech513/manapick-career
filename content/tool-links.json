@@ -19,6 +19,11 @@
 "入社した日を入れるだけで分かります",
 "/tools/paid-leave/"
 ],
+"/guide/wage-statistics-how-to-read/": [
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
+],
 "/guide/childcare-leave-benefit-guide/": [
 "育休手当、いくらもらえる？",
 "月給と休む長さを入れると、合計と月ごとの額が出ます",
@@ -200,9 +205,9 @@
 "/tools/unemployment/"
 ],
 "/guide/paid-leave-expiry-carryover-guide/": [
-"有給、次はいつ何日もらえる？",
-"入社した日を入れるだけで分かります",
-"/tools/paid-leave/"
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
 ],
 "/guide/paid-leave-buyout-guide/": [
 "有給、次はいつ何日もらえる？",
@@ -274,10 +279,25 @@
 "月給と年齢を入れると、1日の額・日数・合計が出ます",
 "/tools/unemployment/"
 ],
+"/news/national-civil-servant-pay-revision-2026/": [
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
+],
 "/news/private-salary-survey-2026/": [
 "家賃を払ったら、毎月いくら残る？",
 "上場企業を3社まで選んで、手取りと家賃でくらべます",
 "https://company.manapick.app/compare/left/"
+],
+"/news/monthly-earnings-july-2026/": [
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
+],
+"/news/monthly-earnings-june-2026/": [
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
 ],
 "/news/childcare-leave-rate-latest/": [
 "育休手当、いくらもらえる？",
@@ -293,6 +313,11 @@
 "残業代、正しくもらえてる？",
 "月給と残業時間から、もらえるはずの額が出ます",
 "/tools/overtime/"
+],
+"/news/monthly-earnings-september-2026/": [
+"ボーナス、手取りはいくら？",
+"額面と前の月の給料で、引かれる額と手取りが出ます",
+"/tools/bonus-net/"
 ],
 "/news/social-insurance-part-timers-2026/": [
 "手取りはいくら残る？",

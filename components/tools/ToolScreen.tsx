@@ -28,6 +28,9 @@ export function ToolScreen({ slug }: { slug: string }) {
   return <Shell index={SITE.index} leaf={tool.name} path={`/tools/${slug}/`}><Json data={toolJsonLd(tool, SITE)} /><ToolBody tool={tool} all={TOOLS} look={LOOK} runner={slug === "resignation" ? <ResignMaker today={TODAY} /> : <ToolRunner slug={slug} today={TODAY} />} ad={null} /></Shell>;
 }
 export function ToolIndexScreen() {
-  const data = { "@context": "https://schema.org", "@type": "ItemList", name: SITE.index, itemListElement: TOOLS.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `${SITE.origin}/tools/${t.slug}/` })) };
+  const data = { "@context": "https://schema.org", "@graph": [
+    { "@type": "ItemList", name: SITE.index, itemListElement: TOOLS.map((t, i) => ({ "@type": "ListItem", position: i + 1, name: t.name, url: `${SITE.origin}/tools/${t.slug}/` })) },
+    { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "トップ", item: `${SITE.origin}/` }, { "@type": "ListItem", position: 2, name: SITE.index, item: `${SITE.origin}/tools/` }] }
+  ] };
   return <Shell index={SITE.index} path="/tools/"><Json data={data} /><ToolIndex tools={TOOLS} h1={SITE.index} lead="給料・残業・有給・退職で迷ったときに使う道具です。数字は公的な資料で確認しています。入れた内容は、どこにも送りません。" look={LOOK} extra={EXTRA} /></Shell>;
 }

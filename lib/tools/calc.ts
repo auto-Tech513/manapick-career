@@ -235,5 +235,39 @@ const maternity: Calc = {
     };
   }
 };
-export const CALC: Record<string, Calc> = { "childcare-leave": childcare, "retirement-pay": retire, "sick-pay": sick, "maternity-pay": maternity, "solo-work": soloWork, unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
+/* ---------- ボーナスの手取り：国税庁「賞与に対する源泉徴収税額の算出率の表（令和9年分）」甲欄。数字は「未満」の千円 ---------- */
+const BONUS_RATE = [0, 2.042, 4.084, 6.126, 8.168, 10.21, 12.252, 14.294, 16.336, 18.378, 20.42, 22.462, 24.504, 26.546, 28.588, 30.63, 32.672, 35.735, 38.798, 41.861, 45.945];
+const BONUS_TO = [
+  [87, 100, 263, 313, 346, 375, 405, 436, 520, 607, 686, 717, 755, 797, 857, 925, 1321, 1521, 2621, 3495], [112, 253, 292, 349, 376, 404, 432, 466, 520, 622, 707, 742, 781, 824, 885, 956, 1345, 1526, 2645, 3527],
+  [147, 279, 325, 380, 402, 429, 460, 495, 528, 637, 730, 766, 807, 851, 913, 986, 1369, 1526, 2669, 3559], [185, 300, 357, 408, 427, 454, 487, 519, 553, 653, 753, 791, 832, 878, 941, 1016, 1394, 1538, 2693, 3590],
+  [222, 300, 390, 434, 455, 480, 511, 542, 580, 668, 777, 816, 858, 906, 969, 1047, 1418, 1555, 2716, 3622], [255, 308, 415, 460, 482, 505, 533, 567, 607, 683, 800, 840, 884, 933, 997, 1077, 1443, 1555, 2740, 3654],
+  [287, 347, 440, 486, 508, 530, 555, 592, 633, 698, 824, 865, 910, 960, 1025, 1108, 1467, 1555, 2764, 3685], [320, 387, 466, 510, 532, 555, 580, 617, 660, 710, 847, 889, 936, 988, 1054, 1138, 1491, 1583, 2788, 3717]
+];
+export const KENPO: [string, number][] = [["全国平均", 9.9], ["北海道", 10.28], ["青森", 9.85], ["岩手", 9.51], ["宮城", 10.1], ["秋田", 10.01], ["山形", 9.75], ["福島", 9.5], ["茨城", 9.52], ["栃木", 9.82], ["群馬", 9.68], ["埼玉", 9.67], ["千葉", 9.73], ["東京", 9.85], ["神奈川", 9.92], ["新潟", 9.21], ["富山", 9.59], ["石川", 9.7], ["福井", 9.71], ["山梨", 9.55], ["長野", 9.63], ["岐阜", 9.8], ["静岡", 9.61], ["愛知", 9.93], ["三重", 9.77], ["滋賀", 9.88], ["京都", 9.89], ["大阪", 10.13], ["兵庫", 10.12], ["奈良", 9.91], ["和歌山", 10.06], ["鳥取", 9.86], ["島根", 9.94], ["岡山", 10.05], ["広島", 9.78], ["山口", 10.15], ["徳島", 10.24], ["香川", 10.02], ["愛媛", 9.98], ["高知", 10.05], ["福岡", 10.11], ["佐賀", 10.55], ["長崎", 10.06], ["熊本", 10.08], ["大分", 10.08], ["宮崎", 9.77], ["鹿児島", 10.13], ["沖縄", 9.44]];
+export const bonusRate = (prevNet: number, dep: number) => { const k = prevNet / 1000, i = BONUS_TO[Math.min(7, dep)].findIndex((x) => k < x); return BONUS_RATE[i < 0 ? 20 : i]; };
+export function bonusNet(bonus: number, pay: number, dep: number, care: boolean, health = 9.9) {
+  const r5 = (x: number) => Math.ceil(x - 0.5 - 1e-7), std = Math.floor(bonus / 1000) * 1000, hp = health + 0.23 + (care ? 1.62 : 0);
+  const kenpo = r5((Math.min(std, 5730000) * hp) / 200), nenkin = r5((Math.min(std, 1500000) * 18.3) / 200), koyo = r5(bonus * 0.005), soc = kenpo + nenkin + koyo;
+  const prev = pay - (Math.min(pay, 1390000) * hp) / 200 - (Math.min(pay, 650000) * 18.3) / 200 - pay * 0.005, rate = bonusRate(prev, dep), base = bonus - soc, tax = Math.floor((base * rate) / 100 + 1e-6);
+  return { kenpo, nenkin, koyo, soc, prev, rate, base, tax, net: base - tax, big: base > prev * 10 };
+}
+const bonusCalc: Calc = {
+  fields: [
+    { id: "b", label: "ボーナスの額（額面）", kind: "num", unit: "円", def: "500000", min: 0, max: 50000000, step: 10000, chips: [["300000", "30万"], ["500000", "50万"], ["700000", "70万"], ["1000000", "100万"]] },
+    { id: "p", label: "前の月の給料（額面）", kind: "num", unit: "円", def: "280000", min: 50000, max: 5000000, step: 10000, chips: [["220000", "22万"], ["280000", "28万"], ["350000", "35万"], ["450000", "45万"]], help: "ボーナスの税率は、前の月の給料で決まる" },
+    { id: "d", label: "扶養している家族の人数", kind: "pick", def: "0", options: ["0", "1", "2", "3", "4", "5"].map((x) => [x, `${x}人`]), help: "会社に出した「扶養控除等申告書」の人数。16歳未満の子は入れない" },
+    { id: "a", label: "年齢", kind: "pick", def: "0", options: [["0", "39歳まで・65歳から"], ["1", "40〜64歳"]], help: "40〜64歳は、介護保険料がかかる" },
+    { id: "h", label: "協会けんぽの支部", kind: "select", def: "全国平均", options: KENPO.map(([x, r]) => [x, `${x}（${r.toFixed(2)}%）`]), help: "会社の健康保険組合に入っている人は、割合がちがう" }
+  ],
+  compute(v) {
+    const b = Math.floor(n(v.b)), r = bonusNet(b, n(v.p), +v.d, v.a === "1", KENPO.find(([x]) => x === v.h)?.[1] ?? 9.9);
+    return {
+      label: "ボーナスの手取り（目安）", main: yen(r.net), sub: `額面の${b ? ((r.net / b) * 100).toFixed(1) : 0}%。引かれるのは合わせて${yen(b - r.net)}`, barsTitle: "ボーナスの行き先",
+      bars: [{ label: "手取り", value: r.net, text: man(r.net), tone: 1 }, { label: "厚生年金", value: r.nenkin, text: yen(r.nenkin), tone: 2 }, { label: "健康保険", value: r.kenpo, text: yen(r.kenpo), tone: 3 }, { label: "所得税", value: r.tax, text: yen(r.tax), tone: 4 }],
+      rows: [[v.a === "1" ? "健康保険・介護保険・子育て支援金" : "健康保険・子育て支援金", yen(r.kenpo)], ["厚生年金", yen(r.nenkin)], ["雇用保険", yen(r.koyo)], ["所得税の割合", `${r.rate}%`], ["所得税", yen(r.tax)], ["住民税", "ボーナスからは引かれない"]],
+      warn: r.big ? "ボーナスが前の月の給料（社会保険料を引いた額）の10倍を超えるときは、税金の計算のしかたが変わります。この結果は使えません。" : undefined
+    };
+  }
+};
+export const CALC: Record<string, Calc> = { "bonus-net": bonusCalc,  "childcare-leave": childcare, "retirement-pay": retire, "sick-pay": sick, "maternity-pay": maternity, "solo-work": soloWork, unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
 export type { Vals };

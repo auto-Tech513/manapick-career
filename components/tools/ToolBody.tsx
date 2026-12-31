@@ -75,6 +75,10 @@ export function ToolIndex({ tools, h1, lead, look, extra = [] }: { tools: ToolTe
         {tools.map((o) => <Link key={o.slug} href={`/tools/${o.slug}/`}>{o.name}<small>{o.short}</small></Link>)}
         {extra.map((o) => <Link key={o.href} href={o.href}>{o.name}<small>{o.short}</small></Link>)}
       </div>
+      <section className={css.sec} aria-labelledby="tool-each">
+        <h2 className={css.h2} id="tool-each">それぞれ、何がわかる？</h2>
+        <ol className={css.steps}>{tools.map((t) => <li key={t.slug}><b><Link href={`/tools/${t.slug}/`}>{t.name}</Link></b><p>{t.lead}{t.gains.map(([a, b]) => `${a}：${b}`).join("、")}。</p></li>)}</ol>
+      </section>
     </div>
   );
 }
