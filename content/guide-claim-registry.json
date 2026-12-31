@@ -120,7 +120,7 @@
     "sourceIds": [
      "mhlw-job-openings-2026-05"
     ],
-    "lastCheckedAt": "2026-11-30",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 31,
     "critical": true
    }
@@ -150,7 +150,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-12-30",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -166,7 +166,7 @@
      "mhlw-human-development-2026",
      "mhlw-education-training-benefit"
     ],
-    "lastCheckedAt": "2026-12-04",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -331,7 +331,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-11-30",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": false
    }
@@ -348,7 +348,7 @@
      "mhlw-education-training-benefit",
      "mhlw-education-benefit-application"
     ],
-    "lastCheckedAt": "2026-12-04",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    },
@@ -375,7 +375,7 @@
     "sourceIds": [
      "mhlw-job-openings-2026-05"
     ],
-    "lastCheckedAt": "2026-11-30",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 31,
     "critical": true
    },
@@ -421,7 +421,7 @@
      "mhlw-monthly-labor-2026-05",
      "mhlw-monthly-labor-2026-05-overview-pdf"
     ],
-    "lastCheckedAt": "2026-12-04",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 31,
     "critical": true
    },
@@ -503,7 +503,7 @@
      "mhlw-human-development-2026",
      "mhlw-education-training-benefit"
     ],
-    "lastCheckedAt": "2026-12-04",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -518,7 +518,7 @@
     "sourceIds": [
      "mhlw-human-development-2026"
     ],
-    "lastCheckedAt": "2026-11-30",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": false
    }
@@ -550,7 +550,7 @@
      "stat-labor-force-2026-05",
      "soumu-labor-force-survey-plan"
     ],
-    "lastCheckedAt": "2026-12-04",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 31,
     "critical": true
    }
@@ -4782,7 +4782,7 @@
     "claimId": "jo-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-11-07",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-job-openings-2026-05"
     ],
@@ -8087,11 +8087,11 @@
    },
    {
     "claimId": "itpass-cost-suspension",
-    "text": "CBT方式で実施するITパスポート試験は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬を予定しており、申込受付は2027年1月中旬以降に開始予定である",
+    "text": "CBT方式で実施するITパスポート試験は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月19日を予定しており、申込受付はITパスポートが2027年1月12日、情報セキュリティマネジメントと基本情報が1月15日から開始予定である",
     "sourceIds": [
      "ipa-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-08",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 45,
     "critical": true
    },
@@ -8101,7 +8101,7 @@
     "sourceIds": [
      "ipa-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-08",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 45,
     "critical": true
    },
@@ -8142,11 +8142,11 @@
    },
    {
     "claimId": "itpass-plan-suspension-window",
-    "text": "ITパスポート試験は2026年12月28日から一時休止し再開は2027年1月下旬の予定であるため、年末年始を挟む学習計画では受験日の選択肢が限られる",
+    "text": "ITパスポート試験は2026年12月28日から一時休止し再開は2027年1月19日の予定であるため、年末年始を挟む学習計画では受験日の選択肢が限られる",
     "sourceIds": [
      "ipa-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-08",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 45,
     "critical": true
    }
@@ -9095,11 +9095,11 @@
    },
    {
     "claimId": "fe-cost-suspension",
-    "text": "基本情報技術者試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬の予定、申込受付は2027年1月中旬以降に開始予定である",
+    "text": "基本情報技術者試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月19日の予定、申込受付はITパスポートが2027年1月12日、情報セキュリティマネジメントと基本情報が1月15日から開始予定である",
     "sourceIds": [
      "ipa-fe-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    },
@@ -9109,7 +9109,7 @@
     "sourceIds": [
      "ipa-fe-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    },
@@ -9150,11 +9150,11 @@
    },
    {
     "claimId": "fe-plan-suspension-window",
-    "text": "基本情報技術者試験は2026年12月28日から試験実施が一時休止し、再開は2027年1月下旬の予定であるため、この期間にかかる受験計画は組めない",
+    "text": "基本情報技術者試験は2026年12月28日から試験実施が一時休止し、再開は2027年1月19日の予定であるため、この期間にかかる受験計画は組めない",
     "sourceIds": [
      "ipa-fe-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    },
@@ -9244,7 +9244,7 @@
     "sourceIds": [
      "ipa-fe-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -10163,11 +10163,11 @@
    },
    {
     "claimId": "sg-overview-suspension",
-    "text": "情報セキュリティマネジメント試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月下旬を予定、申込受付は2027年1月中旬以降に開始予定である",
+    "text": "情報セキュリティマネジメント試験を含むCBT方式の3試験区分は、システムリプレースのため2026年12月28日から試験実施を一時休止し、再開は2027年1月19日を予定、申込受付はITパスポートが2027年1月12日、情報セキュリティマネジメントと基本情報が1月15日から開始予定である",
     "sourceIds": [
      "ipa-sg-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -10212,7 +10212,7 @@
     "sourceIds": [
      "ipa-sg-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    },
@@ -10253,11 +10253,11 @@
    },
    {
     "claimId": "sg-plan-suspension",
-    "text": "情報セキュリティマネジメント試験は2026年12月28日から一時休止し、再開は2027年1月下旬を予定しているため、受験日の置き方で逆算の起点が変わる",
+    "text": "情報セキュリティマネジメント試験は2026年12月28日から一時休止し、再開は2027年1月19日を予定しているため、受験日の置き方で逆算の起点が変わる",
     "sourceIds": [
      "ipa-sg-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
@@ -10329,7 +10329,7 @@
     "sourceIds": [
      "ipa-sg-cbt-schedule-2027"
     ],
-    "lastCheckedAt": "2026-12-09",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 30,
     "critical": true
    }
