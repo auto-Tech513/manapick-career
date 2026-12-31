@@ -15332,5 +15332,142 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "childcare-benefit-payment-timing-guide",
+  "claims": [
+   {
+    "claimId": "initial-deadline",
+    "text": "初回の受給資格確認・支給申請の期限は、育児休業開始日から起算して4か月を経過する日の属する月の末日まで（例：7月10日開始なら11月30日まで）。提出者は原則として事業主で、本人の希望があれば本人も提出できる。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-pamphlet-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "payment-timing",
+    "text": "育児休業給付金は、届け出た被保険者本人の金融機関の口座に、支給決定後約1週間で振り込まれる。初回の申請から振込までの日数は、パンフレットに書かれていない。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-pamphlet-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "repeat-cycle",
+    "text": "2回目以降の支給申請は原則として2か月に一度（本人が希望すれば1か月に一度も可能）で、提出時期は公共職業安定所長が指定する支給申請期間（育児休業給付次回支給申請日指定通知書に印字）。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-pamphlet-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "amount-rules",
+    "text": "給付率は育児休業の開始から180日目まで休業開始時賃金日額の67％、181日目以降50％。休業開始時賃金日額の上限額は16,540円、下限額は3,203円（令和9年7月31日までの額）。会社から支払われた賃金が80％以上になると給付金は支給されない。育児休業等給付は非課税。",
+    "sourceIds": [
+     "mhlw-childcare-benefit-pamphlet-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "job-change-year-end-adjustment-guide",
+  "claims": [
+   {
+    "claimId": "target",
+    "text": "年の中途で就職し、年末まで勤務している人は、12月に行う年末調整の対象になる。対象になるには、給与所得者の扶養控除等（異動）申告書を年末調整を行う日までに提出している必要がある。",
+    "sourceIds": [
+     "nta-taxanswer-2665-20261231",
+     "nta-taxanswer-2674-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "previous-employer",
+    "text": "その年にほかの会社などから給与の支払を受けた人は、それらの給与を含めて年末調整を行う。給与の金額や徴収された所得税・社会保険料は、本人が交付を受けた給与所得の源泉徴収票などで確認する。",
+    "sourceIds": [
+     "nta-taxanswer-2674-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "no-slip",
+    "text": "ほかの会社などの給与の確認ができないときは、年末調整を行うことはできず、本人が確定申告により精算を行うことになる。",
+    "sourceIds": [
+     "nta-taxanswer-2674-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "slip-issue",
+    "text": "給与の支払者は、年の中途で退職した受給者について、給与所得の源泉徴収票を退職後1か月以内に税務署長に提出し、他の1部を受給者に交付しなければならない（所得税法226条1項）。",
+    "sourceIds": [
+     "nta-gensen-shikata-r08-slip-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "quit-in-year-tax-return-refund-guide",
+  "claims": [
+   {
+    "claimId": "not-target",
+    "text": "年の中途で退職した人は、非居住者となった人、死亡退職、著しい心身の障害による退職、12月に支給されるべき給与等の支払を受けた後の退職のいずれかに当てはまらない限り、年末調整の対象にならない（パート等は本年中の給与の総額が136万円以下の場合に対象になる）。",
+    "sourceIds": [
+     "nta-taxanswer-2665-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "refund-case",
+    "text": "給与所得者は、年の途中で退職し、年末調整を受けずに源泉徴収税額が納め過ぎとなっているときに、還付申告をすることができる。源泉徴収された所得税額がない人は、申告しても還付される所得税額はない。",
+    "sourceIds": [
+     "nta-taxanswer-2030-20261231",
+     "nta-gensen-shikata-r08-slip-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "refund-period",
+    "text": "還付申告書は、確定申告期間とは関係なく、その年の翌年1月1日から5年間提出することができる。",
+    "sourceIds": [
+     "nta-taxanswer-2030-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "insurance-deduction",
+    "text": "社会保険料控除は、その年に実際に支払った金額または給与や公的年金から差し引かれた金額の全額が対象で、国民年金や国民健康保険の保険料も含まれる。国民年金の保険料は、金額を証する書類の添付または提示（令和9年1月1日以後に令和8年分以後の確定申告書を提出するときは、一定の事項を記載した明細書の添付でもよい）が必要。",
+    "sourceIds": [
+     "nta-taxanswer-1130-20261231"
+    ],
+    "lastCheckedAt": "2026-12-31",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
  }
 ]
