@@ -1610,7 +1610,7 @@
   "republication": "独自要約と出典リンクのみ",
   "sourceId": "egov-pt-ot-act",
   "updateFrequency": "180d",
-  "url": "https://laws.e-gov.go.jp/law/340AC1000000137"
+  "url": "https://laws.e-gov.go.jp/law/340AC0000000137"
  },
  {
   "checkedAt": "2026-10-29",
@@ -2151,7 +2151,7 @@
  {
   "sourceId": "egov-radiologic-technologist-act",
   "provider": "e-Gov法令検索（デジタル庁）",
-  "url": "https://laws.e-gov.go.jp/law/326AC1000000226",
+  "url": "https://laws.e-gov.go.jp/law/326AC0100000226",
   "isPrimary": true,
   "claims": [
    "診療放射線技師の定義・業務・受験資格"
@@ -2580,7 +2580,7 @@
  {
   "sourceId": "egov-cook-act",
   "provider": "e-Gov法令検索（デジタル庁）",
-  "url": "https://laws.e-gov.go.jp/law/333AC1000000147",
+  "url": "https://laws.e-gov.go.jp/law/333AC0100000147",
   "isPrimary": true,
   "claims": [
    "調理師の定義・免許のルート・名称制限"

@@ -682,7 +682,7 @@
     "sourceIds": [
      "mhlw-training-benefit"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    },
@@ -692,7 +692,7 @@
     "sourceIds": [
      "mhlw-training-benefit"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    },
@@ -702,7 +702,7 @@
     "sourceIds": [
      "mhlw-training-benefit"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    },
@@ -807,7 +807,7 @@
     "claimId": "tax-vs-cpa-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "nta-tax-system-9203",
      "egov-tax-accountant-act"
@@ -861,7 +861,7 @@
     "claimId": "tax-vs-cpa-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "nta-tax-exam-overview"
     ],
@@ -918,7 +918,7 @@
     "claimId": "law-shiho-gyosei-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "moj-shihoshoshi-business"
     ],
@@ -928,7 +928,7 @@
     "claimId": "law-shiho-gyosei-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "moj-shihoshoshi-certified"
     ],
@@ -938,7 +938,7 @@
     "claimId": "law-shiho-gyosei-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "soumu-gyoseishoshi-system"
     ],
@@ -948,7 +948,7 @@
     "claimId": "law-shiho-gyosei-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "soumu-gyoseishoshi-system"
     ],
@@ -958,7 +958,7 @@
     "claimId": "law-shiho-gyosei-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jlt-lawyer-act",
      "courts-judicial-training"
@@ -979,7 +979,7 @@
     "claimId": "law-shiho-gyosei-09",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "soumu-gyoseishoshi-system"
     ],
@@ -1067,7 +1067,7 @@
     "sourceIds": [
      "ipa-dss-p-overview"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    }
@@ -1090,7 +1090,7 @@
     "claimId": "sharoushi-vs-gyosei-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-sharoushi-faq"
     ],
@@ -1100,7 +1100,7 @@
     "claimId": "sharoushi-vs-gyosei-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-sharoushi-faq"
     ],
@@ -1121,7 +1121,7 @@
     "claimId": "sharoushi-vs-gyosei-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-gyoseishoshi-act"
     ],
@@ -1141,7 +1141,7 @@
     "claimId": "sharoushi-vs-gyosei-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-gyoseishoshi-act"
     ],
@@ -1151,7 +1151,7 @@
     "claimId": "sharoushi-vs-gyosei-08",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "soumu-gyoseishoshi-seido",
      "egov-gyoseishoshi-act"
@@ -1284,7 +1284,7 @@
     "claimId": "fe-target-image-basic",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "ipa-fe-exam"
     ],
@@ -1294,7 +1294,7 @@
     "claimId": "ap-sa-target-image-upstream",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "ipa-ap-exam",
      "ipa-sa-exam"
@@ -1321,7 +1321,7 @@
     "claimId": "nurse-definition-art5",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -1341,7 +1341,7 @@
     "claimId": "public-nurse-definition-art2",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -1351,7 +1351,7 @@
     "claimId": "dual-exam-requirement-art7",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -1361,7 +1361,7 @@
     "claimId": "exclusive-scope-art29-31",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -1381,7 +1381,7 @@
     "claimId": "midwife-abnormal-art38",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -1391,7 +1391,7 @@
     "claimId": "hokenshi-exam-subjects-eligibility",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokenshi-exam"
     ],
@@ -1406,7 +1406,7 @@
     "claimId": "pt-ot-st-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-pt-ot-act"
     ],
@@ -1416,7 +1416,7 @@
     "claimId": "pt-ot-st-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-st-act"
     ],
@@ -1456,7 +1456,7 @@
     "claimId": "pt-ot-st-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-st-act"
     ],
@@ -1501,7 +1501,7 @@
     "claimId": "hoiku-kyoin-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-child-welfare-act"
     ],
@@ -1531,7 +1531,7 @@
     "claimId": "hoiku-kyoin-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-teacher-license-act"
     ],
@@ -1551,7 +1551,7 @@
     "claimId": "hoiku-kyoin-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-school-education-act"
     ],
@@ -1576,7 +1576,7 @@
     "claimId": "pharm-seller-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-pharmaceuticals-act"
     ],
@@ -1586,7 +1586,7 @@
     "claimId": "pharm-seller-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-pharmaceuticals-act"
     ],
@@ -1636,7 +1636,7 @@
     "claimId": "pharm-seller-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-pharmaceuticals-act",
      "mhlw-registered-seller-notice"
@@ -1652,7 +1652,7 @@
     "claimId": "riyobi-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-barbers-act"
     ],
@@ -1662,7 +1662,7 @@
     "claimId": "riyobi-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-beauticians-act"
     ],
@@ -1672,7 +1672,7 @@
     "claimId": "riyobi-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-barbers-act",
      "mhlw-beauticians-act"
@@ -1683,7 +1683,7 @@
     "claimId": "riyobi-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-barber-beautician-notice-2015"
     ],
@@ -1693,7 +1693,7 @@
     "claimId": "riyobi-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-barbers-act",
      "mhlw-beauticians-act"
@@ -1793,7 +1793,7 @@
     "claimId": "care-vs-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-care-worker-act",
      "mhlw-aichi-care-training"
@@ -1885,7 +1885,7 @@
     "claimId": "clinical-vs-cyto-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-lab-tech-act"
     ],
@@ -1925,7 +1925,7 @@
     "claimId": "clinical-vs-cyto-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "ctjsc-cytotechnologist-guide"
     ],
@@ -1935,7 +1935,7 @@
     "claimId": "clinical-vs-cyto-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jscc-cytotechnologist-exam-2026",
      "ctjsc-cytotechnologist-guide"
@@ -1946,7 +1946,7 @@
     "claimId": "clinical-vs-cyto-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jscc-cytotechnologist-exam-2026"
     ],
@@ -2126,7 +2126,7 @@
     "claimId": "dental-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dentist-act"
     ],
@@ -2136,7 +2136,7 @@
     "claimId": "dental-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-dental-act-art17-interpretation"
     ],
@@ -2162,7 +2162,7 @@
     "claimId": "dietitian-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -2172,7 +2172,7 @@
     "claimId": "dietitian-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -2182,7 +2182,7 @@
     "claimId": "dietitian-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -2192,7 +2192,7 @@
     "claimId": "dietitian-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -2202,7 +2202,7 @@
     "claimId": "dietitian-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -2274,7 +2274,7 @@
     "claimId": "welfare-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-care-worker-act"
     ],
@@ -2284,7 +2284,7 @@
     "claimId": "welfare-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-psychiatric-social-worker-act"
     ],
@@ -2314,7 +2314,7 @@
     "claimId": "welfare-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-care-worker-act",
      "egov-psychiatric-social-worker-act"
@@ -2360,7 +2360,7 @@
     "claimId": "radio-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-lab-tech-act"
     ],
@@ -2406,7 +2406,7 @@
     "claimId": "survey-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-survey-act"
     ],
@@ -2426,7 +2426,7 @@
     "claimId": "survey-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "gsi-surveyor-exam-registration"
     ],
@@ -2436,7 +2436,7 @@
     "claimId": "survey-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-survey-act",
      "gsi-surveyor-registration-guide"
@@ -2452,7 +2452,7 @@
     "claimId": "architect-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-architect-act"
     ],
@@ -2507,7 +2507,7 @@
     "claimId": "land-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-land-house-investigator-act"
     ],
@@ -2537,7 +2537,7 @@
     "claimId": "land-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-land-house-investigator-act"
     ],
@@ -2584,7 +2584,7 @@
     "claimId": "visit-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-visiting-nursing-designated-standard"
     ],
@@ -2629,7 +2629,7 @@
     "claimId": "electrician-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electrician-act",
      "egov-electrician-enforcement-rule"
@@ -2640,7 +2640,7 @@
     "claimId": "electrician-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electrician-act"
     ],
@@ -2706,7 +2706,7 @@
     "claimId": "carew-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-care-worker-act"
     ],
@@ -2732,7 +2732,7 @@
     "claimId": "psych-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-certified-psychologist-act",
      "mext-school-counselor-qa"
@@ -2753,7 +2753,7 @@
     "claimId": "psych-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mext-school-counselor-qa"
     ],
@@ -2773,7 +2773,7 @@
     "claimId": "psych-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-certified-psychologist-act",
      "mhlw-certified-psychologist-act-summary"
@@ -2789,7 +2789,7 @@
     "claimId": "nurse2-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -2799,7 +2799,7 @@
     "claimId": "nurse2-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -2820,7 +2820,7 @@
     "claimId": "nurse2-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -2830,7 +2830,7 @@
     "claimId": "nurse2-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-hokanpo-law"
     ],
@@ -2855,7 +2855,7 @@
     "claimId": "estate-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-real-estate-appraisal-act"
     ],
@@ -2865,7 +2865,7 @@
     "claimId": "estate-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-takken-act"
     ],
@@ -2885,7 +2885,7 @@
     "claimId": "estate-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-real-estate-appraisal-act"
     ],
@@ -2922,7 +2922,7 @@
     "claimId": "ahaki-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-ahaki-act",
      "egov-judo-seifuku-act"
@@ -2960,7 +2960,7 @@
     "claimId": "vet-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-veterinarian-act"
     ],
@@ -2991,7 +2991,7 @@
     "claimId": "vet-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-companion-animal-nurse-act"
     ],
@@ -3001,7 +3001,7 @@
     "claimId": "vet-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-veterinarian-act"
     ],
@@ -3028,7 +3028,7 @@
     "claimId": "counsel-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-career-consultant-provisions"
     ],
@@ -3048,7 +3048,7 @@
     "claimId": "counsel-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jaico-yousei-course",
      "jaico-kansai-yousei"
@@ -3075,7 +3075,7 @@
     "claimId": "cleng-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-engineer-act"
     ],
@@ -3085,7 +3085,7 @@
     "claimId": "cleng-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-lab-tech-act"
     ],
@@ -3095,7 +3095,7 @@
     "claimId": "cleng-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-engineer-act"
     ],
@@ -3105,7 +3105,7 @@
     "claimId": "cleng-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-engineer-act",
      "egov-clinical-lab-tech-act"
@@ -3116,7 +3116,7 @@
     "claimId": "cleng-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-clinical-engineer-act"
     ],
@@ -3141,7 +3141,7 @@
     "claimId": "shiho2-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-shihoshoshi-act",
      "moj-shihoshoshi-certified"
@@ -3173,7 +3173,7 @@
     "claimId": "shiho2-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-shihoshoshi-act"
     ],
@@ -3188,7 +3188,7 @@
     "claimId": "dent-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dentist-act"
     ],
@@ -3208,7 +3208,7 @@
     "claimId": "dent-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dentist-act"
     ],
@@ -3228,7 +3228,7 @@
     "claimId": "dent-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dental-hygienist-act"
     ],
@@ -3254,7 +3254,7 @@
     "claimId": "para-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-paramedic-act"
     ],
@@ -3274,7 +3274,7 @@
     "claimId": "para-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "fdma-whitepaper-ambulance-advanced"
     ],
@@ -3321,7 +3321,7 @@
     "claimId": "doc-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-doctor-act",
      "egov-dentist-act"
@@ -3332,7 +3332,7 @@
     "claimId": "doc-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-medical-care-act-enforcement-order"
     ],
@@ -3377,7 +3377,7 @@
     "claimId": "cook-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-dietitian-act"
     ],
@@ -3445,7 +3445,7 @@
     "claimId": "arch-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-construction-business-act"
     ],
@@ -3481,7 +3481,7 @@
     "claimId": "baby-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "tokyo-ninkagai-setsumei",
      "kyoto-ninkagai-shidou-kijun"
@@ -3492,7 +3492,7 @@
     "claimId": "baby-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "kyoto-ninkagai-shidou-kijun"
     ],
@@ -3512,7 +3512,7 @@
     "claimId": "baby-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-child-welfare-act"
     ],
@@ -3527,7 +3527,7 @@
     "claimId": "elec-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electricity-business-act"
     ],
@@ -3537,7 +3537,7 @@
     "claimId": "elec-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electricity-business-enforcement-rule"
     ],
@@ -3547,7 +3547,7 @@
     "claimId": "elec-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electricity-business-act"
     ],
@@ -3568,7 +3568,7 @@
     "claimId": "elec-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-electricity-business-act"
     ],
@@ -3583,7 +3583,7 @@
     "claimId": "haz-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-fire-service-act"
     ],
@@ -3593,7 +3593,7 @@
     "claimId": "haz-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-fire-service-act"
     ],
@@ -3613,7 +3613,7 @@
     "claimId": "haz-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-fire-service-act"
     ],
@@ -3623,7 +3623,7 @@
     "claimId": "haz-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-fire-service-act"
     ],
