@@ -15,7 +15,7 @@ import { siteOpenGraph } from "@/lib/site";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
 
 export const metadata: Metadata = {
-  title: "3問で候補を探す入口案内と16タイプ働き方診断",
+  title: "適職さがしの無料診断｜16タイプの働き方診断と、3問の入口案内",
   description: "興味・取り組みたい作業・学習時間の3問から候補を提示する入口案内と、仕事場面での好みの12問から働き方の傾向と職業への入口を示す16タイプ働き方診断。どちらも適性や向き不向きの判定ではありません。回答は端末内にのみ保存され、外部へ送信されません。提示された候補は、職業ページで仕事内容と出典を確認してから判断できます。",
   alternates: { canonical: "/route/", types: { "application/rss+xml": "/feed.xml" } }, openGraph: siteOpenGraph("/route/")
 };
