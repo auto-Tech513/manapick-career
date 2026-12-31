@@ -25,6 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPageDates: Record<string, string> = {
     "/tools/net-income/": "2026-12-05",
     "/tools/": "2026-12-31",
+    "/tools/childcare-leave/": "2027-01-01",
+    "/tools/maternity-pay/": "2027-01-01",
+    "/tools/sick-pay/": "2027-01-01",
+    "/tools/retirement-pay/": "2027-01-01",
     "/tools/unemployment/": "2026-12-31",
     "/tools/overtime/": "2026-12-31",
     "/tools/paid-leave/": "2026-12-31",
@@ -61,7 +65,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /shop/ はページに表示している掲載内容の確認日（careerShopPolicy.checkedAt）を使う。
     "/shop/": careerShopPolicy.checkedAt,
   };
-  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/tools/", "/tools/unemployment/", "/tools/overtime/", "/tools/paid-leave/", "/tools/minimum-wage/", "/tools/school-years/", "/tools/resignation/", "/tools/solo-work/", "/premium/", "/premium/career-shokumu-keirekisho-kit/", "/premium/career-taishoku-nyusha-checklist/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
+  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/tools/", "/tools/childcare-leave/", "/tools/maternity-pay/", "/tools/sick-pay/", "/tools/retirement-pay/", "/tools/unemployment/", "/tools/overtime/", "/tools/paid-leave/", "/tools/minimum-wage/", "/tools/school-years/", "/tools/resignation/", "/tools/solo-work/", "/premium/", "/premium/career-shokumu-keirekisho-kit/", "/premium/career-taishoku-nyusha-checklist/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
 
   return [
     ...fixed.map((path) => {

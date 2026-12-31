@@ -1,5 +1,5 @@
 /* career の計算（数字の根拠は text-career.ts の sources。正本は ops/kit/tools） */
-import { addDays, addMonths, era, iso, jp, man, n, parse, yen, type Calc, type D, type Vals } from "./base";
+import { addDays, addMonths, diffDays, era, iso, jp, man, n, parse, yen, type Calc, type D, type Vals } from "./base";
 
 /* ---------- 失業保険（基本手当）：令和8年8月1日からの額 ---------- */
 const CAP: [number, number][] = [[29, 14900], [44, 16540], [59, 18220], [64, 17400], [200, 14900]];
@@ -145,5 +145,95 @@ const soloWork: Calc = {
       warn: year > 200000 ? "会社員の場合、給与以外の所得が年20万円を超えると、所得税の確定申告が必要です。このペースで1年続くと、超える見込みです。" : "会社員で、給与以外の所得が年20万円以下のため所得税の確定申告をしない場合も、住民税の申告は必要です。" };
   }
 };
-export const CALC: Record<string, Calc> = { "solo-work": soloWork, unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
+/* ---------- 育休手当（育児休業給付）：令和8年8月1日からの上限 ---------- */
+export function childcarePay(monthly: number, days: number, both: boolean) {
+  const raw = Math.floor((monthly * 6) / 180), w = Math.min(16540, Math.max(3203, raw));
+  const a = Math.min(days, 180), b = Math.max(0, days - 180), plus = both ? Math.min(28, days) : 0;
+  const first = Math.floor(w * a * 0.67), later = Math.floor(w * b * 0.5), add = days >= 14 ? Math.floor(w * plus * 0.13) : 0;
+  return { w, capped: raw > 16540, a, b, first, later, add, sum: first + later + add };
+}
+const childcare: Calc = {
+  fields: [
+    { id: "pay", label: "休む前6か月の月給（額面の平均）", kind: "num", unit: "円", def: "280000", min: 50000, max: 2000000, step: 10000, chips: [["220000", "22万"], ["280000", "28万"], ["350000", "35万"], ["450000", "45万"]], help: "残業代・通勤手当は入れる。ボーナスは入れない" },
+    { id: "days", label: "育休をとる長さ", kind: "num", unit: "日", def: "300", min: 1, max: 730, chips: [["28", "28日"], ["90", "3か月"], ["180", "6か月"], ["300", "10か月"]], help: "お母さんは、産後8週間（56日）が終わった次の日から数える" },
+    { id: "both", label: "生まれてすぐの時期に、両親とも14日以上の育休をとる", kind: "pick", def: "1", options: [["1", "とる"], ["0", "とらない"]], help: "ひとり親や、配偶者が自営業・専業主婦（夫）のときは、本人だけで対象になることがある" }
+  ],
+  compute(v) {
+    const pay = n(v.pay), days = Math.floor(n(v.days)), r = childcarePay(pay, days, v.both === "1"), m1 = Math.floor(r.w * 30 * 0.67), m2 = Math.floor(r.w * 30 * 0.5);
+    const p28 = Math.floor(r.w * 28 * 0.67) + Math.floor(r.w * 28 * 0.13);
+    return {
+      label: "育休でもらえる額の合計（目安）", main: man(r.sum), sub: `はじめの6か月は月に約${man(m1)}、そのあとは月に約${man(m2)}`, barsTitle: "月給とくらべる（30日分）",
+      bars: [{ label: "休む前の月給（額面）", value: pay, text: man(pay), tone: 4 }, { label: "180日目まで（67%）", value: m1, text: man(m1), tone: 1 }, ...(r.b ? [{ label: "181日目から（50%）", value: m2, text: man(m2), tone: 3 as const }] : [])],
+      rows: [["1日あたりの給料（休業開始時賃金日額）", yen(r.w)], [`${r.a}日分 × 67%`, yen(r.first)], ...(r.b ? [[`${r.b}日分 × 50%`, yen(r.later)] as [string, string]] : []), ...(r.add ? [["はじめの28日の上乗せ 13%（出生後休業支援給付金）", yen(r.add)] as [string, string]] : []), ...(v.both === "1" && days >= 28 ? [["はじめの28日でもらえる額（合わせて80%）", yen(p28)] as [string, string]] : [])],
+      warn: [r.capped ? "月給が上限（49万6,200円）を超えているため、上限の額で計算しています。" : "", days > 365 ? "育休手当は、原則、子どもが1歳になるまでです。1歳をこえてもらえるのは、保育所に入れないときなどに限られます（最長2歳まで）。" : ""].filter(Boolean).join(" ") || undefined
+    };
+  }
+};
+
+/* ---------- 退職金の手取り：令和9年分 ---------- */
+const TAX: [number, number, number][] = [[1950000, 5, 0], [3300000, 10, 97500], [6950000, 20, 427500], [9000000, 23, 636000], [18000000, 33, 1536000], [40000000, 40, 2796000], [Infinity, 45, 4796000]];
+export function retirement(pay: number, years: number, handicap = false) {
+  const y = Math.max(1, Math.ceil(years)), ded = (y <= 20 ? Math.max(800000, 400000 * y) : 8000000 + 700000 * (y - 20)) + (handicap ? 1000000 : 0), over = Math.max(0, pay - ded), short = y <= 5;
+  const base = Math.floor((short && over > 3000000 ? 1500000 + (over - 3000000) : over / 2) / 1000) * 1000, t = TAX.find(([a]) => base <= a)!;
+  const income = Math.floor((base * t[1] / 100 - t[2]) * 1.021 + 1e-6), city = Math.floor((base * 0.06) / 100) * 100, pref = Math.floor((base * 0.04) / 100) * 100;
+  return { y, ded, base, income, local: city + pref, net: pay - income - city - pref, short };
+}
+const retire: Calc = {
+  fields: [
+    { id: "pay", label: "退職金の額", kind: "num", unit: "円", def: "12000000", min: 0, max: 300000000, step: 100000, chips: [["3000000", "300万"], ["10000000", "1,000万"], ["15000000", "1,500万"], ["20000000", "2,000万"]] },
+    { id: "y", label: "働いた年数", kind: "num", unit: "年", def: "25", min: 1, max: 60, chips: [["3", "3年"], ["10", "10年"], ["20", "20年"], ["38", "38年"]], help: "1年に満たない月は切り上げる。24年3か月なら25年" },
+    { id: "h", label: "障害が理由の退職ですか？", kind: "pick", def: "0", options: [["0", "いいえ"], ["1", "はい"]], help: "はい のときは、税金のかからない枠が100万円ふえる" }
+  ],
+  compute(v) {
+    const pay = n(v.pay), r = retirement(pay, n(v.y), v.h === "1"), tax = r.income + r.local;
+    return {
+      label: "退職金の手取り（目安）", main: man(r.net), sub: tax ? `引かれる税金は ${yen(tax)}（${((tax / pay) * 100).toFixed(1)}%）` : "税金はかかりません（控除の枠の中です）", barsTitle: "退職金の行き先",
+      bars: [{ label: "手取り", value: r.net, text: man(r.net), tone: 1 }, ...(tax ? [{ label: "所得税など", value: r.income, text: man(r.income), tone: 2 as const }, { label: "住民税", value: r.local, text: man(r.local), tone: 3 as const }] : [])],
+      rows: [["税金のかからない枠（退職所得控除額）", yen(r.ded)], ["税金の計算のもとになる額（課税退職所得金額）", yen(r.base)], ["所得税・防衛特別所得税・復興特別所得税", yen(r.income)], ["住民税（10%）", yen(r.local)], ["手取り", yen(r.net)]],
+      warn: r.short ? "働いた年数が5年以下のときは、枠を超えた分のうち300万円より多い部分が、半分になりません。会社の役員は、計算がちがいます。" : undefined
+    };
+  }
+};
+
+/* ---------- 傷病手当金・出産手当金（協会けんぽ） ---------- */
+export const sickDaily = (monthly: number, isNew = false) => Math.round((Math.round(Math.min(monthly, isNew ? 320000 : 1390000) / 30 / 10) * 10 * 2) / 3);
+const sick: Calc = {
+  fields: [
+    { id: "pay", label: "月給（標準報酬月額の1年間の平均）", kind: "num", unit: "円", def: "280000", min: 58000, max: 1390000, step: 10000, chips: [["200000", "20万"], ["280000", "28万"], ["360000", "36万"], ["500000", "50万"]], help: "残業代・通勤手当も入れた額面の目安。正確な額は、ねんきんネットや会社で分かる" },
+    { id: "days", label: "仕事を休む日数（土日も数える）", kind: "num", unit: "日", def: "60", min: 1, max: 600, chips: [["14", "2週間"], ["30", "1か月"], ["90", "3か月"], ["180", "6か月"]] },
+    { id: "nw", label: "会社の健康保険に入ってから", kind: "pick", def: "0", options: [["0", "1年以上"], ["1", "1年未満"]] }
+  ],
+  compute(v) {
+    const pay = n(v.pay), days = Math.floor(n(v.days)), d = sickDaily(pay, v.nw === "1"), k = Math.max(0, Math.min(days - 3, 548));
+    if (!k) return { label: "傷病手当金", main: "4日以上休むと対象です", sub: "続けて3日休むと「待期」が終わり、4日目の休みから出ます。", rows: [["1日あたりの額（対象になった場合）", yen(d)]] };
+    return {
+      label: "もらえる額の合計（目安）", main: man(d * k), sub: `1日 ${yen(d)} × ${k}日分（はじめの3日は出ません）`, barsTitle: "月給とくらべる（30日分）",
+      bars: [{ label: "月給（額面）", value: pay, text: man(pay), tone: 4 }, { label: "傷病手当金（30日分）", value: d * 30, text: man(d * 30), tone: 1 }],
+      rows: [["1日あたりの額", yen(d)], ["30日分", yen(d * 30)], ["もらえる日数", `${k}日`], ["いちばん長くて", "通算して1年6か月"]],
+      line: [{ when: "1〜3日目", what: "待期。続けて3日休む（土日や有給でもよい）" }, { when: "4日目から", what: "傷病手当金の対象になる" }, { when: "1か月ごと", what: "医師と会社に書いてもらい、健康保険へ申請する" }, { when: "通算1年6か月", what: "とちゅうで働いた期間は、数えない" }], lineTitle: "もらうまでの流れ",
+      warn: v.nw === "1" && pay > 320000 ? "入ってから1年未満のときは、32万円との低いほうで計算します（協会けんぽの場合）。" : undefined
+    };
+  }
+};
+const maternity: Calc = {
+  fields: [
+    { id: "pay", label: "月給（標準報酬月額の1年間の平均）", kind: "num", unit: "円", def: "280000", min: 58000, max: 1390000, step: 10000, chips: [["200000", "20万"], ["250000", "25万"], ["280000", "28万"], ["360000", "36万"]], help: "残業代・通勤手当も入れた額面の目安" },
+    { id: "due", label: "出産の予定日", kind: "date", def: "2027-06-01" },
+    { id: "born", label: "実際に生まれた日（まだなら予定日と同じ）", kind: "date", def: "2027-06-01" },
+    { id: "tw", label: "赤ちゃんの人数", kind: "pick", def: "0", options: [["0", "1人"], ["1", "双子以上"]] }
+  ],
+  compute(v) {
+    const due = parse(v.due), born = parse(v.born), d = sickDaily(n(v.pay)); if (!due || !born) return { label: "出産手当金", main: "日付を入れてください" };
+    const pre = v.tw === "1" ? 98 : 42, st = addDays(due, -(pre - 1)), end = addDays(born, 56), k = diffDays(st, end) + 1, late = diffDays(due, born);
+    if (Math.abs(late) > 120) return { label: "出産手当金", main: "日付を確かめてください", sub: "予定日と生まれた日が、離れすぎています。" };
+    return {
+      label: "もらえる額の合計（目安）", main: man(d * k), sub: `1日 ${yen(d)} × ${k}日分`, barsTitle: "月給とくらべる（30日分）",
+      bars: [{ label: "月給（額面）", value: n(v.pay), text: man(n(v.pay)), tone: 4 }, { label: "出産手当金（30日分）", value: d * 30, text: man(d * 30), tone: 1 }],
+      rows: [["1日あたりの額", yen(d)], ["産前の休み", `${k - 56}日`], ["産後の休み", "56日"], ...(late > 0 ? [["予定日より遅れた分", `${late}日分ふえる`] as [string, string]] : [])],
+      line: [{ when: jp(st), what: "産前の休みに入れる日" }, { when: jp(born), what: "出産" }, { when: jp(end), what: "産後の休みの最後の日" }, { when: jp(addDays(end, 1)), what: "育休のはじまり。ここから育休手当に変わる" }], lineTitle: "お休みの予定",
+      warn: "産前の休みをフルにとり、その間に給料が出ない場合の額です。給料が出る日は、その分だけ減ります。"
+    };
+  }
+};
+export const CALC: Record<string, Calc> = { "childcare-leave": childcare, "retirement-pay": retire, "sick-pay": sick, "maternity-pay": maternity, "solo-work": soloWork, unemployment, overtime, "paid-leave": paidLeave, "minimum-wage": minWage, "school-years": schoolYear };
 export type { Vals };

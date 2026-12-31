@@ -19,10 +19,20 @@
 "入社した日を入れるだけで分かります",
 "/tools/paid-leave/"
 ],
+"/guide/childcare-leave-benefit-guide/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
+],
 "/guide/minimum-wage-monthly-pay-check/": [
 "その給料、最低賃金を下回ってない？",
 "月給も時給に直して、47都道府県の額と比べます",
 "/tools/minimum-wage/"
+],
+"/guide/sickness-allowance-guide/": [
+"病気で休んだら、いくらもらえる？",
+"月給と休む日数で、1日の額と合計が出ます",
+"/tools/sick-pay/"
 ],
 "/guide/separation-notice-guide/": [
 "あなたの失業保険はいくら？",
@@ -49,10 +59,30 @@
 "年収を入れると、引かれる額と手取りが出ます",
 "/tools/net-income/"
 ],
+"/guide/childcare-short-time-benefit-guide/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
+],
 "/guide/article-36-overtime-cap/": [
 "残業代、正しくもらえてる？",
 "月給と残業時間から、もらえるはずの額が出ます",
 "/tools/overtime/"
+],
+"/guide/postpartum-papa-leave-guide/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
+],
+"/guide/retirement-income-tax-deduction/": [
+"退職金、手取りはいくら？",
+"働いた年数を入れるだけで、税金と手取りが出ます",
+"/tools/retirement-pay/"
+],
+"/guide/childbirth-benefit-guide/": [
+"出産手当金、いくらもらえる？",
+"予定日を入れると、もらえる額と産休の日程が出ます",
+"/tools/maternity-pay/"
 ],
 "/guide/social-insurance-dependent-guide/": [
 "手取りはいくら残る？",
@@ -95,19 +125,39 @@
 "/tools/unemployment/"
 ],
 "/guide/employment-insurance-sickness-benefit-guide/": [
-"あなたの失業保険はいくら？",
-"月給と年齢を入れると、1日の額・日数・合計が出ます",
-"/tools/unemployment/"
+"病気で休んだら、いくらもらえる？",
+"月給と休む日数で、1日の額と合計が出ます",
+"/tools/sick-pay/"
+],
+"/guide/small-business-mutual-aid-guide/": [
+"退職金、手取りはいくら？",
+"働いた年数を入れるだけで、税金と手取りが出ます",
+"/tools/retirement-pay/"
+],
+"/guide/post-birth-leave-support-benefit-guide/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
 ],
 "/guide/social-insurance-premium-deduction-guide/": [
 "手取りはいくら残る？",
 "年収を入れると、引かれる額と手取りが出ます",
 "/tools/net-income/"
 ],
+"/guide/childbirth-allowance-guide/": [
+"出産手当金、いくらもらえる？",
+"予定日を入れると、もらえる額と産休の日程が出ます",
+"/tools/maternity-pay/"
+],
+"/guide/chutaikyo-guide/": [
+"退職金、手取りはいくら？",
+"働いた年数を入れるだけで、税金と手取りが出ます",
+"/tools/retirement-pay/"
+],
 "/guide/childcare-leave-premium-exemption-guide/": [
-"手取りはいくら残る？",
-"年収を入れると、引かれる額と手取りが出ます",
-"/tools/net-income/"
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
 ],
 "/guide/training-allowances-guide/": [
 "あなたの失業保険はいくら？",
@@ -123,6 +173,16 @@
 "あなたの失業保険はいくら？",
 "月給と年齢を入れると、1日の額・日数・合計が出ます",
 "/tools/unemployment/"
+],
+"/guide/childcare-leave-benefit-extension-guide/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
+],
+"/guide/maternity-leave-premium-exemption-guide/": [
+"出産手当金、いくらもらえる？",
+"予定日を入れると、もらえる額と産休の日程が出ます",
+"/tools/maternity-pay/"
 ],
 "/guide/health-insurance-burial-benefit-guide/": [
 "「○日以内」は、いつまで？",
@@ -218,6 +278,11 @@
 "家賃を払ったら、毎月いくら残る？",
 "上場企業を3社まで選んで、手取りと家賃でくらべます",
 "https://company.manapick.app/compare/left/"
+],
+"/news/childcare-leave-rate-latest/": [
+"育休手当、いくらもらえる？",
+"月給と休む長さを入れると、合計と月ごとの額が出ます",
+"/tools/childcare-leave/"
 ],
 "/news/private-salary-survey-2025/": [
 "家賃を払ったら、毎月いくら残る？",
