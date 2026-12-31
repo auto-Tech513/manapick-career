@@ -1,4 +1,14 @@
 {
+"/guide/compare-salary-total-conditions/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
+"/guide/income-ranking-how-to-read/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
 "/guide/reemployment-allowance-guide/": [
 "あなたの失業保険はいくら？",
 "月給と年齢を入れると、1日の額・日数・合計が出ます",
@@ -68,6 +78,11 @@
 "支払いが遅れたら、いくら増える？",
 "額と日付で、遅れた分のお金が出ます",
 "https://politics.manapick.app/tools/interest/"
+],
+"/guide/qualifications-for-working-adults/": [
+"大人の常識、いくつわかる？",
+"お金・仕事・法律・AIの4択クイズ、全48問です",
+"https://manapick.app/quiz/joshiki/"
 ],
 "/guide/flextime-settlement-period-guide/": [
 "残業代、正しくもらえてる？",
@@ -164,6 +179,11 @@
 "月給と残業時間から、もらえるはずの額が出ます",
 "/tools/overtime/"
 ],
+"/news/wage-structure-2026-preliminary/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
 "/news/tax-reform-outline-fy2027/": [
 "手取りはいくら残る？",
 "年収を入れると、引かれる額と手取りが出ます",
@@ -194,6 +214,16 @@
 "月給と年齢を入れると、1日の額・日数・合計が出ます",
 "/tools/unemployment/"
 ],
+"/news/private-salary-survey-2026/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
+"/news/private-salary-survey-2025/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
 "/news/working-hours-may-2026/": [
 "残業代、正しくもらえてる？",
 "月給と残業時間から、もらえるはずの額が出ます",
@@ -204,6 +234,16 @@
 "年収を入れると、引かれる額と手取りが出ます",
 "/tools/net-income/"
 ],
+"/news/wage-structure-2025/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
+"/news/employment-whitepaper-2026/": [
+"家賃を払ったら、毎月いくら残る？",
+"上場企業を3社まで選んで、手取りと家賃でくらべます",
+"https://company.manapick.app/compare/left/"
+],
 "/news/minimum-wage-2026/": [
 "その給料、最低賃金を下回ってない？",
 "月給も時給に直して、47都道府県の額と比べます",
@@ -213,15 +253,5 @@
 "手取りはいくら残る？",
 "年収を入れると、引かれる額と手取りが出ます",
 "/tools/net-income/"
-],
-"/guide/hitori-shigoto-24-guide/": [
-"その値段、時給にするといくら？",
-"1件の値段と時間を入れると、本当の時給が出ます",
-"/tools/solo-work/"
-],
-"/guide/side-job-checks-guide/": [
-"その値段、時給にするといくら？",
-"1件の値段と時間を入れると、本当の時給が出ます",
-"/tools/solo-work/"
 ]
 }
