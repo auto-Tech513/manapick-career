@@ -1,5 +1,6 @@
 import bridge from "../content/bridge.json";
 import styles from "./BridgeLinks.module.css";
+import CalcCard from "./CalcCard";
 import Omakase from "./Omakase";
 
 const DATA = bridge as unknown as Record<string, [string, string][]>;
@@ -18,9 +19,10 @@ const SITE: Record<string, string> = {
  */
 export default function BridgeLinks({ path }: { path: string }) {
   const items = DATA[path];
-  if (!items?.length) return <Omakase path={path} />;
+  if (!items?.length) return <><CalcCard path={path} /><Omakase path={path} /></>;
   return (
     <>
+    <CalcCard path={path} />
     <nav className={styles.wrap} aria-label="同じ題材のページ">
       <h2 className={styles.title}>同じ題材をもっと知る</h2>
       <ul className={styles.list}>

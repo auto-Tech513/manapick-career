@@ -12,7 +12,7 @@
   const norm = (s) => String(s || "").normalize("NFKC").toLowerCase().replace(/[ァ-ヶ]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 96)).replace(/[\s・，、。「」『』【】（）()|｜\-‐–—:：!！?？]/g, "");
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
   const store = { get: () => { try { return JSON.parse(localStorage.getItem("net-search-recent") || "[]"); } catch { return []; } }, set: (v) => { try { localStorage.setItem("net-search-recent", JSON.stringify(v.slice(0, 6))); } catch { /* 保存できない環境では履歴を出さない */ } } };
-  let rows = [], lists = {}, loaded = {}, meta = { syn: [], pin: [], try: [], hot: [] }, started = false, host, root, el = {}, site = "", limit = 24, from = null, timer = 0;
+  let rows = [], lists = {}, loaded = {}, meta = { syn: [], pin: [], try: [], hot: [] }, started = false, shown = null, flip = false, host, root, el = {}, site = "", limit = 24, from = null, timer = 0;
 
   async function load() {
     if (started) return; started = true;
@@ -70,9 +70,15 @@
   }
   const href = (id, u) => (id === HERE ? "" : SITES[id][2]) + u.split("/").map(encodeURIComponent).join("/");
   const dot = (id) => `<i class="dot" style="--c:${SITES[id][1]}"></i>`;
-  const row = (r, W) => `<a class="row" href="${href(r.s, r.u)}">${dot(r.s)}<span><b>${W ? mark(r.n, W) : esc(r.n)}</b><small>${esc(SITES[r.s][0])}・${esc(r.k)}${r.k === "サウナ施設" && r.x ? "・" + esc(r.x) : ""}</small></span></a>`;
+  const row = (r, W) => `<a class="row" href="${href(r.s, r.u)}">${dot(r.s)}<span><b>${W ? mark(r.n, W) : esc(r.n)}</b><small>${esc(SITES[r.s][0])}${r.k === SITES[r.s][0] ? "" : "・" + esc(r.k)}${r.k === "サウナ施設" && r.x ? "・" + esc(r.x) : ""}</small></span></a>`;
   function render() {
-    if (!root || host.hidden) return;
+    if (!root || host.hidden) return; shown = el.input.value;
+    try { draw(); flip = !flip; el.body.style.transform = flip ? "translateZ(0)" : ""; /* iPhone で描き直されないことがあるため、描画をうながす */ } catch (error) {
+      el.body.innerHTML = '<p class="note">結果を出せませんでした。ページを開き直して、もう一度試してください。</p>'; el.status.textContent = "";
+      try { window.gtag?.("event", "net_search_error", { message: String(error && error.message).slice(0, 90) }); } catch { /* 計測は無くてもよい */ }
+    }
+  }
+  function draw() {
     const q = el.input.value.trim(); el.clear.hidden = !el.input.value;
     const wait = Object.keys(loaded).length < ORDER.length, bad = ORDER.filter((id) => loaded[id] === -1);
     if (!q) {
@@ -99,7 +105,7 @@
 .box{display:flex;flex-direction:column;width:min(760px,100%);height:min(780px,calc(100dvh - 72px));margin:36px auto;background:#fff;border-radius:16px;overflow:hidden}
 .top{flex:none;display:flex;align-items:center;gap:8px;padding:12px;background:#121218;color:#fff}
 .field{flex:1;min-width:0;display:flex;align-items:center;gap:10px;height:52px;padding:0 6px 0 16px;border-radius:12px;background:#fff;color:#17181d}
-.field svg{flex:none;width:22px;height:22px}.field:focus-within{outline:3px solid #ffd800;outline-offset:2px}
+.go{flex:none;display:grid;place-items:center;width:44px;height:40px;border:0;border-radius:9px;background:#121218;color:#fff}.go svg{width:20px;height:20px}.field:focus-within{outline:3px solid #ffd800;outline-offset:2px}
 input{flex:1;min-width:0;height:100%;border:0;outline:0;background:none;font:inherit;font-size:17px;font-weight:600;color:inherit}input::placeholder{color:#62646e;font-weight:400}input::-webkit-search-cancel-button{display:none}
 button{font:inherit;color:inherit;cursor:pointer}.x{flex:none;height:44px;padding:0 12px;border:0;background:none;font-size:15px;font-weight:700}.field .x{color:#4d4f59;font-size:14px}
 .tabs{flex:none;display:flex;gap:8px;padding:12px 16px;overflow-x:auto;border-bottom:1px solid #e3e3e8;scrollbar-width:none}.tabs button{flex:none;display:flex;align-items:center;gap:7px;min-height:40px;padding:0 14px;border:1px solid #cfd0d7;border-radius:20px;background:#fff;font-size:15px;font-weight:700}.tabs small{font-size:13px;font-weight:500;color:#5a5c66}.tabs button[aria-pressed=true]{background:#121218;border-color:#121218;color:#fff}.tabs button[aria-pressed=true] small{color:#d5d6dd}
@@ -116,31 +122,43 @@ mark{background:linear-gradient(transparent 58%,#ffe27a 58%);color:inherit}
 @media(max-width:700px){.box{height:100dvh;margin:0;border-radius:0}.top{padding:10px;padding-top:max(10px,env(safe-area-inset-top))}.foot span:last-child{display:none}}`;
   function build() {
     host = document.createElement("div"); host.id = "net-search"; host.hidden = true; root = host.attachShadow({ mode: "open" });
-    root.innerHTML = `<style>${CSS}</style><div class="back"><div class="box" role="dialog" aria-modal="true" aria-label="7サイトをまとめて検索"><form class="top" role="search" autocomplete="off"><div class="field"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg><input type="search" enterkeyhint="search" aria-label="調べたい言葉" placeholder="職業・資格・企業・AI・サウナ" maxlength="60"><button type="button" class="x" data-clear hidden>消す</button></div><button type="button" class="x" data-close>閉じる</button></form><div class="tabs" role="group" aria-label="サイトでしぼる" hidden></div><div class="body"></div><div class="foot"><span role="status"></span><span>↑↓で選ぶ　Enterで開く　Escで閉じる</span></div></div></div>`;
-    const $ = (s) => root.querySelector(s); el = { back: $(".back"), input: $("input"), clear: $("[data-clear]"), tabs: $(".tabs"), body: $(".body"), status: $("[role=status]") };
+    root.innerHTML = `<style>${CSS}</style><div class="back"><div class="box" role="dialog" aria-modal="true" aria-label="7サイトをまとめて検索"><div class="top" role="search"><div class="field"><slot name="q"></slot><button type="button" class="x" data-clear hidden>消す</button><button type="button" class="go" data-go aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button></div><button type="button" class="x" data-close>閉じる</button></div><div class="tabs" role="group" aria-label="サイトでしぼる" hidden></div><div class="body"></div><div class="foot"><span role="status"></span><span>↑↓で選ぶ　Enterで開く　Escで閉じる</span></div></div></div>`;
+    const form = document.createElement("form"); form.slot = "q"; form.action = "#"; form.autocomplete = "off"; form.innerHTML = '<input type="text" inputmode="search" enterkeyhint="search" name="net-search-q" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="調べたい言葉" placeholder="職業・資格・企業・AI・サウナ" maxlength="60">';
+    const put = (node, css) => css.split(";").forEach((d) => { const i = d.indexOf(":"); if (i > 0) node.style.setProperty(d.slice(0, i).trim(), d.slice(i + 1).trim(), "important"); });
+    put(form, "display:block;flex:1;min-width:0;height:100%;margin:0;padding:0;border:0;background:none;box-shadow:none;position:static;width:auto;max-width:none");
+    put(form.firstChild, 'display:block;box-sizing:border-box;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;outline:0;background:none;box-shadow:none;color:#17181d;font:600 17px/1.4 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;letter-spacing:0;text-align:left;appearance:none;-webkit-appearance:none');
+    host.append(form);
+    const $ = (s) => root.querySelector(s); el = { back: $(".back"), box: $(".box"), input: form.firstChild, clear: $("[data-clear]"), tabs: $(".tabs"), body: $(".body"), status: $("[role=status]") };
     const remember = () => { const q = el.input.value.trim(); if (q.length > 1) store.set([q, ...store.get().filter((w) => w !== q)]); };
-    el.input.addEventListener("input", () => { limit = 24; clearTimeout(timer); timer = setTimeout(() => { render(); el.body.scrollTop = 0; }, 90); });
-    $("form").addEventListener("submit", (e) => { e.preventDefault(); clearTimeout(timer); render(); remember(); el.input.blur(); });
+    const changed = () => { if (el.input.value === shown) return; limit = 24; render(); el.body.scrollTop = 0; };
+    ["input", "keyup", "change", "compositionend", "paste"].forEach((t) => el.input.addEventListener(t, () => { clearTimeout(timer); timer = setTimeout(changed, 60); }));
+    setInterval(() => { if (!host.hidden && el.input.value !== shown) { try { window.gtag?.("event", "net_search_poll"); } catch { /* 計測は無くてもよい */ } changed(); } }, 220);
+    const go = () => { clearTimeout(timer); limit = 24; render(); el.body.scrollTop = 0; remember(); el.input.blur(); };
+    form.addEventListener("submit", (e) => { e.preventDefault(); go(); });
     root.addEventListener("click", (e) => {
       const t = e.target.closest("button,a"); if (e.target === el.back) return close(); if (!t) return;
       if (t.tagName === "A") { remember(); const same = t.origin === location.origin && t.pathname === location.pathname; if (same) { e.preventDefault(); close(); } return; }
-      if ("close" in t.dataset) close(); else if ("clear" in t.dataset) { el.input.value = ""; site = ""; render(); el.input.focus(); } else if ("word" in t.dataset) { el.input.value = t.dataset.word; limit = 24; site = ""; render(); el.body.scrollTop = 0; remember(); }
+      if ("go" in t.dataset) go(); else if ("close" in t.dataset) close(); else if ("clear" in t.dataset) { el.input.value = ""; site = ""; render(); el.input.focus(); } else if ("word" in t.dataset) { el.input.value = t.dataset.word; limit = 24; site = ""; render(); el.body.scrollTop = 0; remember(); }
       else if ("site" in t.dataset) { site = t.dataset.site; limit = 24; render(); el.body.scrollTop = 0; el.tabs.querySelector(`[data-site="${site}"]`)?.focus(); } else if ("more" in t.dataset) { const n = limit; limit += 40; render(); el.body.querySelectorAll(".row")[n]?.focus(); } else if ("forget" in t.dataset) { store.set([]); render(); el.input.focus(); }
     });
-    root.addEventListener("keydown", (e) => {
-      if (e.isComposing) return; if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); return close(); }
-      const L = [...el.body.querySelectorAll("a")], i = L.indexOf(root.activeElement);
+    host.addEventListener("keydown", (e) => {
+      if (e.isComposing) { e.stopPropagation(); return; } if (e.key === "Escape") { e.preventDefault(); e.stopPropagation(); return close(); }
+      const L = [...el.body.querySelectorAll("a")], now = root.activeElement || document.activeElement, i = L.indexOf(now);
       if (e.key === "ArrowDown" && L.length) { e.preventDefault(); L[Math.min(L.length - 1, i + 1)].focus(); } else if (e.key === "ArrowUp" && L.length) { e.preventDefault(); if (i <= 0) el.input.focus(); else L[i - 1].focus(); }
-      else if (e.key === "Enter" && root.activeElement === el.input && !e.isComposing) { /* 検索の確定は form の submit に任せる */ }
-      else if (e.key === "Tab") { const F = [...root.querySelectorAll("input,button,a")].filter((x) => x.getClientRects().length); const a = root.activeElement; if (e.shiftKey && a === F[0]) { e.preventDefault(); F[F.length - 1].focus(); } else if (!e.shiftKey && a === F[F.length - 1]) { e.preventDefault(); F[0].focus(); } }
+      else if (e.key === "Enter" && now === el.input) { e.preventDefault(); go(); }
+      else if (e.key === "Tab") { const F = [el.input, ...root.querySelectorAll("button,a")].filter((x) => x.getClientRects().length); const a = now; if (e.shiftKey && a === F[0]) { e.preventDefault(); F[F.length - 1].focus(); } else if (!e.shiftKey && a === F[F.length - 1]) { e.preventDefault(); F[0].focus(); } }
       if (e.key !== "Tab") e.stopPropagation();
     });
     document.body.append(host);
   }
   let over = "";
+  // スマホ：キーボードが出ている間は、見えている高さに合わせる（結果がキーボードの下に隠れないように）
+  const V = window.visualViewport;
+  function fit() { if (!host || host.hidden || !V) return; const m = innerWidth <= 700; el.box.style.height = m ? `${Math.round(V.height)}px` : ""; el.box.style.transform = m && V.offsetTop > 1 ? `translateY(${Math.round(V.offsetTop)}px)` : ""; }
+  V?.addEventListener("resize", fit); V?.addEventListener("scroll", fit);
   function open(query) {
     if (!host) build(); from = document.activeElement; host.hidden = false; over = document.documentElement.style.overflow; document.documentElement.style.overflow = "hidden";
-    if (query) el.input.value = query; load(); render(); el.input.focus(); if (!query) el.input.select();
+    if (query) el.input.value = query; load(); render(); el.input.focus(); fit(); setTimeout(fit, 400); if (!query) el.input.select();
     try { window.gtag?.("event", "net_search_open"); } catch { /* 計測できなくても検索は動く */ }
   }
   function close() { if (!host || host.hidden) return; host.hidden = true; document.documentElement.style.overflow = over; from?.focus?.(); }
