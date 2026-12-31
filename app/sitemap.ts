@@ -23,6 +23,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // lastModified は、コンテンツ由来の日付を引けるページにはその日付を付ける。
   // 固定ページには、そのページ自体が最後に変わった日（リポジトリ履歴の実測）を付ける。
   const staticPageDates: Record<string, string> = {
+    "/calendar/": "2027-01-01",
     "/tools/net-income/": "2026-12-05",
     "/tools/": "2026-12-31",
     "/tools/bonus-net/": "2027-01-01",

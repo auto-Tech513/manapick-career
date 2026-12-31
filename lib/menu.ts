@@ -37,6 +37,7 @@ export const menuGroups: MenuGroup[] = [
     key: "find", title: "自分に合う仕事を探す", icon: "find",
     items: [
       { href: "/route/", label: "働き方診断・入口案内", note: "3問で候補を探す・16タイプ診断" },
+      { href: "/calendar/", label: "就活カレンダー", note: "28卒・29卒は、いつから何をする？" },
       { href: "/skills/", label: "スキルから探す" },
       { href: "/employers/", label: "企業の例から探す" },
     ],
