@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/pension-revision-rate-0-9-percent-care-copay-line-budget-fy2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>2027年度の年金は0.9％アップの見込み！ 確定は1月中旬、介護の2割負担は単身240万円からに（予算案）</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/food-consumption-tax-1percent-support-payment-budget-fy2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>飲食料品の消費税1％、2027年4月から2年間の予算案！ 中低所得の働く人へ新しい支援金も盛り込む</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/mhlw-budget-fy2027-wage-support-reskilling/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31</news:publication_date>
+      <news:title>賃上げ支援助成金が1,642億円に、令和8年度当初比392億円アップ！ 厚労省の予算案</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/social-security-awareness-survey-2024/</loc>
     <news:news>
       <news:publication>

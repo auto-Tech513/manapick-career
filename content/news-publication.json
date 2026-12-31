@@ -2685,6 +2685,45 @@
       "verifiedAt": "2026-12-30",
       "reviewEvidence": "git:ae91a66",
       "contentSha256": "96f737731447b9b1302cc61a73372234c32e6bbae86c6ed730d1a868e484abf2"
+    },
+    {
+      "slug": "food-consumption-tax-1percent-support-payment-budget-fy2027",
+      "createdAt": "2026-12-31",
+      "status": "published",
+      "primarySourceId": "mof-budget-fy2027-points-20261231",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2026-12-31",
+      "reviewEvidence": "git:63d7779",
+      "contentSha256": "f99e83f0d02f4504da5d8817d779ac31741a88f45241bd6f4fcb278a4dd4edc0"
+    },
+    {
+      "slug": "mhlw-budget-fy2027-wage-support-reskilling",
+      "createdAt": "2026-12-31",
+      "status": "published",
+      "primarySourceId": "mhlw-budget-fy2027-overview-20261231",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2026-12-31",
+      "reviewEvidence": "git:63d7779",
+      "contentSha256": "4e5677f2a49a9928e3fcaaec491b5eb6396bf5ebef00da4c6a73dcf1991a3fc8"
+    },
+    {
+      "slug": "pension-revision-rate-0-9-percent-care-copay-line-budget-fy2027",
+      "createdAt": "2026-12-31",
+      "status": "published",
+      "primarySourceId": "mof-budget-fy2027-social-security-20261231",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2026-12-31",
+      "reviewEvidence": "git:63d7779",
+      "contentSha256": "ca60600b583045d346fcc8a71c7fbeb8fb34d890fa5799a3db25430558ba70f6"
     }
   ]
 }
