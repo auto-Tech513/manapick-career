@@ -1,3 +1,4 @@
+import { FieldPay } from "@/components/PayMap";
 import type { Metadata } from "next";
 import { ShareKit } from "@/components/ShareKit";
 import { PhraseChildren } from "@/components/PhraseChildren";
@@ -101,6 +102,7 @@ export default async function FieldPage({ params }: { params: Promise<{ key: str
       <h1 className="phrase-breaks"><PhraseText text={`${category.label}の職業一覧`} /></h1>
       <p className="phead-lead phrase-breaks"><PhraseChildren>{leadSentences(data).join("")}</PhraseChildren></p>
       <div className="phead-meta"><span><b>職業名録</b>{all.length}職業</span><span><b>個別ページ</b>{published.length}職業</span>{employerCount ? <span><b>企業例のある職業</b>{employerCount}職業</span> : null}</div></header>
+    <FieldPay label={category.label} items={all.map((item) => ({ catalogId: item.catalogId, name: item.name, published: published.some((p) => p.catalogId === item.catalogId) }))} />
     {published.length ? (
       <section aria-label={`${category.label}の個別ページがある職業`} className="employers-group">
         <div className="sh"><div><p className="sh-k">OCCUPATIONS — 個別ページ</p><h2 className="phrase-breaks"><PhraseText text={`${category.label}の個別ページがある職業`} /><small>{published.length}職業</small></h2></div></div>

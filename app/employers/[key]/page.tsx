@@ -1,3 +1,4 @@
+import { FieldPay } from "@/components/PayMap";
 import type { Metadata } from "next";
 import { ShareKit } from "@/components/ShareKit";
 import { PhraseChildren } from "@/components/PhraseChildren";
@@ -8,7 +9,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { PrOffers } from "@/components/PrOffers";
 import { EmployerList } from "@/components/EmployerList";
 import { TransferCards } from "@/components/TransferCards";
-import { employerCategories, occupationById } from "@/lib/employers";
+import { employerCategories, occupationById, publishedOccupationIds } from "@/lib/employers";
 import { absoluteUrl } from "@/lib/site";
 import { sentencesWithin } from "@/lib/meta-description";
 import "../employers.css";
@@ -54,6 +55,7 @@ export default async function EmployerCategoryPage({ params }: { params: Promise
     <section aria-label={`${category.label}の企業例`} className="employers-group">
       <EmployerList items={category.items} />
     </section>
+    <FieldPay label={category.label} items={category.items.flatMap((item) => { const o = occupationById.get(item.catalogId); return o ? [{ catalogId: item.catalogId, name: o.name, published: publishedOccupationIds.has(item.catalogId) }] : []; })} />
     <p className="employers-note">企業例の確認方法：各組織の公式ページ（採用・職種紹介・業務紹介など）を開き、職種名と業務内容が本文にあることを確認しています。確認日は各職業の解説内に記載しています。</p>
     <nav aria-label="他の分野の企業例" className="employers-siblings">
       <div className="sh"><div><p className="sh-k">FIELDS — 分野</p><h2 className="phrase-breaks"><PhraseText text="他の分野の企業例" /></h2></div></div>
