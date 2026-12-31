@@ -1037,7 +1037,7 @@
     "sourceIds": [
      "mhlw-jobtag-it-consultant"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    },
@@ -1047,7 +1047,7 @@
     "sourceIds": [
      "mhlw-jobtag-it-consultant"
     ],
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "freshnessDays": 90,
     "critical": true
    },
@@ -1079,7 +1079,7 @@
     "claimId": "sharoushi-vs-gyosei-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-sharoushi-faq",
      "mhlw-jobtag-sharoushi"
@@ -1110,7 +1110,7 @@
     "claimId": "sharoushi-vs-gyosei-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-sharoushi-faq",
      "mhlw-jobtag-sharoushi"
@@ -1197,7 +1197,7 @@
     "claimId": "shindanshi-vs-consultant-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-keiei-consultant"
     ],
@@ -1207,7 +1207,7 @@
     "claimId": "shindanshi-vs-consultant-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-keiei-consultant"
     ],
@@ -1217,7 +1217,7 @@
     "claimId": "shindanshi-vs-consultant-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-keiei-consultant"
     ],
@@ -1232,7 +1232,7 @@
     "claimId": "se-covers-full-process",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-se-jutaku"
     ],
@@ -1242,7 +1242,7 @@
     "claimId": "se-requirements-latent-issues",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-se-jutaku"
     ],
@@ -1252,7 +1252,7 @@
     "claimId": "programmer-builds-from-detailed-design",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-programmer"
     ],
@@ -1262,7 +1262,7 @@
     "claimId": "integration-tests-by-se",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-se-jutaku",
      "jobtag-programmer"
@@ -1273,7 +1273,7 @@
     "claimId": "no-license-or-degree-required",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-se-jutaku",
      "jobtag-programmer"
@@ -1305,7 +1305,7 @@
     "claimId": "programmer-to-se-path",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "jobtag-se-jutaku",
      "jobtag-programmer"
@@ -1561,7 +1561,7 @@
     "claimId": "hoiku-kyoin-08",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "egov-certified-kodomoen-act"
     ],
@@ -1762,7 +1762,7 @@
     "claimId": "care-vs-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-home-helper"
     ],
@@ -1809,7 +1809,7 @@
     "claimId": "web-vs-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-web-designer"
     ],
@@ -1819,7 +1819,7 @@
     "claimId": "web-vs-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-graphic-designer"
     ],
@@ -1829,7 +1829,7 @@
     "claimId": "web-vs-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-web-director"
     ],
@@ -1839,7 +1839,7 @@
     "claimId": "web-vs-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-web-director"
     ],
@@ -1849,7 +1849,7 @@
     "claimId": "web-vs-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-web-designer"
     ],
@@ -1859,7 +1859,7 @@
     "claimId": "web-vs-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-graphic-designer"
     ],
@@ -1869,7 +1869,7 @@
     "claimId": "web-vs-07",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-web-director"
     ],
@@ -1972,7 +1972,7 @@
     "claimId": "office-vs-accounting-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-clerk"
     ],
@@ -1982,7 +1982,7 @@
     "claimId": "office-vs-accounting-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-accounting-clerk"
     ],
@@ -1992,7 +1992,7 @@
     "claimId": "office-vs-accounting-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-clerk",
      "mhlw-jobtag-accounting-clerk"
@@ -2003,7 +2003,7 @@
     "claimId": "office-vs-accounting-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-accounting-clerk"
     ],
@@ -2040,7 +2040,7 @@
     "claimId": "affairs-vs-office-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-clerk"
     ],
@@ -2050,7 +2050,7 @@
     "claimId": "affairs-vs-office-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-affairs"
     ],
@@ -2060,7 +2060,7 @@
     "claimId": "affairs-vs-office-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-affairs"
     ],
@@ -2081,7 +2081,7 @@
     "claimId": "affairs-vs-office-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-clerk"
     ],
@@ -2091,7 +2091,7 @@
     "claimId": "affairs-vs-office-06",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-affairs"
     ],
@@ -2217,7 +2217,7 @@
     "claimId": "sales-vs-office-01",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-sales-clerk"
     ],
@@ -2227,7 +2227,7 @@
     "claimId": "sales-vs-office-02",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-general-clerk"
     ],
@@ -2594,7 +2594,7 @@
     "claimId": "visit-04",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-nurse"
     ],
@@ -3264,7 +3264,7 @@
     "claimId": "para-03",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-paramedic"
     ],
@@ -3284,7 +3284,7 @@
     "claimId": "para-05",
     "critical": true,
     "freshnessDays": 90,
-    "lastCheckedAt": "2026-10-29",
+    "lastCheckedAt": "2027-01-01",
     "sourceIds": [
      "mhlw-jobtag-paramedic"
     ],
