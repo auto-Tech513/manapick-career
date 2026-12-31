@@ -2,6 +2,7 @@
 // 正本は Mac の ~/llm-work/ops/kit/zukai（6サイト共通）。色は Zukai.module.css の先頭だけがサイトごとに違う。
 import { Fragment, type ReactNode } from "react";
 import css from "./Zukai.module.css";
+import { CalcCardView } from "./CalcCard";
 import { readable, smartList, type Zukai } from "@/lib/zukai-auto";
 
 type Render = (text: string) => ReactNode;
@@ -37,6 +38,7 @@ function YesNo({ yes, no, yesLabel, noLabel }: { yes: string[]; no: string[]; ye
 
 /** 記事ごとの図解 */
 export default function ZukaiFigure({ z }: { z: Zukai }) {
+  if (z.t === "tool") return <CalcCardView name={z.title} note={z.note} href={z.href} />;
   let body: ReactNode = null;
   if (z.t === "nums") body = <div role="list" className={css.nums} data-n={z.items.length}>{z.items.map((x) => <div role="listitem" key={x.l}><Icon text={x.v + (/%|％/.test(x.v) ? "" : x.l)} /><span className={css.numText}><strong>{x.v}</strong><span>{x.l}</span>{x.d ? <small>{x.d}</small> : null}</span></div>)}</div>;
   else if (z.t === "bars") body = <><Bars items={z.items} max={Math.max(...z.items.map((x) => x.v))} />{z.note ? <p className={css.note}>{z.note}</p> : null}</>;

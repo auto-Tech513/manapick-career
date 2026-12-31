@@ -24,7 +24,7 @@ export function ToolBody({ tool, all, runner, ad, look }: { tool: ToolText; all:
       <ul className={css.gains}>{tool.gains.map(([a, b]) => <li key={a}><b>{a}</b><span>{b}</span></li>)}</ul>
       {runner}
       <section className={css.sec} aria-labelledby="tool-how">
-        <h2 className={css.h2} id="tool-how">{tool.slug === "resignation" ? "出すまでの流れ" : "どうやって決まるの？"}</h2>
+        <h2 className={css.h2} id="tool-how">{{ resignation: "出すまでの流れ", prompt: "使い方", timer: "使い方" }[tool.slug] ?? "どうやって決まるの？"}</h2>
         <ol className={css.steps}>{tool.how.map(([h, p]) => <li key={h}><b>{h}</b><p>{p}</p></li>)}</ol>
         {tool.example ? <p className={css.ex}><b>たとえば　</b>{tool.example}</p> : null}
       </section>

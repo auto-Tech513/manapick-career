@@ -76,6 +76,7 @@ export type Zukai =
   | { t: "line"; title: string; items: { d: string; h: string }[] }
   | { t: "vs"; title: string; cols: { h: string; items: string[] }[] }
   | { t: "yesno"; title: string; yesLabel: string; noLabel: string; yes: string[]; no: string[] }
+  | { t: "tool"; title: string; note: string; href: string }
   | { t: "branch"; title: string; items: { if: string; then: string }[] };
 
 export type ZukaiEntry = { at: number; z: Zukai };

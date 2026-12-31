@@ -1,0 +1,217 @@
+{
+"/guide/reemployment-allowance-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/paid-leave-days-guide/": [
+"有給、次はいつ何日もらえる？",
+"入社した日を入れるだけで分かります",
+"/tools/paid-leave/"
+],
+"/guide/minimum-wage-monthly-pay-check/": [
+"その給料、最低賃金を下回ってない？",
+"月給も時給に直して、47都道府県の額と比べます",
+"/tools/minimum-wage/"
+],
+"/guide/separation-notice-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/overtime-premium-rate-guide/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/guide/hello-work-first-visit-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/fixed-overtime-pay-reading/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/guide/income-106-wall-guide/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/guide/article-36-overtime-cap/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/guide/social-insurance-dependent-guide/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/guide/health-insurance-after-retirement-guide/": [
+"「○日以内」は、いつまで？",
+"日付を入れると、期限の日が出ます",
+"https://politics.manapick.app/tools/deadline/"
+],
+"/guide/unemployment-benefit-period-extension-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/ideco-guide/": [
+"毎月積み立てると、いくらになる？",
+"利回りを変えて、良いときも悪いときも試せます",
+"https://company.manapick.app/tools/compound/"
+],
+"/guide/unpaid-wages-advance-payment-guide/": [
+"支払いが遅れたら、いくら増える？",
+"額と日付で、遅れた分のお金が出ます",
+"https://politics.manapick.app/tools/interest/"
+],
+"/guide/flextime-settlement-period-guide/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/guide/employment-allowance-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/employment-insurance-sickness-benefit-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/social-insurance-premium-deduction-guide/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/guide/childcare-leave-premium-exemption-guide/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/guide/training-allowances-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/resident-tax-guide/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/guide/regular-employment-preparation-allowance-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/health-insurance-burial-benefit-guide/": [
+"「○日以内」は、いつまで？",
+"日付を入れると、期限の日が出ます",
+"https://politics.manapick.app/tools/deadline/"
+],
+"/guide/nisa-guide/": [
+"毎月積み立てると、いくらになる？",
+"利回りを変えて、良いときも悪いときも試せます",
+"https://company.manapick.app/tools/compound/"
+],
+"/guide/seasonal-worker-special-lump-sum-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/paid-leave-expiry-carryover-guide/": [
+"有給、次はいつ何日もらえる？",
+"入社した日を入れるだけで分かります",
+"/tools/paid-leave/"
+],
+"/guide/paid-leave-buyout-guide/": [
+"有給、次はいつ何日もらえる？",
+"入社した日を入れるだけで分かります",
+"/tools/paid-leave/"
+],
+"/guide/job-search-activity-record-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/minimum-wage-2026-ranking-guide/": [
+"その給料、最低賃金を下回ってない？",
+"月給も時給に直して、47都道府県の額と比べます",
+"/tools/minimum-wage/"
+],
+"/guide/resume-fair-hiring-interview-guide/": [
+"卒業した年を、すぐ調べる",
+"生まれた日から、入学と卒業の年が西暦と和暦で出ます",
+"/tools/school-years/"
+],
+"/guide/employment-certificate-request-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/guide/unemployment-benefit-part-time-job-report-guide/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/news/social-security-awareness-survey-2024/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/news/tax-reform-outline-fy2027/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/news/working-conditions-survey-2026/": [
+"有給、次はいつ何日もらえる？",
+"入社した日を入れるだけで分かります",
+"/tools/paid-leave/"
+],
+"/news/employment-insurance-reform-report-2026/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/news/working-conditions-survey-2025/": [
+"有給、次はいつ何日もらえる？",
+"入社した日を入れるだけで分かります",
+"/tools/paid-leave/"
+],
+"/news/karoshi-whitepaper-2026/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/news/employment-insurance-october-2026/": [
+"あなたの失業保険はいくら？",
+"月給と年齢を入れると、1日の額・日数・合計が出ます",
+"/tools/unemployment/"
+],
+"/news/working-hours-may-2026/": [
+"残業代、正しくもらえてる？",
+"月給と残業時間から、もらえるはずの額が出ます",
+"/tools/overtime/"
+],
+"/news/social-insurance-part-timers-2026/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+],
+"/news/minimum-wage-2026/": [
+"その給料、最低賃金を下回ってない？",
+"月給も時給に直して、47都道府県の額と比べます",
+"/tools/minimum-wage/"
+],
+"/news/income-tax-threshold-2026/": [
+"手取りはいくら残る？",
+"年収を入れると、引かれる額と手取りが出ます",
+"/tools/net-income/"
+]
+}
