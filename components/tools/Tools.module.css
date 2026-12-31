@@ -25,7 +25,7 @@
 .bars { margin-top: 20px; } .bars h3, .line h3 { margin: 0 0 8px; font-size: 15px; font-weight: 800; line-height: 1.5; }
 .bar { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; margin-bottom: 11px; font-size: 15px; line-height: 1.6; } .bar b { font-variant-numeric: tabular-nums; }
 .bar i { grid-column: 1 / -1; display: block; height: 14px; border: 1.5px solid var(--ink); border-radius: 4px; background: var(--ta); transition: width .28s ease-out; } .bar i[data-tone="2"] { background: #d9402f; } .bar i[data-tone="3"] { background: #6fb1e0; } .bar i[data-tone="4"] { background: #fff; }
-.rows { margin: 18px 0 0; border-top: 1px solid rgb(21 23 29 / .28); } .rows > div { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgb(21 23 29 / .16); font-size: 15px; line-height: 1.6; } .rows dt { margin: 0; font-weight: 500; } .rows dd { margin: 0; font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
+.rows { margin: 18px 0 0; border-top: 1px solid rgb(21 23 29 / .28); } .rows > div { display: flex; justify-content: space-between; gap: 14px; padding: 9px 0; border-bottom: 1px solid rgb(21 23 29 / .16); font-size: 15px; line-height: 1.6; } .rows dt { margin: 0; font-weight: 500; } .rows dd { flex: none; max-width: 62%; margin: 0; font-weight: 800; text-align: right; font-variant-numeric: tabular-nums; }
 .line { margin-top: 20px; } .line ol { margin: 0; padding: 0; list-style: none; } .line li { position: relative; display: grid; grid-template-columns: minmax(7.4em, auto) 1fr; gap: 14px; margin: 0; padding: 0 0 12px 24px; font-size: 15px; line-height: 1.6; }
 .line li::before { content: ""; position: absolute; left: 0; top: 6px; width: 12px; height: 12px; border: 2px solid var(--ink); border-radius: 50%; background: var(--ta); box-sizing: border-box; } .line li:not(:last-child)::after { content: ""; position: absolute; left: 5px; top: 18px; bottom: -6px; width: 2px; background: var(--ink); }
 .warn { margin: 18px 0 0; padding: 12px 16px; border-radius: 10px; background: #fff; font-size: 15px; line-height: 1.7; }
@@ -45,7 +45,7 @@
 }
 @media (max-width: 560px) {
   .gains li { padding: 10px 8px 10px 12px; } .gains li:first-child { padding-left: 2px; } .gains b { font-size: 13px; } .gains span { font-size: 15px; } .lead { font-size: 16px; }
-  .line li { grid-template-columns: 1fr; gap: 0; } .table th, .table td { padding: 9px 10px; font-size: 14px; } .table thead th { font-size: 13px; white-space: normal; min-width: 4.6em; }
+  .line li { grid-template-columns: 1fr; gap: 0; } .table th, .table td { padding: 9px 10px; font-size: 14px; } .table thead th { padding: 9px 8px; font-size: 12px; line-height: 1.4; white-space: normal; word-break: keep-all; text-wrap: balance; min-width: 4.6em; }
 }
 @media (prefers-reduced-motion: reduce) { .bar i { transition: none; } }
 /* 文書を作る道具（退職届・AIへの頼み方） */

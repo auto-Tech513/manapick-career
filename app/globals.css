@@ -4161,3 +4161,6 @@ input, select, textarea { min-width: 0; max-width: 100%; }
    以前は既存の枠が配信待ちの間 112px の空の枠を取り、12秒で自社案内に替えていた。広告そのものは隠さない */
 .ad-shell.is-pending { min-height: 0; margin: 0; border: 0; background: none; }
 .ad-shell.is-pending .ad-slot { min-height: 0; margin-top: 0; }
+
+/* 2027-01-01 スマホの折れ・はみ出しを直す */
+@media (max-width: 640px) { .career-share-actions a, .career-share-actions button { gap: 4px; padding-inline: 6px; } .career-share-actions span { white-space: nowrap; } }
