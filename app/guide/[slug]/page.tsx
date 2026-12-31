@@ -16,12 +16,12 @@ import { relatedGuidesFor } from "@/lib/related-selection";
 import { qualificationBundleForSlug } from "@/lib/qualification-bundles";
 import searchTitles from "@/content/guide-search-titles.json"; // 検索結果に出す題名。実際に検索される言葉で書く（画面の見出しはそのまま。2026-12-31）
 import sourceRegistry from "@/content/source-registry.json";
-import { absoluteUrl, articleOgUrl, metaDescription } from "@/lib/site";
+import { absoluteUrl, articleOgUrl, metaDescription, seoTitle } from "@/lib/site";
 import "@/components/article-cover.css";
 
 export const dynamicParams = false;
 export function generateStaticParams() { return guides.map((guide) => ({ slug: guide.slug })); }
-export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const { slug } = await params; const guide = guideBySlug(slug); if (!guide) return {}; const description = metaDescription(`${guide.summary}${guide.answer}${guide.sections[0]?.paragraphs[0] ?? ""}${guide.sections[1]?.paragraphs[0] ?? ""}${guide.sections[2]?.paragraphs[0] ?? ""}`); const image = articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`); const searchTitle = (searchTitles as Record<string, string>)[slug] ?? guide.title; return { title: searchTitle, description: description, alternates: { canonical: `/guide/${slug}/`, types: { "application/rss+xml": "/feed.xml" } }, openGraph: { title: guide.title, description: description, type: "article", url: absoluteUrl(`/guide/${slug}/`), publishedTime: guide.publishedAt, modifiedTime: guide.checkedAt, images: [{ url: image, width: 1200, height: 675, alt: guide.title }] }, twitter: { card: "summary_large_image", title: guide.title, description: description, images: [image] } }; }
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> { const { slug } = await params; const guide = guideBySlug(slug); if (!guide) return {}; const description = metaDescription(`${guide.summary}${guide.answer}${guide.sections[0]?.paragraphs[0] ?? ""}${guide.sections[1]?.paragraphs[0] ?? ""}${guide.sections[2]?.paragraphs[0] ?? ""}`); const image = articleOgUrl("guide", slug, `${guide.title}|${guide.checkedAt}`); const searchTitle = (searchTitles as Record<string, string>)[slug] ?? guide.title; return { title: seoTitle(searchTitle), description: description, alternates: { canonical: `/guide/${slug}/`, types: { "application/rss+xml": "/feed.xml" } }, openGraph: { title: guide.title, description: description, type: "article", url: absoluteUrl(`/guide/${slug}/`), publishedTime: guide.publishedAt, modifiedTime: guide.checkedAt, images: [{ url: image, width: 1200, height: 675, alt: guide.title }] }, twitter: { card: "summary_large_image", title: guide.title, description: description, images: [image] } }; }
 
 export default async function GuidePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;

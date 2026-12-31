@@ -79,3 +79,6 @@ export function metaDescription(text: string, max = 160) {
 export function safeJson(value: unknown) {
   return JSON.stringify(value).replace(/</g, "\\u003c");
 }
+
+/** 検索結果で題名の終わりまで出るように、長い題名にはサイト名を付けない（65字まで） */
+export const seoTitle = (t: string) => (t.length > 47 ? { absolute: t } : t);

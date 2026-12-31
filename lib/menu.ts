@@ -45,6 +45,7 @@ export const menuGroups: MenuGroup[] = [
     key: "money", title: "手取り・お金を調べる", icon: "money",
     items: [
       { href: "/tools/net-income/", label: "手取りシミュレーター", note: "年収から手取りの目安を試算" },
+      { href: "/tools/bonus-net/", label: "ボーナスの手取り計算", note: "額面と前の月の給料から、引かれる額と手取りが出る" },
       { href: "/tools/childcare-leave/", label: "育休手当の計算", note: "月給と育休の長さから、合計と月ごとの額が出る" },
       { href: "/tools/maternity-pay/", label: "出産手当金の計算", note: "予定日から、産休の日にちともらえる額が分かる" },
       { href: "/tools/sick-pay/", label: "傷病手当金の計算", note: "病気で休んだ日数から、もらえる額が出る" },
