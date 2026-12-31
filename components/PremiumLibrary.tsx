@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useCallback, useEffect, useState, useSyncExternalStore, type FormEvent, type ReactNode } from "react";
+import { PremiumReader, readable } from "./premium/PremiumApp";
 import { PREMIUM_API_ORIGIN, parsePaidBody, type PaidBlock, type PremiumProduct } from "@/lib/premium-api";
 
 // 購入者ページの中身（/premium/library/）。ai の components/PremiumLibrary.tsx を career の部品・体裁に合わせて移植。
@@ -298,6 +299,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
       ) : null}
       {phase === "library" && library ? (
         <>
+          {itemSlug ? null : (
           <section aria-label="ログイン中のアカウント">
             <h2>ログイン中</h2>
             <p>
@@ -309,6 +311,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
               </button>
             </p>
           </section>
+          )}
           {itemSlug ? (
             <section aria-labelledby="premium-item-heading">
               <p>
@@ -329,7 +332,7 @@ export default function PremiumLibrary({ products }: { products: PremiumProduct[
                   </p>
                   <h2 id="premium-item-heading">{item.title}</h2>
                   <BodyDownloadButton slug={item.slug} title={item.title} body={item.body} />
-                  <PaidBody blocks={parsePaidBody(item.body)} />
+                  <PremiumReader product={item.product} body={item.body}><PaidBody blocks={parsePaidBody(readable(item.body))} /></PremiumReader>
                 </>
               ) : itemError ? (
                 <p role="alert" id="premium-item-heading">

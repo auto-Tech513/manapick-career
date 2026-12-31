@@ -31,6 +31,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/tools/minimum-wage/": "2026-12-31",
     "/tools/school-years/": "2026-12-31",
     "/tools/resignation/": "2026-12-31",
+    "/premium/": "2026-12-31",
+    "/premium/career-shokumu-keirekisho-kit/": "2026-12-31",
+    "/premium/career-taishoku-nyusha-checklist/": "2026-12-31",
     "/glossary/": "2026-12-06",
     "/points/": "2026-12-19",
     "/faq/": "2026-12-05",
@@ -57,7 +60,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // /shop/ はページに表示している掲載内容の確認日（careerShopPolicy.checkedAt）を使う。
     "/shop/": careerShopPolicy.checkedAt,
   };
-  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/tools/", "/tools/unemployment/", "/tools/overtime/", "/tools/paid-leave/", "/tools/minimum-wage/", "/tools/school-years/", "/tools/resignation/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
+  const fixed = ["/", "/route/", "/compare/", "/ranking/", "/skills/", "/guide/", "/news/", "/research/", "/shop/", "/employers/", "/tools/net-income/", "/tools/", "/tools/unemployment/", "/tools/overtime/", "/tools/paid-leave/", "/tools/minimum-wage/", "/tools/school-years/", "/tools/resignation/", "/premium/", "/premium/career-shokumu-keirekisho-kit/", "/premium/career-taishoku-nyusha-checklist/", "/glossary/", "/points/", "/faq/", "/about-method/", "/operator/", "/privacy/", "/affiliate/", "/disclaimer/", "/tokushoho/", "/contact/", "/business/", "/all/"];
 
   return [
     ...fixed.map((path) => {
