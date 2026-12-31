@@ -1,0 +1,19 @@
+/* 記事の終わりの「おまかせ3本」（6サイト共通。正本は ops/kit/zukai） */
+.wrap.wrap.wrap { --a: #16213a; --on: #ffd800; --soft: #fff6cf; --ink: #16213a; --sub: #4b5366; --line: #d9d6cb; box-sizing: border-box; width: 100%; margin: 28px 0; padding: 18px; border: 0; border-radius: 14px; background: var(--soft); color: var(--ink); word-break: auto-phrase; line-break: strict; }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
+.head > div { flex: 1 1 220px; min-width: 0; }
+.title { font-size: 1.125rem; font-weight: 800; line-height: 1.5; }
+.lead { margin-top: 2px; color: var(--sub); font-size: .9375rem; line-height: 1.6; }
+.wrap .button { flex: none; min-height: 48px; padding: 10px 22px; border: 0; border-radius: 999px; background: var(--a); color: var(--on); font: inherit; font-size: 1rem; font-weight: 800; cursor: pointer; }
+.wrap .button:focus-visible, .cards a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.wrap .button:disabled { opacity: .7; cursor: wait; }
+.cards { display: grid; gap: 10px; margin-top: 16px; }
+.wrap .cards a { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; color: var(--ink); text-decoration: none; animation: draw .32s ease-out both; }
+.wrap .cards a:nth-child(2) { animation-delay: .07s; }
+.wrap .cards a:nth-child(3) { animation-delay: .14s; }
+.wrap .cards a:hover span { text-decoration: underline; text-underline-offset: 4px; }
+.cards small { color: var(--sub); font-size: .8125rem; font-weight: 700; line-height: 1.4; }
+.cards span { font-size: 1rem; font-weight: 700; line-height: 1.6; overflow-wrap: anywhere; }
+@keyframes draw { from { transform: translateY(14px) rotate(-1.2deg); opacity: 0; } }
+@media (min-width: 760px) { .cards { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (prefers-reduced-motion: reduce) { .wrap .cards a { animation: none; } }
