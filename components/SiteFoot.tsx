@@ -85,6 +85,7 @@ export default function SiteFoot({ brand, points }: { brand: ReactNode; points?:
           <p className={s.copy}>{foot.copy}</p>
         </div>
       </div>
+      <script src="/fold.js?v=b570e950" defer />
     </footer>
   );
 }

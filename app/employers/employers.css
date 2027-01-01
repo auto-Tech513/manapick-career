@@ -12,3 +12,8 @@
 .employers-siblings ul { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0; padding: 0; list-style: none; }
 .employers-siblings a { display: inline-flex; align-items: baseline; gap: .45rem; min-height: 44px; align-items: center; padding: .45rem .8rem; border: 1px solid var(--line); border-radius: var(--radius-2); background: var(--surface); color: var(--ink); font-size: .82rem; font-weight: 700; text-decoration: none; }
 .employers-siblings a small { color: var(--muted); font-size: 12px; font-weight: 700; }
+
+/* スマホ：並んだボタンを同じ幅のます目にそろえる（2027-01-02） */
+@media (max-width: 640px) {
+  .employers-siblings ul { display: grid !important; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; } .employers-siblings a { display: flex; align-items: center; justify-content: center; width: 100%; max-width: none; min-width: 0; margin: 0; padding-left: 6px; padding-right: 6px; text-align: center; white-space: normal; line-height: 1.35; } .employers-siblings ul > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
