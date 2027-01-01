@@ -1,3 +1,4 @@
+import { fontFirstCss } from "../lib/font-first";
 import { analyticsBootstrap, measurementId } from "@/lib/analytics-config";
 import NetworkAnalytics from "../components/NetworkAnalytics";
 import PointsTracker from "../components/PointsTracker";
@@ -53,6 +54,6 @@ const graph={"@context":"https://schema.org","@graph":[
   ]}
 ]};
 
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="ja"><head><script id="ga4-queue" dangerouslySetInnerHTML={{__html:analyticsBootstrap(measurementId)}} /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />{/* perf-1205 fonttrim: Cormorant Garamond is not used by any page (only the unused .it class). fetchPriority="auto" is the browser default; React copies it onto its automatic preload of this stylesheet, so Cloudflare Pages no longer turns that preload into a Link header (it copied the raw "&amp;" into the URL). */}<script dangerouslySetInnerHTML={{ __html: loadGoogleFonts }} /><noscript dangerouslySetInnerHTML={{ __html: `<link rel="stylesheet" href="${googleFontsHref.replace(/&/g, "&amp;")}"/>` }} /></head><body>
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="ja"><head><style dangerouslySetInnerHTML={{ __html: fontFirstCss }} /><script id="ga4-queue" dangerouslySetInnerHTML={{__html:analyticsBootstrap(measurementId)}} /><link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />{/* perf-1205 fonttrim: Cormorant Garamond is not used by any page (only the unused .it class). fetchPriority="auto" is the browser default; React copies it onto its automatic preload of this stylesheet, so Cloudflare Pages no longer turns that preload into a Link header (it copied the raw "&amp;" into the URL). */}<script dangerouslySetInnerHTML={{ __html: loadGoogleFonts }} /><noscript dangerouslySetInnerHTML={{ __html: `<link rel="stylesheet" href="${googleFontsHref.replace(/&/g, "&amp;")}"/>` }} /></head><body>
   <JsonLd data={graph}/><Analytics/>{/* AdSense 自動広告は通常のページすべてで読み込む（オーナー決定 2026-11-18 22:32。他の manapick と同じ）。404 では読み込まない（components/AdFreeScreen.tsx、オーナー決定 2026-11-26）。手動の広告枠はここでは置かない */}<AdSenseScript/><a className="skip-link" href="#main">本文へ移動</a><NetworkRail/><SiteHeader/><main id="main">{children}</main><BottomNav/>
 <NetworkAnalytics /><AffiliateClickTracker /><PointsTracker /><NetworkFooter /></body></html>}

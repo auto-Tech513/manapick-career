@@ -1472,7 +1472,7 @@ main {
 
 body {
   font-size: 16px;
-  font-feature-settings: "palt" 1;
+  font-feature-settings: "palt" 0;
   text-rendering: optimizeLegibility;
 }
 
