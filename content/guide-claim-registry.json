@@ -15620,5 +15620,170 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "my-number-insurance-card-guide",
+  "claims": [
+   {
+    "claimId": "expiry",
+    "text": "従来の健康保険証は2024年12月2日以降新たに発行されず、有効期限は2025年12月1日で終了している。",
+    "sourceIds": [
+     "mhlw-myna-insurance-top-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "shikaku",
+    "text": "資格確認書は、マイナ保険証を保有していない人全員に、無償で申請によらず交付される。有効期限は5年以内で保険者が設定する。",
+    "sourceIds": [
+     "mhlw-qualification-confirmation-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "steps",
+    "text": "マイナ保険証の利用には、マイナンバーカードの取得、健康保険証利用登録、医療機関・薬局での受付の3ステップが必要である。",
+    "sourceIds": [
+     "mhlw-myna-insurance-top-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "cert-expiry",
+    "text": "マイナンバーカードの電子証明書の有効期限が切れても、切れてから3か月間は健康保険証として利用できる。",
+    "sourceIds": [
+     "mhlw-myna-insurance-top-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "fallback",
+    "text": "マイナ保険証で受付ができなくても、他の方法で資格確認を行うため、適切な自己負担割合で保険診療を受けられる。",
+    "sourceIds": [
+     "mhlw-myna-insurance-top-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "pension-unemployment-benefit-adjustment-guide",
+  "claims": [
+   {
+    "claimId": "no-double",
+    "text": "特別支給の老齢厚生年金などの65歳になるまでの老齢年金と、雇用保険の失業給付は同時には受けられない。",
+    "sourceIds": [
+     "jps-pension-unemployment-adjustment-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "period",
+    "text": "年金は、ハローワークで求職の申込みを行った日の属する月の翌月から、受給期間が経過した日の属する月（または所定給付日数を受け終わった日の属する月）まで全額支給停止される。",
+    "sourceIds": [
+     "jps-pension-unemployment-adjustment-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "regardless",
+    "text": "支給停止は、実際に失業給付を受けたかどうかに関係なく行われ、加給年金額も含めて全額が対象になる。",
+    "sourceIds": [
+     "jps-pension-unemployment-procedure-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "restart",
+    "text": "基本手当を受けていない月分の年金の支払いと、受給期間経過後の年金の支払い開始は、いずれも3か月程度後となる。",
+    "sourceIds": [
+     "jps-pension-unemployment-adjustment-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "filing",
+    "text": "年金を受ける方がハローワークで求職の申込みをしたときは、年金事務所への届出が必要となる場合がある。",
+    "sourceIds": [
+     "jps-pension-unemployment-procedure-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
+ },
+ {
+  "guideSlug": "day-labor-insurance-benefit-guide",
+  "claims": [
+   {
+    "claimId": "techo",
+    "text": "日雇労働被保険者は、ハローワークで雇用保険日雇労働被保険者手帳の交付を受けなければならない。",
+    "sourceIds": [
+     "mhlw-day-labor-leaflet-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "stamps",
+    "text": "失業の日の属する月の前2か月間に、印紙保険料が通算26日分以上納付されていることが、日雇労働求職者給付金の支給の条件である。",
+    "sourceIds": [
+     "mhlw-day-labor-leaflet-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "amount",
+    "text": "日雇労働求職者給付金の日額は、印紙保険料の納付状況により7,500円、6,200円、4,100円の3種類である。",
+    "sourceIds": [
+     "mhlw-day-labor-amount-yoryo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "switch",
+    "text": "31日以上継続して日雇で働いている場合や、2か月続けて18日以上日雇で働いている場合は、一般被保険者となる場合がある。",
+    "sourceIds": [
+     "mhlw-day-labor-leaflet-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "office",
+    "text": "日雇派遣労働者の職業相談と日雇労働求職者給付金の支給手続きは、原則として指定安定所で行われる。",
+    "sourceIds": [
+     "mhlw-day-labor-dispatch-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": false
+   }
+  ]
  }
 ]
