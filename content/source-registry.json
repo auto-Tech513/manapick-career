@@ -12176,5 +12176,233 @@
   ],
   "updateFrequency": "365d",
   "notes": "厚生労働省掲載のPDF（全22頁）の調査概要、利用上の注意、主な用語の定義、第3表、第10表を2027年1月1日に確認。令和8年調査の速報（2026年12月25日公表）には新規学卒者の賃金は含まれず、概況は今後公表とされている。"
+ },
+ {
+  "sourceId": "mhlw-elderly-abuse-fy2025-result-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/12300000/001786047.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "令和7年度に養介護施設従事者等による高齢者虐待と判断された件数は1,432件で、前年度1,220件から212件（17.4％）増加した",
+   "養介護施設従事者等による虐待の相談・通報件数は4,178件で、前年度から545件（15.0％）増加した",
+   "被虐待高齢者は2,484人で、身体的虐待が52.0％、身体拘束ありが22.3％だった",
+   "発生要因の最多は職員の虐待や権利擁護、身体拘束に関する知識・意識の不足で75.8％だった"
+  ],
+  "updateFrequency": "180d",
+  "notes": "令和7年度調査結果の資料1。全国1,741市町村と47都道府県が調査対象であること、判断件数・相談通報件数・種別・要因・施設種別を本文で確認した。"
+ },
+ {
+  "sourceId": "mhlw-elderly-abuse-fy2025-press-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/12300000/001786046.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "厚生労働省は令和8年12月24日に令和7年度の高齢者虐待対応状況等に関する調査結果を公表した"
+  ],
+  "updateFrequency": "180d",
+  "notes": "令和8年12月24日付の報道発表（Press Release）。公表日と公表主体を確認した。"
+ },
+ {
+  "sourceId": "mhlw-elderly-abuse-fy2025-page-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_78135.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "令和7年度の高齢者虐待防止法に基づく対応状況等に関する調査結果の公表ページである"
+  ],
+  "updateFrequency": "180d",
+  "notes": "調査結果の公表ページ。資料1・資料2・関係団体への要請文書へのリンクを確認した。"
+ },
+ {
+  "sourceId": "mhlw-work-interval-council-219-material-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/11201250/001782758.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "勤務間インターバルは労働時間等設定改善法の努力義務とされ、導入企業割合が9.3％にとどまる中、同法上で確保するための措置を講ずることとしてはどうかと示された",
+   "インターバル時間数や確保できなかった場合の対応は、各企業で労使の話合いの上で実態を踏まえて取り組むこととしてはどうかと示された",
+   "原則11時間以上と法律で定めるべきという意見と、一律の義務づけは過剰な規制だという意見が併記された"
+  ],
+  "updateFrequency": "180d",
+  "notes": "第219回労働政策審議会労働条件分科会（令和8年12月21日）の資料No.2-1「労働時間法制の具体的課題に関する検討の論点について」。論点の文面を原文で確認した。"
+ },
+ {
+  "sourceId": "mhlw-working-conditions-survey-2026-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/toukei/itiran/roudou/jikan/syurou/26/dl/gaikyou.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "令和8年就労条件総合調査で勤務間インターバル制度を導入している企業は9.3％、導入を予定又は検討している企業は28.3％、導入予定はなく検討もしていない企業は62.1％だった",
+   "導入企業の1企業平均勤務間隔時間は11時間05分だった",
+   "導入予定はなく検討もしていない理由の最多は、超過勤務の機会が少なく導入する必要性を感じないためで63.4％だった",
+   "調査は常用労働者30人以上の民営企業を対象とし、調査客体数は6,436企業である"
+  ],
+  "updateFrequency": "180d",
+  "notes": "令和8（2026）年就労条件総合調査の概況（令和8年12月18日公表）。第12表・第13表と調査の概要を確認した。"
+ },
+ {
+  "sourceId": "mhlw-work-interval-council-219-page-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_78210.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "第219回労働政策審議会労働条件分科会は令和8年12月21日に開催され、資料が公表されている"
+  ],
+  "updateFrequency": "180d",
+  "notes": "第219回労働条件分科会の資料ページ。開催日と資料No.2-1へのリンクを確認した。"
+ },
+ {
+  "sourceId": "mhlw-labor-violations-list-20261228-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/001785686.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "労働基準関係法令違反に係る公表事案の一覧は令和8年12月28日に掲載され、令和7年12月1日から令和8年11月30日までの公表分を集約したものである",
+   "一覧は各都道府県労働局が公表した際の内容を集約したもので、企業・事業場名称、所在地、公表日、違反法条、事案概要が載っている"
+  ],
+  "updateFrequency": "180d",
+  "notes": "一覧PDFは65ページ。掲載日と対象期間はPDF冒頭で確認した。送検の注記392件は本記事がPDFを数えた値で、公式の総数ではない。"
+ },
+ {
+  "sourceId": "mhlw-labor-violations-page-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/kinkyu/151106.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "厚生労働省のページに労働基準関係法令違反に係る公表事案と、公表事案のホームページ掲載の基準が掲載されている"
+  ],
+  "updateFrequency": "180d",
+  "notes": "過重労働対策のページ。一覧PDFへのリンクと掲載日（2026年12月28日表示）を確認した。"
+ },
+ {
+  "sourceId": "mhlw-myna-insurance-top-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_08277.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "従来の健康保険証は2024年12月2日以降新たに発行されなくなり、有効期限は2025年12月1日で終了している",
+   "マイナ保険証とは健康保険証の利用登録がされたマイナンバーカードのことであり、利用にはカードの取得、利用登録、医療機関での受付の3ステップが必要である",
+   "マイナ保険証で受付ができなくても他の方法で資格確認を行うため、適切な自己負担割合で保険診療を受けられる",
+   "電子証明書の有効期限が切れても、切れてから3か月間は健康保険証として利用できる"
+  ],
+  "updateFrequency": "180d",
+  "notes": "マイナ保険証の案内ページ。本文で有効期限の終了、3ステップ、電子証明書の3か月ルールを確認した。"
+ },
+ {
+  "sourceId": "mhlw-qualification-confirmation-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_45470.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "資格確認書は、マイナ保険証を保有していない人全員に、無償で申請によらず交付される",
+   "資格確認書の有効期限は5年以内で保険者が設定し、様式や発行形態は保険者によって異なる",
+   "配慮が必要で申請により資格確認書が交付された人は、更新時の申請は不要である"
+  ],
+  "updateFrequency": "180d",
+  "notes": "資格確認書の案内ページ。申請によらず交付される対象、申請により交付される対象、有効期限を確認した。"
+ },
+ {
+  "sourceId": "mhlw-myna-insurance-howto-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/newpage_40391.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "マイナンバーカードの健康保険証利用登録は、顔認証付きカードリーダーなどから行うことができる"
+  ],
+  "updateFrequency": "180d",
+  "notes": "利用方法の案内ページ。カードリーダーからの利用登録と受付の方法を確認した。"
+ },
+ {
+  "sourceId": "jps-pension-unemployment-adjustment-20270101",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/jukyu/seido/roureinenkin/koyou-chosei/20140421-03.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "特別支給の老齢厚生年金などの65歳になるまでの老齢年金と雇用保険の失業給付は同時には受けられない",
+   "ハローワークで求職の申込みを行った日の属する月の翌月から、受給期間が経過した日の属する月まで年金が全額支給停止される",
+   "基本手当を受けていない月分の年金の支払いは3か月程度後となり、受給期間経過後の年金の支払い開始も3か月程度後となる"
+  ],
+  "updateFrequency": "180d",
+  "notes": "日本年金機構「年金と雇用保険の失業給付との調整」。停止の期間と支払いの目安を本文で確認した。"
+ },
+ {
+  "sourceId": "jps-pension-unemployment-procedure-20270101",
+  "provider": "日本年金機構",
+  "url": "https://www.nenkin.go.jp/service/jukyu/tetsuduki/rourei/jukyu/20140716.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "年金を受けている方がハローワークで求職の申込みをすると、実際に失業給付を受けたかどうかに関係なく、申込みをした月の翌月から受給が終了するまでの間、加給年金額も含めて年金が全額支給停止される",
+   "年金を受けている方が求職の申込みをしたときは、年金事務所への届出が必要となる場合がある"
+  ],
+  "updateFrequency": "180d",
+  "notes": "日本年金機構「失業給付・高年齢雇用継続給付を受けるとき」。全額停止の範囲（加給年金額を含む）と届出の案内を確認した。"
+ },
+ {
+  "sourceId": "mhlw-day-labor-leaflet-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/bunya/koyou/koyouhoken07/dl/hoken_a.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "日雇労働被保険者はハローワークで雇用保険日雇労働被保険者手帳の交付を受けなければならない",
+   "日雇手帳の印紙が2か月間で26枚以上貼られていれば、翌月において失業した場合に給付金を受けられるようになる",
+   "31日以上継続して日雇で働いている場合や、2か月続けて18日以上日雇で働いている場合は、一般被保険者となる場合がある"
+  ],
+  "updateFrequency": "180d",
+  "notes": "厚生労働省のリーフレット「雇用保険に加入していますか〜日雇労働者の皆様へ〜」。手帳の交付、印紙26枚の目安、一般被保険者への境目を確認した。"
+ },
+ {
+  "sourceId": "mhlw-day-labor-amount-yoryo-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/content/001684308.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "日雇労働求職者給付金の日額は7,500円、6,200円及び4,100円の3種類である"
+  ],
+  "updateFrequency": "180d",
+  "notes": "雇用保険業務取扱要領の日雇給付金の日額の記述（法第48条）を確認した。"
+ },
+ {
+  "sourceId": "mhlw-day-labor-dispatch-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/bunya/koyou/koyouhoken07/index.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "日雇派遣労働者である日雇労働被保険者に対する職業相談及び日雇労働求職者給付金の支給手続等は、原則として指定安定所にて行われる",
+   "日雇労働求職者給付金は、日雇派遣で働く方が失業した場合に支給され、生活の安定を図りつつ常用就職に向けた支援を行うものである"
+  ],
+  "updateFrequency": "180d",
+  "notes": "「日雇派遣労働者の方へ〜日雇労働求職者給付金について〜」。指定安定所での手続きと制度の位置づけを確認した。"
  }
 ]
