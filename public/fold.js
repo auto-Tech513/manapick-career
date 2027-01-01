@@ -10,6 +10,7 @@
     [".license-directory__list", 8], [".feature-grid", 12], [".guide-index-grid", 8], [".category-grid", 6], [".lb-res", 2], [".use-explorer-grid", 3], [".resource-card-grid", 3],
     [".jobs", 10], [".catalog-grid", 8], [".job-grid", 4], [".article-grid", 12],
     [".news-explorer", 12], [".news-group__list", 8], [".column-feed .grid", 8], [".glossary-grid", 8], [".cat-groups", 5], [".grid--three", 4], [".grid--two", 4],
+    [".compare-index-table.is-major > tbody", 6], [".compare-index-table > tbody", 3],
     [".nboard__rows", 16], [".idx-list", 16], [".trows", 16],
     ['nav[class*="_wrap"] > ul[class*="_list"]', 8], ['nav[class*="PopularPages_"] > ul', 8], ['ul[class*="_any"]', 14], ['section[class*="_sec"] > ul[class*="_list"]', 10]
   ];

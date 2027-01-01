@@ -100,7 +100,7 @@
       + (!all.length && !wait ? `<div class="none"><b>「${esc(q)}」は見つかりませんでした</b><p>言葉を短くするか、2つに分けて試してください。例：「宅建の合格率」→「宅建 合格率」</p><div class="chips">${meta.try.map((w) => `<button type="button" data-word="${esc(w)}">${esc(w)}</button>`).join("")}</div></div>` : "");
     el.status.textContent = wait ? "ほかのサイトも調べています" : bad.length ? `${bad.map((id) => SITES[id][0]).join("・")}の一覧を読み込めませんでした` : `${all.length.toLocaleString()}件`;
   }
-  const CSS = `:host{all:initial}*{box-sizing:border-box}[hidden]{display:none!important}
+  const CSS = `:host{all:initial}:host([hidden]){display:none!important}*{box-sizing:border-box}[hidden]{display:none!important}
 .back{position:fixed;inset:0;z-index:2147483000;background:rgb(12 13 18/.62);font-family:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;color:#17181d;font-size:16px;line-height:1.6;line-break:strict;-webkit-text-size-adjust:100%}
 .box{display:flex;flex-direction:column;width:min(760px,100%);height:min(780px,calc(100dvh - 72px));margin:36px auto;background:#fff;border-radius:16px;overflow:hidden}
 .top{flex:none;display:flex;align-items:center;gap:8px;padding:12px;background:#121218;color:#fff}
@@ -119,7 +119,7 @@ mark{background:linear-gradient(transparent 58%,#ffe27a 58%);color:inherit}
 .row:hover b,.links a:hover{text-decoration:underline;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid #1b57e0;outline-offset:2px;border-radius:8px}
 .more{display:block;width:100%;min-height:52px;margin-top:16px;border:2px solid #121218;border-radius:12px;background:#fff;font-size:16px;font-weight:800}.note{margin:14px 0 4px;font-size:15px}.part{margin:26px 0 6px;font-weight:800}.none{padding:26px 0}.none b{font-size:17px}.none p{margin:6px 0 16px;font-size:15px}
 .foot{flex:none;display:flex;justify-content:space-between;gap:12px;padding:9px 16px;border-top:1px solid #e3e3e8;font-size:13.5px;color:#4d4f59}
-@media(max-width:700px){.box{height:100dvh;margin:0;border-radius:0}.top{padding:10px;padding-top:max(10px,env(safe-area-inset-top))}.foot span:last-child{display:none}}`;
+@media(max-width:700px){.back{background:#fff}.box{width:100%;height:100%;margin:0;border-radius:0}.top{padding:10px;padding-top:max(10px,env(safe-area-inset-top))}.foot span:last-child{display:none}}`;
   function build() {
     host = document.createElement("div"); host.id = "net-search"; host.hidden = true; root = host.attachShadow({ mode: "open" });
     root.innerHTML = `<style>${CSS}</style><div class="back"><div class="box" role="dialog" aria-modal="true" aria-label="8サイトをまとめて検索"><div class="top" role="search"><div class="field"><slot name="q"></slot><button type="button" class="x" data-clear hidden>消す</button><button type="button" class="go" data-go aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button></div><button type="button" class="x" data-close>閉じる</button></div><div class="tabs" role="group" aria-label="サイトでしぼる" hidden></div><div class="body"></div><div class="foot"><span role="status"></span><span>↑↓で選ぶ　Enterで開く　Escで閉じる</span></div></div></div>`;
@@ -154,7 +154,7 @@ mark{background:linear-gradient(transparent 58%,#ffe27a 58%);color:inherit}
   let over = "";
   // スマホ：キーボードが出ている間は、見えている高さに合わせる（結果がキーボードの下に隠れないように）
   const V = window.visualViewport;
-  function fit() { if (!host || host.hidden || !V) return; const m = innerWidth <= 700; el.box.style.height = m ? `${Math.round(V.height)}px` : ""; el.box.style.transform = m && V.offsetTop > 1 ? `translateY(${Math.round(V.offsetTop)}px)` : ""; }
+  function fit() { if (!host || host.hidden || !V) return; const m = innerWidth <= 700; el.box.style.height = m && V.height < innerHeight - 90 ? `${Math.round(V.height)}px` : ""; el.box.style.transform = m && V.offsetTop > 1 ? `translateY(${Math.round(V.offsetTop)}px)` : ""; }
   V?.addEventListener("resize", fit); V?.addEventListener("scroll", fit);
   function open(query) {
     if (!host) build(); from = document.activeElement; host.hidden = false; over = document.documentElement.style.overflow; document.documentElement.style.overflow = "hidden";
