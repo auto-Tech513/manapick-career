@@ -5,14 +5,6 @@ import profiles from "@/content/professional-careers.json";
 import { JobArt, artColor } from "@/components/JobArt";
 import { PhraseText } from "@/components/PhraseTitle";
 
-/** Occupation-page ids for the four profiled occupations (仕事内容/資格/年収 anchors). */
-const occupationIdBySlug: Record<string, string> = {
-  "tax-accountant": "91",
-  lawyer: "88",
-  nurse: "155",
-  "childcare-worker": "130",
-};
-
 /** 平均年収の目安（厚生労働省の賃金統計を、公式の対応表で職業に結んだ値。職業ページと同じもとの数字）。
  *  統計の分類が職業名と違うときは、どの分類の平均かを必ず名前で書く */
 const statByCode = new Map(income.statistics.map((row) => [row.classificationCode, row]));
@@ -20,7 +12,7 @@ const codeByRecord = new Map(income.occupations.map((row) => [row.recordNumber, 
 const incomeOf = (record: string, name: string) => {
   const row = statByCode.get(codeByRecord.get(String(record)) ?? "");
   if (!row) return null;
-  return { text: `${(row.annualizedMeanYen / 10000).toFixed(1).replace(/\.0$/, "")}万円`, label: row.classificationName === name ? "平均年収" : `「${row.classificationName}」の平均年収` };
+  return { text: `${Number((row.annualizedMeanYen / 10000).toFixed(1)).toLocaleString("ja-JP")}万円`, group: row.classificationName === name ? "" : row.classificationName };
 };
 
 /**
@@ -41,7 +33,7 @@ export function ProfessionalEntries() {
       </div>
       <div className="jobs">
         {profiles.items.map((item) => {
-          const occupationId = occupationIdBySlug[item.slug];
+          const pay = incomeOf(item.recordNumber, item.name);
           return (
             <article className="job" key={item.slug}>
               <div className="job-top" style={{ background: artColor(item.slug) }}>
@@ -50,17 +42,16 @@ export function ProfessionalEntries() {
               </div>
               <div className="job-bd">
                 <h3>
-                  <Link href={`/career/${item.slug}/`}>{item.name.split(/(?=ソーシャル)/).map((part) => <span className="job-nm" key={part}>{part}</span>)}</Link>
+                  <Link href={`/career/${item.slug}/`}>{item.name.split(/(?=ソーシャル|ワーカー|（|管理技術者|設計技術者|損害保険)/).map((part) => <span className="job-nm" key={part}>{part}</span>)}</Link>
                 </h3>
-                {(() => { const pay = incomeOf(item.recordNumber, item.name); return pay ? <div className="job-inc"><span>{pay.label.replace("平均年収", "")}<i>平均年収</i></span><b>{pay.text}</b></div> : null; })()}
+                <div className="job-inc"><span>平均年収</span><b>{pay ? pay.text : "公的統計なし"}</b></div>
+                <small className="job-src">{pay?.group ? `統計の分類「${pay.group}」の平均` : ""}</small>
                 <p>{item.summary.slice(0, item.summary.indexOf("。") + 1)}</p>
-                {occupationId ? (
-                  <div className="job-lk">
-                    <Link href={`/occupation/${occupationId}/#work`}>仕事内容</Link>
-                    <Link href={`/occupation/${occupationId}/#qualifications`}>資格</Link>
-                    <Link href={`/occupation/${occupationId}/#income`}>年収</Link>
-                  </div>
-                ) : null}
+                <div className="job-lk">
+                  <Link href={`/career/${item.slug}/#work`} aria-label={`${item.name}の仕事内容`}>仕事内容</Link>
+                  <Link href={`/career/${item.slug}/#qualifications`} aria-label={`${item.name}の資格`}>資格</Link>
+                  <Link href={`/career/${item.slug}/#income`} aria-label={`${item.name}の年収`}>年収</Link>
+                </div>
               </div>
             </article>
           );

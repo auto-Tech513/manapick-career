@@ -191,3 +191,26 @@
 @media (prefers-reduced-motion: reduce) { .job, .job:hover { transform: none; transition: none; } .job:hover .job-top > svg { animation: none; } }
 .job-nm { display: inline-block; }
 .job-inc i { display: inline-block; font-style: normal; }
+
+/* 段をそろえる（2027-01-01）。隣のカードと、職業名・平均年収・統計の分類・リンクの高さが必ず同じ位置に来る */
+.jobs { row-gap: 0; }
+.job { display: grid; grid-row: span 6; grid-template-rows: subgrid; margin-bottom: 16px; }
+.job-bd { display: grid; grid-row: span 5; grid-template-rows: subgrid; }
+.job-bd h3 { align-self: end; }
+.job-inc { display: block; margin: 0; line-height: 1.4; }
+.job-inc span { display: block; }
+.job-inc b { display: block; font-size: 24px; line-height: 1.35; letter-spacing: -.01em; white-space: nowrap; }
+.job-nm { word-break: keep-all; }
+.job-src { display: block; word-break: normal; text-wrap: pretty; margin: 2px 0 10px; color: #4a5468; font-size: 12px; line-height: 1.55; }
+.job-bd { padding-bottom: 0; } .job-lk { align-self: end; grid-template-columns: 1.7fr 1fr 1fr; margin: 0 -18px; }
+.job-lk a { white-space: nowrap; }
+.job-lk a:hover, .job-lk a:focus-visible { background: var(--yp); }
+@media (max-width: 640px) {
+  .job { margin-bottom: 10px; }
+  .job-bd { padding: 8px 13px 0; }
+  .job-inc b { font-size: 21px; }
+  .job-lk { grid-template-columns: 1.7fr 1fr 1fr; margin: 0 -13px; }
+  .job-lk a { padding: 0; border-top: 0; }
+  .job-lk a + a { border-left: 1px dashed #c9c2b0 !important; }
+}
+@supports not (grid-template-rows: subgrid) { .job, .job-bd { display: flex; flex-direction: column; } .job-src { min-height: 3.1em; } .job-lk { margin-top: auto; } }
