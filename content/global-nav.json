@@ -1,0 +1,314 @@
+{
+ "site": "ca",
+ "nav": [
+  {
+   "label": "職業を探す",
+   "href": "/all/",
+   "match": [
+    "/all/",
+    "/occupation/",
+    "/career/",
+    "/category/",
+    "/fields/",
+    "/skills/",
+    "/route/"
+   ],
+   "lead": "556の仕事から、次の候補を",
+   "all": "職業一覧を見る",
+   "groups": [
+    {
+     "title": "分野",
+     "items": [
+      {
+       "href": "/fields/office/",
+       "label": "事務"
+      },
+      {
+       "href": "/fields/sales/",
+       "label": "販売・営業"
+      },
+      {
+       "href": "/fields/medical-health/",
+       "label": "医療・看護"
+      },
+      {
+       "href": "/fields/welfare-care/",
+       "label": "福祉・介護"
+      },
+      {
+       "href": "/fields/education-childcare/",
+       "label": "保育・教育"
+      },
+      {
+       "href": "/fields/research-engineering/",
+       "label": "研究・技術"
+      },
+      {
+       "href": "/fields/construction/",
+       "label": "建設・電気工事"
+      },
+      {
+       "href": "/fields/manufacturing/",
+       "label": "製造・修理"
+      },
+      {
+       "href": "/fields/transport/",
+       "label": "配送・運転"
+      },
+      {
+       "href": "/fields/professional-creative/",
+       "label": "法務・文化芸術"
+      },
+      {
+       "href": "/fields/service/",
+       "label": "サービス"
+      },
+      {
+       "href": "/fields/management/",
+       "label": "管理"
+      }
+     ]
+    },
+    {
+     "title": "探し方を変える",
+     "items": [
+      {
+       "href": "/route/",
+       "label": "働き方診断",
+       "note": "3問で候補を探す・16タイプ診断"
+      },
+      {
+       "href": "/skills/",
+       "label": "スキルから探す",
+       "note": "できることから仕事を見る"
+      },
+      {
+       "href": "/compare/",
+       "label": "職業を比べる",
+       "note": "3つまで並べて比べる"
+      },
+      {
+       "href": "/ranking/",
+       "label": "ランキング",
+       "note": "よく見られている仕事"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "計算する",
+   "href": "/tools/",
+   "match": [
+    "/tools/"
+   ],
+   "lead": "手取りも、手当も、すぐ出る",
+   "all": "計算の一覧",
+   "groups": [
+    {
+     "title": "給料",
+     "items": [
+      {
+       "href": "/tools/net-income/",
+       "label": "手取り"
+      },
+      {
+       "href": "/tools/bonus-net/",
+       "label": "ボーナスの手取り"
+      },
+      {
+       "href": "/tools/overtime/",
+       "label": "残業代"
+      },
+      {
+       "href": "/tools/minimum-wage/",
+       "label": "最低賃金チェック"
+      },
+      {
+       "href": "/tools/solo-work/",
+       "label": "ひとり仕事の時給"
+      },
+      {
+       "href": "/tools/retirement-pay/",
+       "label": "退職金の手取り"
+      }
+     ]
+    },
+    {
+     "title": "もらえるお金",
+     "items": [
+      {
+       "href": "/tools/unemployment/",
+       "label": "失業保険"
+      },
+      {
+       "href": "/tools/childcare-leave/",
+       "label": "育休手当"
+      },
+      {
+       "href": "/tools/maternity-pay/",
+       "label": "出産手当金"
+      },
+      {
+       "href": "/tools/sick-pay/",
+       "label": "傷病手当金"
+      },
+      {
+       "href": "/tools/paid-leave/",
+       "label": "有給の日数"
+      }
+     ]
+    },
+    {
+     "title": "書類",
+     "items": [
+      {
+       "href": "/tools/resignation/",
+       "label": "退職届・退職願の作成",
+       "note": "名前と日付を入れて、印刷する"
+      },
+      {
+       "href": "/tools/school-years/",
+       "label": "入学・卒業年の計算",
+       "note": "履歴書の年をまちがえない"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "企業の例",
+   "href": "/employers/",
+   "match": [
+    "/employers/"
+   ],
+   "lead": "その仕事、どこで働ける？",
+   "all": "企業の例を見る",
+   "groups": [
+    {
+     "title": "働く場所を知る",
+     "items": [
+      {
+       "href": "/employers/",
+       "label": "企業例のある職業",
+       "note": "企業・法人・公的機関の例"
+      },
+      {
+       "href": "/calendar/",
+       "label": "就活カレンダー",
+       "note": "28卒・29卒は、いつから何をする？"
+      },
+      {
+       "href": "https://company.manapick.app/ranking/starting-salary/",
+       "label": "初任給ランキング",
+       "note": "manapick company で見る"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ガイド",
+   "href": "/guide/",
+   "match": [
+    "/guide/",
+    "/glossary/",
+    "/faq/",
+    "/research/"
+   ],
+   "lead": "迷いを、手順に変える",
+   "all": "ガイド一覧",
+   "groups": [
+    {
+     "title": "読む・調べる",
+     "items": [
+      {
+       "href": "/guide/",
+       "label": "職業ガイド",
+       "note": "仕事の違いと、手続きの進め方"
+      },
+      {
+       "href": "/glossary/",
+       "label": "キャリア用語集",
+       "note": "賃金と雇用制度の言葉"
+      },
+      {
+       "href": "/research/",
+       "label": "賃金・雇用の資料の読み方",
+       "note": "数字が示すことを確かめる"
+      },
+      {
+       "href": "/faq/",
+       "label": "よくある質問",
+       "note": "使い方と、数字の見方"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "ニュース",
+   "href": "/news/",
+   "match": [
+    "/news/"
+   ],
+   "lead": "働く人の数字が、動いた日",
+   "all": "キャリアニュース",
+   "groups": [
+    {
+     "title": "新しい動き",
+     "items": [
+      {
+       "href": "/news/",
+       "label": "キャリアニュース",
+       "note": "賃金・採用・制度の発表"
+      },
+      {
+       "href": "/news/employment-whitepaper-2026/",
+       "label": "就職白書2026",
+       "note": "学生と企業の声を数字で"
+      },
+      {
+       "href": "/tools/minimum-wage/",
+       "label": "最低賃金",
+       "note": "都道府県の額と比べる"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "label": "商店",
+   "href": "/shop/",
+   "match": [
+    "/shop/",
+    "/premium/",
+    "/points/"
+   ],
+   "lead": "仕事の準備に、使う本と道具",
+   "all": "manapi商店へ",
+   "groups": [
+    {
+     "title": "買う・ためる",
+     "items": [
+      {
+       "href": "/shop/",
+       "label": "manapi商店",
+       "note": "面接・仕事の準備の道具"
+      },
+      {
+       "href": "/premium/",
+       "label": "プレミアム",
+       "note": "書き込んで使う仕事の教材"
+      },
+      {
+       "href": "/points/",
+       "label": "ポイント",
+       "note": "読むとたまる。特典と交換"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

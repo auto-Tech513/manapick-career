@@ -1,0 +1,51 @@
+/* フッター。色と角の丸みだけをサイトごとに変える。元：~/llm-work/ops/kit/globalnav/ */
+.foot { --ac: #1f3a8a; --on: #fff; --rule: rgba(255, 255, 255, .34); --r: 14px; background: #111319; color: #e9ebf0; font-size: 15.5px; line-height: 1.6; text-align: left; }
+.site_ai { --ac: #c4281b; --r: 18px; }
+.site_li { --ac: #14703a; --r: 6px; }
+.site_ca { --ac: #ffd700; --on: #14213d; --rule: rgba(20, 33, 61, .3); }
+.site_co { --ac: #a9144f; --r: 12px; }
+.site_po { --ac: #5b21b6; --r: 12px; }
+.foot h2, .foot h3, .foot p, .foot ul { margin: 0; padding: 0; } .foot ul { list-style: none; } .foot li { margin: 0; } .foot li::before, .foot li::marker { content: none; }
+.foot a { color: inherit; text-decoration: none; } .foot a:hover { text-decoration: underline; text-underline-offset: 4px; } .foot a:focus-visible, .foot button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; border-radius: 4px; }
+.in { box-sizing: border-box; width: min(1180px, 100%); margin: 0 auto; padding: 0 24px; }
+
+/* 1. 探し直す */
+.find { background: var(--ac); color: var(--on); } .find a:focus-visible, .find button:focus-visible { outline-color: var(--on); }
+.find .in { display: grid; grid-template-columns: minmax(280px, 5fr) 7fr; gap: 24px 56px; padding-top: 40px; padding-bottom: 40px; }
+.ask { min-width: 0; } .foot .ask h2 { margin: 0 0 16px; color: inherit; font-size: clamp(24px, 2.6vw, 32px); font-weight: 800; line-height: 1.4; word-break: auto-phrase; }
+.foot .box { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 0 20px; border: 2px solid var(--on); border-radius: var(--r); background: #fff; color: #14171f; font: inherit; font-size: 17px; font-weight: 700; text-align: left; cursor: pointer; } .box svg { flex: none; width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; } .foot .box:hover { background: #f3f4f7; }
+.pop { min-width: 0; } .foot .pop h3 { margin: 0 0 4px; color: inherit; font-size: 15px; font-weight: 700; line-height: 1.6; }
+.pop ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; } .pop li { border-bottom: 1px solid var(--rule); } .pop a { display: flex; align-items: center; min-height: 48px; padding: 6px 0; font-size: 16px; font-weight: 700; line-height: 1.5; }
+
+/* 2. サイトの案内 */
+.guide { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 32px 56px; padding: 44px 0 36px; }
+.foot .brand p { margin-top: 12px; color: #c3c8d3; font-size: 15px; line-height: 1.75; word-break: auto-phrase; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px 32px; }
+.foot .cols h3, .foot .net h3 { margin: 0 0 8px; color: #fff; font-family: inherit; font-size: 16px; font-weight: 800; letter-spacing: 0; line-height: 1.5; }
+.cols h3 button { display: none; }
+.cols a { display: block; padding: 6px 0; color: #dfe2e9; font-size: 15.5px; font-weight: 500; line-height: 1.55; }
+
+/* 3. 7サイト */
+.net { padding: 28px 0 32px; border-top: 1px solid rgba(255, 255, 255, .18); }
+.net ul { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; }
+.net li > * { position: relative; display: grid; align-content: start; gap: 1px; height: 100%; padding: 13px 12px 12px; box-sizing: border-box; border-radius: calc(var(--r) * .7); background: #1c1f28; } .foot .net a:hover { background: #2a2e3a; text-decoration: none; }
+.net i { width: 26px; height: 5px; margin-bottom: 7px; border-radius: 3px; background: var(--c); } .net b { color: #fff; font-size: 15px; font-weight: 700; line-height: 1.4; } .net small { color: #c3c8d3; font-size: 13.5px; line-height: 1.5; }
+.net .here { background: none; box-shadow: inset 0 0 0 2px var(--c); }
+
+/* 4. お知らせ・規約 */
+.end { padding: 24px 0 40px; border-top: 1px solid rgba(255, 255, 255, .18); } .foot .end > p { max-width: 62em; margin: 0 0 8px; color: #c3c8d3; font-size: 14px; line-height: 1.75; } .end p b { color: #e9ebf0; }
+.foot .sns, .foot .legal { display: flex; flex-wrap: wrap; gap: 0 22px; } .foot .sns { margin-top: 14px; } .sns a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; } .legal a { display: inline-flex; align-items: center; min-height: 40px; color: #c3c8d3; font-size: 14px; } .foot .end .copy { margin: 12px 0 0; font-size: 13.5px; }
+
+@media (max-width: 1060px) { .guide { grid-template-columns: 1fr; } .net ul { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 760px) {
+  .in { padding: 0 18px; }
+  .find .in { grid-template-columns: 1fr; gap: 22px; padding-top: 30px; padding-bottom: 26px; } .pop ul { grid-template-columns: 1fr; } .pop li:nth-child(n + 6) { display: none; }
+  .guide { gap: 24px; padding: 30px 0 26px; } .cols { grid-template-columns: 1fr; gap: 0; border-top: 1px solid rgba(255, 255, 255, .18); } .cols section { border-bottom: 1px solid rgba(255, 255, 255, .18); }
+  .foot .cols h3 { margin: 0; } .cols .pc { display: none; }
+  .foot .cols h3 button { display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 54px; padding: 0; border: 0; background: none; color: #fff; font: inherit; font-size: 16px; font-weight: 800; text-align: left; cursor: pointer; }
+  .cols h3 svg { width: 16px; height: 16px; margin-right: 4px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform .16s ease-out; } .cols .isOpen h3 svg { transform: rotate(180deg); }
+  .foot .cols ul { display: none; } .foot .cols .isOpen ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; padding-bottom: 14px; }
+  .cols a { display: flex; align-items: center; min-height: 44px; padding: 2px 0; font-size: 15px; }
+  .net { padding: 24px 0; } .net ul { grid-template-columns: 1fr 1fr; gap: 8px; } .net li:last-child { grid-column: 1 / -1; } .net li > * { display: flex; align-items: center; gap: 9px; min-height: 46px; padding: 6px 12px; } .net i { flex: none; width: 11px; height: 11px; margin: 0; border-radius: 50%; } .net b { font-size: 14.5px; } .net small { display: none; } .net li:last-child small { display: block; }
+  .end { padding-bottom: 118px; }
+}

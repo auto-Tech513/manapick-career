@@ -15,6 +15,7 @@ export const NETWORK_SITE_BY_HOST: Record<string, string> = {
   "career.manapick.app": "career",
   "company.manapick.app": "company",
   "politics.manapick.app": "politics",
+  "saincho.jp": "saincho",
   "saincho-sauna-stamp-rally.pages.dev": "saincho"
 };
 

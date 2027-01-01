@@ -898,3 +898,7 @@ main section[id],main .occ-sec[id]{scroll-margin-top:84px}
 .occ-ill.occ-ill--art { display: grid; place-items: center; border: 2px solid var(--ink); border-radius: 22px; padding: 14px; }
 .occ-ill--art svg { width: min(100%, 280px); height: auto; }
 @media (max-width: 640px) { .occ-ill--art svg { width: 168px; } }
+
+/* 上部メニュー（GlobalNav）と右上の☰（2027-01-01 作り直し） */
+.mp-header-inner > nav { margin-inline: 0 auto; }
+.mp-header-actions .hd-btn:not(.y) { display: none; } /* 手取りの計算は上部メニュー「計算する」の先頭にある */

@@ -4,10 +4,10 @@ import { usePathname } from "next/navigation";
 import NetworkBrand from "./NetworkBrand";
 import { useCallback, useEffect, useRef, useState, type ReactNode } from "react";
 import { Menu, X } from "lucide-react";
-import config from "../content/network-site.json";
 import { currentMenuItem, menuGroups, menuMain, menuShop } from "../lib/menu";
 import { stations, stationHref } from "../lib/stations";
 import { MenuSearch } from "./MenuSearch";
+import GlobalNav from "./GlobalNav";
 import NetMenu from "./NetMenu";
 
 /**
@@ -55,14 +55,12 @@ export default function NetworkHeader({ children }: { children?: ReactNode }) {
     return () => { document.removeEventListener("keydown", onKey); html.style.overflow = previous; document.body.classList.remove("cm-lock"); };
   }, [open, close]);
 
-  const mainNavHrefs = ["/all/", "/employers/", "/compare/", "/guide/", "/research/", "/shop/"];
-  const navItem = (href: string) => config.nav.find((item) => item.href === href);
   const isCurrent = (href: string) => here?.href === href;
   return <>
     <header className="mp-header google-anno-skip"><div className="mp-header-inner">
       <Link href="/" prefetch={false}><NetworkBrand /><span className="sr-only"> トップへ</span></Link>
       {children ? <div className="mp-header-search">{children}</div> : null}
-      <nav className="mp-main-nav" aria-label="主要ナビゲーション">{mainNavHrefs.map((href) => { const item = navItem(href); return item ? <a key={href} href={href} aria-current={isCurrent(href) ? "page" : undefined}>{item.label}</a> : null; })}</nav>
+      <GlobalNav />
       <div className="mp-header-actions"><a className="hd-btn" href="/tools/net-income/">手取りシミュレーター</a><a className="hd-btn y" href="/route/">迷ったら入口案内</a></div>
       <button ref={button} type="button" className={`mp-menu-btn${open ? " on" : ""}`} aria-expanded={open} aria-controls="site-menu" aria-haspopup="dialog" onClick={() => { if (open) close(); else { opener.current = null; setOpen(true); } }}>
         {open ? <X size={20} strokeWidth={2.4} aria-hidden="true" /> : <Menu size={20} strokeWidth={2.4} aria-hidden="true" />}<span>メニュー</span>
