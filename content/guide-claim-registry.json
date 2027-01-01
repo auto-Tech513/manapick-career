@@ -15930,5 +15930,62 @@
     "critical": false
    }
   ]
+ },
+ {
+  "guideSlug": "resignation-letter-difference-guide",
+  "claims": [
+   {
+    "claimId": "negai",
+    "text": "退職願は合意退職の申込みで、使用者の承諾があって退職の効力が発生する。",
+    "sourceIds": [
+     "mhlw-startup-taishokunegai-qa-20270101",
+     "mhlw-check-roudou-taishoku-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "todoke",
+    "text": "期間の定めのない雇用は、解約の申入れの日から2週間を経過することによって終了する。",
+    "sourceIds": [
+     "egov-civil-code-employment-termination",
+     "mhlw-startup-taishokunegai-qa-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "withdraw",
+    "text": "合意退職の申込みは承諾があるまで、辞職の意思表示は使用者に到達するまで撤回できる。",
+    "sourceIds": [
+     "mhlw-startup-taishokunegai-qa-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   },
+   {
+    "claimId": "paper",
+    "text": "退職の意思表示は口頭で足りるとされるが、書面で手続きする方が望ましい。",
+    "sourceIds": [
+     "tokyo-pocket-roudouhou-9-2026"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": false
+   },
+   {
+    "claimId": "fixed",
+    "text": "有期労働契約の途中で退職することは基本的に契約違反となる。",
+    "sourceIds": [
+     "tokyo-pocket-roudouhou-9-2026"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 180,
+    "critical": true
+   }
+  ]
  }
 ]
