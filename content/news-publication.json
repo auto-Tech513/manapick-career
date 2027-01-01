@@ -2735,7 +2735,7 @@
       "reviewedAt": "2027-01-01",
       "reviewedBy": "manapick編集部（AIが公式資料と照合）",
       "verifiedAt": "2027-01-01",
-      "reviewEvidence": "git:PLACEHOLDER",
+      "reviewEvidence": "git:e135b24",
       "contentSha256": "f753f250dc62d5a23fe617903daabbde1ad4216321f9b7df0dfe1d4cfb0d0e89"
     },
     {
@@ -2748,7 +2748,7 @@
       "reviewedAt": "2027-01-01",
       "reviewedBy": "manapick編集部（AIが公式資料と照合）",
       "verifiedAt": "2027-01-01",
-      "reviewEvidence": "git:PLACEHOLDER",
+      "reviewEvidence": "git:e135b24",
       "contentSha256": "46d69c53cffdd6977c4efd37ce6d12a42db21993783f5b84a95e4c394c2790d3"
     },
     {
@@ -2761,7 +2761,7 @@
       "reviewedAt": "2027-01-01",
       "reviewedBy": "manapick編集部（AIが公式資料と照合）",
       "verifiedAt": "2027-01-01",
-      "reviewEvidence": "git:PLACEHOLDER",
+      "reviewEvidence": "git:e135b24",
       "contentSha256": "1b750b7379cd0d51370390a9d33e96f15fd16a5dbddfd797cd52097c342ffe44"
     }
   ]
