@@ -70,6 +70,7 @@ export function GET() {
     `- [manapick license](https://license.manapick.app/): 資格の要件と学習範囲を確認する。`,
     `- [manapick company](https://company.manapick.app/): 企業を物語と数字で読む。`,
     `- [manapick politics](https://politics.manapick.app/): 政治と法律を易しく学ぶ。職業ページから、関係する法律のページ（保険業法など）へリンクしています。`,
+    `- [manapick psych](https://psych.manapick.app/): 有名な心理学の実験や心理効果が、今も正しいかを論文で確かめる。`,
     "",
     "## Optional",
     `- [manapi商店](${absoluteUrl("/shop/")}): 学び直し・面接・仕事準備の道具。PRは編集判断と分離。`,

@@ -6,6 +6,7 @@
 .site_ca { --ac: #ffd700; --on: #14213d; --pale: #fff6cc; --ink: #14213d; --r: 14px; }
 .site_co { --ac: #be185d; --pale: #fbe8f0; --r: 12px; }
 .site_po { --ac: #6d28d9; --pale: #efe8fd; --r: 12px; }
+.site_ps { --ac: #1fb2c8; --on: #0b2226; --pale: #ddf3f6; --ink: #0b2226; --r: 14px; }
 @media (min-width: 1100px) {
   .nav.nav.nav { display: block; flex: 0 0 auto; align-self: stretch; min-width: 0; color: var(--ink); font-size: 15px; line-height: 1.5; }
   .nav ul { margin: 0; padding: 0; list-style: none; }
@@ -24,7 +25,7 @@
   .lead p { margin: 0; color: inherit; font-size: 20px; font-weight: 800; line-height: 1.55; word-break: auto-phrase; }
   .nav .lead a { display: block; padding: 11px 14px; border: 1.5px solid currentColor; border-radius: calc(var(--r) * .7); color: inherit; font-size: 15px; font-weight: 800; line-height: 1.45; text-align: center; text-decoration: none; }
   .nav .lead a:hover, .nav .lead a:focus-visible { background: var(--on); color: var(--ac); }
-  .site_ca.nav .lead a:hover, .site_ca.nav .lead a:focus-visible { color: #fff; }
+  .site_ca.nav .lead a:hover, .site_ca.nav .lead a:focus-visible, .site_ps.nav .lead a:hover, .site_ps.nav .lead a:focus-visible { color: #fff; }
   .group { min-width: 0; padding: 20px 12px 18px; } .group + .group { border-left: 1px solid rgba(20, 23, 31, .14); }
   .group > b { display: block; margin: 0 0 6px; padding: 0 10px; font-size: 14px; font-weight: 700; color: var(--ink); opacity: .74; }
   .group li { margin: 0; }

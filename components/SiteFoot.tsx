@@ -5,8 +5,8 @@ import popular from "../content/popular-pages.json";
 import s from "./SiteFoot.module.css";
 
 /**
- * フッター（6サイト共通の部品、2027-01-01）。
- * 上から：探し直す（検索と、よく調べられているページ）→ サイトの案内 → 7サイトのつながり → お知らせ・規約。
+ * フッター（7サイト共通の部品、2027-01-01）。
+ * 上から：探し直す（検索と、よく調べられているページ）→ サイトの案内 → 8サイトのつながり → お知らせ・規約。
  * 中身は content/site-foot.json。元の部品：~/llm-work/ops/kit/globalnav/（直すときは元を直して配る）
  */
 type Link = { href: string; label: string; ext?: boolean };
@@ -19,6 +19,7 @@ const SITES = [
   { key: "ca", name: "manapick career", role: "仕事を知る", href: "https://career.manapick.app/", color: "#ffd700" },
   { key: "co", name: "manapick company", role: "企業を読む", href: "https://company.manapick.app/", color: "#ee4f93" },
   { key: "po", name: "manapick politics", role: "政治と法律", href: "https://politics.manapick.app/", color: "#a277f5" },
+  { key: "ps", name: "manapick psych", role: "心を知る", href: "https://psych.manapick.app/", color: "#1fb2c8" },
   { key: "sa", name: "サ印帳", role: "サウナを探す", href: "https://saincho.jp/", color: "#e8806f" }
 ];
 
@@ -45,7 +46,7 @@ export default function SiteFoot({ brand, points }: { brand: ReactNode; points?:
             <h2>ほかに、調べたいことは？</h2>
             <button type="button" className={s.box} data-net-search="">
               <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5" /><path d="m16 16 4.5 4.5" /></svg>
-              <span>7サイトをまとめて検索</span>
+              <span>8サイトをまとめて検索</span>
             </button>
           </div>
           {items.length >= 4 ? (
@@ -67,8 +68,8 @@ export default function SiteFoot({ brand, points }: { brand: ReactNode; points?:
           </nav>
         </div>
 
-        <nav className={s.net} aria-label="manapickの7サイト">
-          <h3>つながっている7サイト</h3>
+        <nav className={s.net} aria-label="manapickの8サイト">
+          <h3>つながっている8サイト</h3>
           <ul>
             {SITES.map((site) => {
               const inner = <><i aria-hidden="true" /><b>{site.name}</b><small>{site.role}</small></>;

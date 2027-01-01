@@ -902,3 +902,8 @@ main section[id],main .occ-sec[id]{scroll-margin-top:84px}
 /* 上部メニュー（GlobalNav）と右上の☰（2027-01-01 作り直し） */
 .mp-header-inner > nav { margin-inline: 0 auto; }
 .mp-header-actions .hd-btn:not(.y) { display: none; } /* 手取りの計算は上部メニュー「計算する」の先頭にある */
+
+/* 姉妹サイトが8つになったので、帯の間隔をつめて1行に収める（2027-01-01） */
+.rail-s.on b { white-space: nowrap; }
+@media (min-width: 761px) and (max-width: 1600px) { .rail { gap: 10px; } .rail-lbl { display: none; } .rail-s { margin-right: 8px; padding-right: 6px; white-space: nowrap; } }
+@media (min-width: 761px) and (max-width: 1239px) { .rail { padding-left: 16px; padding-right: 12px; overflow: hidden; } .rail-s { gap: 5px; margin-right: 3px; padding-right: 5px; } .rail-s.on b { display: none; } }
