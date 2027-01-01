@@ -485,6 +485,132 @@ export const articleFigures: Record<string, ArticleFigures> = {
         "display": "受講中6か月ごと"
       }
     ]
+  },
+  "shukatsu-guideline-29sotsu-2026": {
+    "title": "29卒からの就活日程（28卒まではこう違う）",
+    "items": [
+      {
+        "label": "採用広報活動（29卒から）",
+        "display": "時期を限定しない"
+      },
+      {
+        "label": "採用選考活動（29卒から）",
+        "display": "卒業・修了前年度の3月1日以降"
+      },
+      {
+        "label": "正式な内定（29卒から）",
+        "display": "卒業・修了年度の7月1日以降"
+      },
+      {
+        "label": "採用選考活動（28卒まで）",
+        "display": "卒業・修了年度の6月1日以降"
+      }
+    ]
+  },
+  "standard-remuneration-special-revision-2027": {
+    "title": "特例の条件と時期の数字",
+    "items": [
+      {
+        "label": "標準報酬月額が下がる等級",
+        "display": "2等級以上"
+      },
+      {
+        "label": "その状態が続く見込みの期間",
+        "display": "3か月以上"
+      },
+      {
+        "label": "保険料に反映される時期",
+        "display": "令和9年2月分以降"
+      },
+      {
+        "label": "通常の随時改定より早まる期間",
+        "display": "2か月早く"
+      }
+    ]
+  },
+  "tokyo-consumer-prices-december-2026": {
+    "title": "東京都区部の12月分の主な数字",
+    "items": [
+      {
+        "label": "総合指数（2025年＝100）",
+        "display": "103.9"
+      },
+      {
+        "label": "総合の前年同月比",
+        "display": "3.1％"
+      },
+      {
+        "label": "11月の総合の前年同月比",
+        "display": "2.8％"
+      },
+      {
+        "label": "総合の前月比（季節調整値）",
+        "display": "0.2％"
+      }
+    ]
+  },
+  "retirement-benefit-average-guide": {
+    "title": "退職金の主な数字",
+    "items": [
+      {
+        "label": "大卒（管理・事務・技術職）の定年退職",
+        "display": "1,896万円"
+      },
+      {
+        "label": "大卒（管理・事務・技術職）の自己都合",
+        "display": "1,441万円"
+      },
+      {
+        "label": "大卒の定年の月収換算",
+        "display": "36.0か月分"
+      },
+      {
+        "label": "退職給付の制度がある会社",
+        "display": "74.9％"
+      }
+    ]
+  },
+  "job-change-wage-change-by-age-guide": {
+    "title": "転職した人の賃金の変わり方（2025年1年間）",
+    "items": [
+      {
+        "label": "前職より賃金が増えた人",
+        "display": "40.8％"
+      },
+      {
+        "label": "変わらない人",
+        "display": "25.5％"
+      },
+      {
+        "label": "減った人",
+        "display": "31.0％"
+      },
+      {
+        "label": "増えた人が減った人を上回る差",
+        "display": "9.8ポイント"
+      }
+    ]
+  },
+  "starting-salary-by-education-guide": {
+    "title": "新規学卒者の賃金（男女計、2025年6月分）",
+    "items": [
+      {
+        "label": "高校卒",
+        "display": "20万7,300円"
+      },
+      {
+        "label": "大学卒",
+        "display": "26万2,300円"
+      },
+      {
+        "label": "大学院卒",
+        "display": "29万9,000円"
+      },
+      {
+        "label": "大学卒の前年からの伸び",
+        "display": "5.6％"
+      }
+    ]
   }
 };
 
@@ -1551,6 +1677,40 @@ export const articleItems: Record<string, ArticleItems> = {
       },
       {
         "term": "所定外"
+      }
+    ]
+  },
+  "shukatsu-guideline-29sotsu-2026": {
+    "title": "この記事に出てくる3つの言葉",
+    "items": [
+      {
+        "term": "採用広報活動",
+        "text": "業界情報、企業情報、新卒求人情報などを、学生へ広く一方向で発信する活動です"
+      },
+      {
+        "term": "採用選考活動",
+        "text": "学生の順位付けや選抜を目的に、時間と場所（オンラインを含む）を決めて学生を拘束して行う面接や試験などの活動をいいます"
+      },
+      {
+        "term": "オワハラ",
+        "text": "内定や内々定と引き換えに、他社の就職活動をやめるよう求める行為です"
+      }
+    ]
+  },
+  "standard-remuneration-special-revision-2027": {
+    "title": "この記事に出てくる言葉",
+    "items": [
+      {
+        "term": "標準報酬月額",
+        "text": "保険料や、将来の年金・傷病手当金などの額を計算するための「給料の目安の等級」です"
+      },
+      {
+        "term": "就労調整",
+        "text": "勤務日数や勤務時間を短縮するなど、労働時間の抑制や働き方の調整を指します"
+      },
+      {
+        "term": "支払基礎日数",
+        "text": "報酬の計算のもとになる日数"
       }
     ]
   }

@@ -2724,6 +2724,45 @@
       "verifiedAt": "2026-12-31",
       "reviewEvidence": "git:63d7779",
       "contentSha256": "ca60600b583045d346fcc8a71c7fbeb8fb34d890fa5799a3db25430558ba70f6"
+    },
+    {
+      "slug": "shukatsu-guideline-29sotsu-2026",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "mhlw-shinsotsu-guideline-20270101",
+      "sourcePublishedAt": "2026-12-15",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "f753f250dc62d5a23fe617903daabbde1ad4216321f9b7df0dfe1d4cfb0d0e89"
+    },
+    {
+      "slug": "standard-remuneration-special-revision-2027",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "mhlw-hyojun-hoshu-tokurei-qa2-20270101",
+      "sourcePublishedAt": "2026-12-22",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "46d69c53cffdd6977c4efd37ce6d12a42db21993783f5b84a95e4c394c2790d3"
+    },
+    {
+      "slug": "tokyo-consumer-prices-december-2026",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "stat-cpi-tokyo-december-2026",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "1b750b7379cd0d51370390a9d33e96f15fd16a5dbddfd797cd52097c342ffe44"
     }
   ]
 }

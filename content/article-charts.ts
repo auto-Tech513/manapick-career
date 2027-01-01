@@ -1768,6 +1768,94 @@ export const articleCharts: Record<string, ArticleChart> = {
         "value": 40189
       }
     ]
+  },
+  "tokyo-consumer-prices-december-2026": {
+    "title": "東京都区部 2026年12月の前年同月比",
+    "note": "総務省統計局の中旬速報値です。東京都区部だけの数字で、全国の数字ではありません。",
+    "bars": [
+      {
+        "display": "18.5％",
+        "label": "都市ガス代",
+        "value": 18.5
+      },
+      {
+        "display": "12.9％",
+        "label": "エネルギー全体",
+        "value": 12.9
+      },
+      {
+        "display": "11.6％",
+        "label": "電気代",
+        "value": 11.6
+      },
+      {
+        "display": "6.8％",
+        "label": "ガソリン",
+        "value": 6.8
+      },
+      {
+        "display": "3.1％",
+        "label": "総合",
+        "value": 3.1
+      }
+    ]
+  },
+  "retirement-benefit-average-guide": {
+    "title": "大卒（管理・事務・技術職）の定年退職者の退職給付額",
+    "note": "勤続年数別の1人平均です。令和4年1年間に退職した、45歳以上の定年退職者が対象です。",
+    "bars": [
+      {
+        "display": "2,037万円",
+        "label": "勤続35年以上",
+        "value": 2037
+      },
+      {
+        "display": "1,891万円",
+        "label": "勤続30〜34年",
+        "value": 1891
+      },
+      {
+        "display": "1,559万円",
+        "label": "勤続25〜29年",
+        "value": 1559
+      },
+      {
+        "display": "1,021万円",
+        "label": "勤続20〜24年",
+        "value": 1021
+      }
+    ]
+  },
+  "job-change-wage-change-by-age-guide": {
+    "title": "転職して前職より賃金が増えた人の割合（年齢別）",
+    "note": "厚生労働省「令和7年雇用動向調査」の転職入職者です。50〜54歳から、減った人が増えた人を上回ります。",
+    "bars": [
+      {
+        "display": "55.2％",
+        "label": "20〜24歳",
+        "value": 55.2
+      },
+      {
+        "display": "48.6％",
+        "label": "30〜34歳",
+        "value": 48.6
+      },
+      {
+        "display": "44.9％",
+        "label": "40〜44歳",
+        "value": 44.9
+      },
+      {
+        "display": "29.4％",
+        "label": "50〜54歳",
+        "value": 29.4
+      },
+      {
+        "display": "21.1％",
+        "label": "60〜64歳",
+        "value": 21.1
+      }
+    ]
   }
 };
 
