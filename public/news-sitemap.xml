@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://career.manapick.app/news/shukatsu-guideline-29sotsu-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>6月解禁が消える！ 29卒から就活の選考は3年生の3月1日、正式な内定は4年生の7月1日</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://career.manapick.app/news/labor-law-violations-list-december-2026/</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,28 @@
       </news:publication>
       <news:publication_date>2027-01-01</news:publication_date>
       <news:title>勤務間インターバル、努力義務から「措置義務」へ格上げ案！ 導入企業はまだ9.3％、休息時間の数字は労使で決める案</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/standard-remuneration-special-revision-2027/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>時短で給料が減ったら、社会保険料の見直しが2か月早まる！ 育児・介護・療養の特例が2027年1月スタート</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://career.manapick.app/news/tokyo-consumer-prices-december-2026/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>manapick career</news:name>
+        <news:language>ja</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01</news:publication_date>
+      <news:title>東京の物価、12月は前年比3.1％アップ！ 2026年でいちばん高い伸び、電気代11.6％・都市ガス代18.5％</news:title>
     </news:news>
   </url>
   <url>

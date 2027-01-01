@@ -15622,6 +15622,151 @@
   ]
  },
  {
+  "guideSlug": "retirement-benefit-average-guide",
+  "claims": [
+   {
+    "claimId": "by-education",
+    "text": "令和4年1年間の勤続20年以上かつ45歳以上の定年退職者の1人平均退職給付額は、大学・大学院卒（管理・事務・技術職）1,896万円、高校卒（管理・事務・技術職）1,682万円、高校卒（現業職）1,183万円（令和5年就労条件総合調査）。",
+    "sourceIds": [
+     "mhlw-shuro-joken-2023-taishoku-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-reason",
+    "text": "大学・大学院卒（管理・事務・技術職）の退職給付額は、定年1,896万円、会社都合1,738万円、自己都合1,441万円、早期優遇2,266万円。月収換算は定年36.0か月分、会社都合27.9か月分、自己都合30.3か月分、早期優遇39.9か月分。",
+    "sourceIds": [
+     "mhlw-shuro-joken-2023-taishoku-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-years",
+    "text": "定年退職者の大学・大学院卒（管理・事務・技術職）の退職給付額は、勤続20〜24年1,021万円、25〜29年1,559万円、30〜34年1,891万円、35年以上2,037万円。",
+    "sourceIds": [
+     "mhlw-shuro-joken-2023-taishoku-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-system",
+    "text": "大学・大学院卒（管理・事務・技術職）の定年退職者は、退職一時金制度のみ1,623万円、退職年金制度のみ1,801万円、両制度併用2,261万円。勤続35年以上では1,822万円、1,909万円、2,283万円。",
+    "sourceIds": [
+     "mhlw-shuro-joken-2023-taishoku-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "has-system",
+    "text": "退職給付（一時金・年金）制度がある企業は74.9％（平成30年調査は80.5％）。1,000人以上90.1％、300〜999人88.8％、100〜299人84.7％、30〜99人70.1％。形態は一時金のみ69.0％、年金のみ9.6％、併用21.4％。",
+    "sourceIds": [
+     "mhlw-shuro-joken-2023-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "job-change-wage-change-by-age-guide",
+  "claims": [
+   {
+    "claimId": "overall",
+    "text": "令和7年（2025年）1年間の転職入職者の賃金変動は、前職と比べ増加40.8％、減少31.0％、変わらない25.5％。1割以上の増加28.2％、1割以上の減少21.9％で、増加が減少を9.8ポイント上回る。",
+    "sourceIds": [
+     "mhlw-koyo-doko-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-age-increase",
+    "text": "賃金が増加した転職入職者の割合は、20〜24歳55.2％、30〜34歳48.6％、40〜44歳44.9％、45〜49歳41.1％、50〜54歳29.4％、55〜59歳25.5％、60〜64歳21.1％。",
+    "sourceIds": [
+     "mhlw-koyo-doko-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-age-decrease",
+    "text": "賃金が減少した転職入職者の割合は、40〜44歳27.4％、45〜49歳30.1％、50〜54歳42.0％、55〜59歳38.9％、60〜64歳54.3％。50〜54歳から減少が増加を上回る。",
+    "sourceIds": [
+     "mhlw-koyo-doko-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "year-diff",
+    "text": "50〜54歳の増加は前年39.0％から29.4％へ9.6ポイント低下、減少は28.2％から42.0％へ13.8ポイント上昇。40〜44歳の増加は前年45.9％から44.9％へ1.0ポイント低下。",
+    "sourceIds": [
+     "mhlw-koyo-doko-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "starting-salary-by-education-guide",
+  "claims": [
+   {
+    "claimId": "by-education",
+    "text": "令和7年（2025年）の新規学卒者の賃金（男女計）は、高校207.3千円、専門学校230.7千円、高専・短大235.5千円、大学262.3千円、大学院299.0千円。",
+    "sourceIds": [
+     "mhlw-chingin-kozo-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "growth",
+    "text": "新規学卒者の賃金の対前年増減率は、高校5.0％、専門学校3.5％、高専・短大5.2％、大学5.6％、大学院4.0％。",
+    "sourceIds": [
+     "mhlw-chingin-kozo-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "by-gender",
+    "text": "大学卒の新規学卒者の賃金は男性264.9千円、女性259.7千円。高校卒は男性210.1千円、女性202.9千円。専門学校卒は男性227.8千円、女性232.4千円。",
+    "sourceIds": [
+     "mhlw-chingin-kozo-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "definition",
+    "text": "調査の賃金は令和7年6月分として支払われた所定内給与額の平均で、超過労働給与額を差し引いた、所得税等を控除する前の額。一般労働者の学歴別賃金は大学396.3千円、高校297.2千円。",
+    "sourceIds": [
+     "mhlw-chingin-kozo-2025-gaikyo-20270101"
+    ],
+    "lastCheckedAt": "2027-01-01",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
   "guideSlug": "my-number-insurance-card-guide",
   "claims": [
    {
