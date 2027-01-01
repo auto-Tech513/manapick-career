@@ -10,7 +10,7 @@ import s from "./SiteFoot.module.css";
  * 中身は content/site-foot.json。元の部品：~/llm-work/ops/kit/globalnav/（直すときは元を直して配る）
  */
 type Link = { href: string; label: string; ext?: boolean };
-const foot = data.foot as unknown as { lead: string; groups: { title: string; items: Link[] }[]; notes: string[]; legal: Link[]; sns: Link[]; copy: string };
+const foot = data.foot as unknown as { lead: string; groups: { title: string; items: Link[] }[]; notes: string[]; season: { until: string; path: string; label: string }[]; legal: Link[]; sns: Link[]; copy: string };
 
 const SITES = [
   { key: "mp", name: "manapick", role: "動画で学ぶ", href: "https://manapick.app/", color: "#4f78e6" },
@@ -22,6 +22,9 @@ const SITES = [
   { key: "sa", name: "サ印帳", role: "サウナを探す", href: "https://saincho.jp/", color: "#e8806f" }
 ];
 
+/** サイトを作り直した日（日本時間） */
+const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
+
 /** 検索結果用の長い題名を、入口の名前として読める長さにする（数字・名前は変えない） */
 const short = (label: string) => label.replace(/は上場している？.*$/, "").split(/[｜—―：（]|とは[？、]/)[0].replace(/とは$/, "").trim();
 
@@ -31,7 +34,9 @@ function A({ link, points }: { link: Link; points?: (link: Link) => ReactNode })
 }
 
 export default function SiteFoot({ brand, points }: { brand: ReactNode; points?: (link: Link) => ReactNode }) {
-  const items = popular.items.map((item) => ({ path: item.path, label: short(item.label) })).filter((item, i, all) => item.label.length >= 4 && all.findIndex((x) => x.label === item.label) === i).slice(0, 8);
+  // 時期のページ（終わりの日まで）を先に、残りは実測の順
+  const season = foot.season.filter((item) => item.until >= today);
+  const items = [...season, ...popular.items.filter((item) => !season.some((x) => x.path === item.path)).map((item) => ({ path: item.path, label: short(item.label) }))].filter((item, i, all) => item.label.length >= 4 && all.findIndex((x) => x.label === item.label) === i).slice(0, 8);
   return (
     <footer className={`${s.foot} ${s[`site_${data.site}`] ?? ""} google-anno-skip`}>
       <div className={s.find}>

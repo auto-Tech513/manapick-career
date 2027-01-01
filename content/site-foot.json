@@ -151,6 +151,18 @@
     "ext": true
    }
   ],
-  "copy": "© 2026–2027 manapick career"
+  "copy": "© 2026–2027 manapick career",
+  "season": [
+   {
+    "until": "2027-06-30",
+    "path": "/calendar/",
+    "label": "28卒・29卒の就活カレンダー"
+   },
+   {
+    "until": "2027-04-30",
+    "path": "/tools/resignation/",
+    "label": "退職届・退職願の作成"
+   }
+  ]
  }
 }
