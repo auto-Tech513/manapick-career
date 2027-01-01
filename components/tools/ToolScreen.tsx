@@ -14,7 +14,20 @@ const TODAY = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
 const EXTRA = [{ href: "/calendar/", name: "就活カレンダー", short: "28卒・29卒は、いつから何をする？" }, { href: "/tools/net-income/", name: "手取りシミュレーター", short: "年収から、手取りの目安を出す" }, { href: "/route/", name: "仕事の入口案内", short: "質問に答えて、合う仕事を絞る" }, { href: "/compare/", name: "職業くらべ", short: "仕事内容・資格・年収を並べる" }];
 const find = (slug: string) => TOOLS.find((t) => t.slug === slug)!;
 const meta = (title: string, description: string, path: string): Metadata => ({ title: { absolute: `${title}｜${SITE.name}` }, description, alternates: { canonical: `${SITE.origin}${path}` }, openGraph: { title, description, url: `${SITE.origin}${path}`, siteName: SITE.name, locale: "ja_JP", type: "website", images: ["https://career.manapick.app/og.png"] }, twitter: { card: "summary_large_image", title, description, images: ["https://career.manapick.app/og.png"] } });
-export const toolMeta = (slug: string): Metadata => { const t = find(slug); return meta(t.title, `${t.lead}${t.gains.map(([a, b]) => `${a}：${b}`).join("、")}。登録なし・無料で使えます。`, `/tools/${slug}/`); };
+/** 150字に届かない説明文に、どのページにも当てはまる短い事実を足す（160字まで。Bing の「説明文が短い」への対応、2027-01-01） */
+function fillDescription(text: string, facts: string[]): string {
+  if (text.length >= 150 || !text) return text;
+  let best = text;
+  const walk = (i: number, acc: string): boolean => {
+    if (acc.length > 160) return false;
+    if (acc.length > best.length) best = acc;
+    if (acc.length >= 150) return true;
+    return i < facts.length && (walk(i + 1, acc + facts[i]) || walk(i + 1, acc));
+  };
+  walk(0, /[。！？…]$/.test(text) ? text : `${text}。`);
+  return best;
+}
+export const toolMeta = (slug: string): Metadata => { const t = find(slug); return meta(t.title, fillDescription(`${t.lead}${t.gains.map(([a, b]) => `${a}：${b}`).join("、")}。登録なし・無料で使えます。`, ["入れた内容は、どこにも送りません。", "スマホでもそのまま使えます。", "結果はその場で出ます。"]), `/tools/${slug}/`); };
 export const indexMeta = (): Metadata => meta(`${SITE.index}｜${TOOLS.map((t) => t.name).slice(0, 4).join("・")}`, `給料・残業・有給・退職で迷ったときに使う道具です。数字は公的な資料で確認しています。入れた内容は、どこにも送りません。${TOOLS.map((t) => `${t.name}（${t.short}）`).join("、")}。`, "/tools/");
 
 function Shell({ index, leaf, path, children }: { index: string; leaf?: string; path: string; children: ReactNode }) {

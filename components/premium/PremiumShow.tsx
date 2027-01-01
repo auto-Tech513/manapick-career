@@ -33,7 +33,7 @@ export function BuyBox({ v, buyUrl, use, place }: { v: View; buyUrl: string; use
 
 /** 一覧 */
 export function PremiumShelf({ use, lead, products, more, folds }: { use: SiteUse; lead: string; products: { view: View; href: string; selling: boolean }[]; more?: ReactNode; folds: Fold[] }) {
-  const others = VIEWS.filter((v) => v.site !== use.site && v.site !== "company");
+  const others = VIEWS.filter((v) => v.site !== use.site);
   return (
     <div className={s.wrap}>
       <header className={s.top}>

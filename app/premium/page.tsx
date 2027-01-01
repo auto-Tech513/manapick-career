@@ -21,6 +21,7 @@ export const metadata: Metadata = {
 
 
 
+
 /* 見せ方（以下は deploy.py が書く） */
 const INDEX = "プレミアム";
 const LEAF = "" as string, PATH = "/premium/";

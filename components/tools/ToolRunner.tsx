@@ -15,7 +15,7 @@ export default function ToolRunner({ slug, today: built, options }: { slug: stri
     const t = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10), q = new URLSearchParams(location.hash.slice(1));
     const frame = requestAnimationFrame(() => {
       setToday(t);
-      if ([...q.keys()].length) setV((old) => ({ ...old, ...Object.fromEntries(fields.filter((f) => q.has(f.id)).map((f) => [f.id, String(q.get(f.id)).slice(0, 40)])) }));
+      if (Array.from(q.keys()).length) setV((old) => ({ ...old, ...Object.fromEntries(fields.filter((f) => q.has(f.id)).map((f) => [f.id, String(q.get(f.id)).slice(0, 40)])) }));
     });
     return () => cancelAnimationFrame(frame);
   }, [fields]);
@@ -33,7 +33,7 @@ export default function ToolRunner({ slug, today: built, options }: { slug: stri
   };
   return (
     <div className={css.tool}>
-      <form className={css.form} onSubmit={(e) => e.preventDefault()} aria-label="条件を入れる">
+      <form className={fields.some((f) => f.half) ? `${css.form} ${css.pair}` : css.form} onSubmit={(e) => e.preventDefault()} aria-label="条件を入れる">
         {fields.filter((f) => !f.show || f.show(v)).map((f) => {
           const k = `${id}-${f.id}`, opts = options?.[f.id] ?? f.options ?? [];
           return f.kind === "pick" ? (
@@ -43,7 +43,7 @@ export default function ToolRunner({ slug, today: built, options }: { slug: stri
               {f.help ? <p className={css.help}>{f.help}</p> : null}
             </fieldset>
           ) : (
-            <div className={css.field} key={f.id}>
+            <div className={f.half ? `${css.field} ${css.half}` : css.field} key={f.id}>
               <label htmlFor={k}>{f.label}</label>
               <div className={css.input}>
                 {f.kind === "select" ? <select id={k} value={v[f.id]} onChange={(e) => set(f.id, e.target.value)}>{opts.map(([x, l]) => <option key={x} value={x}>{l}</option>)}</select>

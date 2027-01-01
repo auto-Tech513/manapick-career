@@ -26,7 +26,7 @@ const SITES = [
 const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
 
 /** 検索結果用の長い題名を、入口の名前として読める長さにする（数字・名前は変えない） */
-const short = (label: string) => label.replace(/は上場している？.*$/, "").split(/[｜—―：（]|とは[？、]/)[0].replace(/とは$/, "").trim();
+const short = (label: string) => label.replace(/は上場している？.*$/, "").split(/[｜—―：（]|とは[？、]/)[0].replace(/とは$/, "").replace("の勉強におすすめ無料YouTube動画", "の無料動画").trim();
 
 function A({ link, points }: { link: Link; points?: (link: Link) => ReactNode }) {
   if (points && /points/.test(link.href)) return <>{points(link)}</>;
