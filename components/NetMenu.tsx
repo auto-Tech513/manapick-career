@@ -47,6 +47,10 @@ export function NmIcon({ name }: { name: string }) {
   );
 }
 
+/** 姉妹サイトの一覧に、サ印帳（7つ目のサイト）も並べる */
+const SAINCHO: NmItem = { href: "https://saincho.jp/", label: "サ印帳", note: "全国のサウナと銭湯を探して、印を集める", dot: "#d9402e", external: true };
+const withSaincho = (g: NmGroup): NmGroup => (g.key === "network" && g.items && !g.items.some((it) => it.href.includes("saincho")) ? { ...g, items: [...g.items, SAINCHO] } : g);
+
 export type NmItem = {
   href: string;
   label: string;
@@ -126,7 +130,7 @@ export default function NetMenu({
       <ul className={s.tiles} aria-label="よく使うページ">{main.map((it) => tile(it, false))}</ul>
       {shop.length ? <ul className={`${s.shop} ${s[`n${shop.length}`]}`} aria-label="商店・プレミアム・ポイント">{shop.map((it) => tile(it, true))}</ul> : null}
       <div className={s.groups}>
-        {groups.map((g) => (
+        {groups.map(withSaincho).map((g) => (
           <details key={g.key} className={s.group} open={g.key !== "network" && g.items?.some((it) => it.current) ? true : undefined}>
             <summary>
               <NmIcon name={g.icon} />

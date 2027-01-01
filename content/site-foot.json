@@ -1,0 +1,156 @@
+{
+ "site": "ca",
+ "foot": {
+  "lead": "職業の仕事内容・資格・年収の目安と、働くときのお金と手続きを、公式情報で確かめて整理しています。",
+  "groups": [
+   {
+    "title": "仕事を探す",
+    "items": [
+     {
+      "href": "/all/",
+      "label": "556職業の一覧"
+     },
+     {
+      "href": "/ranking/",
+      "label": "人気職業ランキング"
+     },
+     {
+      "href": "/employers/",
+      "label": "企業例のある職業"
+     },
+     {
+      "href": "/skills/",
+      "label": "仕事から見るスキル"
+     },
+     {
+      "href": "/compare/",
+      "label": "職業を比べる"
+     },
+     {
+      "href": "/route/",
+      "label": "入口案内・働き方診断"
+     },
+     {
+      "href": "/calendar/",
+      "label": "就活カレンダー"
+     }
+    ]
+   },
+   {
+    "title": "計算・調べ物",
+    "items": [
+     {
+      "href": "/tools/net-income/",
+      "label": "手取りシミュレーター"
+     },
+     {
+      "href": "/tools/",
+      "label": "お金と手続きの計算"
+     },
+     {
+      "href": "/guide/",
+      "label": "職業ガイド"
+     },
+     {
+      "href": "/news/",
+      "label": "キャリアニュース"
+     },
+     {
+      "href": "/glossary/",
+      "label": "キャリア用語集"
+     },
+     {
+      "href": "/research/",
+      "label": "賃金・雇用の資料の読み方"
+     },
+     {
+      "href": "/faq/",
+      "label": "よくある質問"
+     }
+    ]
+   },
+   {
+    "title": "このサイトについて",
+    "items": [
+     {
+      "href": "/about-method/",
+      "label": "作成方法"
+     },
+     {
+      "href": "/points/",
+      "label": "ポイント・スタンプラリー"
+     },
+     {
+      "href": "/shop/",
+      "label": "manapi商店"
+     },
+     {
+      "href": "/premium/",
+      "label": "プレミアム"
+     },
+     {
+      "href": "/business/",
+      "label": "法人向け窓口"
+     }
+    ]
+   }
+  ],
+  "notes": [
+   "一般的な情報です。適性・採用の可能性・収入・合格は保証せず、求人や職業紹介は行いません。一部に広告・PRを含みます。"
+  ],
+  "legal": [
+   {
+    "href": "/operator/",
+    "label": "運営者"
+   },
+   {
+    "href": "/privacy/",
+    "label": "プライバシー"
+   },
+   {
+    "href": "/affiliate/",
+    "label": "広告・PR"
+   },
+   {
+    "href": "/disclaimer/",
+    "label": "免責事項"
+   },
+   {
+    "href": "/tokushoho/",
+    "label": "特定商取引法に基づく表記"
+   },
+   {
+    "href": "/contact/",
+    "label": "お問い合わせ"
+   },
+   {
+    "href": "https://www.google.com/preferences/favorites?q=career.manapick.app",
+    "label": "Googleでお気に入りに追加",
+    "ext": true
+   }
+  ],
+  "sns": [
+   {
+    "href": "https://x.com/manapick_app",
+    "label": "X",
+    "ext": true
+   },
+   {
+    "href": "https://www.youtube.com/@Manapick_app",
+    "label": "YouTube",
+    "ext": true
+   },
+   {
+    "href": "https://www.instagram.com/manapick_app/",
+    "label": "Instagram",
+    "ext": true
+   },
+   {
+    "href": "https://bsky.app/profile/manapick.bsky.social",
+    "label": "Bluesky",
+    "ext": true
+   }
+  ],
+  "copy": "© 2026–2027 manapick career"
+ }
+}
