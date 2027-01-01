@@ -77,6 +77,18 @@
       "number": "06",
       "color": "#6D28D9",
       "colorInk": "#4C1D95"
+    },
+    {
+      "id": "psych",
+      "name": "manapick psych",
+      "short": "psych",
+      "role": "心を知る",
+      "description": "心理学の話の今を知る",
+      "url": "https://psych.manapick.app/",
+      "code": "PS",
+      "number": "07",
+      "color": "#1FB2C8",
+      "colorInk": "#0A5A66"
     }
   ],
   "nav": [

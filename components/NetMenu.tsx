@@ -47,9 +47,10 @@ export function NmIcon({ name }: { name: string }) {
   );
 }
 
-/** 姉妹サイトの一覧に、サ印帳（7つ目のサイト）も並べる */
+/** 姉妹サイトの一覧に、心理学の psych とサ印帳も並べる */
+const PSYCH: NmItem = { href: "https://psych.manapick.app/", label: "manapick psych", note: "有名な心理学の話が、今も正しいかを知る", dot: "#1fb2c8", external: true };
 const SAINCHO: NmItem = { href: "https://saincho.jp/", label: "サ印帳", note: "全国のサウナと銭湯を探して、印を集める", dot: "#d9402e", external: true };
-const withSaincho = (g: NmGroup): NmGroup => (g.key === "network" && g.items && !g.items.some((it) => it.href.includes("saincho")) ? { ...g, items: [...g.items, SAINCHO] } : g);
+const withSaincho = (g: NmGroup): NmGroup => (g.key === "network" && g.items && !g.items.some((it) => it.href.includes("saincho")) ? { ...g, items: [...g.items, ...(g.items.some((it) => it.label.includes("psych") || it.href.includes("psych.")) ? [] : [PSYCH]), SAINCHO] } : g);
 
 export type NmItem = {
   href: string;
@@ -78,7 +79,7 @@ export default function NetMenu({
   onNavigate,
   foot
 }: {
-  site: "mp" | "ai" | "li" | "ca" | "co" | "po";
+  site: "mp" | "ai" | "li" | "ca" | "co" | "po" | "ps";
   search: ReactNode;
   main: NmTile[];
   shop: NmTile[];
@@ -126,7 +127,7 @@ export default function NetMenu({
   return (
     <div className={`${s.menu} ${s[`site_${site}`]}`}>
       <div className={s.search}>{search}</div>
-      <button type="button" className={s.all} data-net-search=""><NmIcon name="network" />7サイトをまとめて検索</button>
+      <button type="button" className={s.all} data-net-search=""><NmIcon name="network" />8サイトをまとめて検索</button>
       <ul className={s.tiles} aria-label="よく使うページ">{main.map((it) => tile(it, false))}</ul>
       {shop.length ? <ul className={`${s.shop} ${s[`n${shop.length}`]}`} aria-label="商店・プレミアム・ポイント">{shop.map((it) => tile(it, true))}</ul> : null}
       <div className={s.groups}>

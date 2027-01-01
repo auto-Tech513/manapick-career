@@ -1,11 +1,11 @@
-/* 7サイト横断検索（manapick 6サイト＋サ印帳で同じもの。正本は ops/kit/netsearch）。
+/* 8サイト横断検索（manapick 8サイト＋サ印帳で同じもの。正本は ops/kit/netsearch）。
    最初の1回押されたときだけ読み込まれる。索引は manapick.app/x/ から、いまのサイトの分を先に、残りを続けて読む。 */
 (() => {
   if (window.manapickSearch) return;
   const BASE = "https://manapick.app/x/";
   const SITES = {
     manapick: ["学ぶ", "#5b82f0", "https://manapick.app"], "manapick-ai": ["AI", "#ff4b3a", "https://ai.manapick.app"], "manapick-license": ["資格", "#1fa04a", "https://license.manapick.app"],
-    "manapick-career": ["仕事", "#e9b800", "https://career.manapick.app"], "manapick-company": ["企業", "#d0246c", "https://company.manapick.app"], "manapick-politics": ["法律・政治", "#7c4ae8", "https://politics.manapick.app"], saincho: ["サウナ", "#c3392b", "https://saincho.jp"]
+    "manapick-career": ["仕事", "#e9b800", "https://career.manapick.app"], "manapick-company": ["企業", "#d0246c", "https://company.manapick.app"], "manapick-politics": ["法律・政治", "#7c4ae8", "https://politics.manapick.app"], "manapick-psych": ["心理", "#1fb2c8", "https://psych.manapick.app"], saincho: ["サウナ", "#c3392b", "https://saincho.jp"]
   };
   const HERE = Object.keys(SITES).find((id) => location.host === SITES[id][2].slice(8)) || document.documentElement.dataset.netSite || "manapick";
   const ORDER = [HERE, ...Object.keys(SITES).filter((id) => id !== HERE)];
@@ -35,7 +35,7 @@
     return q.normalize("NFKC").trim().split(/[\s　]+/).filter(Boolean).slice(0, 6).map((w) => { const n = norm(w); const group = (meta.synN || []).find((g) => g.includes(n)); return n ? [n, ...(group || []).filter((x) => x !== n)] : null; }).filter(Boolean);
   }
   // 「そのもの」のページ（資格・職業・企業・AI・法律・施設）を先に、動画は後ろに
-  const WEIGHT = { 資格: 26, 職業: 26, 企業: 24, AIツール: 26, 法律: 24, サウナ施設: 20, "計算・道具": 26, 職業くわしく: 18, 用語: 5, ジャンル: 5, 動画: -16 };
+  const WEIGHT = { 資格: 26, 職業: 26, 企業: 24, AIツール: 26, 法律: 24, サウナ施設: 20, "計算・道具": 26, 職業くわしく: 18, 用語: 5, 心理学の話: 24, 実験してみる: 22, ジャンル: 5, 動画: -16 };
   function find(q) {
     const W = words(q); if (!W.length) return []; const whole = norm(q), out = [];
     for (const r of rows) {
@@ -86,7 +86,7 @@
       el.body.innerHTML = (rec.length ? `<section><h2>最近調べた言葉<button type="button" data-forget>消す</button></h2><div class="chips">${rec.map((w) => `<button type="button" data-word="${esc(w)}">${esc(w)}</button>`).join("")}</div></section>` : "")
         + (own.length ? `<section><h2>このサイトの一覧から探す</h2><div class="links">${own.map(([p, l, n]) => `<a href="${p}">${esc(l)}<small>${n.toLocaleString()}</small></a>`).join("")}</div></section>` : "")
         + `<section><h2>よく調べられている言葉</h2><div class="chips">${meta.try.map((w) => `<button type="button" data-word="${esc(w)}">${esc(w)}</button>`).join("")}</div></section>`
-        + (meta.hot.length ? `<section><h2>7サイトでいま見られているページ</h2>${[...meta.hot].sort((a, b) => (b[0] === HERE) - (a[0] === HERE)).slice(0, 8).map(([s, u, n]) => row({ s, u, n, k: "人気" })).join("")}</section>` : "");
+        + (meta.hot.length ? `<section><h2>8サイトでいま見られているページ</h2>${[...meta.hot].sort((a, b) => (b[0] === HERE) - (a[0] === HERE)).slice(0, 8).map(([s, u, n]) => row({ s, u, n, k: "人気" })).join("")}</section>` : "");
       el.status.textContent = ""; return;
     }
     const W = words(q), all = find(q), by = {}; all.forEach((r) => { by[r.s] = (by[r.s] || 0) + 1; }); if (site && !by[site]) site = "";
@@ -122,8 +122,8 @@ mark{background:linear-gradient(transparent 58%,#ffe27a 58%);color:inherit}
 @media(max-width:700px){.box{height:100dvh;margin:0;border-radius:0}.top{padding:10px;padding-top:max(10px,env(safe-area-inset-top))}.foot span:last-child{display:none}}`;
   function build() {
     host = document.createElement("div"); host.id = "net-search"; host.hidden = true; root = host.attachShadow({ mode: "open" });
-    root.innerHTML = `<style>${CSS}</style><div class="back"><div class="box" role="dialog" aria-modal="true" aria-label="7サイトをまとめて検索"><div class="top" role="search"><div class="field"><slot name="q"></slot><button type="button" class="x" data-clear hidden>消す</button><button type="button" class="go" data-go aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button></div><button type="button" class="x" data-close>閉じる</button></div><div class="tabs" role="group" aria-label="サイトでしぼる" hidden></div><div class="body"></div><div class="foot"><span role="status"></span><span>↑↓で選ぶ　Enterで開く　Escで閉じる</span></div></div></div>`;
-    const form = document.createElement("form"); form.slot = "q"; form.action = "#"; form.autocomplete = "off"; form.innerHTML = '<input type="text" inputmode="search" enterkeyhint="search" name="net-search-q" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="調べたい言葉" placeholder="職業・資格・企業・AI・サウナ" maxlength="60">';
+    root.innerHTML = `<style>${CSS}</style><div class="back"><div class="box" role="dialog" aria-modal="true" aria-label="8サイトをまとめて検索"><div class="top" role="search"><div class="field"><slot name="q"></slot><button type="button" class="x" data-clear hidden>消す</button><button type="button" class="go" data-go aria-label="検索する"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg></button></div><button type="button" class="x" data-close>閉じる</button></div><div class="tabs" role="group" aria-label="サイトでしぼる" hidden></div><div class="body"></div><div class="foot"><span role="status"></span><span>↑↓で選ぶ　Enterで開く　Escで閉じる</span></div></div></div>`;
+    const form = document.createElement("form"); form.slot = "q"; form.action = "#"; form.autocomplete = "off"; form.innerHTML = '<input type="text" inputmode="search" enterkeyhint="search" name="net-search-q" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="調べたい言葉" placeholder="職業・資格・企業・AI・心理" maxlength="60">';
     const put = (node, css) => css.split(";").forEach((d) => { const i = d.indexOf(":"); if (i > 0) node.style.setProperty(d.slice(0, i).trim(), d.slice(i + 1).trim(), "important"); });
     put(form, "display:block;flex:1;min-width:0;height:100%;margin:0;padding:0;border:0;background:none;box-shadow:none;position:static;width:auto;max-width:none");
     put(form.firstChild, 'display:block;box-sizing:border-box;width:100%;height:100%;min-height:0;margin:0;padding:0;border:0;border-radius:0;outline:0;background:none;box-shadow:none;color:#17181d;font:600 17px/1.4 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;letter-spacing:0;text-align:left;appearance:none;-webkit-appearance:none');

@@ -10,7 +10,8 @@ const SITE: Record<string, string> = {
   "license.manapick.app": "資格",
   "career.manapick.app": "仕事",
   "company.manapick.app": "企業",
-  "politics.manapick.app": "法律"
+  "politics.manapick.app": "法律",
+  "psych.manapick.app": "心理"
 };
 
 /**
