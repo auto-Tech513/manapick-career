@@ -218,9 +218,13 @@ function renderSvg({ title, label, date, type, chart }) {
 // 手で作って管理している画像。生成処理からは書き込まない（上書き防止）。
 const HAND_MADE_IMAGES = new Set([path.join(root, "public/og.png")]);
 
+// content/og-v3.json にある画像は共通のOG部品（Mac側 ops/kit/og）が描いたもの。ここでは上書きしない（2027-01-01）
+const ogV3File = path.join(root, "content/og-v3.json");
+const ogV3 = new Set(Object.keys(fs.existsSync(ogV3File) ? JSON.parse(fs.readFileSync(ogV3File, "utf8")) : {}).map((name) => path.join(root, name)));
 async function render(item, type, directory, outputPath) {
   const output = path.resolve(outputPath ?? path.join(outputRoot, directory, `${item.slug}.png`));
   if (HAND_MADE_IMAGES.has(output)) throw new Error(`手作りの画像は生成処理で上書きしません: ${path.relative(root, output)}`);
+  if (ogV3.has(output) && fs.existsSync(output)) return;
   fs.mkdirSync(path.dirname(output), { recursive: true });
   const renderer = new Resvg(renderSvg({ title: item.title, label: item.label, date: item.date, type, chart: articleCharts.get(item.slug) }), {
     font: {

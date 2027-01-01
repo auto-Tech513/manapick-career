@@ -12404,5 +12404,49 @@
   ],
   "updateFrequency": "180d",
   "notes": "「日雇派遣労働者の方へ〜日雇労働求職者給付金について〜」。指定安定所での手続きと制度の位置づけを確認した。"
+ },
+ {
+  "sourceId": "mhlw-startup-taishokunegai-qa-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.startup-roudou.mhlw.go.jp/qa/zigyonushi/kaiko/q9.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "退職願は合意退職の申込みで、使用者の承諾があって退職の効力が発生する",
+   "辞職は労働者からの一方的意思表示で、2週間の予告期間を置けば退職の効力が発生する",
+   "合意退職の申込みは承諾があるまで、辞職は使用者に到達するまで撤回できる",
+   "区別のつかないときには合意退職の申込みと考えられる"
+  ],
+  "updateFrequency": "180d",
+  "notes": "スタートアップ労働条件（厚生労働省）のQ&A。退職願と退職届の違い、撤回できる時期を確認した。"
+ },
+ {
+  "sourceId": "mhlw-check-roudou-taishoku-20270101",
+  "provider": "厚生労働省",
+  "url": "https://www.check-roudou.mhlw.go.jp/study/roudousya_taisyoku.html",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "合意退職は会社の承諾を得なければ労働契約を終了させることができない",
+   "確実に一定の期日で退職したい場合は、退職の意思を明確に記載した退職届を提出することが無難である"
+  ],
+  "updateFrequency": "180d",
+  "notes": "確かめよう労働条件（厚生労働省）「退職、解雇、雇止めなど」。退職の申出の効力と撤回を確認した。"
+ },
+ {
+  "sourceId": "tokyo-pocket-roudouhou-9-2026",
+  "provider": "東京都",
+  "url": "https://www.hataraku.metro.tokyo.lg.jp/shiryo/pokerou2026_9.pdf",
+  "isPrimary": true,
+  "checkedAt": "2027-01-01",
+  "republication": "独自要約と出典リンクのみ",
+  "claims": [
+   "労働契約解約の意思表示は口頭で足りるとされるが、行き違いのないよう書面で退職届提出等の手続きを踏む方が望ましい",
+   "有期労働契約の途中で退職することは基本的に契約違反となる"
+  ],
+  "updateFrequency": "180d",
+  "notes": "ポケット労働法2026 第9章「会社を離れるときに」。口頭と書面、有期契約の途中退職を確認した。"
  }
 ]
