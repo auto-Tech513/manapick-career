@@ -2724,6 +2724,45 @@
       "verifiedAt": "2026-12-31",
       "reviewEvidence": "git:63d7779",
       "contentSha256": "ca60600b583045d346fcc8a71c7fbeb8fb34d890fa5799a3db25430558ba70f6"
+    },
+    {
+      "slug": "elderly-abuse-by-care-staff-fy2025",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "mhlw-elderly-abuse-fy2025-result-20270101",
+      "sourcePublishedAt": "2026-12-24",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "76e9bbcd20a22c19aa11bebe9acb201d9b2a76d8d135396d59cb3043e09b7ef8"
+    },
+    {
+      "slug": "work-interval-duty-proposal-2026",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "mhlw-work-interval-council-219-material-20270101",
+      "sourcePublishedAt": "2026-12-21",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "06f2751c93adf033c27a43280762d2d87d2b4f2bae636279db83ae67f3f61080"
+    },
+    {
+      "slug": "labor-law-violations-list-december-2026",
+      "createdAt": "2027-01-01",
+      "status": "published",
+      "primarySourceId": "mhlw-labor-violations-list-20261228-20270101",
+      "sourcePublishedAt": "2026-12-28",
+      "publishedAt": "2027-01-01",
+      "reviewedAt": "2027-01-01",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-01",
+      "reviewEvidence": "git:PLACEHOLDER",
+      "contentSha256": "ab5e80bedbe867489375db8ab04f4b107f844239ef0716ad48f2ab938ed979d5"
     }
   ]
 }
