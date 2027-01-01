@@ -38,7 +38,7 @@ export function ToolBody({ tool, all, runner, ad, look }: { tool: ToolText; all:
               <div className={css.scroll} tabIndex={0} role="region" aria-label={t.caption}>
                 <table className={css.table} data-text={t.rows.some((r) => r.some((c) => c.length > 14)) ? "" : undefined}>
                   <thead><tr>{t.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
-                  <tbody>{t.rows.map((r) => <tr key={r[0]}>{r.map((c, i) => (i ? <td key={i}>{c}</td> : <th key={i} scope="row">{c}</th>))}</tr>)}</tbody>
+                  <tbody>{t.rows.map((r, k) => <tr key={k}>{r.map((c, i) => (i ? <td key={i}>{c}</td> : <th key={i} scope="row">{c}</th>))}</tr>)}</tbody>
                 </table>
               </div>
               {t.note ? <p className={css.note}>{t.note}</p> : null}

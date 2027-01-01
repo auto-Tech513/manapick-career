@@ -3,7 +3,7 @@ export type Vals = Record<string, string>;
 export type Field = {
   id: string; label: string; kind: "num" | "pick" | "select" | "date" | "text"; def: string;
   unit?: string; help?: string; min?: number; max?: number; step?: number; chips?: [string, string][];
-  options?: [string, string][]; show?: (v: Vals) => boolean;
+  options?: [string, string][]; show?: (v: Vals) => boolean; half?: boolean;
 };
 export type Out = {
   label: string; main: string; sub?: string;
