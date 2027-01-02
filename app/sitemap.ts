@@ -10,6 +10,7 @@ import profiles from '@/content/professional-careers.json';
 import { careerUpdatedAtBySlug } from "@/lib/career-dossiers";
 import { publishedDataArticles } from "@/lib/data-room";
 import { careerShopPolicy } from "@/content/shop-products";
+import { incomeLists } from "@/lib/income-lists";
 export const dynamic="force-static";
 
 const latest = (...dates: string[]) => dates.filter(Boolean).sort().at(-1);
@@ -77,6 +78,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         ...(date ? { lastModified: new Date(date) } : {}),
       };
     }),
+    // 条件で絞った職業の一覧（2027-01-02）
+    ...incomeLists.map((item) => ({ url: absoluteUrl(`/ranking/${item.slug}/`), lastModified: new Date("2027-01-02") })),
     ...categories.map((category) => {
       const categoryCheck = latest(...publishedJobs.filter((job) => job.category === category.key).map((job) => job.checkedAt));
       return {

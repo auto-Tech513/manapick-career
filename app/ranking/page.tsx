@@ -12,6 +12,7 @@ import catalog from "@/content/job-catalog.json";
 import incomeData from "@/content/occupation-income.json";
 import { formatManYen1dp, incomeOccupationByCatalogId, incomeStatisticByCode } from "@/lib/occupation-income";
 import { absoluteUrl, siteOpenGraph } from "@/lib/site";
+import { incomeLists } from "@/lib/income-lists";
 import "./ranking.css";
 import { PhraseText } from "@/components/PhraseTitle";
 import { BreadcrumbJsonLd } from "@/components/BreadcrumbJsonLd";
@@ -120,6 +121,7 @@ export default function RankingPage() {
       <a href="#popularity">人気ランキング</a>
       <a href="#income">年収ランキング</a>
       <a href="#extra">ボーナス・年齢・人数ランキング</a>
+      <a href="#lists">条件で職業を探す</a>
     </nav>
     <details className="ranking-method-fold"><summary><span>順位の根拠と、示さないこと</span><small>最終確認 {popularityMethod.checkedAt}</small></summary><div className="ranking-method"><div><strong>順位の根拠</strong><p>{popularityMethod.description}</p></div><div><strong>この順位が示さないこと</strong><p>{popularityMethod.limitation}</p></div><a href={popularityMethod.sourceUrl} target="_blank" rel="noopener noreferrer">公式ランキングを確認 <ArrowUpRightIcon /></a></div></details>
     <section id="popularity" aria-labelledby="popularity-title">
@@ -128,6 +130,10 @@ export default function RankingPage() {
     </section>
     <IncomeRanking overall={overall} groups={groups} genreTopLists={genreTopLists} />
     <ExtraRankings rankings={extraRankings()} />
+    <section id="lists" aria-labelledby="lists-title">
+      <header className="sh"><div><h2 id="lists-title" className="phrase-breaks"><PhraseText text="条件で職業を探す" /></h2></div></header>
+      <nav className="ranking-anchor-nav" aria-label="条件で職業を探す">{incomeLists.map((item) => <Link key={item.slug} href={`/ranking/${item.slug}/`}>{item.title}</Link>)}</nav>
+    </section>
     <section className="transfer-sec" aria-label="ほかの駅へ">
       <div className="sh"><div><p className="sh-k">TRANSFER — 乗り換え</p><h2 className="phrase-breaks"><PhraseText text="ほかの駅へ進む" /></h2></div></div>
       <TransferCards cards={[
