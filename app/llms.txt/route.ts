@@ -3,6 +3,7 @@ import professionalCareers from "@/content/professional-careers.json";
 import { occupationCatalog, publishedOccupationCatalog } from "@/content/catalog";
 import { guides, newsItems } from "@/content/editorial";
 import { popularityMethod } from "@/content/popularity-ranking";
+import { incomeLists } from "@/lib/income-lists";
 import { absoluteUrl } from "@/lib/site";
 import { formatManYen1dp, incomeMetadata, incomeOccupationByCatalogId, incomeStatisticByCode } from "@/lib/occupation-income";
 
@@ -37,6 +38,7 @@ export function GET() {
     ] : []),
     "## Popularity methodology",
     `- [人気職業アクセスランキング](${absoluteUrl("/ranking/")}): ${popularityMethod.description} ${popularityMethod.limitation}`,
+    ...incomeLists.map((item) => `- [${item.title}](${absoluteUrl(`/ranking/${item.slug}/`)}): ${item.lead}`),
     "",
     "## Guides",
     ...guides.map((guide) => `- [${guide.title}](${absoluteUrl(`/guide/${guide.slug}/`)}): ${guide.answer}`),

@@ -1,0 +1,15 @@
+/* 条件で絞った職業の一覧 */
+.olist { display: grid; gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.olist li { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr) auto; align-items: start; gap: .7rem; padding: .9rem .1rem; border-bottom: 1px solid var(--line); }
+.olist-rank { font-size: 1.05rem; font-weight: 800; line-height: 1.6; }
+.olist-body { min-width: 0; }
+.olist-body strong { display: block; font-size: 1rem; line-height: 1.6; }
+.olist-names { margin: .15rem 0 0; color: var(--muted); font-size: .875rem; line-height: 1.7; overflow-wrap: anywhere; }
+.olist-names a { text-decoration: underline; text-underline-offset: 3px; }
+.olist-bar { display: block; height: 8px; margin-top: .5rem; border-radius: 4px; background: var(--line); overflow: hidden; }
+.olist-bar i { display: block; height: 100%; background: var(--primary); }
+.olist-value { text-align: right; }
+.olist-value b { display: block; font-size: 1.05rem; white-space: nowrap; }
+.olist-value small { display: block; max-width: 9.5rem; color: var(--muted); font-size: .8rem; line-height: 1.5; }
+.olist-more > summary { display: flex; align-items: center; min-height: 48px; font-weight: 800; cursor: pointer; }
+@media (max-width: 560px) { .olist-value small { max-width: 6.6rem; } }
