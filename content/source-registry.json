@@ -12567,5 +12567,34 @@
   "updateFrequency": "365d",
   "republication": "制度の独自要約と出典リンクのみ",
   "notes": "日本年金機構の特設ページ「転職をご検討中の方へ 国民年金の加入、保険料免除・納付猶予制度のご案内」を2027年1月2日に確認。"
+ },
+ {
+  "sourceId": "mlit-train-driver-exam-age-2024",
+  "provider": "国土交通省",
+  "url": "https://www1.mlit.go.jp/report/press/content/001750972.pdf",
+  "isPrimary": true,
+  "claims": [
+   "動力車操縦者試験の受験資格を「20歳未満」不可から「18歳未満」不可へ改正（令和6年7月1日公布・施行）",
+   "視機能の基準を「動力車の操縦に支障を及ぼすと認められる異常がないこと」に改正"
+  ],
+  "checkedAt": "2027-01-02",
+  "updateFrequency": "180d",
+  "republication": "要約と出典リンクのみ",
+  "notes": "鉄軌道における動力車操縦者運転免許の受験資格等を見直します（令和6年7月1日）。"
+ },
+ {
+  "sourceId": "ipa-fe-exam-2027",
+  "provider": "情報処理推進機構（IPA）",
+  "url": "https://www.ipa.go.jp/shiken/kubun/fe.html",
+  "isPrimary": true,
+  "claims": [
+   "基本情報技術者試験はCBT方式により随時実施",
+   "科目A 90分・60問、科目B 100分・20問",
+   "2027年度から新しい試験制度に移行"
+  ],
+  "checkedAt": "2027-01-02",
+  "updateFrequency": "90d",
+  "republication": "要約と出典リンクのみ",
+  "notes": "基本情報技術者試験の公式ページ（最終更新日 2026年12月25日）。"
  }
 ]
