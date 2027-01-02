@@ -2802,6 +2802,45 @@
       "verifiedAt": "2027-01-01",
       "reviewEvidence": "git:fd432fa",
       "contentSha256": "ab5e80bedbe867489375db8ab04f4b107f844239ef0716ad48f2ab938ed979d5"
+    },
+    {
+      "slug": "industrial-production-november-2026-prelim",
+      "createdAt": "2027-01-02",
+      "status": "published",
+      "primarySourceId": "meti-iip-2026-11-prelim",
+      "sourcePublishedAt": "2026-12-28",
+      "publishedAt": "2027-01-02",
+      "reviewedAt": "2027-01-02",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-02",
+      "reviewEvidence": "git:b2b20ed",
+      "contentSha256": "4265941b01480b84a55222548b1f880bfa85af3a25d0ea6deb42de9efa260a78"
+    },
+    {
+      "slug": "housing-starts-november-2026",
+      "createdAt": "2027-01-02",
+      "status": "published",
+      "primarySourceId": "mlit-housing-starts-2026-11",
+      "sourcePublishedAt": "2026-12-25",
+      "publishedAt": "2027-01-02",
+      "reviewedAt": "2027-01-02",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-02",
+      "reviewEvidence": "git:b2b20ed",
+      "contentSha256": "a1b6d7fab18eaf4129c1fd4aac97aa9f2feef5f8534fcd3721a96c1b2fe0887c"
+    },
+    {
+      "slug": "commerce-sales-november-2026",
+      "createdAt": "2027-01-02",
+      "status": "published",
+      "primarySourceId": "meti-commerce-2026-11-prelim",
+      "sourcePublishedAt": "2026-12-28",
+      "publishedAt": "2027-01-02",
+      "reviewedAt": "2027-01-02",
+      "reviewedBy": "manapick編集部（AIが公式資料と照合）",
+      "verifiedAt": "2027-01-02",
+      "reviewEvidence": "git:b2b20ed",
+      "contentSha256": "8f668f4e08a3e93d03df768c4ab17f975fca8b5cb13eea5ab25bfa4508fb67a8"
     }
   ]
 }

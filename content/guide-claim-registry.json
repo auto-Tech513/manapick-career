@@ -15987,5 +15987,130 @@
     "critical": true
    }
   ]
+ },
+ {
+  "guideSlug": "commuting-accident-leave-benefit-guide",
+  "claims": [
+   {
+    "claimId": "commuting-leave-amount",
+    "text": "通勤災害の休業給付は休業4日目から、1日につき給付基礎日額の60％が支給され、このほかに給付基礎日額の20％が休業特別支給金として支給される。",
+    "sourceIds": [
+     "tochigi-roudoukyoku-rousai-benefits"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "commuting-leave-taiki",
+    "text": "休業初日から3日間の待期期間について、業務災害では事業主に休業補償の義務があるが、通勤災害の場合は補償義務はない。",
+    "sourceIds": [
+     "tochigi-roudoukyoku-rousai-benefits"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "commuting-leave-form",
+    "text": "通勤災害の休業給付の請求は、休業給付支給請求書（様式第16号の6）を所轄労働基準監督署へ提出して行う。",
+    "sourceIds": [
+     "tochigi-roudoukyoku-rousai-benefits"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "commuting-definition-detour",
+    "text": "通勤の経路を逸脱し、または往復を中断した場合には、逸脱または中断の間及びその後の往復は通勤とはならない。ただし日常生活上必要な行為を省令の定めるやむを得ない事由により最小限度で行う場合は例外となる。",
+    "sourceIds": [
+     "osaka-roudoukyoku-tsukin-saigai"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "variable-working-hours-yearly-system-guide",
+  "claims": [
+   {
+    "claimId": "henkei-year-basics",
+    "text": "1年単位の変形労働時間制は、労使協定により、1箇月を超え1年以内の対象期間を平均して週40時間以下の範囲内で、1日及び1週間の法定労働時間を超えて労働させることができる制度である。",
+    "sourceIds": [
+     "hyogo-roudoukyoku-henkei-1year"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "henkei-year-limits",
+    "text": "対象期間が3箇月を超える場合、労働日数の限度は1年当たり280日、1日の労働時間の限度は10時間、1週間の労働時間の限度は52時間で、48時間を超える週の連続は3週以下、3箇月ごとの各期間で48時間を超える週は3回以下である。",
+    "sourceIds": [
+     "hyogo-roudoukyoku-henkei-1year"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "henkei-year-filing",
+    "text": "1年単位の変形労働時間制の労使協定は、労働基準法施行規則様式第4号により所轄労働基準監督署長へ届け出る。特定した労働日及び労働日ごとの労働時間は任意に変更できない。",
+    "sourceIds": [
+     "hyogo-roudoukyoku-henkei-1year"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
+ },
+ {
+  "guideSlug": "retirement-national-pension-switch-guide",
+  "claims": [
+   {
+    "claimId": "taishoku-nenkin-dai1",
+    "text": "会社を退職してしばらく次の会社に入らない場合や自営業者等になった場合は、国民年金第1号被保険者の手続きを行い、国民年金保険料を納める必要がある。",
+    "sourceIds": [
+     "nenkin-retirement-switch-procedure"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "taishoku-nenkin-start",
+    "text": "会社を月末にやめた場合は翌月1日から、月の途中にやめた場合は厚生年金保険の資格喪失日から国民年金第1号被保険者となり、その月分の保険料から納付する。",
+    "sourceIds": [
+     "nenkin-retirement-switch-procedure"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "taishoku-nenkin-spouse",
+    "text": "第2号被保険者が退職した際、その被保険者に扶養されていた配偶者も同時に国民年金第3号被保険者の資格を喪失するので、国民年金第1号被保険者の手続きをする必要がある。",
+    "sourceIds": [
+     "nenkin-retirement-switch-procedure"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   },
+   {
+    "claimId": "taishoku-nenkin-tokurei",
+    "text": "退職による特例免除は、退職した方の前年所得をゼロとして審査を行い、退職した方を除く審査の対象者の前年所得が一定額以下の場合に、保険料の納付が免除または猶予される。",
+    "sourceIds": [
+     "nenkin-taishoku-menjo-guide"
+    ],
+    "lastCheckedAt": "2027-01-02",
+    "freshnessDays": 365,
+    "critical": true
+   }
+  ]
  }
 ]
