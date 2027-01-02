@@ -1,0 +1,45 @@
+{
+ "note": "~/llm-work/ops/bin/sister_picks.py が毎日作り直す。手で直さない。",
+ "items": [
+  {
+   "site": "動画",
+   "href": "https://manapick.app/genre/data/Excel/",
+   "label": "Excelの無料動画14本"
+  },
+  {
+   "site": "AI",
+   "href": "https://ai.manapick.app/tool/cotomi/",
+   "label": "cotomiとは？料金・無料枠・始め方"
+  },
+  {
+   "site": "資格",
+   "href": "https://license.manapick.app/news/n-2026-07-01-eiken-2026-schedule/",
+   "label": "英検 2026年度の日程まとめ"
+  },
+  {
+   "site": "企業",
+   "href": "https://company.manapick.app/company/japanet-holdings/",
+   "label": "株式会社ジャパネットホールディングス"
+  },
+  {
+   "site": "法律",
+   "href": "https://politics.manapick.app/law/administrative-litigation/",
+   "label": "国を訴える期限は「知った日から6か月」！"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/disaster/",
+   "label": "災害心理学とは？"
+  },
+  {
+   "site": "心理",
+   "href": "https://psych.manapick.app/field/family/",
+   "label": "家族心理学とは？わかりやすく例で解説。発達心理学との違い"
+  },
+  {
+   "site": "サウナ",
+   "href": "https://saincho.jp/find/morning/",
+   "label": "朝風呂・朝サウナの全国一覧"
+  }
+ ]
+}

@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import data from "../content/site-foot.json";
 import FootGroup from "./FootGroup";
 import popular from "../content/popular-pages.json";
+import sisters from "../content/sister-picks.json";
 import s from "./SiteFoot.module.css";
 
 /**
@@ -65,6 +66,8 @@ export default function SiteFoot({ brand, points }: { brand: ReactNode; points?:
             {foot.groups.map((group) => (
               <FootGroup key={group.title} title={group.title}>{group.items.map((link) => <li key={link.href + link.label}><A link={link} points={points} /></li>)}</FootGroup>
             ))}
+            {/* 姉妹サイトで実際に読まれているページ（ops/bin/sister_picks.py が日替わりで選ぶ） */}
+            <FootGroup title="姉妹サイトで読まれているページ">{sisters.items.map((item) => <li key={item.href}><a href={item.href}><small>{item.site}</small>{item.label}</a></li>)}</FootGroup>
           </nav>
         </div>
 
